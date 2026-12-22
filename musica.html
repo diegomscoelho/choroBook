@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>Choro Book</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="icone.svg">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;500;700&display=swap">
+<link rel="stylesheet" href="css/base.css">
+<link rel="stylesheet" href="css/player.css">
+<script type="module" src="js/player.js"></script>
+</head>
+<body>
+<main>
+<a class="back" href="./">← Todas as músicas</a>
+<div class="top"><div><h1 id="titulo">Carregando…</h1><p id="sub"></p></div><a id="mid" hidden>Baixar MIDI</a></div>
+<p id="erro" hidden>Não foi possível abrir esta música. Confira o endereço e a conexão, ou volte para a lista.</p>
+<div id="corpo" hidden>
+<div id="sheet" title="Toque num compasso para ouvir a partir dele"><img id="img" alt="Partitura com melodia em clave de sol, cifras e baixaria do violão de 7 cordas em clave de sol"><i id="dc" hidden></i><i id="dm" hidden></i><i id="db" hidden></i></div>
+<p id="msg" role="status"></p>
+</div>
+</main>
+<div id="dock" hidden role="region" aria-label="Player">
+<div id="count" role="timer" aria-label="Segundos para começar" hidden></div>
+<div id="mix"></div>
+<svg id="neck" role="img" aria-label="Braço do violão de 7 cordas com a nota do baixo que está soando"></svg>
+<div class="info"><span id="where"></span><b id="chord"></b></div>
+<div id="form" aria-label="Forma da música"></div>
+<div class="row"><button id="play" aria-label="Tocar"></button><input id="seek" type="range" min="0" max="1000" value="0" aria-label="Posição na música"><span class="tm" id="time">0:00</span><button id="more" aria-expanded="false">Ajustes</button></div>
+<div class="opts" id="opts">
+<div class="wait" role="group" aria-label="Andamento"><label for="bpm">BPM</label><button id="bm" aria-label="Menos um BPM">−</button><input id="bpm" type="number" inputmode="numeric" min="30" max="200" step="1" value="76"><button id="bp" aria-label="Mais um BPM">+</button></div>
+<button id="click" aria-pressed="false">Metrônomo</button>
+<div class="wait" role="group" aria-label="Pré-tempo"><label for="wait">Pré-tempo</label><button id="wm" aria-label="Menos um segundo">−</button><input id="wait" type="number" inputmode="numeric" min="0" max="60" step="1" value="3"><span>s</span><button id="wp" aria-label="Mais um segundo">+</button></div>
+<select id="low" aria-label="Afinação da 7ª corda"><option value="36">7ª em Dó</option><option value="35">7ª em Si</option></select>
+<div class="wait" role="group" aria-label="Trecho a repetir"><button id="loop" class="wide" aria-pressed="false">Repetir trecho</button><label for="la">do</label><input id="la" type="number" inputmode="numeric" min="1" step="1" value="1" aria-label="Repetir do compasso"><label for="lb">ao</label><input id="lb" type="number" inputmode="numeric" min="1" step="1" value="4" aria-label="Repetir até o compasso"></div>
+<select id="mel" aria-label="Instrumento da melodia"><option value="clarinete">Melodia: clarinete</option><option value="flauta">Melodia: flauta (8ª acima)</option><option value="violao">Melodia: violão</option></select>
+</div></div>
+</body>
+</html>
