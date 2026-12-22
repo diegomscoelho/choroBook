@@ -1,0 +1,56 @@
+# Transcrição: o formato está explicado em js/gravura.js
+armadura: 1=0
+abre: 1 19 40
+fecha: 16 34 43
+dupla: 14 18 38
+casa1: 15-16 31-34
+casa2: 17-18 35-38
+letras: 1=A 19=B
+paracoda: 14
+coda: 39
+textos: 38=D.C._al_Coda 43=fade_out
+ordem: A 1-16 | A 1-14 17-18 | B 19-34 | B 19-30 35-38 | A 1-14 | Coda 39-43 40-43
+
+1 | G5s A5e B5s C6s B5e A5s | / | C
+2 | G5q~ G5s A5e G5s | / | C
+3 | F#5q~ F#5s D#5e B4s | / | B7
+4 | B5h | / | B7
+5 | F5s G5e A5s Bb5s A5e G5s | / | Bb6
+6 | F5q~ F5s G5e F5s | / | Bb6
+7 | E5q~ E5s C#5e A4s | / | A7
+8 | A5h | / | A7
+9 | G5s F5e G5s F5s D5s B4s A4s~ | / | Dm
+10 | A4e. G4s~ G4q | / | G7
+11 | rs E5s G5s E5s G5s E5s G5s B5s~ | / | C
+12 | B5e. A5s~ A5s A5e F5s~ | / | A7
+13 | F5s A5s F5s A5s~ A5s A5e E5s~ | / | Dm
+14 | E5s G5s E5s G5s~ G5s G5e C5s~ | / | G7
+15 | C5s C5e C5s A4s A4e A4s | / | C Am
+16 | D5s D5e D5s G4q | / | Dm G7
+17 | C5q. C5e | / | C
+18 | B4e3 C5e3 D5e3 E5q | / | E7
+19 | A4s B4e C5s E5s A5e B5s | / | Am
+20 | C6q~ C6s D6e C6s~ | / | Am
+21 | C6s B5e A#5s B5s G#5s E5s C6s~ | / | E7
+22 | C6e. B5s~ B5e. Bb5s~ | / | E7
+23 | Bb5s C6s Bb5s C6s Bb5e rs C6s | / | Gm6/Bb
+24 | Bb5s C6s Bb5e rs Bb5e A5s~ | / | A7
+25 | A5s Bb5s A5s Bb5s A5e rs Bb5s | / | Dm
+26 | A5s Bb5s A5e re. D5s~ | / | Dm
+27 | D5s F5e A5e D5e D#5s~ | / | Dm
+28 | D#5s F#5e A5e D#5e E5s~ | / | Eb°
+29 | E5s G5e C6e E5e F#5s~ | / | Am
+30 | F#5e. A5s B5e3 A5e3 B5e3 | / | Am6
+31 | C6q A5q | / | B7
+32 | re3 A5e3 B5e3 C6e3 D6e3 A5e3 | / | B7
+33 | C6q B5s A#5s B5s E6s~ | / | F7
+34 | E6q. re | / | E7
+35 | C6q~ C6s B5e A5s | / | B7
+36 | G#5q~ G#5s A5e B5s | / | E7
+37 | A5s C6e A5s Ab5s C6e Ab5s | / | Am Ab7
+38 | G5s A5s G5s A5s G5q | / | G7
+39 | C5h | rq rs G2s A2s B2s | C
+40 | R | C3s B2e A2e G2e F#2s~ | C
+41 | R | F#2q.. F2s~ | D7/F#
+42 | R | F2q.. E2s~ | G/F
+43 | R | E2q rs G2s A2s B2s | C/E

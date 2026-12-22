@@ -30,4 +30,6 @@ No GitHub: Settings → Pages → Deploy from a branch → `main`, pasta `/ (roo
 2. Rode `python3 tools/indice.py` para ela aparecer na busca.
 3. Abra `musica.html?m=<slug>`. Se um compasso não fechar ou uma nota estiver mal escrita, a página diz qual.
 
-Aceita 2/4, 3/4 e 2/2. Para corrigir uma nota, edite a transcrição e recarregue a página: não há nada para gerar.
+Para importar várias de uma vez, de um `.zip` com pastas `NN_<slug>/` (`musica.txt` e `musica.json`): `python3 tools/importar.py sources/arquivo.zip` e depois `python3 tools/indice.py`. As que já existem ficam como estão, e as novas saem do catálogo.
+
+Aceita 2/4, 3/4 e 2/2, também com mudança no meio da música. Para corrigir uma nota, edite a transcrição e recarregue a página: não há nada para gerar.

@@ -18,7 +18,7 @@ const ICON={play:'<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3l15 9
 /* canais: melodia, 7 cordas, cifra */
 const CH={m:{n:'Melodia',c:'#c8371f',t:'#fff',pan:.18,g:.9},b:{n:'7 cordas',c:'#0b8280',t:'#fff',pan:-.25,g:1.3},c:{n:'Cifra',c:'#f3bd5b',t:'#32101b',pan:.35,g:.72}};
 for(const k in CH){const v=+ls.get('w'+k,80);CH[k].vol=v>=0&&v<=100?v:80;CH[k].on=ls.get('o'+k,'1')!=='0'}
-const beats=[];D.bt.forEach((t,i)=>{if(i||!D.off)for(let k=0;k<TC;k++)beats.push([t+k,k?0:1])});
+const beats=[];D.bt.forEach((t,i)=>{if(i||!D.off)for(let k=0;k<D.tb[i];k++)beats.push([t+k,k?0:1])});
 
 /* ---------- som: gravações reais, uma por nota ou a cada poucas notas ---------- */
 let AC=null,out=null,live=[],bank={},mel=ls.get('mel','clarinete');if(!INST[mel])mel='clarinete';

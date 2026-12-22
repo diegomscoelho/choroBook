@@ -1,0 +1,56 @@
+# Transcrição: o formato está explicado em js/gravura.js
+armadura: 1=0
+abre: 2 21
+fecha: 19 40
+dupla: 1 18 20 41
+casa1: 19 40
+casa2: 20 41
+letras: 2=A 21=B
+segno: 2
+paracoda: 18
+coda: 42
+textos: 41=D.S._al_Coda
+ordem: A 1-19 | A 2-18 20 | B 21-40 | B 21-39 41 | A 2-18 42
+
+1 | re. D#5s E5s B5e A5s | R | -
+2 | E5e. C#5s D5s G5e E5s | / | D7(9) G7(13)
+3 | B4e. A4s G#4s A4s B4s A4s | / | C6(9) Am7
+4 | C5s D4s F4s C5s B4s A4s G4s B4s~ | / | Dm7 G7
+5 | B4e. D#5s E5s B5e A5s | / | C7M A7(13)
+6 | E5e. C#5s D5s G5e E5s | / | D7(9) G7(13)
+7 | B4q A4s B4s C5s A4s | xq. xe | C7M Am7@1.5
+8 | B4s E5s F#5s G5s B5s3 A5s3 G5s3 F#5s3 E5s3 D#5s3 | / | Em B7
+9 | E5e D#5s E5s A5s E5s A5s E5s~ | / | Em7 A7
+10 | E5s D5e C5s B4s A4s G4s G5s~ | / | D7(9) G7(13)
+11 | G5q Bb5e3 A5e3 G5e3 | / | Gm7 C7
+12 | F5q Ab5e3 G5e3 F5e3 | / | Fm7 Bb7
+13 | E5q G5e3 F5e3 E5e3 | / | Em7 Am7
+14 | D5q F5e3 E5e3 D5e3 | / | Dm7 E7
+15 | C#5q A4s C#5s E5s A5s | / | A7(13) A/G
+16 | D5s F#4s A4s D5s G4s B4s D5s G5s | / | D7/F# G/F
+17 | E5q Ab4s C5s Eb5s Ab5s | / | C Ab7
+18 | Db4s F4s Ab4s Db5s G4s B4s D5s G5s | / | Db7 G7
+19 | C5s E5e D#5s E5s B5e A5s | xe re rq | C
+20 | C5q rs D#5e E5s | / | C E7(b9)
+21 | B5e. A5s~ A5s D#5s E5s G5s~ | / | Am Am/G
+22 | G5s F5e E5s D5s C5s B4s A4s | / | Dm/F Bm7(b5)
+23 | G#4s B4s D5s F5s~ F5s E5s B4s D5s~ | / | E7
+24 | D5e. C5s rs D#5e E5s | / | Am E7
+25 | B5e. A5s~ A5s G#5e F#5s | / | F#m7 B7
+26 | G#5s B4e C#5s E#5s A5e E#5s | / | E7M C#7
+27 | G#5s F#5e E#5s F#5s B5e G#5s | / | F#m7 B7
+28 | F#5s B5s F5s B5s E5s D#5e E5s | / | Bm7 E7(b13)
+29 | B5e. A5s~ A5s D#5s E5s G5s~ | / | Em7 A7
+30 | G5s F5e E5s D5s C5s B4s A4s | / | Dm Dm/C
+31 | G#4s B4e D5s F5s E5e D5s | / | E7/B E7
+32 | C#5q E5s A5e E5s | / | A7(13)
+33 | F#5q D5s G5e D5s | / | D7/F# G/F
+34 | E5q C5s F5e E5s | / | C/E F7
+35 | D#5q B4s E5e D5s | / | B7/F# E7/G#
+36 | C#5q E5s A5e E5s | / | A/G A7
+37 | G5s F5e E5s D5s C5s B4s E4s~ | / | Dm Bm7(b5)
+38 | E4s A4e B4s C5s B4e A4s | / | Am Am/G
+39 | D#4s F#4e B4s G#4s B4e E5s | / | B7/F# E7
+40 | A4q rs D#5s E5s B5s~ | / | Am E7(b9)
+41 | A4e. D#5s E5s B5e A5s | xq xe xe | Am C C#7@1.5
+42 | C5e re C4+G4+E5+C6q | G2s3 A2s3 G2s3 F2s3 E2s3 D2s3 C2q | C

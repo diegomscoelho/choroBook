@@ -1,5 +1,77 @@
 [
   {
+    "slug": "a-mocada-no-samba",
+    "titulo": "A moçada no samba",
+    "compositor": "Tico-Tico",
+    "genero": "Choro",
+    "fonte": "Songbook Choro, vol. 3, p. 14–15",
+    "tom": "G",
+    "bpm": 92
+  },
+  {
+    "slug": "aeroporto-do-galeao",
+    "titulo": "Aeroporto do Galeão",
+    "compositor": "Altamiro Carrilho",
+    "genero": "Choro",
+    "fonte": "Songbook Choro, vol. 3, p. 16–17",
+    "tom": "F",
+    "bpm": 96
+  },
+  {
+    "slug": "ainda-me-recordo",
+    "titulo": "Ainda me recordo",
+    "compositor": "Benedito Lacerda e Pixinguinha",
+    "genero": "Choro",
+    "fonte": "Songbook Choro, vol. 3, p. 18–19",
+    "tom": "F",
+    "bpm": 92
+  },
+  {
+    "slug": "amarelinho",
+    "titulo": "Amarelinho",
+    "compositor": "Téo de Oliveira e Elton Medeiros",
+    "genero": "Choro",
+    "fonte": "Songbook Choro, vol. 3, p. 20–21",
+    "tom": "Am",
+    "bpm": 84
+  },
+  {
+    "slug": "andre-de-sapato-novo",
+    "titulo": "André de sapato novo",
+    "compositor": "André Victor Correia",
+    "genero": "Choro",
+    "fonte": "Songbook Choro, vol. 3, p. 22–23",
+    "tom": "Gm",
+    "bpm": 92
+  },
+  {
+    "slug": "ansiedade",
+    "titulo": "Ansiedade",
+    "compositor": "Rossini Ferreira",
+    "genero": "Choro",
+    "fonte": "Songbook Choro, vol. 3, p. 24–25",
+    "tom": "G",
+    "bpm": 88
+  },
+  {
+    "slug": "arranca-toco",
+    "titulo": "Arranca toco",
+    "compositor": "Jayme Florence",
+    "genero": "Choro",
+    "fonte": "Songbook Choro, vol. 3, p. 26–27",
+    "tom": "G",
+    "bpm": 92
+  },
+  {
+    "slug": "bate-boca",
+    "titulo": "Bate boca",
+    "compositor": "Tom Jobim",
+    "genero": "Choro",
+    "fonte": "Songbook Choro, vol. 3, p. 28–29",
+    "tom": "Am",
+    "bpm": 84
+  },
+  {
     "slug": "branca",
     "titulo": "Branca",
     "compositor": "Zequinha de Abreu",
@@ -16,6 +88,96 @@
     "fonte": "Songbook Choro, vol. 3, p. 32–33",
     "tom": "G",
     "bpm": 76
+  },
+  {
+    "slug": "bruno-no-choro",
+    "titulo": "Bruno no choro",
+    "compositor": "Deo Rian",
+    "genero": "Choro",
+    "fonte": "Songbook Choro, vol. 3, p. 34–35",
+    "tom": "C",
+    "bpm": 80
+  },
+  {
+    "slug": "cabo-pitanga",
+    "titulo": "Cabo Pitanga",
+    "compositor": "Laércio de Freitas",
+    "genero": "Choro",
+    "fonte": "Songbook Choro, vol. 3, p. 36–37",
+    "tom": "C",
+    "bpm": 80
+  },
+  {
+    "slug": "cabore",
+    "titulo": "Caboré",
+    "compositor": "Francisco Soares",
+    "genero": "Choro",
+    "fonte": "Songbook Choro, vol. 3, p. 38–39",
+    "tom": "A",
+    "bpm": 88
+  },
+  {
+    "slug": "cabuloso",
+    "titulo": "Cabuloso",
+    "compositor": "Jacob do Bandolim",
+    "genero": "Choro",
+    "fonte": "Songbook Choro, vol. 3, p. 40–41",
+    "tom": "Dm",
+    "bpm": 84
+  },
+  {
+    "slug": "camundongo",
+    "titulo": "Camundongo",
+    "compositor": "Waldyr Azevedo",
+    "genero": "Choro",
+    "fonte": "Songbook Choro, vol. 3, p. 42–43",
+    "tom": "G",
+    "bpm": 96
+  },
+  {
+    "slug": "camunguelando",
+    "titulo": "Camunguelando",
+    "compositor": "Claudio Camunguelo e Julio Costa",
+    "genero": "Choro",
+    "fonte": "Songbook Choro, vol. 3, p. 44–45",
+    "tom": "C",
+    "bpm": 84
+  },
+  {
+    "slug": "canhotinho",
+    "titulo": "Canhotinho",
+    "compositor": "Canhoto",
+    "genero": "Choro",
+    "fonte": "Songbook Choro, vol. 3, p. 46–47",
+    "tom": "Dm",
+    "bpm": 84
+  },
+  {
+    "slug": "carioquinhas-no-choro",
+    "titulo": "Carioquinhas no choro",
+    "compositor": "Altamiro Carrilho",
+    "genero": "Choro",
+    "fonte": "Songbook Choro, vol. 3, p. 48–49",
+    "tom": "Am",
+    "bpm": 88
+  },
+  {
+    "slug": "chorando",
+    "titulo": "Chorando",
+    "compositor": "Ary Barroso",
+    "genero": "Choro",
+    "fonte": "Songbook Choro, vol. 3, p. 50–51",
+    "tom": "Am",
+    "bpm": 160
+  },
+  {
+    "slug": "chorando-baixinho",
+    "titulo": "Chorando baixinho",
+    "compositor": "Abel Ferreira",
+    "genero": "Choro",
+    "fonte": "Songbook Choro, vol. 3, p. 52–53",
+    "tom": "Dm",
+    "bpm": 66
   },
   {
     "slug": "coracao-que-sente",
