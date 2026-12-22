@@ -98,14 +98,21 @@ function transpor(M,tom,s){
   const dm=lado(['m','m2'],55,88),db=lado(['b','b2'],GRAVE,64);
   const muda=(x,f,d)=>{x.ps=x.ps.map(p=>{const[l,a]=simples(p[0],p[1],f);return[l,a,Math.round((midiDe(p)+d-SEMI[l]-a)/12)-1]})};
   // baixaria: a frase que passaria da corda mais grave sobe inteira uma oitava
-  let frase=[];const fecha=()=>{if(!frase.length)return;const d=Math.min(...frase.flatMap(([x])=>x.ps.map(midiDe)))+db<GRAVE?db+12:db;for(const[x,f]of frase)muda(x,f,d);frase=[]};
+  const frases=[],de=new Map();let frase=[];const fecha=()=>{if(frase.length)frases.push(frase);frase=[]};
+  const sobeOitava=()=>{
+    for(const q of frases){q.sobe=Math.min(...q.flatMap(([x])=>x.ps.map(midiDe)))+db<GRAVE;for(const[x]of q)de.set(x,q)}
+    // frases emendadas por ligadura (até a 2ª casa, por exemplo) sobem juntas
+    const ns=M.cab.ordem.split('|').flatMap(p=>p.trim().split(/\s+/).slice(1).flatMap(t=>[...faixa(t)])),vb=n=>{const c=M.comp.get(n),b=c&&(c.b2||c.b);return lista(b)?b:[]};
+    const pares=ns.slice(1).map((n,i)=>[vb(ns[i]).at(-1),vb(n)[0]]).filter(([a,b])=>a?.liga&&de.has(a)&&de.has(b)).map(([a,b])=>[de.get(a),de.get(b)]);
+    for(let mudou=true;mudou;){mudou=false;for(const[a,b]of pares)if(a.sobe!==b.sobe)a.sobe=b.sobe=mudou=true}
+    for(const q of frases)for(const[x,f]of q)muda(x,f,q.sobe?db+12:db)};
   for(const c of cs){
     const f=fDe(c.n);
     for(const v of['m','m2'])if(lista(c[v]))for(const x of c[v])muda(x,f,dm);
     const b=c.b2||c.b;if(!lista(b))fecha();else for(const x of b)if(x.ps.length)frase.push([x,f]);else fecha();
     if(c.b2&&lista(c.b))for(const x of c.b)if(x.ps.length)muda(x,f,db);
     c.c=c.c.map(([t,a])=>[t,a.replace(/^([A-G])([#b]?)/,(_,l,q)=>{let r=simples(l,ALT[q],f);if(['E#','B#','Cb','Fb'].includes(nomeNota(r)))r=deQuinta(quinta(...r)-12*Math.sign(r[1]));return nomeNota(r)}).replace(/\/([A-G])([#b]?)$/,(_,l,q)=>'/'+nomeNota(simples(l,ALT[q],f)))])}
-  fecha()}
+  fecha();sobeOitava()}
 
 /* ---------- partitura ---------- */
 let GL,LARG,CAB;

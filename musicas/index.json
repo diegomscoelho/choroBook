@@ -9,6 +9,15 @@
     "bpm": 92
   },
   {
+    "slug": "acerta-o-passo",
+    "titulo": "Acerta o passo",
+    "compositor": "Pixinguinha e Benedito Lacerda",
+    "genero": "Choro",
+    "fonte": "Choro duetos: Pixinguinha e Benedito Lacerda, vol. 1",
+    "tom": "C",
+    "bpm": 110
+  },
+  {
     "slug": "aeroporto-do-galeao",
     "titulo": "Aeroporto do Galeão",
     "compositor": "Altamiro Carrilho",
@@ -18,6 +27,15 @@
     "bpm": 96
   },
   {
+    "slug": "aguenta-seu-fulgencio",
+    "titulo": "Aguenta, seu Fulgêncio",
+    "compositor": "Jacob do Bandolim",
+    "genero": "Choro",
+    "fonte": "Choro duetos: Pixinguinha e Benedito Lacerda, vol. 2",
+    "tom": "C",
+    "bpm": 120
+  },
+  {
     "slug": "ainda-me-recordo",
     "titulo": "Ainda me recordo",
     "compositor": "Benedito Lacerda e Pixinguinha",
@@ -25,6 +43,15 @@
     "fonte": "Songbook Choro, vol. 3, p. 18–19",
     "tom": "F",
     "bpm": 92
+  },
+  {
+    "slug": "ainda-me-recordo-dueto",
+    "titulo": "Ainda me recordo (dueto)",
+    "compositor": "Pixinguinha e Benedito Lacerda",
+    "genero": "Choro",
+    "fonte": "Choro duetos: Pixinguinha e Benedito Lacerda, vol. 1",
+    "tom": "F",
+    "bpm": 100
   },
   {
     "slug": "amarelinho",
@@ -45,6 +72,15 @@
     "bpm": 92
   },
   {
+    "slug": "andre-de-sapato-novo-dueto",
+    "titulo": "André de sapato novo (dueto)",
+    "compositor": "André Victor Correia",
+    "genero": "Choro",
+    "fonte": "Choro duetos: Pixinguinha e Benedito Lacerda, vol. 2",
+    "tom": "Gm",
+    "bpm": 120
+  },
+  {
     "slug": "ansiedade",
     "titulo": "Ansiedade",
     "compositor": "Rossini Ferreira",
@@ -61,6 +97,15 @@
     "fonte": "Songbook Choro, vol. 3, p. 26–27",
     "tom": "G",
     "bpm": 92
+  },
+  {
+    "slug": "atraente",
+    "titulo": "Atraente",
+    "compositor": "Chiquinha Gonzaga",
+    "genero": "Choro",
+    "fonte": "Choro duetos: Pixinguinha e Benedito Lacerda, vol. 2",
+    "tom": "F",
+    "bpm": 84
   },
   {
     "slug": "bate-boca",
@@ -162,6 +207,15 @@
     "bpm": 88
   },
   {
+    "slug": "cheguei",
+    "titulo": "Cheguei",
+    "compositor": "Pixinguinha e Benedito Lacerda",
+    "genero": "Choro",
+    "fonte": "Choro duetos: Pixinguinha e Benedito Lacerda, vol. 2",
+    "tom": "F",
+    "bpm": 100
+  },
+  {
     "slug": "chorando",
     "titulo": "Chorando",
     "compositor": "Ary Barroso",
@@ -180,6 +234,15 @@
     "bpm": 66
   },
   {
+    "slug": "cochichando",
+    "titulo": "Cochichando",
+    "compositor": "Pixinguinha, João de Barro e Alberto Ribeiro",
+    "genero": "Choro",
+    "fonte": "Choro duetos: Pixinguinha e Benedito Lacerda, vol. 2",
+    "tom": "Dm",
+    "bpm": 82
+  },
+  {
     "slug": "coracao-que-sente",
     "titulo": "Coração que sente",
     "compositor": "Ernesto Nazareth",
@@ -187,6 +250,33 @@
     "fonte": "Songbook Choro, vol. 3, p. 78–79",
     "tom": "C",
     "bpm": 126
+  },
+  {
+    "slug": "descendo-a-serra",
+    "titulo": "Descendo a serra",
+    "compositor": "Pixinguinha e Benedito Lacerda",
+    "genero": "Choro",
+    "fonte": "Choro duetos: Pixinguinha e Benedito Lacerda, vol. 1",
+    "tom": "C",
+    "bpm": 106
+  },
+  {
+    "slug": "displicente",
+    "titulo": "Displicente",
+    "compositor": "Pixinguinha",
+    "genero": "Choro",
+    "fonte": "Choro duetos: Pixinguinha e Benedito Lacerda, vol. 2",
+    "tom": "F",
+    "bpm": 96
+  },
+  {
+    "slug": "ele-e-eu",
+    "titulo": "Ele e eu",
+    "compositor": "Pixinguinha e Benedito Lacerda",
+    "genero": "Polca-choro",
+    "fonte": "Choro duetos: Pixinguinha e Benedito Lacerda, vol. 2",
+    "tom": "F",
+    "bpm": 104
   },
   {
     "slug": "escovado",
@@ -207,6 +297,24 @@
     "bpm": 84
   },
   {
+    "slug": "lingua-de-preto",
+    "titulo": "Língua de preto",
+    "compositor": "Honorino Lopes",
+    "genero": "Choro",
+    "fonte": "Choro duetos: Pixinguinha e Benedito Lacerda, vol. 2",
+    "tom": "C",
+    "bpm": 94
+  },
+  {
+    "slug": "matuto",
+    "titulo": "Matuto",
+    "compositor": "Ernesto Nazareth",
+    "genero": "Maxixe",
+    "fonte": "Choro duetos: Pixinguinha e Benedito Lacerda, vol. 2",
+    "tom": "G",
+    "bpm": 88
+  },
+  {
     "slug": "nao-gostei-de-seus-modos",
     "titulo": "Não gostei de seus modos",
     "compositor": "Moleque Diabo",
@@ -214,6 +322,33 @@
     "fonte": "Songbook Choro, vol. 3, p. 138–139",
     "tom": "Dm",
     "bpm": 76
+  },
+  {
+    "slug": "naquele-tempo",
+    "titulo": "Naquele tempo",
+    "compositor": "Pixinguinha e Benedito Lacerda",
+    "genero": "Choro",
+    "fonte": "Choro duetos: Pixinguinha e Benedito Lacerda, vol. 1",
+    "tom": "Dm",
+    "bpm": 68
+  },
+  {
+    "slug": "o-gato-e-o-canario",
+    "titulo": "O gato e o canário",
+    "compositor": "Pixinguinha e Benedito Lacerda",
+    "genero": "Polca-choro",
+    "fonte": "Choro duetos: Pixinguinha e Benedito Lacerda, vol. 2",
+    "tom": "F",
+    "bpm": 144
+  },
+  {
+    "slug": "os-oito-batutas",
+    "titulo": "Os oito batutas",
+    "compositor": "Pixinguinha e Benedito Lacerda",
+    "genero": "Choro",
+    "fonte": "Choro duetos: Pixinguinha e Benedito Lacerda, vol. 1",
+    "tom": "G",
+    "bpm": 110
   },
   {
     "slug": "primeiro-amor",
@@ -225,6 +360,15 @@
     "bpm": 150
   },
   {
+    "slug": "proezas-de-solon",
+    "titulo": "Proezas de Solon",
+    "compositor": "Pixinguinha e Benedito Lacerda",
+    "genero": "Choro",
+    "fonte": "Choro duetos: Pixinguinha e Benedito Lacerda, vol. 1",
+    "tom": "F",
+    "bpm": 96
+  },
+  {
     "slug": "santinha",
     "titulo": "Santinha",
     "compositor": "Anacleto de Medeiros",
@@ -232,6 +376,51 @@
     "fonte": "Songbook Choro, vol. 3, p. 176–177",
     "tom": "G",
     "bpm": 132
+  },
+  {
+    "slug": "sedutor",
+    "titulo": "Sedutor",
+    "compositor": "Pixinguinha e Benedito Lacerda",
+    "genero": "Choro",
+    "fonte": "Choro duetos: Pixinguinha e Benedito Lacerda, vol. 1",
+    "tom": "Dm",
+    "bpm": 68
+  },
+  {
+    "slug": "segura-ele",
+    "titulo": "Segura ele",
+    "compositor": "Pixinguinha e Benedito Lacerda",
+    "genero": "Choro",
+    "fonte": "Choro duetos: Pixinguinha e Benedito Lacerda, vol. 1",
+    "tom": "C",
+    "bpm": 126
+  },
+  {
+    "slug": "seu-lourenco-no-vinho",
+    "titulo": "Seu Lourenço no vinho",
+    "compositor": "Pixinguinha e Benedito Lacerda",
+    "genero": "Choro",
+    "fonte": "Choro duetos: Pixinguinha e Benedito Lacerda, vol. 1",
+    "tom": "C",
+    "bpm": 120
+  },
+  {
+    "slug": "so-para-moer",
+    "titulo": "Só para moer",
+    "compositor": "Viriato Figueira",
+    "genero": "Choro",
+    "fonte": "Choro duetos: Pixinguinha e Benedito Lacerda, vol. 2",
+    "tom": "Cm",
+    "bpm": 56
+  },
+  {
+    "slug": "sofres-porque-queres",
+    "titulo": "Sofres porque queres",
+    "compositor": "Pixinguinha e Benedito Lacerda",
+    "genero": "Choro",
+    "fonte": "Choro duetos: Pixinguinha e Benedito Lacerda, vol. 1",
+    "tom": "C",
+    "bpm": 88
   },
   {
     "slug": "teu-beijo",
@@ -250,5 +439,32 @@
     "fonte": "Songbook Choro, vol. 3, p. 198–199",
     "tom": "Am",
     "bpm": 90
+  },
+  {
+    "slug": "um-a-zero",
+    "titulo": "Um a zero",
+    "compositor": "Pixinguinha e Benedito Lacerda",
+    "genero": "Choro",
+    "fonte": "Choro duetos: Pixinguinha e Benedito Lacerda, vol. 1",
+    "tom": "C",
+    "bpm": 112
+  },
+  {
+    "slug": "urubata",
+    "titulo": "Urubatã",
+    "compositor": "Pixinguinha e Benedito Lacerda",
+    "genero": "Choro",
+    "fonte": "Choro duetos: Pixinguinha e Benedito Lacerda, vol. 2",
+    "tom": "Am",
+    "bpm": 80
+  },
+  {
+    "slug": "vou-vivendo",
+    "titulo": "Vou vivendo",
+    "compositor": "Pixinguinha e Benedito Lacerda",
+    "genero": "Choro",
+    "fonte": "Choro duetos: Pixinguinha e Benedito Lacerda, vol. 1",
+    "tom": "F",
+    "bpm": 88
   }
 ]

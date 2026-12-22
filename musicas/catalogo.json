@@ -36,7 +36,6 @@
   {"titulo": "Mitsuru do cavaco", "compositor": "Henrique Cazes", "tom": "C", "fonte": "Songbook Choro, vol. 3, p. 132–133"},
   {"titulo": "Moleque Ronaldinho", "compositor": "Reco e Augusto Cezar", "tom": "E", "fonte": "Songbook Choro, vol. 3, p. 134–135"},
   {"titulo": "Músicos e poetas", "compositor": "Sivuca", "tom": "G", "fonte": "Songbook Choro, vol. 3, p. 136–137"},
-  {"titulo": "Naquele tempo", "compositor": "Pixinguinha e Benedito Lacerda", "tom": "Dm", "fonte": "Songbook Choro, vol. 3, p. 140–141"},
   {"titulo": "Negrinha", "compositor": "Joubert de Carvalho", "tom": "Cm", "fonte": "Songbook Choro, vol. 3, p. 142–143"},
   {"titulo": "No coreto", "compositor": "Pedro Amorim", "tom": "C", "fonte": "Songbook Choro, vol. 3, p. 144–145"},
   {"titulo": "Nó na garganta", "compositor": "Guinga", "tom": "Cm", "fonte": "Songbook Choro, vol. 3, p. 146–147"},
@@ -54,7 +53,6 @@
   {"titulo": "Sai da frente", "compositor": "Abel Ferreira", "tom": "Dm", "fonte": "Songbook Choro, vol. 3, p. 172–173"},
   {"titulo": "Samba de morro", "compositor": "Altamiro Carrilho", "tom": "C", "fonte": "Songbook Choro, vol. 3, p. 174–175"},
   {"titulo": "Saxofone, por que choras?", "compositor": "Ratinho", "tom": "Dm", "fonte": "Songbook Choro, vol. 3, p. 178–179"},
-  {"titulo": "Sedutor", "compositor": "Pixinguinha e Benedito Lacerda", "tom": "Dm", "fonte": "Songbook Choro, vol. 3, p. 180–181"},
   {"titulo": "Será que é isso?", "compositor": "Copinha", "tom": "Gm", "fonte": "Songbook Choro, vol. 3, p. 182–183"},
   {"titulo": "Serenata no Joá", "compositor": "Radamés Gnattali", "tom": "Dm", "fonte": "Songbook Choro, vol. 3, p. 184–185"},
   {"titulo": "Seresteiro", "compositor": "Benedito Lacerda e Oduvaldo Lacerda", "tom": "Dm", "fonte": "Songbook Choro, vol. 3, p. 186–187"},
@@ -65,10 +63,8 @@
   {"titulo": "Três estrelinhas", "compositor": "Anacleto de Medeiros e Guimarães Martins", "tom": "Dm", "fonte": "Songbook Choro, vol. 3, p. 200–201"},
   {"titulo": "Triunfando", "compositor": "Marco César e João Lyra", "tom": "G", "fonte": "Songbook Choro, vol. 3, p. 202–203"},
   {"titulo": "Tua imagem", "compositor": "Canhoto da Paraíba", "tom": "Am", "fonte": "Songbook Choro, vol. 3, p. 204–205"},
-  {"titulo": "Um a zero", "compositor": "Pixinguinha e Benedito Lacerda", "tom": "C", "fonte": "Songbook Choro, vol. 3, p. 206–207"},
   {"titulo": "Um chorinho em aldeia", "compositor": "Severino Araújo", "tom": "C", "fonte": "Songbook Choro, vol. 3, p. 208–209"},
   {"titulo": "Valsa da noite", "compositor": "Mário Sève", "tom": "G", "fonte": "Songbook Choro, vol. 3, p. 210–211"},
   {"titulo": "Vê se gostas", "compositor": "Waldyr Azevedo", "tom": "G", "fonte": "Songbook Choro, vol. 3, p. 212–213"},
-  {"titulo": "Velhos chorões", "compositor": "Luciana Rabello", "tom": "F", "fonte": "Songbook Choro, vol. 3, p. 214–215"},
-  {"titulo": "Vou vivendo", "compositor": "Pixinguinha e Benedito Lacerda", "tom": "F", "fonte": "Songbook Choro, vol. 3, p. 216–217"}
+  {"titulo": "Velhos chorões", "compositor": "Luciana Rabello", "tom": "F", "fonte": "Songbook Choro, vol. 3, p. 214–215"}
 ]

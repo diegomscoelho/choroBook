@@ -15,7 +15,7 @@ try{
   const ler=async u=>{const r=await fetch(u);if(!r.ok)throw Error(r.status);return r.json()};
   const [com,sem]=await Promise.all([ler('musicas/index.json'),ler('musicas/catalogo.json')]);
   const M=[...com,...sem].sort((a,b)=>a.titulo.localeCompare(b.titulo,'pt-BR',{ignorePunctuation:true}));
-  for(const m of M){m.tom??='';m.autores=m.compositor.split(' e ');m.palavras=norm([m.titulo,m.compositor,m.tom,nomeTom(m.tom)].join(' ')).split(/[^a-z0-9#]+/)}
+  for(const m of M){m.tom??='';m.autores=m.compositor.split(/, | e /);m.palavras=norm([m.titulo,m.compositor,m.tom,nomeTom(m.tom)].join(' ')).split(/[^a-z0-9#]+/)}
   const acha=q=>{const t=lerTom(q);if(t)return M.filter(m=>m.tom===t);
     const autor=M.filter(m=>m.autores.some(a=>norm(a)===norm(q)));if(autor.length)return autor;
     const p=norm(q).split(/[^a-z0-9#]+/).filter(Boolean);return p.length?M.filter(m=>p.every(x=>m.palavras.some(y=>y.startsWith(x)))):[]};
