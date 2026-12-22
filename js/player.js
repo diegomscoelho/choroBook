@@ -104,12 +104,12 @@ const mmss=s=>Math.floor(s/60)+':'+String(Math.floor(s%60)).padStart(2,'0');
 let last={},free=0,drag=false,wide=true;
 function dot(id,p,w){const k=wide?0:3,d=$(id);d.hidden=!p;if(!p)return;d.style.left=p[k]*100+'%';d.style.top=p[k+1]*100+'%';if(w){d.style.width='calc('+p[k+2]*100+'% + 10px)';d.style.marginLeft='calc('+-p[k+2]*50+'% - 5px)'}}
 function draw(force){
-  const x=pos(),e=x+1e-4,hm=Math.max(0,lo(D.hm,e)-1),hb=lo(D.hb,e)-1,c=Math.max(0,lo(D.ch,e)-1),b=barAt(x),s=secAt(x);
+  const x=pos(),e=x+1e-4,hm=Math.max(0,lo(D.hm,e)-1),hb=lo(D.hb,e)-1,c=lo(D.ch,e)-1,b=barAt(x),s=secAt(x);
   if(force||hm!==last.hm){dot('dm',D.pos[D.hm[hm][1]]);follow(D.pos[D.hm[hm][1]][wide?1:4])}
   const bn=lo(D.b,e)-1,snd=bn>=0&&x<D.b[bn][0]+D.b[bn][1]+.02;const hbv=snd?hb:-1;
   if(force||hbv!==last.hb)dot('db',hbv<0?null:D.pos[D.hb[hbv][1]]);
   lit(snd?bn:null);
-  if(force||c!==last.c){dot('dc',D.pos[D.ch[c][2]],true);$('chord').textContent=D.ch[c][1].replace(/b(?=\d|$|\/|m)/g,'♭').replace(/#/g,'♯')}
+  if(force||c!==last.c){dot('dc',c<0?null:D.pos[D.ch[c][2]],true);$('chord').textContent=c<0?'':D.ch[c][1].replace(/b(?=\d|$|\/|m)/g,'♭').replace(/#/g,'♯')}
   if(force||b!==last.b)$('where').textContent=(D.bars[b]?'Compasso '+D.bars[b]:'Anacruse')+(rg?' · repetindo '+rg.a+(rg.a===rg.b?'':' a '+rg.b):'');
   if(force||s!==last.s)[...$('form').children].forEach((el,i)=>{el.setAttribute('aria-current',i===s);if(i===s){const f=$('form');f.scrollLeft=el.offsetLeft-f.offsetLeft-f.clientWidth/2+el.clientWidth/2}});
   last={hm,hb:hbv,c,b,s};

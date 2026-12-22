@@ -39,9 +39,13 @@ input[type=range]{height:32px;accent-color:var(--sp);margin:0}.row input,.opts i
 /* computador: player num painel à direita; abaixo disso ele fica embaixo */
 @media(min-width:1040px){
 body{display:grid;grid-template-columns:minmax(0,1fr) 360px;align-items:start}
-main{width:100%}
+main{width:100%;margin-block:0}
 #dock{top:0;bottom:auto;height:100vh;overflow-y:auto;border-top:0;border-left:4px solid var(--sp);padding:20px 14px}
-#dock .row{margin-top:14px}#form{margin-top:10px;flex-wrap:wrap}#neck{margin:14px 0 6px}
+#dock .row{margin-top:14px}#form{margin-top:10px;flex-wrap:wrap}#form button{min-width:28px;padding:0 4px}#neck{margin:14px 0 6px}
 .opts{margin-top:14px;gap:10px 8px}.opts select{flex:1 1 100%}
 #dock>#count{position:fixed;right:384px;bottom:24px}
 }
+/* modo escuro: partitura clara sobre fundo escuro, marcadores somando luz */
+[data-theme=dark] #sheet img{filter:invert(1);mix-blend-mode:screen}
+[data-theme=dark] #sheet i{mix-blend-mode:screen;opacity:.8}
+[data-theme=dark] #sheet #dc{opacity:.45}

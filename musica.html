@@ -6,13 +6,14 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <link rel="icon" href="icone.svg">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;500;700&display=swap">
+<script src="js/tema.js"></script>
 <link rel="stylesheet" href="css/base.css">
 <link rel="stylesheet" href="css/player.css">
 <script type="module" src="js/player.js"></script>
 </head>
 <body>
 <main>
-<a class="back" href="./">← Todas as músicas</a>
+<div class="barra"><a class="back" href="./">← Todas as músicas</a><button id="tema" type="button">Modo escuro</button></div>
 <div class="top"><div><h1 id="titulo">Carregando…</h1><p id="sub"></p></div><a id="mid" hidden>Baixar MIDI</a></div>
 <p id="erro" hidden>Não foi possível abrir esta música. Confira o endereço e a conexão, ou volte para a lista.</p>
 <div id="corpo" hidden>

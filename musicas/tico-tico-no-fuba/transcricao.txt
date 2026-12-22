@@ -1,0 +1,81 @@
+# Transcrição para tools/gravar.py (o formato está explicado lá)
+titulo: Tico-tico no fubá
+compositor: Zequinha de Abreu
+genero: Choro
+fonte: Songbook Choro, vol. 3, p. 198–199
+bpm: 90
+linhas: 1 5 9 13 17 22 26 30 34 39 44 48 53
+armadura: 1=0 22=3 39=0
+abre: 5 22 40
+fecha: 20 37 55
+dupla: 19 21 38 56
+casa1: 20 37 55
+casa2: 21 38 56
+letras: 5=A 22=B 40=C
+segno: 5
+paracoda: 19
+estrela: 39
+coda: 57
+textos: 38=D.S.,_depois_✻ 56=D.S._al_Coda
+ordem: Intro 1-4 | A 5-20 | A 5-19 21 | B 22-37 | B 22-36 38 | A 5-19 39 | C 40-55 | C 40-54 56 | A 5-19 57
+nota: **Ordem:** introdução, A com repetição, B com repetição, A, C com repetição, A e final.
+nota: **Não vêm do livro:** o andamento (semínima = 90), a levada e a abertura dos acordes, as casas 1 e 2 indicadas sobre a pauta e a posição no braço.
+
+# compasso | melodia | baixo ("/" só cifra, "x" ritmo em x, "-" cifra sem baixo simples) | cifra
+1  | E5s D5e C5s B4e A4e           | E3s D3e C3s B2e A2e       |
+2  | G#4e B4e C5e D5e              | G#2e B2e C3e D3e          |
+3  | D#5g E5e re D#5g E5e re       | E3e re E3e re             |
+4  | E4e re rs E4s D#4s E4s        | E2e re rq                 |
+5  | F4s E4s A4e rs E4s D#4s E4s   | / | Am
+6  | F4s E4s G#4e rs E4s D#4s E4s  | / | E7
+7  | F4s E4s D5s B4s G#4s E4s D4s Db4s | / |
+8  | C4q rs A4s G#4s G4s           | re. E3s C3s B2s C3s C#3s  | Am
+9  | F4s A4s D5e rs C5s A4s F4s    | D3q rq                    | Dm
+10 | E4s A4s C5e rs C5s B4s A#4s   | / | Am
+11 | B4s B3s D#4s F#4s A4s C5s B4s A4s | / | B7
+12 | G#4s A4s B4e rs E4s D#4s E4s  | rq rs E3s F#3s G#3s       | E7
+13 | F4s E4s A4e rs E4s D#4s E4s   | A3q rq                    | Am
+14 | F4s E4s G#4e rs E4s D#4s E4s  | / | E7
+15 | F4s E4s D5s B4s G#4s E4s D4s Db4s | / |
+16 | C4q rs A4s G#4s G4s           | re. E3s C3s B2s C3s C#3s  | Am
+17 | F4s A4s D5e rs C5s A4s F4s    | D3q rq                    | Dm
+18 | E4s A4s C5e rs C5s B4s A4s    | / | Am
+19 | B4s E4s G#4s B4s E5s D5s C5s B4s | / | E7
+20 | A4q rs E4s D#4s E4s           | / | Am
+21 | A4q rs A4s C#5s E5s           | / | Am
+22 | A5s A4s C#5s G#5s rs A4s C#5s F#5s | / | A
+23 | F#5s A4s C#5s E5s rs A4s C#5s F#5s | / |
+24 | F#5s A4s C#5s E5s rs A4s C#5s F#5s | / |
+25 | F#5s B4s D5s E5s rs D5s E5s F#5s   | / | E7
+26 | A5s D5s E5s G#5s rs D5s E5s F#5s   | / |
+27 | F#5s B4s D5s E5s rs D5s E5s F#5s   | / |
+28 | A5s D5s E5s G#5s rs D5s E5s F#5s   | / |
+29 | F#5s A4s C#5s E5s E5s A4s C#5s E5s | / | A
+30 | A5s A4s C#5s G#5s rs A4s C#5s F#5s | / |
+31 | F#5s A4s C#5s E5s rs A4s C#5s E5s  | / |
+32 | F#5s E5s C#5s A#4s F#5s E5s C#5s A#4s | / | F#7
+33 | B4s A#4s B4s C#5s D5q              | / | Bm
+34 | D4s C#4s D4s E4s F#4s G#4s A4s B4s | / | D D#°
+35 | C#5s D5s D#5s E5s F#5s E5s D5s C#5s | / | A/E F#7
+36 | B4s A4s G#4s F#4s E4s D4s C#4s B3s | / | Bm E7
+37 | A3q rs A4s C#5s E5s           | / | A
+38 | A3q rs E4s D#4s E4s           | / | A
+39 | A4q rs B4s A4s Ab4s           | / | Am
+40 | G4s C4s E4s G4s C5s E5s G5s G#5s | / | C
+41 | A5e. F5s rs B4s A4s Ab4s      | x | Dm
+42 | G4s B3s D4s F4s B4s D5s F5s G5s | / | G7
+43 | A5e. E5s rs C5s C5s C5s       | x | C
+44 | C5s B4s B4s B4s B4s A4s A4s A4s | / | C/E Eb°
+45 | A4e. F4s rs B4s B4s B4s       | / | Dm
+46 | B4s A4s A4s A4s A4s G4s G4s G4s | / | G7
+47 | G4s E4s E5s C5s G4s E4s C4s A4s | / | C
+48 | G4s C4s E4s G4s C5s E5s G5s G#5s | / |
+49 | A5e. F5s rs B4s A4s Ab4s      | x | Dm
+50 | G4s B3s D4s F4s B4s D5s F5s G5s | / | G7
+51 | A5e. E5s rs C5s B4s Bb4s      | x | C
+52 | A4s G#4s A4s B4s D5s C5s B4s C5s | / | F F#°
+53 | E5s G4s C5s E5s G5s F#5s F5s E5s | / | C/G A7
+54 | D5s C5s B4s A4s G4s F4s E4s D4s | / | Dm G7
+55 | C4q rs B4s A4s Ab4s           | / | C
+56 | C4q rs E4s D#4s E4s           | / | C
+57 | A4s B4s C5s E5s A5e re        | rs F3s E3s C3s A2e re     | Am

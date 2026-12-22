@@ -27,6 +27,12 @@ Com os arquivos do artefato (`index.html`, `w.svg`, `n.svg` e os `.mp3`) numa pa
 
     python3 tools/importar.py PASTA slug-da-musica
 
+Ou direto do livro: escreva a transcrição em `musicas/<slug>/transcricao.txt` (veja a de `tico-tico-no-fuba`; o formato está explicado em `tools/gravar.py`) e rode
+
+    python3 tools/gravar.py <slug>
+
+Isso desenha as duas partituras e gera os dados e o MIDI. Só para compasso 2/4.
+
 Se editar um `musica.json` à mão, refaça a lista com `python3 tools/importar.py --indice`.
 
 O player supõe 2 tempos por compasso; para outro compasso, ponha `"tempos": 3` no `musica.json`.
