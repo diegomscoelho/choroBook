@@ -4,9 +4,16 @@ details{margin:0 0 24px}summary{cursor:pointer;font-weight:500;padding:10px 0}de
 .barra+p{margin:8px 0 12px;max-width:50ch}
 #busca{width:100%;min-height:46px;padding:0 14px;border:2px solid var(--ink);border-radius:8px;background:transparent;margin-bottom:12px}
 #busca::placeholder{color:inherit;opacity:.75}
-#lista{list-style:none;margin:0;padding:0;border-top:2px solid var(--ink)}
-#lista a{display:block;padding:14px 4px;border-bottom:1px solid var(--ink);color:inherit;text-decoration:none}
-#lista a:hover b{text-decoration:underline}
-#lista b{display:block;font-size:20px;line-height:1.3}
+#ver{display:flex;gap:8px;margin-bottom:14px}
+#ver button{flex:1;min-height:44px;border:2px solid var(--ink);border-radius:8px;background:transparent;font-weight:500;cursor:pointer}
+#ver button[aria-pressed=true]{background:var(--ink);color:var(--paper)}
+#msg{margin:0 0 12px}#msg:empty{display:none}
+#lista{list-style:none;margin:0;padding:0}
+#lista a,#lista div,#lista button{display:block;width:100%;padding:12px 4px;border:0;border-bottom:1px solid var(--ink);background:transparent;color:inherit;text-align:left;text-decoration:none}
+#lista button{cursor:pointer}
+#lista a:hover b,#lista button:hover b{text-decoration:underline}
+#lista b{display:block;font-size:20px;line-height:1.3;font-weight:700}#lista div b{font-weight:400}
 #lista span{font-size:15px}
+#lista em{float:right;margin-left:12px;font-style:normal;font-weight:700;font-size:18px;line-height:1.45}
+#lista .sep{padding:18px 4px 6px;font-size:15px;font-weight:500;border-bottom:2px solid var(--ink)}
 [hidden]{display:none!important}

@@ -1,12 +1,39 @@
-const $=i=>document.getElementById(i);
-const norm=s=>s.normalize('NFD').replace(/\p{M}/gu,'').toLowerCase();
+// Página inicial: busca por música, autor e tom. Nada é listado até digitar algo ou escolher um botão.
+// Com partitura: musicas/index.json. Só no livro: musicas/catalogo.json.
+const $=i=>document.getElementById(i),el=(t,x,c)=>{const e=document.createElement(t);if(x!=null)e.textContent=x;if(c)e.className=c;return e};
+const norm=s=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().trim();
+const NOTA={C:'Dó',D:'Ré',E:'Mi',F:'Fá',G:'Sol',A:'Lá',B:'Si'};
+const nomeTom=t=>!t?'':NOTA[t[0]]+(t[1]==='b'?' bemol':t[1]==='#'?' sustenido':'')+(t.endsWith('m')?' menor':' maior');
+const cifra=t=>t.replace('b','♭').replace('#','♯');
+/* "dm", "Eb", "ré menor", "mi♭ maior" -> cifra do tom; letra ou nota sozinha não basta */
+const lerTom=q=>{q=norm(q.replace('♭','b').replace('♯','#'));
+  let m=q.match(/^([a-g])([#b]?)(m?)$/);if(m&&(m[2]||m[3]))return m[1].toUpperCase()+m[2]+m[3];
+  m=q.match(/^(do|re|mi|fa|sol|la|si|[a-g])\s*(#|b|sustenido|bemol)?\s*(maior|menor)$/);if(!m)return null;
+  const n={do:'C',re:'D',mi:'E',fa:'F',sol:'G',la:'A',si:'B'}[m[1]]||m[1].toUpperCase();
+  return n+({'#':'#',sustenido:'#',b:'b',bemol:'b'}[m[2]]||'')+(m[3]==='menor'?'m':'')};
 try{
-  const r=await fetch('musicas/index.json');if(!r.ok)throw Error(r.status);
-  const itens=(await r.json()).sort((a,b)=>a.titulo.localeCompare(b.titulo,'pt-BR')).map(m=>{
-    const li=document.createElement('li'),a=document.createElement('a'),t=document.createElement('b'),s=document.createElement('span');
-    a.href='musica.html?m='+encodeURIComponent(m.slug);t.textContent=m.titulo;s.textContent=[m.compositor,m.genero,m.fonte].filter(Boolean).join(' · ');
-    a.append(t,s);li.append(a);return{li,chave:norm(m.titulo+' '+m.compositor)}});
-  $('lista').append(...itens.map(x=>x.li));$('msg').textContent='';
-  $('busca').hidden=itens.length<6; // a busca só aparece quando a lista cresce
-  $('busca').oninput=()=>{const q=norm($('busca').value.trim());let n=0;for(const x of itens){x.li.hidden=!x.chave.includes(q);n+=!x.li.hidden}$('msg').textContent=n?'':'Nenhuma música encontrada.'};
-}catch{$('msg').textContent='Não foi possível carregar a lista. Verifique a conexão e recarregue a página.'}
+  const ler=async u=>{const r=await fetch(u);if(!r.ok)throw Error(r.status);return r.json()};
+  const [com,sem]=await Promise.all([ler('musicas/index.json'),ler('musicas/catalogo.json')]);
+  const M=[...com,...sem].sort((a,b)=>a.titulo.localeCompare(b.titulo,'pt-BR',{ignorePunctuation:true}));
+  for(const m of M){m.tom??='';m.autores=m.compositor.split(' e ');m.palavras=norm([m.titulo,m.compositor,m.tom,nomeTom(m.tom)].join(' ')).split(/[^a-z0-9#]+/)}
+  const acha=q=>{const t=lerTom(q);if(t)return M.filter(m=>m.tom===t);
+    const autor=M.filter(m=>m.autores.some(a=>norm(a)===norm(q)));if(autor.length)return autor;
+    const p=norm(q).split(/[^a-z0-9#]+/).filter(Boolean);return p.length?M.filter(m=>p.every(x=>m.palavras.some(y=>y.startsWith(x)))):[]};
+  const linhaMusica=m=>{const li=el('li'),c=el(m.slug?'a':'div'),t=el('b',m.titulo),tom=el('em',cifra(m.tom));
+    if(m.slug)c.href='musica.html?m='+encodeURIComponent(m.slug);tom.title=nomeTom(m.tom);
+    c.append(tom,t,el('span',[m.compositor,m.genero,m.fonte].filter(Boolean).join(' · ')));li.append(c);return li};
+  const linhaGrupo=(nome,n,busca)=>{const li=el('li'),b=el('button');b.type='button';b.append(el('b',nome),el('span',n+(n===1?' música':' músicas')));b.onclick=()=>{ver='';$('busca').value=busca;mostra();$('busca').focus()};li.append(b);return li};
+  const conta=(xs,q,f)=>{const c=new Map();for(const x of xs)c.set(x,(c.get(x)||0)+1);const p=norm(q);return[...c].filter(([x])=>norm(f(x)).includes(p))};
+  const partes=lista=>[[ 'Com partitura para tocar',lista.filter(m=>m.slug)],['Só no livro',lista.filter(m=>!m.slug)]].flatMap(([n,l])=>l.length?[el('li',n+' ('+l.length+')','sep'),...l.map(linhaMusica)]:[]);
+  let ver='';
+  const mostra=()=>{const q=$('busca').value.trim();let itens=[],msg='';
+    if(ver==='autores')itens=conta(M.flatMap(m=>m.autores),q,x=>x).sort((a,b)=>a[0].localeCompare(b[0],'pt-BR')).map(([a,n])=>linhaGrupo(a,n,a));
+    else if(ver==='tons')itens=conta(M.map(m=>m.tom).filter(Boolean),q,x=>x+' '+nomeTom(x)).sort((a,b)=>'CDEFGAB'.indexOf(a[0][0])-'CDEFGAB'.indexOf(b[0][0])||a[0].localeCompare(b[0])).map(([t,n])=>linhaGrupo(cifra(t)+' · '+nomeTom(t),n,nomeTom(t)));
+    else if(q||ver==='musicas')itens=partes(q?acha(q):M);
+    else msg=M.length+' músicas, '+com.length+' com partitura para tocar. Digite acima ou escolha uma lista.';
+    $('lista').replaceChildren(...itens);$('msg').textContent=msg||(itens.length?'':'Nada encontrado para “'+q+'”.');
+    for(const b of $('ver').children)b.setAttribute('aria-pressed',b.dataset.v===ver);
+    const u=new URLSearchParams();if(q)u.set('q',q);if(ver)u.set('ver',ver);history.replaceState(null,'',u.size?'?'+u:location.pathname)};
+  const u=new URLSearchParams(location.search);$('busca').value=u.get('q')||'';ver=['musicas','autores','tons'].includes(u.get('ver'))?u.get('ver'):'';
+  $('busca').oninput=mostra;$('ver').onclick=e=>{const v=e.target.dataset.v;if(!v)return;ver=ver===v?'':v;mostra()};mostra();
+}catch(e){console.error(e);$('msg').textContent='Não foi possível carregar a lista. Verifique a conexão e recarregue a página.'}

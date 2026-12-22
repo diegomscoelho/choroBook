@@ -1,0 +1,90 @@
+# Transcrição: o formato está explicado em js/gravura.js
+compasso: 3
+armadura: 1=-4
+abre: 24 50
+fecha: 16 39 65
+dupla: 21 23 47 49 73
+casa1: 10-16 32-39 58-65
+casa2: 17-23 40-47 66-73
+letras: 1=A 24=B 50=C
+paracoda: 21
+estrela: 48
+coda: 74
+textos: 47=D.C.,_depois_✻ 73=D.C._al_Coda
+ordem: A 1-16 | A 1-9 17-23 | B 24-39 | B 24-31 40-47 | A 1-9 17-21 48-49 | C 50-65 | C 50-57 66-73 | A 1-9 17-21 74-75
+
+1 | C5h. | / | Fm
+2 | Ab4q G4q F4q | / | C7
+3 | C5h.~ | / | Fm
+4 | C5q rq rq | / | Ab7 G7@1 Gb7@2
+5 | F5h. | / | F7
+6 | Eb5q C5q A4q | / | F7/A
+7 | Db5h.~ | / | Bbm
+8 | Db5q rq rq | / | F7
+9 | Bb4q Db5q F5q | / | Bbm
+10 | G5q F5q Db5q | / | Gm7(b5)
+11 | C5h F5q | / | Fm/Ab
+12 | C5h. | / | Fm
+13 | G4q Ab4q Bb4q | / | Gm7(b5)
+14 | G4q E4q Db4q | / | Bbm6
+15 | C4h. | R | C7
+16 | R | C3e Db3e C3e Bb2e Ab2e G2e |
+17 | G5h F5q | / | Gm7(b5)
+18 | F5h. | / | Fm/Ab
+19 | C5h. | / | Fm
+20 | G4q Ab4q Bb4q | / | Gm7(b5)
+21 | Ab4h G4q | / | C7
+22 | F4h.~ | / | Fm
+23 | F4q rq rq | / |
+24 | G4h Bb4q~ | / | C7
+25 | Bb4q A4q Ab4q | / |
+26 | G4h.~ | R | C7
+27 | G4q rq rq | re C3e D3e E3e F3e G3e |
+28 | Ab4h C5q~ | Ab3q rq rq | Fm
+29 | C5q Cb5q Bb4q | / | C7
+30 | Ab4h.~ | / | Fm
+31 | Ab4q C5q F5q | / |
+32 | F5h E5q~ | / | Gm7(b5)
+33 | E5q F5q F#5q | / | C7
+34 | G5h.~ | / | C/Bb
+35 | G5q G5q Bb5q | / | C7
+36 | Bb5h Ab5q~ | / | Fm
+37 | Ab5q Bb5q B5q | / | C7
+38 | C6h.~ | R | Fm
+39 | C6q rq rq | F2e G2e Ab2e C3e Bb2e Ab2e |
+40 | Eb5h Db5q~ | / | Bbm
+41 | Db5q C5q Bb4q | / |
+42 | Db5h C5q~ | / | Fm/Ab
+43 | C5q Bb4q Ab4q | / | Fm
+44 | Ab4h G4q | / | G7(b9)
+45 | Ab4h G4q | / | C7(#5)
+46 | F4h.~ | F2q Ab2q C3q | Fm
+47 | F4q rq rq | F3e C3e Bb2e Ab2e G2e Ab2e |
+48 | F4h.~ | / | Fm
+49 | F4q D5e Eb5e F5e G5e | / | Fm Bbm7@1 Eb7@2
+50 | Ab5h. | Ab2h. | Ab
+51 | Eb5h F5q | C3h B2q | Ab/C B°@2
+52 | G5h.~ | Bb2q rq rq | Eb7
+53 | G5q F5q Db5q | / | Eb7
+54 | Bb4h Db5q | / |
+55 | F5h D5q | / |
+56 | Eb5h.~ | / | Ab
+57 | Eb5q rq rq | / | Eb7
+58 | Eb4q Ab4q C5q | Ab2h. | Ab
+59 | Eb5h F5q | C3h B2q | Ab/C B°@2
+60 | F5h.~ | Bb2q rq rq | Eb7
+61 | F5q Db5q Bb4q | / | Eb7
+62 | Eb4q G4q Bb4q | / |
+63 | Db5h F5q | / |
+64 | F5h Fb5q | / | Ab
+65 | Eb5h. | / | Eb7
+66 | F4h. | / | Db
+67 | Ab4h Bb4q | F2h Fb2q | Db/F Dbm/Fb@2
+68 | C5h Eb5q~ | Eb2q rq rq | Ab/Eb
+69 | Eb5e D5e F5e Eb5e C5e Ab4e | / | Fm
+70 | C5h Bb4q~ | / | Bb7
+71 | Bb4e Eb5e Db5e Bb4e G4e Eb4e | / | Eb7
+72 | Ab4q G4e Ab4e C5e Eb5e | / | Ab
+73 | Ab5q rq rq | xq xq rq | Ab C7(b13)@1
+74 | F4h.~ | F2q Ab2q C3q | Fm
+75 | F4q rq rq | F3q rq rq | Fm6

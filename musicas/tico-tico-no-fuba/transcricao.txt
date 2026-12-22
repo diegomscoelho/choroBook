@@ -1,9 +1,4 @@
-# Transcrição para tools/gravar.py (o formato está explicado lá)
-titulo: Tico-tico no fubá
-compositor: Zequinha de Abreu
-genero: Choro
-fonte: Songbook Choro, vol. 3, p. 198–199
-bpm: 90
+# Transcrição: o formato está explicado em js/gravura.js
 linhas: 1 5 9 13 17 22 26 30 34 39 44 48 53
 armadura: 1=0 22=3 39=0
 abre: 5 22 40
@@ -18,8 +13,6 @@ estrela: 39
 coda: 57
 textos: 38=D.S.,_depois_✻ 56=D.S._al_Coda
 ordem: Intro 1-4 | A 5-20 | A 5-19 21 | B 22-37 | B 22-36 38 | A 5-19 39 | C 40-55 | C 40-54 56 | A 5-19 57
-nota: **Ordem:** introdução, A com repetição, B com repetição, A, C com repetição, A e final.
-nota: **Não vêm do livro:** o andamento (semínima = 90), a levada e a abertura dos acordes, as casas 1 e 2 indicadas sobre a pauta e a posição no braço.
 
 # compasso | melodia | baixo ("/" só cifra, "x" ritmo em x, "-" cifra sem baixo simples) | cifra
 1  | E5s D5e C5s B4e A4e           | E3s D3e C3s B2e A2e       |

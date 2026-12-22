@@ -1,11 +1,13 @@
-// Player compartilhado: a música vem de musicas/<slug>/ (?m=slug); os sons, de sons/.
+// Player compartilhado: a música vem de musicas/<slug>/ (?m=slug), montada em gravura.js; os sons, de sons/.
+import{montar,midi}from'./gravura.js';
 const $=i=>document.getElementById(i),slug=new URLSearchParams(location.search).get('m')||'',dir='musicas/'+slug+'/';
-const json=async u=>{const r=await fetch(u);if(!r.ok)throw Error(u+': '+r.status);return r.json()};
+const ler=async(u,como='json')=>{const r=await fetch(u);if(!r.ok)throw Error(u+': '+r.status);return r[como]()};
 let D,INST;
-try{if(!/^[a-z0-9-]+$/.test(slug))throw Error('slug');[D,INST]=await Promise.all([json(dir+'musica.json'),json('sons/instrumentos.json')])}
-catch(e){$('titulo').textContent='Música não encontrada';$('erro').hidden=false;throw e}
+try{if(!/^[a-z0-9-]+$/.test(slug))throw Error('slug');const[meta,txt,glifos,inst]=await Promise.all([ler(dir+'musica.json'),ler(dir+'transcricao.txt','text'),ler('js/glifos.json'),ler('sons/instrumentos.json')]);INST=inst;D=montar(meta,txt,glifos)}
+catch(e){$('titulo').textContent=e.transcricao?'Erro na transcrição':'Música não encontrada';if(e.transcricao)$('erro').textContent=e.message;$('erro').hidden=false;throw e}
 document.title=D.titulo+' · Choro Book';$('titulo').textContent=D.titulo;$('sub').textContent=[D.compositor,D.genero,D.fonte].filter(Boolean).join(' · ');
-$('mid').href=dir+'musica.mid';$('mid').download=slug+'.mid';
+const arquivo=(x,type)=>URL.createObjectURL(new Blob([x],{type}));
+const folha={larga:arquivo(D.larga,'image/svg+xml'),estreita:arquivo(D.estreita,'image/svg+xml')};$('mid').href=arquivo(midi(D),'audio/midi');$('mid').download=slug+'.mid';
 for(const i of['corpo','dock','mid'])$(i).hidden=false;
 const TC=D.tempos||2,MAX=Math.max(...D.bars); // tempos por compasso, último compasso
 /* andamento e trecho são guardados por música; o resto vale para todas */
@@ -16,7 +18,7 @@ const ICON={play:'<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3l15 9
 /* canais: melodia, 7 cordas, cifra */
 const CH={m:{n:'Melodia',c:'#c8371f',t:'#fff',pan:.18,g:.9},b:{n:'7 cordas',c:'#0b8280',t:'#fff',pan:-.25,g:1.3},c:{n:'Cifra',c:'#f3bd5b',t:'#32101b',pan:.35,g:.72}};
 for(const k in CH){const v=+ls.get('w'+k,80);CH[k].vol=v>=0&&v<=100?v:80;CH[k].on=ls.get('o'+k,'1')!=='0'}
-const beats=[];D.bt.forEach((t,i)=>{if(i)for(let k=0;k<TC;k++)beats.push([t+k,k?0:1])});
+const beats=[];D.bt.forEach((t,i)=>{if(i||!D.off)for(let k=0;k<TC;k++)beats.push([t+k,k?0:1])});
 
 /* ---------- som: gravações reais, uma por nota ou a cada poucas notas ---------- */
 let AC=null,out=null,live=[],bank={},mel=ls.get('mel','clarinete');if(!INST[mel])mel='clarinete';
@@ -109,7 +111,7 @@ function draw(force){
   const bn=lo(D.b,e)-1,snd=bn>=0&&x<D.b[bn][0]+D.b[bn][1]+.02;const hbv=snd?hb:-1;
   if(force||hbv!==last.hb)dot('db',hbv<0?null:D.pos[D.hb[hbv][1]]);
   lit(snd?bn:null);
-  if(force||c!==last.c){dot('dc',c<0?null:D.pos[D.ch[c][2]],true);$('chord').textContent=c<0?'':D.ch[c][1].replace(/b(?=\d|$|\/|m)/g,'♭').replace(/#/g,'♯')}
+  if(force||c!==last.c){dot('dc',c<0?null:D.pos[D.ch[c][2]],true);$('chord').textContent=c<0?'':D.ch[c][1].replace(/b(?=\d|$|\/|m|°|\()/g,'♭').replace(/#/g,'♯')}
   if(force||b!==last.b)$('where').textContent=(D.bars[b]?'Compasso '+D.bars[b]:'Anacruse')+(rg?' · repetindo '+rg.a+(rg.a===rg.b?'':' a '+rg.b):'');
   if(force||s!==last.s)[...$('form').children].forEach((el,i)=>{el.setAttribute('aria-current',i===s);if(i===s){const f=$('form');f.scrollLeft=el.offsetLeft-f.offsetLeft-f.clientWidth/2+el.clientWidth/2}});
   last={hm,hb:hbv,c,b,s};
@@ -118,7 +120,7 @@ function follow(y){if(!playing||performance.now()<free)return;const r=$('sheet')
   if(py<50||py>bot-130)scrollBy({top:py-Math.max(70,bot*.22),behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'})}
 function frame(){count();if(!playing)return;draw();requestAnimationFrame(frame)}
 for(const e of['wheel','touchmove'])addEventListener(e,()=>{free=performance.now()+5000},{passive:true});
-function art(){const w=$('sheet').clientWidth>=640,i=$('img');if(w===wide&&i.src)return;wide=w;i.style.aspectRatio=w?D.rw:D.rn;i.src=dir+(w?'larga':'estreita')+'.svg'}
+function art(){const w=$('sheet').clientWidth>=640,i=$('img');if(w===wide&&i.src)return;wide=w;i.style.aspectRatio=w?D.rw:D.rn;i.src=folha[w?'larga':'estreita']}
 const num=(i,a,b,d)=>{const v=Math.round(+$(i).value);return $(i).value===''||!isFinite(v)?d:Math.max(a,Math.min(b,v))};
 /* trecho: a passagem mais curta, na ordem em que a música é tocada, do compasso a ao b */
 function range(a,b){let m=null;const x=pos();D.bars.forEach((v,i)=>{if(v!==a)return;const j=D.bars.indexOf(b,i);if(j<0)return;const l=j-i,d=x>=D.bt[i]-1e-3&&x<barEnd(j)?0:1;if(!m||l<m.l||l===m.l&&d<m.d)m={l,d,s:D.bt[i],e:barEnd(j),a,b}});return m}

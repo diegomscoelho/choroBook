@@ -1,11 +1,84 @@
 [
   {
+    "slug": "branca",
+    "titulo": "Branca",
+    "compositor": "Zequinha de Abreu",
+    "genero": "Valsa",
+    "fonte": "Songbook Choro, vol. 3, p. 30–31",
+    "tom": "Fm",
+    "bpm": 132
+  },
+  {
+    "slug": "brejeiro",
+    "titulo": "Brejeiro",
+    "compositor": "Ernesto Nazareth",
+    "genero": "Tango brasileiro",
+    "fonte": "Songbook Choro, vol. 3, p. 32–33",
+    "tom": "G",
+    "bpm": 76
+  },
+  {
+    "slug": "coracao-que-sente",
+    "titulo": "Coração que sente",
+    "compositor": "Ernesto Nazareth",
+    "genero": "Valsa",
+    "fonte": "Songbook Choro, vol. 3, p. 78–79",
+    "tom": "C",
+    "bpm": 126
+  },
+  {
+    "slug": "escovado",
+    "titulo": "Escovado",
+    "compositor": "Ernesto Nazareth",
+    "genero": "Tango brasileiro",
+    "fonte": "Songbook Choro, vol. 3, p. 98–99",
+    "tom": "A",
+    "bpm": 80
+  },
+  {
+    "slug": "gaucho",
+    "titulo": "Gaúcho",
+    "compositor": "Chiquinha Gonzaga",
+    "genero": "Maxixe",
+    "fonte": "Songbook Choro, vol. 3, p. 106–107",
+    "tom": "Dm",
+    "bpm": 84
+  },
+  {
     "slug": "nao-gostei-de-seus-modos",
     "titulo": "Não gostei de seus modos",
     "compositor": "Moleque Diabo",
     "genero": "Choro",
     "fonte": "Songbook Choro, vol. 3, p. 138–139",
+    "tom": "Dm",
     "bpm": 76
+  },
+  {
+    "slug": "primeiro-amor",
+    "titulo": "Primeiro amor",
+    "compositor": "Patápio Silva",
+    "genero": "Valsa",
+    "fonte": "Songbook Choro, vol. 3, p. 164–165",
+    "tom": "D",
+    "bpm": 150
+  },
+  {
+    "slug": "santinha",
+    "titulo": "Santinha",
+    "compositor": "Anacleto de Medeiros",
+    "genero": "Schottisch",
+    "fonte": "Songbook Choro, vol. 3, p. 176–177",
+    "tom": "G",
+    "bpm": 132
+  },
+  {
+    "slug": "teu-beijo",
+    "titulo": "Teu beijo",
+    "compositor": "Mario Alves",
+    "genero": "Choro",
+    "fonte": "Songbook Choro, vol. 3, p. 196–197",
+    "tom": "G",
+    "bpm": 72
   },
   {
     "slug": "tico-tico-no-fuba",
@@ -13,6 +86,7 @@
     "compositor": "Zequinha de Abreu",
     "genero": "Choro",
     "fonte": "Songbook Choro, vol. 3, p. 198–199",
+    "tom": "Am",
     "bpm": 90
   }
 ]
