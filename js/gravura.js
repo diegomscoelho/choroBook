@@ -28,7 +28,7 @@ const ACORDES={ // aberturas escolhidas à mão; as outras saem de abertura()
   'Bm7':[57,59,62],'Em7':[62,64,67],'Gm7':[58,65,67],'Bb7':[58,62,68],'Bb':[58,62,65]};
 const soma=a=>a.reduce((x,y)=>x+y,0),arr=(v,d)=>Math.round(v*10**d)/10**d,seq=(a,b)=>Array.from({length:Math.max(0,b-a)},(_,i)=>a+i);
 const lista=Array.isArray,esc=t=>String(t).replace(/&/g,'&amp;').replace(/</g,'&lt;'),erro=t=>{throw Object.assign(Error(t),{transcricao:true})};
-const iguais=(a,b)=>a.length===b.length&&a.every((p,i)=>mesma(p,b[i])),mesma=(p,q)=>p[0]===q[0]&&p[1]===q[1]&&p[2]===q[2];
+const iguais=(a,b)=>a.length===b.length&&a.every((p,i)=>midiDe(p)===midiDe(b[i])),mesma=(p,q)=>p[0]===q[0]&&p[1]===q[1]&&p[2]===q[2];
 const passo=p=>7*p[2]+IDX[p[0]],segundas=ps=>ps.some(p=>ps.some(q=>passo(q)-passo(p)===1)); // notas vizinhas não cabem na mesma coluna
 const midiDe=p=>12*(p[2]+1)+SEMI[p[0]]+p[1],temF=x=>'qhw'.includes(x.f);
 const VOZES=['m','m2','b','b2'],soa=x=>x.ps.length>0||x.x; // m2 e b2: segunda voz de cada pauta
@@ -78,6 +78,34 @@ function ler(txt){
     c.c=(c.muda?'':bruto.get(n)[2]).split(/\s+/).filter(Boolean).map((x,i)=>{const[a,t]=x.split('@');abertura(a);if(i&&!t&&c.tc!==2)erro(onde+': falta o tempo em '+a);return[+(t||i),a]});
     comp.set(n,c)}
   return{cab,comp,TC}}
+
+/* ---------- outro tom ---------- */
+/* Tudo anda o mesmo número de quintas (f), o que conserva a escrita: terça continua terça, sensível continua sensível. */
+const quinta=(l,a)=>QUINTAS.indexOf(l)-1+7*a,deQuinta=i=>[QUINTAS[((i+1)%7+7)%7],Math.floor((i+1)/7)],nomeNota=([l,a])=>l+(a<0?'b'.repeat(-a):'#'.repeat(a));
+function quintas(tom,s){ // s semitons acima, com a armadura mais simples para o tom
+  if(!s)return 0;
+  const m=tom.match(/^([A-G])([#b]?)(m?)/),k=quinta(m[1],ALT[m[2]])-(m[3]?3:0);
+  return[0,1,2].map(j=>s*7%12-12*j).sort((a,b)=>Math.abs(k+a)-Math.abs(k+b))[0]}
+/* os 12 tons, a partir de Dó: [semitons acima do original, nome] */
+export const tons=tom=>seq(0,12).map(s=>{const m=tom.match(/^([A-G])([#b]?)(m?)/);return[s,nomeNota(deQuinta(quinta(m[1],ALT[m[2]])+quintas(tom,s)))+m[3],(SEMI[m[1]]+ALT[m[2]]+s+12)%12]}).sort((a,b)=>a[2]-b[2]);
+function transpor(M,tom,s){
+  const f0=quintas(tom,s),arm=M.cab.armadura.split(/\s+/).map(x=>x.split('=').map(Number)).sort((a,b)=>a[0]-b[0]);
+  const trechos=arm.map(([n,k])=>[n,k+f0>6?f0-12:k+f0<-6?f0+12:f0,k]),fDe=n=>(trechos.filter(([a])=>a<=n).at(-1)||trechos[0])[1];
+  M.cab.armadura=trechos.map(([n,f,k])=>n+'='+(k+f)).join(' ');
+  const cs=[...M.comp.values()],simples=(l,a,f)=>{let i=quinta(l,a)+f;const x=deQuinta(i)[1];if(Math.abs(x)>Math.max(1,Math.min(2,Math.abs(a))))i-=12*Math.sign(x);return deQuinta(i)};
+  // para cima ou para baixo: o que deixa mais notas na região normal do instrumento
+  const lado=(vs,lo,hi)=>{const ms=cs.flatMap(c=>vs.flatMap(v=>lista(c[v])?c[v].flatMap(x=>x.ps.map(midiDe)):[])),custo=d=>ms.filter(m=>m+d<lo||m+d>hi).length+Math.abs(d)*ms.length/60;return custo(s)<=custo(s-12)?s:s-12};
+  const dm=lado(['m','m2'],55,88),db=lado(['b','b2'],GRAVE,64);
+  const muda=(x,f,d)=>{x.ps=x.ps.map(p=>{const[l,a]=simples(p[0],p[1],f);return[l,a,Math.round((midiDe(p)+d-SEMI[l]-a)/12)-1]})};
+  // baixaria: a frase que passaria da corda mais grave sobe inteira uma oitava
+  let frase=[];const fecha=()=>{if(!frase.length)return;const d=Math.min(...frase.flatMap(([x])=>x.ps.map(midiDe)))+db<GRAVE?db+12:db;for(const[x,f]of frase)muda(x,f,d);frase=[]};
+  for(const c of cs){
+    const f=fDe(c.n);
+    for(const v of['m','m2'])if(lista(c[v]))for(const x of c[v])muda(x,f,dm);
+    const b=c.b2||c.b;if(!lista(b))fecha();else for(const x of b)if(x.ps.length)frase.push([x,f]);else fecha();
+    if(c.b2&&lista(c.b))for(const x of c.b)if(x.ps.length)muda(x,f,db);
+    c.c=c.c.map(([t,a])=>[t,a.replace(/^([A-G])([#b]?)/,(_,l,q)=>{let r=simples(l,ALT[q],f);if(['E#','B#','Cb','Fb'].includes(nomeNota(r)))r=deQuinta(quinta(...r)-12*Math.sign(r[1]));return nomeNota(r)}).replace(/\/([A-G])([#b]?)$/,(_,l,q)=>'/'+nomeNota(simples(l,ALT[q],f)))])}
+  fecha()}
 
 /* ---------- partitura ---------- */
 let GL,LARG,CAB;
@@ -393,10 +421,11 @@ export function midi(D){
     out.push(bloco(ev))});
   return new Uint8Array([...B('MThd'),0,0,0,6,0,1,...be(out.length,2),1,224,...out.flat()])}
 
-/* tudo o que o player usa: notas, posições na partitura e os dois desenhos */
-export function montar(meta,txt,g){
+/* tudo o que o player usa: notas, posições na partitura e os dois desenhos; s = semitons acima do tom original (0 a 11) */
+export function montar(meta,txt,g,s=0){
   glifos(g);
-  const M=ler(txt),linhas=M.cab.linhas?M.cab.linhas.split(/\s+/).map(Number):quebrar(M),A=new Desenho(M,538.58,4.23,linhas);
+  const M=ler(txt);if(s)transpor(M,meta.tom,s);
+  const linhas=M.cab.linhas&&!s?M.cab.linhas.split(/\s+/).map(Number):quebrar(M),A=new Desenho(M,538.58,4.23,linhas);
   let E;for(const sp of[3.4,3.2,3,2.8]){E=new Desenho(M,306.14,sp,linhas);if(E.folga>=.75)break} // celular: nota menor só quando alguma linha fica apertada
   const chaves=['m','b','c'].flatMap(o=>[...A.pos.keys()].filter(k=>k[0]===o));
   const pos=chaves.map(k=>[A,E].flatMap((D,i)=>{const p=D.pos.get(k);return[p[0]/D.W,p[1]/D.H,k[0]==='c'?p[2]/D.W:i?.0164:.0102]})); // nas notas, meia largura

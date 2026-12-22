@@ -1,17 +1,21 @@
 // Player compartilhado: a música vem de musicas/<slug>/ (?m=slug), montada em gravura.js; os sons, de sons/.
-import{montar,midi}from'./gravura.js';
+import{montar,midi,tons}from'./gravura.js';
 const $=i=>document.getElementById(i),slug=new URLSearchParams(location.search).get('m')||'',dir='musicas/'+slug+'/';
 const ler=async(u,como='json')=>{const r=await fetch(u);if(!r.ok)throw Error(u+': '+r.status);return r[como]()};
-let D,INST;
-try{if(!/^[a-z0-9-]+$/.test(slug))throw Error('slug');const[meta,txt,glifos,inst]=await Promise.all([ler(dir+'musica.json'),ler(dir+'transcricao.txt','text'),ler('js/glifos.json'),ler('sons/instrumentos.json')]);INST=inst;D=montar(meta,txt,glifos)}
+let D,INST,refaz;
+try{if(!/^[a-z0-9-]+$/.test(slug))throw Error('slug');const[meta,txt,glifos,inst]=await Promise.all([ler(dir+'musica.json'),ler(dir+'transcricao.txt','text'),ler('js/glifos.json'),ler('sons/instrumentos.json')]);INST=inst;refaz=s=>montar(meta,txt,glifos,s);D=refaz(0)}
 catch(e){$('titulo').textContent=e.transcricao?'Erro na transcrição':'Música não encontrada';if(e.transcricao)$('erro').textContent=e.message;$('erro').hidden=false;throw e}
 document.title=D.titulo+' · Choro Book';$('titulo').textContent=D.titulo;$('sub').textContent=[D.compositor,D.genero,D.fonte].filter(Boolean).join(' · ');
 const arquivo=(x,type)=>URL.createObjectURL(new Blob([x],{type}));
-const folha={larga:arquivo(D.larga,'image/svg+xml'),estreita:arquivo(D.estreita,'image/svg+xml')};$('mid').href=arquivo(midi(D),'audio/midi');$('mid').download=slug+'.mid';
+let folha={};
+function arquivos(tom=''){
+  for(const u of[folha.larga,folha.estreita,folha.mid])if(u)URL.revokeObjectURL(u);
+  folha={larga:arquivo(D.larga,'image/svg+xml'),estreita:arquivo(D.estreita,'image/svg+xml'),mid:arquivo(midi(D),'audio/midi')};$('mid').href=folha.mid;$('mid').download=slug+(tom&&'-'+tom.replace('#','s'))+'.mid'}
+arquivos();
 for(const i of['corpo','dock','mid'])$(i).hidden=false;
 const TC=D.tempos||2,MAX=Math.max(...D.bars); // tempos por compasso, último compasso
-/* andamento e trecho são guardados por música; o resto vale para todas */
-const KEY=k=>'choro-'+(['bpm','la','lb'].includes(k)?slug+'-':'')+k;
+/* andamento, trecho e tom são guardados por música; o resto vale para todas */
+const KEY=k=>'choro-'+(['bpm','la','lb','tom'].includes(k)?slug+'-':'')+k;
 const ls={get(k,d){try{return localStorage.getItem(KEY(k))??d}catch{return d}},set(k,v){try{localStorage.setItem(KEY(k),v)}catch{}}};
 const NN=['Dó','Dó♯','Ré','Mi♭','Mi','Fá','Fá♯','Sol','Sol♯','Lá','Si♭','Si'];
 const ICON={play:'<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3l15 9-15 9z"/></svg>',pause:'<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3h5v18H5zM14 3h5v18h-5z"/></svg>'};
@@ -127,6 +131,13 @@ function range(a,b){let m=null;const x=pos();D.bars.forEach((v,i)=>{if(v!==a)ret
 function setLoop(v,ed){let a=num('la',1,MAX,1),b=num('lb',1,MAX,a);if(b<a){if(ed==='lb')a=b;else b=a}$('la').value=a;$('lb').value=b;ls.set('la',a);ls.set('lb',b);rg=v?range(a,b):null;$('loop').setAttribute('aria-pressed',!!rg)}
 function setBpm(v){const x=pos();rate=v/D.bpm*100;$('bpm').value=v;ls.set('bpm',v);if(playing){cut();wrap=null;arm(x,.12)}draw()}
 
+/* outro tom: a partitura, o som e o MIDI são montados de novo; os tempos não mudam, então a música segue de onde está */
+const TONS=tons(D.tom);$('tom').innerHTML=TONS.map(([s,n])=>'<option value="'+s+'">Tom: '+n.replace('b','♭').replace('#','♯')+(s?'':' (original)')+'</option>').join('');$('tom').value=0;
+function mudaTom(s){
+  const x=pos();D=refaz(s);arquivos(s?TONS.find(t=>t[0]===s)[1]:'');$('tom').value=s;ls.set('tom',s);
+  finger();shown=null;$('img').removeAttribute('src');art();if(playing){cut();wrap=null;arm(x,.12)}draw(true)}
+$('tom').onchange=()=>mudaTom(+$('tom').value);
+
 $('play').onclick=()=>playing?stop():start();
 $('wait').value=Math.max(0,Math.min(60,+ls.get('wait',3)||0));$('wait').onchange=()=>{$('wait').value=secs();ls.set('wait',secs())};
 for(const[i,d]of[['wm',-1],['wp',1]])$(i).onclick=()=>{$('wait').value=secs()+d;$('wait').onchange()};
@@ -150,4 +161,4 @@ addEventListener('keydown',e=>{if(e.target.closest('input,select,button')||e.met
   if(e.key===' '){e.preventDefault();playing?stop():start()}
   if(e.key==='ArrowLeft'||e.key==='ArrowRight'){e.preventDefault();go(D.bt[Math.min(D.bt.length-1,Math.max(0,barAt(pos())+(e.key==='ArrowRight'?1:-1)))])}});
 const r0=Math.round(+ls.get('bpm',D.bpm));if(r0>=30&&r0<=200)rate=r0/D.bpm*100;$('bpm').value=bpm();for(const[i,d]of[['la',1],['lb',Math.min(4,MAX)]]){const v=+ls.get(i,d);$(i).max=MAX;$(i).value=v>=1&&v<=MAX?v:d}if(ls.get('low')==='35')$('low').value='35';
-ui();levels();finger();neck();art();draw(true);const ro=new ResizeObserver(()=>{neck();art();draw(true)});ro.observe($('sheet'));ready().catch(()=>{});
+ui();levels();finger();neck();art();draw(true);const s0=+ls.get('tom',0);if(s0>0&&s0<12&&s0%1===0)mudaTom(s0);const ro=new ResizeObserver(()=>{neck();art();draw(true)});ro.observe($('sheet'));ready().catch(()=>{});
