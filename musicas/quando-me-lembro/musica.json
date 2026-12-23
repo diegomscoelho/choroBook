@@ -1,0 +1,12 @@
+{
+  "titulo": "Quando me lembro",
+  "compositor": "Luperce Miranda",
+  "genero": "Valsa",
+  "fonte": "Songbook Choro, vol. 1, p. 192–195",
+  "tom": "Dm",
+  "bpm": 96,
+  "notas": [
+    "**Andamento:** no livro a parte A é ♩ = 96 e da parte B em diante é ♩ = 192; o app usa um andamento só (96), então dobre a velocidade a partir do compasso 37.",
+    "**Leitura:** a introdução é ad libitum e não tem compasso; aqui as semifusas viraram fusas para caber em compassos medidos."
+  ]
+}

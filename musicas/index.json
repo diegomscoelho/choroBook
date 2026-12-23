@@ -1,5 +1,13 @@
 [
   {
+    "slug": "5a-valsa-de-esquina",
+    "titulo": "5ª valsa de esquina",
+    "compositor": "Francisco Mignone",
+    "genero": "Valsa",
+    "tom": "Em",
+    "bpm": 96
+  },
+  {
     "slug": "a-ginga-do-mane",
     "titulo": "A ginga do mané",
     "compositor": "Jacob do Bandolim",
@@ -1664,6 +1672,14 @@
     "bpm": 92
   },
   {
+    "slug": "o-bom-filho-a-casa-torna",
+    "titulo": "O bom filho à casa torna",
+    "compositor": "Bonfiglio de Oliveira",
+    "genero": "Maxixe",
+    "tom": "Dm",
+    "bpm": 80
+  },
+  {
     "slug": "o-despertar-da-montanha",
     "titulo": "O despertar da montanha",
     "compositor": "Eduardo Souto",
@@ -1696,6 +1712,30 @@
     "bpm": 92
   },
   {
+    "slug": "o-voo-da-mosca",
+    "titulo": "O vôo da mosca",
+    "compositor": "Jacob do Bandolim",
+    "genero": "Valsa",
+    "tom": "G",
+    "bpm": 240
+  },
+  {
+    "slug": "odeon",
+    "titulo": "Odeon",
+    "compositor": "Ernesto Nazareth e Hubaldo",
+    "genero": "Choro",
+    "tom": "Dm",
+    "bpm": 104
+  },
+  {
+    "slug": "os-cinco-companheiros",
+    "titulo": "Os cinco companheiros",
+    "compositor": "Pixinguinha",
+    "genero": "Choro",
+    "tom": "Dm",
+    "bpm": 80
+  },
+  {
     "slug": "os-oito-batutas",
     "titulo": "Os oito batutas (dueto)",
     "compositor": "Pixinguinha e Benedito Lacerda",
@@ -1712,12 +1752,36 @@
     "bpm": 96
   },
   {
+    "slug": "os-tres-choroes",
+    "titulo": "Os três chorões",
+    "compositor": "Cristóvão Bastos",
+    "genero": "Choro",
+    "tom": "Gm",
+    "bpm": 96
+  },
+  {
+    "slug": "paciente",
+    "titulo": "Paciente",
+    "compositor": "Pixinguinha e Daniel Santos",
+    "genero": "Polca",
+    "tom": "C",
+    "bpm": 80
+  },
+  {
     "slug": "pagode-jazz-sardinhas-club",
     "titulo": "Pagode Jazz Sardinha's Club",
     "compositor": "Rodrigo Lessa e Eduardo Neves",
     "genero": "Choro",
     "tom": "Cm",
     "bpm": 92
+  },
+  {
+    "slug": "paraquedista",
+    "titulo": "Paraquedista",
+    "compositor": "José Leocadio da Silveira",
+    "genero": "Samba-choro",
+    "tom": "C",
+    "bpm": 120
   },
   {
     "slug": "paraty-dancante",
@@ -1784,6 +1848,22 @@
     "bpm": 72
   },
   {
+    "slug": "perspectivo",
+    "titulo": "Perspectivo",
+    "compositor": "Cristóvão Bastos",
+    "genero": "Choro",
+    "tom": "C",
+    "bpm": 104
+  },
+  {
+    "slug": "picadinho-a-baiana",
+    "titulo": "Picadinho à baiana",
+    "compositor": "Luperce Miranda",
+    "genero": "Choro",
+    "tom": "C",
+    "bpm": 144
+  },
+  {
     "slug": "pimpolho",
     "titulo": "Pimpolho",
     "compositor": "José Paulo",
@@ -1840,11 +1920,27 @@
     "bpm": 88
   },
   {
+    "slug": "quando-me-lembro",
+    "titulo": "Quando me lembro",
+    "compositor": "Luperce Miranda",
+    "genero": "Valsa",
+    "tom": "Dm",
+    "bpm": 96
+  },
+  {
     "slug": "queixumes",
     "titulo": "Queixumes",
     "compositor": "Avena de Castro",
     "genero": "Choro",
     "tom": "C",
+    "bpm": 66
+  },
+  {
+    "slug": "radames-y-pele",
+    "titulo": "Radamés y Pelé",
+    "compositor": "Antonio Carlos Jobim",
+    "genero": "Choro",
+    "tom": "Fm",
     "bpm": 66
   },
   {
@@ -1856,12 +1952,60 @@
     "bpm": 150
   },
   {
+    "slug": "recado",
+    "titulo": "Recado",
+    "compositor": "Rossini Ferreira",
+    "genero": "Choro",
+    "tom": "G",
+    "bpm": 104
+  },
+  {
+    "slug": "receita-de-samba",
+    "titulo": "Receita de samba",
+    "compositor": "Jacob do Bandolim",
+    "genero": "Samba-choro",
+    "tom": "G",
+    "bpm": 112
+  },
+  {
     "slug": "remeleixo",
     "titulo": "Remeleixo",
     "compositor": "Jacob do Bandolim",
     "genero": "Choro",
     "tom": "G",
     "bpm": 92
+  },
+  {
+    "slug": "remexendo",
+    "titulo": "Remexendo",
+    "compositor": "Radamés Gnattali",
+    "genero": "Choro",
+    "tom": "F",
+    "bpm": 112
+  },
+  {
+    "slug": "revendo-o-passado",
+    "titulo": "Revendo o passado",
+    "compositor": "Freire Júnior",
+    "genero": "Valsa",
+    "tom": "G",
+    "bpm": 88
+  },
+  {
+    "slug": "rio-antigo",
+    "titulo": "Rio antigo",
+    "compositor": "Altamiro Carrilho",
+    "genero": "Maxixe",
+    "tom": "Dm",
+    "bpm": 104
+  },
+  {
+    "slug": "rosa",
+    "titulo": "Rosa",
+    "compositor": "Pixinguinha",
+    "genero": "Valsa",
+    "tom": "F",
+    "bpm": 96
   },
   {
     "slug": "ruth",
@@ -1896,12 +2040,28 @@
     "bpm": 92
   },
   {
+    "slug": "santa-morena",
+    "titulo": "Santa morena",
+    "compositor": "Jacob do Bandolim",
+    "genero": "Valsa",
+    "tom": "Dm",
+    "bpm": 240
+  },
+  {
     "slug": "santinha",
     "titulo": "Santinha",
     "compositor": "Anacleto de Medeiros",
     "genero": "Schottisch",
     "tom": "G",
     "bpm": 132
+  },
+  {
+    "slug": "sapeca",
+    "titulo": "Sapeca",
+    "compositor": "Jacob do Bandolim",
+    "genero": "Frevo",
+    "tom": "Dm",
+    "bpm": 144
   },
   {
     "slug": "saxofone-por-que-choras",
