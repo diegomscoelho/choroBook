@@ -1016,6 +1016,14 @@
     "bpm": 92
   },
   {
+    "slug": "enclausurado",
+    "titulo": "Enclausurado",
+    "compositor": "",
+    "genero": "Choro",
+    "tom": "Am",
+    "bpm": 67
+  },
+  {
     "slug": "enigma",
     "titulo": "Enigma",
     "compositor": "Garoto",
