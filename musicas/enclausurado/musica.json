@@ -3,18 +3,24 @@
   "compositor": "Raphael Almeida",
   "genero": "Choro",
   "fonte": "Caderno de Composições do Regional Choro da Terra – Choros da Quarentena, p. 29",
+  "versao": "Partitura original",
   "tom": "Am",
   "bpm": 67,
   "variacoes": [
     {
       "id": "fernando-regis",
-      "pauta": "melodia",
-      "nome": "Fernando Régis"
+      "nome": "Fernando Régis",
+      "pautas": [
+        "melodia"
+      ]
     },
     {
       "id": "anchieta-menezes",
-      "pauta": "baixo",
-      "nome": "Anchieta Menezes"
+      "nome": "Anchieta Menezes",
+      "pautas": [
+        "baixo",
+        "cifra"
+      ]
     }
   ],
   "notas": [

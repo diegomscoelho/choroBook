@@ -20,7 +20,7 @@ No GitHub: Settings → Pages → Deploy from a branch → `main`, pasta `/ (roo
 - Mudança de tom: `transpor()`, em `js/gravura.js`, muda notas, cifras e armadura antes de desenhar; não há arquivo por tom
 - `musicas/<slug>/musica.json`: título, autor, gênero, fonte, tom e andamento
 - `musicas/<slug>/transcricao.txt`: notas, cifras e forma da música
-- `musicas/<slug>/variacoes/<id>.txt` (opcional): variações da melodia ou do 7 cordas, só com o que muda na versão base
+- `musicas/<slug>/variacoes/<id>.txt` (opcional): outras versões da melodia, do 7 cordas ou da cifra, só com o que muda na versão base
 - `musicas/index.json`: lista das músicas com partitura, gerada por `tools/indice.py`
 - `musicas/catalogo.json`: músicas do livro sem partitura aqui (autor, tom e página), escrita à mão; ao transcrever uma delas, tire-a daqui
 - As explicações ficam só na página inicial (`index.html`). As `notas` do `musica.json` são guardadas, mas não aparecem no player.
@@ -32,13 +32,16 @@ No GitHub: Settings → Pages → Deploy from a branch → `main`, pasta `/ (roo
 2. Rode `python3 tools/indice.py` para ela aparecer na busca.
 3. Abra `musica.html?m=<slug>`. Se um compasso não fechar ou uma nota estiver mal escrita, a página diz qual.
 
-## Adicionar uma variação
+## Variações: uma entrada por música
 
-A `transcricao.txt` é a versão base, a que abre primeiro. Para uma variação, crie `musicas/<slug>/variacoes/<id>.txt` só com os compassos que mudam (formato no começo de `js/gravura.js`) e acrescente ao `musica.json`:
+Cada música aparece uma vez só. A `transcricao.txt` é a versão base, a que abre primeiro; outras versões (outro livro, uma gravação, um intérprete) entram como variações, e no player a melodia, o 7 cordas e a cifra são escolhidos separadamente.
 
-    "variacoes": [{"id": "fernando-regis", "pauta": "melodia", "nome": "Fernando Régis"}]
+Crie `musicas/<slug>/variacoes/<id>.txt` só com os compassos que mudam, na numeração e no tom da base (formato no começo de `js/gravura.js`), e acrescente ao `musica.json`:
 
-`pauta` é `melodia` ou `baixo`. O player mostra um seletor para cada pauta que tiver variação, e as duas podem ser combinadas. Exemplo: `musicas/enclausurado/`.
+    "versao": "Songbook, vol. 2",
+    "variacoes": [{"id": "duetos-2", "nome": "Duetos, vol. 2", "pautas": ["melodia", "baixo", "cifra"]}]
+
+`versao` é o nome da base nos seletores, e `pautas` diz o que a variação oferece. `antigos` (opcional) lista endereços que devem abrir esta música. `tools/indice.py` recusa duas músicas com o mesmo título e autor; obras diferentes com o mesmo nome, como os dois “Dengoso”, são aceitas. Exemplos: `musicas/cheguei/` e `musicas/enclausurado/`.
 
 ## Importar
 

@@ -3,6 +3,22 @@
   "compositor": "Severino Araújo",
   "genero": "Choro",
   "fonte": "Songbook Choro, vol. 3, p. 208–209",
+  "versao": "Songbook, vol. 3",
   "tom": "C",
-  "bpm": 88
+  "bpm": 88,
+  "antigos": [
+    "um-chorinho-em-aldeia-2"
+  ],
+  "variacoes": [
+    {
+      "id": "songbook-1",
+      "nome": "Songbook, vol. 1",
+      "pautas": [
+        "melodia",
+        "cifra"
+      ],
+      "fonte": "Songbook Choro, vol. 1, p. 236–237",
+      "bpm": 112
+    }
+  ]
 }

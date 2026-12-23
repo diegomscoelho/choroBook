@@ -1,11 +1,31 @@
 {
-  "titulo": "Só para moer (dueto)",
-  "compositor": "Viriato Figueira",
+  "titulo": "Só para moer",
+  "compositor": "Viriato Figueira da Silva",
   "genero": "Choro",
-  "fonte": "Choro duetos: Pixinguinha e Benedito Lacerda, vol. 2",
+  "fonte": "Songbook Choro, vol. 2, p. 186–187",
+  "versao": "Songbook, vol. 2",
   "tom": "Cm",
-  "bpm": 56,
+  "bpm": 88,
+  "antigos": [
+    "so-para-moer-2"
+  ],
+  "variacoes": [
+    {
+      "id": "duetos-2",
+      "nome": "Duetos, vol. 2",
+      "pautas": [
+        "melodia",
+        "baixo",
+        "cifra"
+      ],
+      "fonte": "Choro duetos: Pixinguinha e Benedito Lacerda, vol. 2",
+      "bpm": 56,
+      "notas": [
+        "**Pauta de baixo:** o contraponto do duo, na altura do livro, para violão de 7 cordas."
+      ]
+    }
+  ],
   "notas": [
-    "**Pauta de baixo:** o contraponto do duo, na altura do livro, para violão de 7 cordas."
+    "**Forma:** o livro só escreve \"D.S. e Fim\" no fim da parte C; a volta ao segno depois da parte B, seguindo para a coda, está subentendida pelos sinais."
   ]
 }

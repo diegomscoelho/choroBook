@@ -1,12 +1,30 @@
 {
-  "titulo": "Aguenta, seu Fulgêncio (dueto)",
+  "titulo": "Aguenta, seu Fulgêncio",
   "compositor": "Jacob do Bandolim",
   "genero": "Choro",
-  "fonte": "Choro duetos: Pixinguinha e Benedito Lacerda, vol. 2",
-  "tom": "C",
-  "bpm": 120,
-  "notas": [
-    "**Pauta de baixo:** o contraponto do duo, na altura do livro, para violão de 7 cordas.",
-    "**Andamento:** o livro traz também uma versão lenta: ♩ = 95."
+  "fonte": "Songbook Choro, vol. 1, p. 58–59",
+  "versao": "Songbook, vol. 1",
+  "tom": "D",
+  "bpm": 132,
+  "antigos": [
+    "aguenta-seu-fulgencio-2"
+  ],
+  "variacoes": [
+    {
+      "id": "duetos-2",
+      "nome": "Duetos, vol. 2",
+      "pautas": [
+        "melodia",
+        "baixo",
+        "cifra"
+      ],
+      "fonte": "Choro duetos: Pixinguinha e Benedito Lacerda, vol. 2",
+      "bpm": 120,
+      "notas": [
+        "**Pauta de baixo:** o contraponto do duo, na altura do livro, para violão de 7 cordas.",
+        "**Andamento:** o livro traz também uma versão lenta: ♩ = 95.",
+        "**Tom:** no livro está em Dó maior; aqui foi passado para Ré maior, o tom da versão base."
+      ]
+    }
   ]
 }

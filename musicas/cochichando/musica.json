@@ -1,11 +1,28 @@
 {
-  "titulo": "Cochichando (dueto)",
+  "titulo": "Cochichando",
   "compositor": "Pixinguinha, João de Barro e Alberto Ribeiro",
   "genero": "Choro",
-  "fonte": "Choro duetos: Pixinguinha e Benedito Lacerda, vol. 2",
+  "fonte": "Songbook Choro, vol. 1, p. 110–111",
+  "versao": "Songbook, vol. 1",
   "tom": "Dm",
-  "bpm": 82,
-  "notas": [
-    "**Pauta de baixo:** o contraponto do duo, na altura do livro, para violão de 7 cordas."
+  "bpm": 104,
+  "antigos": [
+    "cochichando-2"
+  ],
+  "variacoes": [
+    {
+      "id": "duetos-2",
+      "nome": "Duetos, vol. 2",
+      "pautas": [
+        "melodia",
+        "baixo",
+        "cifra"
+      ],
+      "fonte": "Choro duetos: Pixinguinha e Benedito Lacerda, vol. 2",
+      "bpm": 82,
+      "notas": [
+        "**Pauta de baixo:** o contraponto do duo, na altura do livro, para violão de 7 cordas."
+      ]
+    }
   ]
 }

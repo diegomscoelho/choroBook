@@ -1,11 +1,28 @@
 {
-  "titulo": "Proezas de Solon (dueto)",
-  "compositor": "Pixinguinha e Benedito Lacerda",
+  "titulo": "Proezas de Solon",
+  "compositor": "Pixinguinha",
   "genero": "Choro",
-  "fonte": "Choro duetos: Pixinguinha e Benedito Lacerda, vol. 1",
+  "fonte": "Songbook Choro, vol. 2, p. 176–177",
+  "versao": "Songbook, vol. 2",
   "tom": "F",
-  "bpm": 96,
-  "notas": [
-    "**Pauta de baixo:** o contraponto do duo, na altura do livro, para violão de 7 cordas."
+  "bpm": 88,
+  "antigos": [
+    "proezas-de-solon-2"
+  ],
+  "variacoes": [
+    {
+      "id": "duetos-1",
+      "nome": "Duetos, vol. 1",
+      "pautas": [
+        "melodia",
+        "baixo",
+        "cifra"
+      ],
+      "fonte": "Choro duetos: Pixinguinha e Benedito Lacerda, vol. 1",
+      "bpm": 96,
+      "notas": [
+        "**Pauta de baixo:** o contraponto do duo, na altura do livro, para violão de 7 cordas."
+      ]
+    }
   ]
 }

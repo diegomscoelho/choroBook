@@ -1,11 +1,31 @@
 {
-  "titulo": "Matuto (dueto)",
+  "titulo": "Matuto",
   "compositor": "Ernesto Nazareth",
-  "genero": "Maxixe",
-  "fonte": "Choro duetos: Pixinguinha e Benedito Lacerda, vol. 2",
+  "genero": "Tango brasileiro",
+  "fonte": "Songbook Choro, vol. 2, p. 128–129",
+  "versao": "Songbook, vol. 2",
   "tom": "G",
   "bpm": 88,
+  "antigos": [
+    "matuto-2"
+  ],
+  "variacoes": [
+    {
+      "id": "duetos-2",
+      "nome": "Duetos, vol. 2",
+      "pautas": [
+        "melodia",
+        "baixo",
+        "cifra"
+      ],
+      "fonte": "Choro duetos: Pixinguinha e Benedito Lacerda, vol. 2",
+      "bpm": 88,
+      "notas": [
+        "**Pauta de baixo:** o contraponto do duo, na altura do livro, para violão de 7 cordas."
+      ]
+    }
+  ],
   "notas": [
-    "**Pauta de baixo:** o contraponto do duo, na altura do livro, para violão de 7 cordas."
+    "**Forma:** o livro não numera as casas; na parte C elas foram definidas pelo tamanho das frases (16 compassos cada vez)."
   ]
 }

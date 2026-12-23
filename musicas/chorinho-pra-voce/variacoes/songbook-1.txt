@@ -1,0 +1,6 @@
+# Variação: Songbook Choro, vol. 1, p. 238–239. Só o que muda em relação à base; o formato está explicado em js/gravura.js
+
+10 |  | rq rs C3s C#3s D3s~
+42 |  | A2e. B2s D3s C3s A2s G2s~
+51 |  |  | C7(9)
+65 |  |  | F7 E7 Am@1.75

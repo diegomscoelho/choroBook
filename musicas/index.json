@@ -57,19 +57,14 @@
   },
   {
     "slug": "acerta-o-passo",
-    "titulo": "Acerta o passo (dueto)",
-    "compositor": "Pixinguinha e Benedito Lacerda",
-    "genero": "Choro",
-    "tom": "C",
-    "bpm": 110
-  },
-  {
-    "slug": "acerta-o-passo-2",
     "titulo": "Acerta o passo",
     "compositor": "Pixinguinha e Benedito Lacerda",
     "genero": "Choro",
     "tom": "C",
-    "bpm": 92
+    "bpm": 92,
+    "antigos": [
+      "acerta-o-passo-2"
+    ]
   },
   {
     "slug": "aeroporto-do-galeao",
@@ -81,19 +76,14 @@
   },
   {
     "slug": "aguenta-seu-fulgencio",
-    "titulo": "Aguenta, seu Fulgêncio (dueto)",
-    "compositor": "Jacob do Bandolim",
-    "genero": "Choro",
-    "tom": "C",
-    "bpm": 120
-  },
-  {
-    "slug": "aguenta-seu-fulgencio-2",
-    "titulo": "Agüenta Seu Fulgêncio",
+    "titulo": "Aguenta, seu Fulgêncio",
     "compositor": "Jacob do Bandolim",
     "genero": "Choro",
     "tom": "D",
-    "bpm": 132
+    "bpm": 132,
+    "antigos": [
+      "aguenta-seu-fulgencio-2"
+    ]
   },
   {
     "slug": "ainda-me-recordo",
@@ -101,15 +91,10 @@
     "compositor": "Benedito Lacerda e Pixinguinha",
     "genero": "Choro",
     "tom": "F",
-    "bpm": 92
-  },
-  {
-    "slug": "ainda-me-recordo-dueto",
-    "titulo": "Ainda me recordo (dueto)",
-    "compositor": "Pixinguinha e Benedito Lacerda",
-    "genero": "Choro",
-    "tom": "F",
-    "bpm": 100
+    "bpm": 92,
+    "antigos": [
+      "ainda-me-recordo-dueto"
+    ]
   },
   {
     "slug": "alma-brasileira",
@@ -141,15 +126,10 @@
     "compositor": "Ernesto Nazareth",
     "genero": "Choro",
     "tom": "C",
-    "bpm": 92
-  },
-  {
-    "slug": "ameno-reseda-2",
-    "titulo": "Ameno Resedá (gravação de 2017)",
-    "compositor": "Ernesto Nazareth",
-    "genero": "Choro",
-    "tom": "C",
-    "bpm": 95
+    "bpm": 92,
+    "antigos": [
+      "ameno-reseda-2"
+    ]
   },
   {
     "slug": "amigo-bandolim",
@@ -181,15 +161,10 @@
     "compositor": "André Victor Correia",
     "genero": "Choro",
     "tom": "Gm",
-    "bpm": 92
-  },
-  {
-    "slug": "andre-de-sapato-novo-dueto",
-    "titulo": "André de sapato novo (dueto)",
-    "compositor": "André Victor Correia",
-    "genero": "Choro",
-    "tom": "Gm",
-    "bpm": 120
+    "bpm": 92,
+    "antigos": [
+      "andre-de-sapato-novo-dueto"
+    ]
   },
   {
     "slug": "ano-novo",
@@ -265,19 +240,14 @@
   },
   {
     "slug": "atraente",
-    "titulo": "Atraente (dueto)",
-    "compositor": "Chiquinha Gonzaga",
-    "genero": "Choro",
-    "tom": "F",
-    "bpm": 84
-  },
-  {
-    "slug": "atraente-2",
     "titulo": "Atraente",
     "compositor": "Chiquinha Gonzaga",
     "genero": "Choro",
     "tom": "F",
-    "bpm": 96
+    "bpm": 96,
+    "antigos": [
+      "atraente-2"
+    ]
   },
   {
     "slug": "az-de-ouro",
@@ -521,19 +491,14 @@
   },
   {
     "slug": "cheguei",
-    "titulo": "Cheguei (dueto)",
-    "compositor": "Pixinguinha e Benedito Lacerda",
-    "genero": "Choro",
-    "tom": "F",
-    "bpm": 100
-  },
-  {
-    "slug": "cheguei-2",
     "titulo": "Cheguei",
     "compositor": "Pixinguinha e Benedito Lacerda",
     "genero": "Choro",
     "tom": "F",
-    "bpm": 92
+    "bpm": 92,
+    "antigos": [
+      "cheguei-2"
+    ]
   },
   {
     "slug": "cheio-de-dedos",
@@ -613,7 +578,10 @@
     "compositor": "Severino Araújo",
     "genero": "Choro",
     "tom": "Am",
-    "bpm": 88
+    "bpm": 88,
+    "antigos": [
+      "um-chorinho-pra-voce"
+    ]
   },
   {
     "slug": "choro-academico",
@@ -705,19 +673,14 @@
   },
   {
     "slug": "cochichando",
-    "titulo": "Cochichando (dueto)",
-    "compositor": "Pixinguinha, João de Barro e Alberto Ribeiro",
-    "genero": "Choro",
-    "tom": "Dm",
-    "bpm": 82
-  },
-  {
-    "slug": "cochichando-2",
     "titulo": "Cochichando",
     "compositor": "Pixinguinha, João de Barro e Alberto Ribeiro",
     "genero": "Choro",
     "tom": "Dm",
-    "bpm": 104
+    "bpm": 104,
+    "antigos": [
+      "cochichando-2"
+    ]
   },
   {
     "slug": "com-mais-de-mil",
@@ -856,12 +819,15 @@
     "bpm": 92
   },
   {
-    "slug": "dengoso-2",
-    "titulo": "Dengoso (2ª versão)",
+    "slug": "dengoso-joao-pernambuco",
+    "titulo": "Dengoso",
     "compositor": "João Pernambuco",
     "genero": "Choro",
     "tom": "D",
-    "bpm": 104
+    "bpm": 104,
+    "antigos": [
+      "dengoso-2"
+    ]
   },
   {
     "slug": "depois-dos-arcos",
@@ -873,19 +839,14 @@
   },
   {
     "slug": "descendo-a-serra",
-    "titulo": "Descendo a serra (dueto)",
-    "compositor": "Pixinguinha e Benedito Lacerda",
-    "genero": "Choro",
-    "tom": "C",
-    "bpm": 106
-  },
-  {
-    "slug": "descendo-a-serra-2",
     "titulo": "Descendo a serra",
     "compositor": "Pixinguinha e Benedito Lacerda",
     "genero": "Choro",
     "tom": "C",
-    "bpm": 92
+    "bpm": 92,
+    "antigos": [
+      "descendo-a-serra-2"
+    ]
   },
   {
     "slug": "destrocando-a-macaxeira",
@@ -929,19 +890,14 @@
   },
   {
     "slug": "displicente",
-    "titulo": "Displicente (dueto)",
-    "compositor": "Pixinguinha",
-    "genero": "Choro",
-    "tom": "F",
-    "bpm": 96
-  },
-  {
-    "slug": "displicente-2",
     "titulo": "Displicente",
     "compositor": "Pixinguinha",
     "genero": "Choro",
     "tom": "F",
-    "bpm": 112
+    "bpm": 112,
+    "antigos": [
+      "displicente-2"
+    ]
   },
   {
     "slug": "do-sorriso-das-mulheres-nasceram-as-flores",
@@ -1001,19 +957,14 @@
   },
   {
     "slug": "ele-e-eu",
-    "titulo": "Ele e eu (dueto)",
-    "compositor": "Pixinguinha e Benedito Lacerda",
-    "genero": "Polca-choro",
-    "tom": "F",
-    "bpm": 104
-  },
-  {
-    "slug": "ele-e-eu-2",
     "titulo": "Ele e eu",
     "compositor": "Pixinguinha e Benedito Lacerda",
     "genero": "Choro",
     "tom": "F",
-    "bpm": 92
+    "bpm": 92,
+    "antigos": [
+      "ele-e-eu-2"
+    ]
   },
   {
     "slug": "enclausurado",
@@ -1377,19 +1328,14 @@
   },
   {
     "slug": "lingua-de-preto",
-    "titulo": "Língua de preto (dueto)",
-    "compositor": "Honorino Lopes",
-    "genero": "Choro",
-    "tom": "C",
-    "bpm": 94
-  },
-  {
-    "slug": "lingua-de-preto-2",
     "titulo": "Língua de preto",
-    "compositor": "Honório Lopes",
+    "compositor": "Honorino Lopes",
     "genero": "Polca",
     "tom": "C",
-    "bpm": 104
+    "bpm": 104,
+    "antigos": [
+      "lingua-de-preto-2"
+    ]
   },
   {
     "slug": "lua-joa",
@@ -1433,19 +1379,14 @@
   },
   {
     "slug": "matuto",
-    "titulo": "Matuto (dueto)",
-    "compositor": "Ernesto Nazareth",
-    "genero": "Maxixe",
-    "tom": "G",
-    "bpm": 88
-  },
-  {
-    "slug": "matuto-2",
     "titulo": "Matuto",
     "compositor": "Ernesto Nazareth",
     "genero": "Tango brasileiro",
     "tom": "G",
-    "bpm": 88
+    "bpm": 88,
+    "antigos": [
+      "matuto-2"
+    ]
   },
   {
     "slug": "melancolia",
@@ -1705,19 +1646,14 @@
   },
   {
     "slug": "o-gato-e-o-canario",
-    "titulo": "O gato e o canário (dueto)",
-    "compositor": "Pixinguinha e Benedito Lacerda",
-    "genero": "Polca-choro",
-    "tom": "F",
-    "bpm": 144
-  },
-  {
-    "slug": "o-gato-e-o-canario-2",
     "titulo": "O gato e o canário",
     "compositor": "Pixinguinha e Benedito Lacerda",
     "genero": "Choro",
     "tom": "F",
-    "bpm": 100
+    "bpm": 100,
+    "antigos": [
+      "o-gato-e-o-canario-2"
+    ]
   },
   {
     "slug": "o-no",
@@ -1753,19 +1689,14 @@
   },
   {
     "slug": "os-oito-batutas",
-    "titulo": "Os oito batutas (dueto)",
-    "compositor": "Pixinguinha e Benedito Lacerda",
-    "genero": "Choro",
-    "tom": "G",
-    "bpm": 110
-  },
-  {
-    "slug": "os-oito-batutas-2",
     "titulo": "Os oito batutas",
     "compositor": "Pixinguinha",
     "genero": "Choro",
     "tom": "G",
-    "bpm": 96
+    "bpm": 96,
+    "antigos": [
+      "os-oito-batutas-2"
+    ]
   },
   {
     "slug": "os-tres-choroes",
@@ -1921,19 +1852,14 @@
   },
   {
     "slug": "proezas-de-solon",
-    "titulo": "Proezas de Solon (dueto)",
-    "compositor": "Pixinguinha e Benedito Lacerda",
-    "genero": "Choro",
-    "tom": "F",
-    "bpm": 96
-  },
-  {
-    "slug": "proezas-de-solon-2",
     "titulo": "Proezas de Solon",
     "compositor": "Pixinguinha",
     "genero": "Choro",
     "tom": "F",
-    "bpm": 88
+    "bpm": 88,
+    "antigos": [
+      "proezas-de-solon-2"
+    ]
   },
   {
     "slug": "quando-me-lembro",
@@ -2113,19 +2039,14 @@
   },
   {
     "slug": "segura-ele",
-    "titulo": "Segura ele (dueto)",
-    "compositor": "Pixinguinha e Benedito Lacerda",
-    "genero": "Choro",
-    "tom": "C",
-    "bpm": 126
-  },
-  {
-    "slug": "segura-ele-2",
     "titulo": "Segura ele",
     "compositor": "Pixinguinha e Benedito Lacerda",
     "genero": "Choro",
     "tom": "C",
-    "bpm": 96
+    "bpm": 96,
+    "antigos": [
+      "segura-ele-2"
+    ]
   },
   {
     "slug": "sempre",
@@ -2193,35 +2114,25 @@
   },
   {
     "slug": "so-para-moer",
-    "titulo": "Só para moer (dueto)",
-    "compositor": "Viriato Figueira",
-    "genero": "Choro",
-    "tom": "Cm",
-    "bpm": 56
-  },
-  {
-    "slug": "so-para-moer-2",
     "titulo": "Só para moer",
     "compositor": "Viriato Figueira da Silva",
     "genero": "Choro",
     "tom": "Cm",
-    "bpm": 88
+    "bpm": 88,
+    "antigos": [
+      "so-para-moer-2"
+    ]
   },
   {
     "slug": "sofres-porque-queres",
-    "titulo": "Sofres porque queres (dueto)",
-    "compositor": "Pixinguinha e Benedito Lacerda",
-    "genero": "Choro",
-    "tom": "C",
-    "bpm": 88
-  },
-  {
-    "slug": "sofres-porque-queres-2",
     "titulo": "Sofres porque queres",
     "compositor": "Pixinguinha e Benedito Lacerda",
     "genero": "Choro",
     "tom": "C",
-    "bpm": 88
+    "bpm": 88,
+    "antigos": [
+      "sofres-porque-queres-2"
+    ]
   },
   {
     "slug": "solucando",
@@ -2413,23 +2324,10 @@
     "compositor": "Severino Araújo",
     "genero": "Choro",
     "tom": "C",
-    "bpm": 88
-  },
-  {
-    "slug": "um-chorinho-em-aldeia-2",
-    "titulo": "Um chorinho em aldeia (2ª versão)",
-    "compositor": "Severino Araújo",
-    "genero": "Choro",
-    "tom": "C",
-    "bpm": 112
-  },
-  {
-    "slug": "um-chorinho-pra-voce",
-    "titulo": "Um chorinho pra você (2ª versão)",
-    "compositor": "Severino Araújo",
-    "genero": "Choro",
-    "tom": "Am",
-    "bpm": 112
+    "bpm": 88,
+    "antigos": [
+      "um-chorinho-em-aldeia-2"
+    ]
   },
   {
     "slug": "um-sarau-para-rafael",
@@ -2440,20 +2338,15 @@
     "bpm": 60
   },
   {
-    "slug": "urubata",
-    "titulo": "Urubatã (dueto)",
-    "compositor": "Pixinguinha e Benedito Lacerda",
-    "genero": "Choro",
-    "tom": "Am",
-    "bpm": 80
-  },
-  {
     "slug": "urubatan",
     "titulo": "Urubatan",
     "compositor": "Pixinguinha e Benedito Lacerda",
     "genero": "Choro",
     "tom": "Am",
-    "bpm": 92
+    "bpm": 92,
+    "antigos": [
+      "urubata"
+    ]
   },
   {
     "slug": "urubu-malandro",

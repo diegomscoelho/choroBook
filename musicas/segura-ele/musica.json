@@ -1,11 +1,28 @@
 {
-  "titulo": "Segura ele (dueto)",
+  "titulo": "Segura ele",
   "compositor": "Pixinguinha e Benedito Lacerda",
   "genero": "Choro",
-  "fonte": "Choro duetos: Pixinguinha e Benedito Lacerda, vol. 1",
+  "fonte": "Songbook Choro, vol. 2, p. 182–183",
+  "versao": "Songbook, vol. 2",
   "tom": "C",
-  "bpm": 126,
-  "notas": [
-    "**Pauta de baixo:** o contraponto do duo, na altura do livro, para violão de 7 cordas."
+  "bpm": 96,
+  "antigos": [
+    "segura-ele-2"
+  ],
+  "variacoes": [
+    {
+      "id": "duetos-1",
+      "nome": "Duetos, vol. 1",
+      "pautas": [
+        "melodia",
+        "baixo",
+        "cifra"
+      ],
+      "fonte": "Choro duetos: Pixinguinha e Benedito Lacerda, vol. 1",
+      "bpm": 126,
+      "notas": [
+        "**Pauta de baixo:** o contraponto do duo, na altura do livro, para violão de 7 cordas."
+      ]
+    }
   ]
 }

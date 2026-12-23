@@ -3,6 +3,26 @@
   "compositor": "Severino Araújo",
   "genero": "Choro",
   "fonte": "Songbook Choro, vol. 2, p. 54–55",
+  "versao": "Songbook, vol. 2",
   "tom": "Am",
-  "bpm": 88
+  "bpm": 88,
+  "antigos": [
+    "um-chorinho-pra-voce"
+  ],
+  "variacoes": [
+    {
+      "id": "songbook-1",
+      "nome": "Songbook, vol. 1",
+      "pautas": [
+        "baixo",
+        "cifra"
+      ],
+      "fonte": "Songbook Choro, vol. 1, p. 238–239",
+      "bpm": 112,
+      "notas": [
+        "**Leitura:** no compasso 25 a ligadura escrita no baixo faz o compasso passar de dois tempos; a última nota foi encurtada, como no compasso 43.",
+        "**Leitura:** no compasso 10 falta uma semicolcheia no baixo do livro; foi completada com o ré, como no compasso 19."
+      ]
+    }
+  ]
 }

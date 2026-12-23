@@ -1,0 +1,48 @@
+# Variação: Choro duetos: Pixinguinha e Benedito Lacerda, vol. 1. Só o que muda em relação à base; o formato está explicado em js/gravura.js
+
+5 |  | G#2q E2q
+6 |  | A2s E3e D3s C3s B2s A2s G2s
+7 |  | F#2q D2q
+8 |  | G2e re rs G2s F#2s F2s
+12 |  | D2s F3e D3s B2s G2s F2s D3s
+13 |  | C3q Bb2q
+14 |  | A2q Ab2q
+15 |  | G2q F3s D3s B2s G2s
+17 |  | C3s A2s G2s E2s C2e E2e
+18 | rs A4s B4s C5s E5s E5s E5s E5s
+19 | E5e. G#4s~ G#4q
+21 | E5e. D5s~ D5q
+22 |  | D2q F2q
+23 |  | E2e. E3s D3s C3s A2s E2s
+24 |  | D#2q rs F#2s B2s A2s
+26 | rs A4s B4s C5s E5s E5s E5s E5s
+27 | E5e. G#4s~ G#4q
+29 | E5e. D5s~ D5q
+30 |  | D2e re rq
+31 |  | F2e re rq
+32 |  | E2q G#2q
+33 |  | A2e E2e A2e E2e
+34 | A4e re rq | A2e Ab2e G2e F2e
+35 |  | C3s A2s G2s E2s C2e re
+36 |  | A2q rs C3s Bb2s A2s
+37 |  | G#2s B2s D3s F3s E3s D3s B2s G#2s | E7
+38 |  | G2q C2q
+39 |  | F2e. F3s D3s C3s A2s G2s
+40 |  | F2q D2q
+41 |  | E2e. E3s D3s C3s B2s A2s
+42 |  | G#2q E2q
+43 |  | A2s E3s D3s C3s Bb2s G2s E2s C3s
+44 |  | F3q~ F3s Eb3s C3s A2s
+45 | C5s Bb4e D5s C#5s D5s Bb4s F#4s | D3q~ D3s C3s A2s F#2s
+46 |  | Bb2q A2q
+47 |  | G2s D2s E2s F#2s G2s A2s Bb2s C3s
+48 |  | Db3h
+49 |  | C3q A2q
+50 |  | Bb2q C2q
+51 |  | F2e. C2s D2s E2s F2s G2s
+52 | F5s D5s C5s A4s F4e re | F2q rs G2s F#2s F2s | F
+53 |  | C3e re Db3e re
+54 |  | D3e re Eb3e re
+55 |  | E3e re F3e re
+56 | rs Bb4s Db5s Gb5s rs B4s D5s G5s | Gb3e re G3e re | Gb G7@1
+57 |  | C4s E3s Eb3s D3s C3e re

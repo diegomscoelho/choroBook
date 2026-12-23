@@ -1,11 +1,31 @@
 {
-  "titulo": "Cheguei (dueto)",
+  "titulo": "Cheguei",
   "compositor": "Pixinguinha e Benedito Lacerda",
   "genero": "Choro",
-  "fonte": "Choro duetos: Pixinguinha e Benedito Lacerda, vol. 2",
+  "fonte": "Songbook Choro, vol. 2, p. 48–49",
+  "versao": "Songbook, vol. 2",
   "tom": "F",
-  "bpm": 100,
+  "bpm": 92,
+  "antigos": [
+    "cheguei-2"
+  ],
+  "variacoes": [
+    {
+      "id": "duetos-2",
+      "nome": "Duetos, vol. 2",
+      "pautas": [
+        "melodia",
+        "baixo",
+        "cifra"
+      ],
+      "fonte": "Choro duetos: Pixinguinha e Benedito Lacerda, vol. 2",
+      "bpm": 100,
+      "notas": [
+        "**Pauta de baixo:** o contraponto do duo, na altura do livro, para violão de 7 cordas."
+      ]
+    }
+  ],
   "notas": [
-    "**Pauta de baixo:** o contraponto do duo, na altura do livro, para violão de 7 cordas."
+    "**Leitura:** no compasso 30 o livro escreve Mi natural no fim do baixo; aqui está Mi bemol, a nota do acorde Eb/G."
   ]
 }

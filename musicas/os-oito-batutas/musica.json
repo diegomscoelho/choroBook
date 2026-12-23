@@ -1,11 +1,28 @@
 {
-  "titulo": "Os oito batutas (dueto)",
-  "compositor": "Pixinguinha e Benedito Lacerda",
+  "titulo": "Os oito batutas",
+  "compositor": "Pixinguinha",
   "genero": "Choro",
-  "fonte": "Choro duetos: Pixinguinha e Benedito Lacerda, vol. 1",
+  "fonte": "Songbook Choro, vol. 2, p. 160–161",
+  "versao": "Songbook, vol. 2",
   "tom": "G",
-  "bpm": 110,
-  "notas": [
-    "**Pauta de baixo:** o contraponto do duo, na altura do livro, para violão de 7 cordas."
+  "bpm": 96,
+  "antigos": [
+    "os-oito-batutas-2"
+  ],
+  "variacoes": [
+    {
+      "id": "duetos-1",
+      "nome": "Duetos, vol. 1",
+      "pautas": [
+        "melodia",
+        "baixo",
+        "cifra"
+      ],
+      "fonte": "Choro duetos: Pixinguinha e Benedito Lacerda, vol. 1",
+      "bpm": 110,
+      "notas": [
+        "**Pauta de baixo:** o contraponto do duo, na altura do livro, para violão de 7 cordas."
+      ]
+    }
   ]
 }

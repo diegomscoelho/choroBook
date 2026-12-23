@@ -3,8 +3,28 @@
   "compositor": "André Victor Correia",
   "genero": "Choro",
   "fonte": "Songbook Choro, vol. 3, p. 22–23",
+  "versao": "Songbook, vol. 3",
   "tom": "Gm",
   "bpm": 92,
+  "antigos": [
+    "andre-de-sapato-novo-dueto"
+  ],
+  "variacoes": [
+    {
+      "id": "duetos-2",
+      "nome": "Duetos, vol. 2",
+      "pautas": [
+        "melodia",
+        "baixo",
+        "cifra"
+      ],
+      "fonte": "Choro duetos: Pixinguinha e Benedito Lacerda, vol. 2",
+      "bpm": 120,
+      "notas": [
+        "**Pauta de baixo:** o contraponto do duo, na altura do livro, para violão de 7 cordas."
+      ]
+    }
+  ],
   "notas": [
     "**Leitura:** No compasso 48 o livro traz a cifra Em6/Gb; aqui está Ebm6/Gb, que é o acorde da melodia e do baixo escritos."
   ]

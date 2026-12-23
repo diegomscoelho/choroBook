@@ -1,13 +1,30 @@
 {
-  "titulo": "O gato e o canário (dueto)",
+  "titulo": "O gato e o canário",
   "compositor": "Pixinguinha e Benedito Lacerda",
-  "genero": "Polca-choro",
-  "fonte": "Choro duetos: Pixinguinha e Benedito Lacerda, vol. 2",
+  "genero": "Choro",
+  "fonte": "Songbook Choro, vol. 2, p. 156–157",
+  "versao": "Songbook, vol. 2",
   "tom": "F",
-  "bpm": 144,
-  "notas": [
-    "**Pauta de baixo:** o contraponto do duo, na altura do livro, para violão de 7 cordas.",
-    "**Paradas:** o livro cala o acompanhamento nos compassos 62 e 63; aqui a cifra continua.",
-    "**Andamento:** o livro traz também uma versão lenta: ♩ = 100."
+  "bpm": 100,
+  "antigos": [
+    "o-gato-e-o-canario-2"
+  ],
+  "variacoes": [
+    {
+      "id": "duetos-2",
+      "nome": "Duetos, vol. 2",
+      "pautas": [
+        "melodia",
+        "baixo",
+        "cifra"
+      ],
+      "fonte": "Choro duetos: Pixinguinha e Benedito Lacerda, vol. 2",
+      "bpm": 144,
+      "notas": [
+        "**Pauta de baixo:** o contraponto do duo, na altura do livro, para violão de 7 cordas.",
+        "**Paradas:** o livro cala o acompanhamento nos compassos 62 e 63; aqui a cifra continua.",
+        "**Andamento:** o livro traz também uma versão lenta: ♩ = 100."
+      ]
+    }
   ]
 }

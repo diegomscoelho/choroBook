@@ -1,11 +1,28 @@
 {
-  "titulo": "Descendo a serra (dueto)",
+  "titulo": "Descendo a serra",
   "compositor": "Pixinguinha e Benedito Lacerda",
   "genero": "Choro",
-  "fonte": "Choro duetos: Pixinguinha e Benedito Lacerda, vol. 1",
+  "fonte": "Songbook Choro, vol. 2, p. 80–81",
+  "versao": "Songbook, vol. 2",
   "tom": "C",
-  "bpm": 106,
-  "notas": [
-    "**Pauta de baixo:** o contraponto do duo, na altura do livro, para violão de 7 cordas."
+  "bpm": 92,
+  "antigos": [
+    "descendo-a-serra-2"
+  ],
+  "variacoes": [
+    {
+      "id": "duetos-1",
+      "nome": "Duetos, vol. 1",
+      "pautas": [
+        "melodia",
+        "baixo",
+        "cifra"
+      ],
+      "fonte": "Choro duetos: Pixinguinha e Benedito Lacerda, vol. 1",
+      "bpm": 106,
+      "notas": [
+        "**Pauta de baixo:** o contraponto do duo, na altura do livro, para violão de 7 cordas."
+      ]
+    }
   ]
 }

@@ -1,0 +1,36 @@
+# Variação: Choro duetos: Pixinguinha e Benedito Lacerda, vol. 2. Só o que muda em relação à base; o formato está explicado em js/gravura.js
+
+1 |  | F2q D2s Eb2s F2s D2s
+2 |  | Eb2e. G2s Eb3s C3s G2s Eb2s
+3 |  | D2q B2s G2s F2s D2s
+4 |  | C2e* re rq
+5 |  | rs F2s Ab2s C3s D3e C3e
+6 |  | rs Eb2s G2s C3s D3e C3e
+7 | D4s Ab4s G4s F#4s G4s D4s F4g Eb4s D4s | rs F2s Ab2s C3s D3e B2e
+8 |  | C3e G2s Eb2s C2e re | Cm
+9 | rs F4s Ab4s C5s B4s D4s G4s3 F4s3 Eb4s3~ | Ab2e. G2s B2s D3s F3s Ab3s
+10 | Eb4s G4s C5s D5s Eb5s C5s B4s Bb4s | G3e. D3s F3s Eb3s D3s C3s
+11 | A4e Ab4e G4e F4e | Eb3e. D3s D3s F3s Eb3s B2s | D7/A Fm6/Ab@0.5 G7@1
+12 | rs C5s B4s C5s Db5s C5s G4s C5s | D3s C3e rs C2q
+13 | Bb4s Ab4s G4s3 Ab4s3 Bb4s3~ Bb4s Ab4s G4s Ab4s | F2q Ab2s D2s Eb2s F2s
+14 | G4s G4s F#4s3 G4s3 Ab4s3~ Ab4s G4s F#4s G4s | Eb2q~ Eb2s G2s Ab2s G2s
+15 |  | F#2h
+16 | G4s G5s D4s D5s B3s B4s G3s G4s | G2e* re re G2e
+17 | G4e re re. G4s | G2s* G3s F3s D3s B2s G2s F2s D2s
+18 |  | C3e* rs Bb2s A2s Ab2s G2s F2s
+19 | G5e G5s G5s G5s G5s G5s3 G5s3 G5s3~ | Eb2e D2e Db2e C2e | Eb Gm/D@0.5 Bbm6/Db@1 C7@1.5
+20 | G5e F5s C5s B4s C5s G5s3 F5s3 Eb5s3~ | F2q Cb3q | F7 Abm6/Cb@1
+21 | Eb5e D5s F4s D5s C5s D4s3 D5s3 C5s3~ | Bb2e. Bb2s Ab2e. Ab2s
+22 |  | G2e. Bb2s A2s Ab2s G2s F2s
+23 | G5e G5s G5s G5s G5s A5s3 Bb5s3 D5s3~ | Eb2q C2e C#2e
+24 | D5e. D5s Eb5s D5s Bb4s3 G4s3 F#4s3~ | D2q G2s Bb2s A2s G2s
+25 |  | F#2q D2q
+26 | G4e rs Bb4s C5s D5s Eb5s F5s | G2e* rs Bb2s A2s Ab2s G2s F2s
+27 | G5e G5s G5s G5s G5s G5s3 G5s3 G5s3~ | Eb2e D2e Db2e C2e | Eb Gm/D@0.5 Bbm6/Db@1 C7@1.5
+28 | G5e F5s C5s B4s C5s G5s3 F5s3 Eb5s3~ | F2q Cb3q | F7 Abm6/Cb@1
+29 | Eb5e D5s F4s D5s C5s D4s3 D5s3 C5s3~ | Bb2e. Bb2s Ab2e. Ab2s | Bb Bb/Ab@1
+30 |  | G2e. Bb2s A2s Ab2s G2s F2s
+31 | G5e G5s G5s G5s G5s G5s Bb5s~ | Eb2e. Eb2s Db2e. Db2s
+32 | Bb5s A5s Ab5s G5s F5s Eb5s D5s3 C5s3 Bb4s3~ | C2q Cb3q
+33 | Bb4s G5s G5s3 Bb4s3 Ab4s3~ Ab4s F5s F5s D5s | Bb2e G2e F2e Bb2e | Eb/Bb C7@0.5 Fm@1 Bb7@1.5
+34 | Eb5e G4s G4s G4s G4s G4s G4s | Eb2e re rq

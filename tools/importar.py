@@ -3,7 +3,7 @@
 
     python3 tools/importar.py sources/arquivo.zip
 
-Músicas que já existem em musicas/ ficam como estão. As novas saem de musicas/catalogo.json;
+Músicas que já existem em musicas/ (mesma pasta, ou mesmo título e autor) ficam como estão. As novas saem de musicas/catalogo.json;
 depois rode tools/indice.py. O musica.txt do zip é "número | cifra | melodia | baixo", com a duração
 antes das notas; aqui vira o formato explicado em js/gravura.js.
 """
@@ -172,6 +172,10 @@ def main(arquivo, destino=MUSICAS):
                 print(f"{m[1]}: já existe, fica como está")
                 continue
             dados = json.loads(z.read(nome[:-3] + "json"))
+            titulo = re.sub(r" \((dueto|\d+ª versão)\)$", "", dados["titulo"])
+            if igual := next((x for x in destino.glob("*/musica.json") if (j := json.loads(x.read_text(encoding="utf-8")))["titulo"].lower() == titulo.lower() and j["compositor"] == dados["compositor"]), None):
+                print(f"{m[1]}: {titulo} já existe em {igual.parent.name}; junte à mão, como variação")
+                continue
             texto = converter(z.read(nome).decode("utf-8"), dados)
             meta = {k: dados[k] for k in ("titulo", "compositor", "genero", "fonte", "tom", "bpm")}
             if leitura := [x for x in dados.get("notas", []) if x.startswith("**Leitura:**")]:

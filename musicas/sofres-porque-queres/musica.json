@@ -1,12 +1,32 @@
 {
-  "titulo": "Sofres porque queres (dueto)",
+  "titulo": "Sofres porque queres",
   "compositor": "Pixinguinha e Benedito Lacerda",
   "genero": "Choro",
-  "fonte": "Choro duetos: Pixinguinha e Benedito Lacerda, vol. 1",
+  "fonte": "Songbook Choro, vol. 2, p. 188–189",
+  "versao": "Songbook, vol. 2",
   "tom": "C",
   "bpm": 88,
+  "antigos": [
+    "sofres-porque-queres-2"
+  ],
+  "variacoes": [
+    {
+      "id": "duetos-1",
+      "nome": "Duetos, vol. 1",
+      "pautas": [
+        "melodia",
+        "baixo",
+        "cifra"
+      ],
+      "fonte": "Choro duetos: Pixinguinha e Benedito Lacerda, vol. 1",
+      "bpm": 88,
+      "notas": [
+        "**Pauta de baixo:** o contraponto do duo, na altura do livro, para violão de 7 cordas.",
+        "**Adaptação:** no compasso 32, o Si grave do livro (abaixo da 7ª corda em Dó) subiu uma oitava."
+      ]
+    }
+  ],
   "notas": [
-    "**Pauta de baixo:** o contraponto do duo, na altura do livro, para violão de 7 cordas.",
-    "**Adaptação:** no compasso 31, o Si grave do livro (abaixo da 7ª corda em Dó) subiu uma oitava."
+    "**Forma:** a repetição do fim da parte C volta ao segno; nessa volta o app toca a parte A e salta para a coda."
   ]
 }

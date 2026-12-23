@@ -1,12 +1,29 @@
 {
-  "titulo": "Atraente (dueto)",
+  "titulo": "Atraente",
   "compositor": "Chiquinha Gonzaga",
   "genero": "Choro",
-  "fonte": "Choro duetos: Pixinguinha e Benedito Lacerda, vol. 2",
+  "fonte": "Songbook Choro, vol. 1, p. 78–79",
+  "versao": "Songbook, vol. 1",
   "tom": "F",
-  "bpm": 84,
-  "notas": [
-    "**Pauta de baixo:** o contraponto do duo, na altura do livro, para violão de 7 cordas.",
-    "**Paradas:** o livro cala o acompanhamento nos compassos 38 a 40; aqui a cifra continua."
+  "bpm": 96,
+  "antigos": [
+    "atraente-2"
+  ],
+  "variacoes": [
+    {
+      "id": "duetos-2",
+      "nome": "Duetos, vol. 2",
+      "pautas": [
+        "melodia",
+        "baixo",
+        "cifra"
+      ],
+      "fonte": "Choro duetos: Pixinguinha e Benedito Lacerda, vol. 2",
+      "bpm": 84,
+      "notas": [
+        "**Pauta de baixo:** o contraponto do duo, na altura do livro, para violão de 7 cordas.",
+        "**Paradas:** o livro cala o acompanhamento nos compassos 37 a 39; aqui a cifra continua."
+      ]
+    }
   ]
 }

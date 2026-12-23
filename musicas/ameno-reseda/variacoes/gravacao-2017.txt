@@ -1,0 +1,55 @@
+# Variação: Gravação: Erudito e Popular, 2017. Só o que muda em relação à base; o formato está explicado em js/gravura.js
+
+1 |  | C2q C#2q
+2 |  | D2e F2e A2e C3e
+3 |  | B2q G2e G2e
+4 |  | C3e C3e C3e C3e
+5 |  | C3e B2e A2e Bb2e
+6 |  | B2e G2e F#2e E2e
+7 |  | D#2q F#2q
+8 |  | E2e F#2e G2e G2e
+9 |  | C2q C#2q
+10 |  | D2e F2e A2e C3e
+11 |  | B2q G2e G2e
+12 |  | C3q G2e E2e
+13 |  | C3q Bb2q
+14 |  | A2e A2e Ab2q
+15 |  | G2q G2e G2e
+16 |  | C3e G2e C3q
+17 |  | C3e G2e C3e C3e
+18 |  | A2e A2e B2q
+19 |  | C#3q A2q
+20 |  | D2e D3e E2q
+21 |  | F2e A2e F2e E2e
+22 |  | D#2q F#2q
+23 |  | E2e B2e A2e G2e
+24 |  | G#2q E2q
+25 |  | A2e A2e E2q
+26 |  | A2e A2e A2q
+27 |  | C#2q G2e Bb2e
+28 |  | A2q G2q
+29 |  | F2e D3e F2e E2e
+30 |  | D#2q D#2q
+31 |  | E2e G2e C3q
+32 |  | E2q B2q
+33 |  | A2e E2e A2q
+34 |  | A2e E2e A2e A2e
+35 |  | C3e G2e C3q
+36 |  | G2q C3q
+37 |  | F2q A2e Ab2e
+38 |  | G2q C2q
+39 |  | F2e E2e Eb2e D2e
+40 |  | C#2q A2q
+41 |  | D2e D3e B2q
+42 |  | C3q B2q
+43 |  | A2q A2e G#2e
+44 |  | G2q C3q
+45 |  | F2q A2e Ab2e
+46 |  | G2q C2q
+47 |  | F2q F2q
+48 |  | F2q Eb2q
+49 |  | D2q Bb2q
+50 |  | A2q G2e C3e
+51 |  | F2q F2q
+52 |  | F2e. G2s rq
+53 |  | C3e G2e C3e re

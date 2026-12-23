@@ -1,0 +1,86 @@
+# Variação: Choro duetos: Pixinguinha e Benedito Lacerda, vol. 1. Só o que muda em relação à base; o formato está explicado em js/gravura.js
+
+1 | F5s F5e F5s rs G5s F5e | Eb3s Eb3e Eb3s rs F3s Eb3e
+2 |  | D3s E4s D4s B3s Ab3s E3s D3s B2s
+3 | Eb5s Eb5e Eb5s rs F5s Eb5e | Db3s Db3e Db3s rs Eb3s Db3e
+4 |  | C3s D4s C4s A3s F#3s D3s C3s D3s
+5 | rs B4s D5s F5s G#5s B5s E6s D6s | B2e re rq | Ab°
+6 | C6s A5s Bb5s B5s C6s F5s G5s G#5s | F3e re rq
+7 | A5e re rq | rs C3s D3s E3s F3s G3s F3s D3s | F
+8 |  | C3s E3s F3s F#3s G3s A3s Bb3s G3s | F
+9 |  | D4s C4s Bb3s A3s G3s Bb3s A3s G3s | F
+10 |  | F3e. F3s D3e. D3s
+11 |  | G3e. G3s C3e. C3s
+12 |  | F3e. F3s D3e. D3s
+13 |  | G3e. G3s C3e. C3s
+14 |  | F3e. F3s A3e. A3s
+15 |  | G3s C3e D3s E3s F3e G3s
+16 |  | A3e. F3s D3e. E3s
+17 |  | C3s E3e G3s Bb3s A3e G3s
+18 |  | F3e. F3s A3e. A3s
+19 |  | G3s C3e D3s E3s F3e G3s
+20 |  | A3e. F3s D3e. E3s
+21 |  | C3s E3e G3s Bb3s A3e G3s
+22 |  | F#3e. F#3s D3e. D3s
+23 |  | G3e. D3s G3s Bb3e A3s
+24 |  | G#3e. G#3s E3e. E3s | E7/Ab
+25 |  | A3s A3e Ab3s G3e E4e
+26 | A5s E5e G5s F5s Db5e E5s | F4e C#4e D4e A3e | F
+27 | D5s A4e C5s Bb4s Gb4e A4s | Bb3e F#3e G3e D3e | F
+28 |  | G3q A3q
+29 |  | Bb3e. G3s rs D3s G3s Bb3s
+30 |  | D4q Db4q
+31 |  | C4e F4s C4s Cb4q
+32 |  | Bb3q G3q
+33 |  | F#3q D3e C3e | D7/F#
+34 |  | Bb2q B2q | Gm Ab°@1
+35 |  | C3e. A3s F#3s A3s F#3s D3s
+36 |  | G3q C3q
+37 |  | F3e. F3s D3e. D3s
+38 |  | G3e. G3s C3e. C3s
+39 |  | F3e. F3s Ab3e. Ab3s
+40 |  | Db4e. Db4s C4e. C4s
+41 |  | F3e. F3s Eb3e. Eb3s
+42 |  | D3e. D3s Db3e. Db3s
+43 |  | C3e. C3s Bb2e. Bb3s
+44 |  | Ab3q F3s G3s F3s E3s
+45 | rs Db5e Db5s Db5s C5s Bb4s F5s~ | Eb3q rs G3s Bb3s Db4s
+46 |  | C4q rs Ab3s Bb3s C4s
+47 |  | Db4h
+48 |  | C3e3 E3e3 G3e3 C4e3 Cb4e3 Bb3e3
+49 |  | A3q F3q
+50 |  | Bb2e3 D3e3 F3e3 Bb3e3 Bbb3e3 Ab3e3
+51 |  | G3q Eb3q | Eb/G
+52 |  | Ab3e3 C3e3 Eb3e3 Bb3e3 Ab3e3 G3e3
+53 |  | Gb3q. re
+54 |  | Db3e3 F3e3 Ab3e3 Db4e3 Bb3e3 B3e3
+55 |  | C4q C3q
+56 |  | F3e. G3s Ab3s Db4e C4s
+57 |  | Cb4q C4q | Db/Cb C7@1
+58 |  | F3e rs G3s Ab3s Db4e C4s
+59 |  | Cb4q C4q | Db/Cb C7@1
+60 |  | F3s C4e Ab3s F3e Eb3e | Fm
+61 |  | Ab3h
+62 |  | G3e. F3s Eb3s D3s Eb3s F3s
+63 |  | Gb3h
+64 |  | F3e. Eb3s Db3s C3s Db3s Eb3s
+65 |  | Fb3h
+66 |  | Eb3e C3e F3e Eb3e
+67 |  | D3e F3e Bb3e Ab3e
+68 |  | G3q Db3e C3e
+69 |  | F3e. F3s Eb3e. Eb3s
+70 |  | D3s Ab3s F3s D3s Db3e. Db3s | G7 Db7@1
+71 |  | C3e. C3s Bb2e. Bb3s
+72 |  | A3s F4e Eb4s C4s A3s F3s Eb3s
+73 |  | Db3q Bb2e B2e
+74 |  | C3e. C4s Bb3s Ab3s G3s F3s
+75 |  | D3q C3q
+76 | F4e3 E4e3 F4e3 Gb4e3 F4e3 Gb4e3 | Eb3e3 D3e3 Eb3e3 Fb3e3 Eb3e3 Fb3e3 | F Gb7@1
+77 | G4e3 F#4e3 G4e3 Ab4e3 G4e3 Ab4e3 | F3e3 E3e3 F3e3 Gb3e3 F3e3 Gb3e3 | G7 Ab7@1
+78 |  | G3e3 F#3e3 G3e3 Ab3e3 G3e3 Ab3e3
+79 |  | A3s Ab3e G3s rs C3e C3s
+80 |  | F3e re rq
+81 |  | rq rs Eb3s D3s Db3s | F
+82 |  | C3s Eb3s D3s Db3s C3s Eb3s D3s Db3s
+83 |  | C3s Eb3s D3s Db3s C3s Eb3s D3s Db3s
+84 |  | C3e re A3e re

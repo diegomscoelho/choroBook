@@ -1,20 +1,23 @@
 // Player compartilhado: a música vem de musicas/<slug>/ (?m=slug), montada em gravura.js; os sons, de sons/.
-import{montar,midi,tons,juntar}from'./gravura.js';
+import{montar,midi,tons,juntar,PAUTAS}from'./gravura.js';
 const $=i=>document.getElementById(i),slug=new URLSearchParams(location.search).get('m')||'',dir='musicas/'+slug+'/';
 const ler=async(u,como='json')=>{const r=await fetch(u);if(!r.ok)throw Error(u+': '+r.status);return r[como]()};
-let D,INST,refaz,VAR=[],usa={}; // usa: variação escolhida em cada pauta (melodia, baixo); sem ela, a versão base
+let D,INST,refaz,VAR=[],usa={},META; // usa: variação escolhida em cada pauta (melodia, baixo, cifra); sem ela, a versão base
 const guarda={get(p){try{return localStorage.getItem('choro-'+slug+'-var-'+p)||''}catch{return''}},set(p,v){try{localStorage.setItem('choro-'+slug+'-var-'+p,v)}catch{}}};
-try{if(!/^[a-z0-9-]+$/.test(slug))throw Error('slug');const[meta,txt,glifos,inst]=await Promise.all([ler(dir+'musica.json'),ler(dir+'transcricao.txt','text'),ler('js/glifos.json'),ler('sons/instrumentos.json')]);INST=inst;
+try{if(!/^[a-z0-9-]+$/.test(slug))throw Error('slug');const[meta,txt,glifos,inst]=await Promise.all([ler(dir+'musica.json'),ler(dir+'transcricao.txt','text'),ler('js/glifos.json'),ler('sons/instrumentos.json')]);INST=inst;META=meta;
   VAR=await Promise.all((meta.variacoes||[]).map(async v=>({...v,txt:await ler(dir+'variacoes/'+v.id+'.txt','text')})));
-  for(const v of VAR)if(guarda.get(v.pauta)===v.id)usa[v.pauta]=v.id;
-  refaz=s=>montar(meta,juntar(txt,VAR.filter(v=>usa[v.pauta]===v.id).map(v=>v.txt)),glifos,s);D=refaz(0)}
-catch(e){$('titulo').textContent=e.transcricao?'Erro na transcrição':'Música não encontrada';if(e.transcricao)$('erro').textContent=e.message;$('erro').hidden=false;throw e}
+  for(const p of PAUTAS)if(VAR.some(v=>v.pautas.includes(p)&&v.id===guarda.get(p)))usa[p]=guarda.get(p);
+  refaz=s=>montar(meta,juntar(txt,PAUTAS.filter(p=>usa[p]).map(p=>({pauta:p,txt:VAR.find(v=>v.id===usa[p]).txt}))),glifos,s);try{D=refaz(0)}catch(e){if(!PAUTAS.some(p=>usa[p]))throw e;usa={};D=refaz(0)}}
+catch(e){
+  // endereço antigo, de quando a mesma música tinha mais de uma entrada
+  if(!e.transcricao){const m=(await ler('musicas/index.json').catch(()=>[])).find(m=>m.antigos?.includes(slug));if(m){location.replace('musica.html?m='+m.slug);await new Promise(()=>{})}}
+  $('titulo').textContent=e.transcricao?'Erro na transcrição':'Música não encontrada';if(e.transcricao)$('erro').textContent=e.message;$('erro').hidden=false;throw e}
 document.title=D.titulo+' · Choro Book';$('titulo').textContent=D.titulo;$('sub').textContent=[D.compositor,D.genero].filter(Boolean).join(' · ');
 const arquivo=(x,type)=>URL.createObjectURL(new Blob([x],{type}));
 let folha={};
 function arquivos(tom=''){
   for(const u of[folha.larga,folha.estreita,folha.mid])if(u)URL.revokeObjectURL(u);
-  folha={larga:arquivo(D.larga,'image/svg+xml'),estreita:arquivo(D.estreita,'image/svg+xml'),mid:arquivo(midi(D),'audio/midi')};$('mid').href=folha.mid;$('mid').download=[slug,...Object.values(usa).filter(Boolean)].join('-')+(tom&&'-'+tom.replace('#','s'))+'.mid'}
+  folha={larga:arquivo(D.larga,'image/svg+xml'),estreita:arquivo(D.estreita,'image/svg+xml'),mid:arquivo(midi(D),'audio/midi')};$('mid').href=folha.mid;$('mid').download=[slug,...new Set(PAUTAS.map(p=>usa[p]).filter(Boolean))].join('-')+(tom&&'-'+tom.replace('#','s'))+'.mid'}
 arquivos();
 for(const i of['corpo','dock','mid'])$(i).hidden=false;
 const TC=D.tempos||2;let MAX=Math.max(...D.bars); // tempos por compasso, último compasso
@@ -145,13 +148,14 @@ $('tom').onchange=()=>mudaTom(+$('tom').value);
 /* variações: a forma pode mudar, então a posição é a do mesmo ponto da música tocada */
 const partes=()=>{$('form').innerHTML=D.sec.map((x,i)=>'<button data-i="'+i+'">'+x[1]+'</button>').join('')};
 function mudaVersao(pauta,id){
-  const toca=playing;if(toca)stop();
-  usa[pauta]=id;guarda.set(pauta,id);if(rg)setLoop(false);
+  const antes=usa[pauta]||'';usa[pauta]=id;
+  try{refaz(0);$('msg').textContent=''}catch(e){usa[pauta]=antes;$('var-'+pauta).value=antes;$('msg').textContent='Não dá para combinar estas versões: '+e.message+'.';return}
+  const toca=playing;if(toca)stop();guarda.set(pauta,id);if(rg)setLoop(false);
   mudaTom(+$('tom').value);contaTempos();MAX=Math.max(...D.bars);for(const i of['la','lb']){$(i).max=MAX;if(+$(i).value>MAX)$(i).value=MAX}
   q=Math.min(q,D.len-.01);partes();draw(true);if(toca)start(true)}
-for(const[pauta,rotulo,base]of[['melodia','Melodia','original'],['baixo','7 cordas','original']]){
-  const vs=VAR.filter(v=>v.pauta===pauta);if(!vs.length)continue;
-  const l=document.createElement('label'),s=document.createElement('select');l.append(rotulo,s);s.add(new Option(base,''));for(const v of vs)s.add(new Option(v.nome,v.id));
+for(const[pauta,rotulo]of[['melodia','Melodia'],['baixo','7 cordas'],['cifra','Cifra']]){
+  const vs=VAR.filter(v=>v.pautas.includes(pauta));if(!vs.length)continue;
+  const l=document.createElement('label'),s=document.createElement('select');l.append(rotulo,s);s.add(new Option(META.versao||'Original',''));for(const v of vs)s.add(new Option(v.nome,v.id));
   s.id='var-'+pauta;s.value=usa[pauta]||'';s.onchange=()=>mudaVersao(pauta,s.value);$('versoes').append(l);$('versoes').hidden=false}
 
 $('play').onclick=()=>playing?stop():start();

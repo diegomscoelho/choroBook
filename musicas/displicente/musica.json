@@ -1,11 +1,28 @@
 {
-  "titulo": "Displicente (dueto)",
+  "titulo": "Displicente",
   "compositor": "Pixinguinha",
   "genero": "Choro",
-  "fonte": "Choro duetos: Pixinguinha e Benedito Lacerda, vol. 2",
+  "fonte": "Songbook Choro, vol. 1, p. 126–127",
+  "versao": "Songbook, vol. 1",
   "tom": "F",
-  "bpm": 96,
-  "notas": [
-    "**Pauta de baixo:** o contraponto do duo, na altura do livro, para violão de 7 cordas."
+  "bpm": 112,
+  "antigos": [
+    "displicente-2"
+  ],
+  "variacoes": [
+    {
+      "id": "duetos-2",
+      "nome": "Duetos, vol. 2",
+      "pautas": [
+        "melodia",
+        "baixo",
+        "cifra"
+      ],
+      "fonte": "Choro duetos: Pixinguinha e Benedito Lacerda, vol. 2",
+      "bpm": 96,
+      "notas": [
+        "**Pauta de baixo:** o contraponto do duo, na altura do livro, para violão de 7 cordas."
+      ]
+    }
   ]
 }

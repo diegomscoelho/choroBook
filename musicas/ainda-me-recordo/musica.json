@@ -3,6 +3,26 @@
   "compositor": "Benedito Lacerda e Pixinguinha",
   "genero": "Choro",
   "fonte": "Songbook Choro, vol. 3, p. 18–19",
+  "versao": "Songbook, vol. 3",
   "tom": "F",
-  "bpm": 92
+  "bpm": 92,
+  "antigos": [
+    "ainda-me-recordo-dueto"
+  ],
+  "variacoes": [
+    {
+      "id": "duetos-1",
+      "nome": "Duetos, vol. 1",
+      "pautas": [
+        "melodia",
+        "baixo",
+        "cifra"
+      ],
+      "fonte": "Choro duetos: Pixinguinha e Benedito Lacerda, vol. 1",
+      "bpm": 100,
+      "notas": [
+        "**Pauta de baixo:** o contraponto do duo, na altura do livro, para violão de 7 cordas."
+      ]
+    }
+  ]
 }
