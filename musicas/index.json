@@ -2064,12 +2064,28 @@
     "bpm": 144
   },
   {
+    "slug": "sarau-para-radames",
+    "titulo": "Sarau para Radamés",
+    "compositor": "Paulinho da Viola",
+    "genero": "Choro",
+    "tom": "Am",
+    "bpm": 88
+  },
+  {
     "slug": "saxofone-por-que-choras",
     "titulo": "Saxofone, por que choras?",
     "compositor": "Ratinho",
     "genero": "Choro",
     "tom": "Dm",
     "bpm": 72
+  },
+  {
+    "slug": "se-ela-perguntar",
+    "titulo": "Se ela perguntar",
+    "compositor": "Dilermando Reis",
+    "genero": "Valsa",
+    "tom": "Em",
+    "bpm": 88
   },
   {
     "slug": "sedutor",
@@ -2104,6 +2120,14 @@
     "bpm": 92
   },
   {
+    "slug": "sensivel",
+    "titulo": "Sensível",
+    "compositor": "Pixinguinha",
+    "genero": "Valsa",
+    "tom": "Gm",
+    "bpm": 96
+  },
+  {
     "slug": "sera-que-e-isso",
     "titulo": "Será que é isso?",
     "compositor": "Copinha",
@@ -2126,6 +2150,14 @@
     "genero": "Choro",
     "tom": "Dm",
     "bpm": 76
+  },
+  {
+    "slug": "serpentina",
+    "titulo": "Serpentina",
+    "compositor": "Nelson Alves",
+    "genero": "Choro",
+    "tom": "F",
+    "bpm": 120
   },
   {
     "slug": "seu-lourenco-no-vinho",
@@ -2200,12 +2232,36 @@
     "bpm": 88
   },
   {
+    "slug": "sons-de-carrilhoes",
+    "titulo": "Sons de carrilhões",
+    "compositor": "João Pernambuco",
+    "genero": "Choro",
+    "tom": "G",
+    "bpm": 88
+  },
+  {
     "slug": "sorriso-de-cristal",
     "titulo": "Sorriso de cristal",
     "compositor": "Erika Rego",
     "genero": "Choro",
     "tom": "F",
     "bpm": 84
+  },
+  {
+    "slug": "subindo-ao-ceu",
+    "titulo": "Subindo ao céu",
+    "compositor": "Aristides Borges",
+    "genero": "Valsa",
+    "tom": "G",
+    "bpm": 176
+  },
+  {
+    "slug": "tempo-de-crianca",
+    "titulo": "Tempo de criança",
+    "compositor": "Dilermando Reis",
+    "genero": "Choro",
+    "tom": "Am",
+    "bpm": 88
   },
   {
     "slug": "tenebroso",
@@ -2246,6 +2302,14 @@
     "genero": "Choro",
     "tom": "Am",
     "bpm": 90
+  },
+  {
+    "slug": "tira-poeira",
+    "titulo": "Tira poeira",
+    "compositor": "Jacob do Bandolim",
+    "genero": "Choro",
+    "tom": "Dm",
+    "bpm": 120
   },
   {
     "slug": "treme-treme",
@@ -2304,6 +2368,14 @@
     "bpm": 84
   },
   {
+    "slug": "turbilhao-de-beijos",
+    "titulo": "Turbilhão de beijos",
+    "compositor": "Ernesto Nazareth",
+    "genero": "Valsa",
+    "tom": "F",
+    "bpm": 104
+  },
+  {
     "slug": "um-a-zero",
     "titulo": "Um a zero",
     "compositor": "Pixinguinha e Benedito Lacerda",
@@ -2312,12 +2384,44 @@
     "bpm": 112
   },
   {
+    "slug": "um-chorinho-diferente",
+    "titulo": "Um chorinho diferente",
+    "compositor": "El Gaúcho e Yvonne Rebello",
+    "genero": "Choro",
+    "tom": "C",
+    "bpm": 88
+  },
+  {
     "slug": "um-chorinho-em-aldeia",
     "titulo": "Um chorinho em aldeia",
     "compositor": "Severino Araújo",
     "genero": "Choro",
     "tom": "C",
     "bpm": 88
+  },
+  {
+    "slug": "um-chorinho-em-aldeia-2",
+    "titulo": "Um chorinho em aldeia (2ª versão)",
+    "compositor": "Severino Araújo",
+    "genero": "Choro",
+    "tom": "C",
+    "bpm": 112
+  },
+  {
+    "slug": "um-chorinho-pra-voce",
+    "titulo": "Um chorinho pra você (2ª versão)",
+    "compositor": "Severino Araújo",
+    "genero": "Choro",
+    "tom": "Am",
+    "bpm": 112
+  },
+  {
+    "slug": "um-sarau-para-rafael",
+    "titulo": "Um sarau para Rafael",
+    "compositor": "Paulinho da Viola",
+    "genero": "Choro",
+    "tom": "G",
+    "bpm": 60
   },
   {
     "slug": "urubata",
@@ -2336,6 +2440,22 @@
     "bpm": 92
   },
   {
+    "slug": "urubu-malandro",
+    "titulo": "Urubu malandro",
+    "compositor": "Louro e João de Barro",
+    "genero": "Samba",
+    "tom": "F",
+    "bpm": 132
+  },
+  {
+    "slug": "vale-tudo",
+    "titulo": "Vale tudo",
+    "compositor": "Jacob do Bandolim",
+    "genero": "Samba",
+    "tom": "A",
+    "bpm": 112
+  },
+  {
     "slug": "valsa-da-noite",
     "titulo": "Valsa da noite",
     "compositor": "Mário Sève",
@@ -2352,6 +2472,14 @@
     "bpm": 126
   },
   {
+    "slug": "valsa-sem-nome",
+    "titulo": "Valsa sem nome",
+    "compositor": "Baden Powell e Vinicius de Moraes",
+    "genero": "Valsa",
+    "tom": "Am",
+    "bpm": 72
+  },
+  {
     "slug": "ve-se-gostas",
     "titulo": "Vê se gostas",
     "compositor": "Waldyr Azevedo",
@@ -2366,6 +2494,14 @@
     "genero": "Choro",
     "tom": "F",
     "bpm": 66
+  },
+  {
+    "slug": "vibracoes",
+    "titulo": "Vibrações",
+    "compositor": "Jacob do Bandolim",
+    "genero": "Choro",
+    "tom": "Dm",
+    "bpm": 60
   },
   {
     "slug": "visitando-recife",

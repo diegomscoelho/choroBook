@@ -65,7 +65,7 @@ ordem: A 1-16 | A 1-15 17 | B 18-33 | B 18-32 34 | A 1-15 35 | C 36-71 | A 1-15 
 51 | F#4h | Fb3s Db3s Bb2e~ Bb2s Abb2s Gb2s F2s | Gb7
 52 | G4h~ | E2q rq | Em
 53 | G4s A4e B4e A4e G4s | R | Em
-54 | F#4s G4t G#4t A4t A#4t B4t C5t C#5e A4e | / | F#7
+54 | F#4s G4t G#4t A4t A#4t B4t C5t C#5e A#4e | / | F#7
 55 | F#4h | / | F#7
 56 | E4h | / | Gm6/Bb
 57 | rs F#4e G4s A4s B4e C#5s | / | Gm6/Bb A7

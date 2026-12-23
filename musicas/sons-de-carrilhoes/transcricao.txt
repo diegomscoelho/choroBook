@@ -1,0 +1,50 @@
+# Transcrição: o formato está explicado em js/gravura.js
+armadura: 0=1 18=0 35=1
+abre: 1 18
+fecha: 16 33
+casa1: 16 33
+casa2: 17 34
+dupla: 15 17 34
+letras: 1=A 18=B
+segno: 1
+paracoda: 15
+coda: 35
+textos: 34=D.S._al_Coda
+ordem: A 0-16 | A 1-15 17 | B 18-33 | B 18-32 34 | A 1-15 | Coda 35
+
+0 | rs G5s G4s B4s | rq | -
+1 | F#5e. G#4s rs E5s D5s C5s | / | G7M E7
+2 | E4e. E4s rs E4s E#4s F#4s | / | Am Am7
+3 | B4s D4s C#4s C4s rs A4s D5s B4s | / | D7
+4 | E4e. E4s rs G4s D4s B3s | / | G6
+5 | G3s D4s B3s G3s B3+E4e Bb3+E4e | G2q D3e C#3e | G G/B@1 Bb°@1.5
+6 | A3+E4e. A3+E4s rs E4s E#4s F#4s | C3q rq | Am Am7
+7 | B4s D4s C#4s C4s rs A4s D5s B4s | / | D7
+8 | E4e. E4s rs G5s G4s B4s | / | G6
+9 | F#5e. G#4s rs E5s D5s C5s | / | G7M E7
+10 | E4e. E4s rs E4s E#4s F#4s | / | Am Am7
+11 | B4s D4s C#4s C4s rs A4s D5s B4s | / | D7
+12 | E4e. D4s~ D4s C4s B3s A3s | / | G6
+13 | G#3s B3s D4s F4s G#4s B4s D5s E5s | / | G#°
+14 | D5s C5s A4s E4s Eb4s C5s A4s Eb4s | / | Am Cm6
+15 | D4s D5s B4s G4s E4s G4s F#4s A4s | xq xe xe | G/D Am7@1 D7@1.5
+16 | G4s A4s B4s D5s rs G5s G4s B4s | / | G
+17 | G4s D4s G4s F#4s F4s D4s B3s G3s | / | G G7
+18 | rs G4s E4s C4s rs G#4s E4s C4s | / | C C(#5)
+19 | rs A4s F4s E4s D4s F5s G4s B4s | / | Dm6 Dm
+20 | F5s G4s B4s F5s rs E5s F5s F#5s | / | G7
+21 | G5e. G5s rs E5s A5s G5s | / | C
+22 | E5s C5s G4s E4s G4s C5s E5s G5s | / | C
+23 | F#5s E5s D5s C#5s C5s B4s A4s G#4s | / | G7M E7(#5)
+24 | B4e. E4s rs A4s D5s B4s | / | A7(9) D7
+25 | A4s C4s E4s A4s Ab4s C4s Eb4s Ab4s | / | Dm7 Ab7
+26 | G4e F#4s G4s G#4s F##4s G#4s A4s~ | / | C C(#5)
+27 | A4s F4s E4s D4s rs F5s G4s B4s | / | Dm
+28 | F5s G4s B4s F5s rs E5s F5s F#5s | / | G7
+29 | G5e. G5s rs E5s A5s G5s | / | C
+30 | E5s C#5s A4s G4s E4s C#4s A4s G4s | / | A7
+31 | F4s A3s D4s F4s rs Ab3s D4s F4s | / | Dm Fm/Ab
+32 | E4s G4s E4s C4s A3s C4s B3s D4s | xq xe xe | C/G Dm7@1 G7@1.5
+33 | C4s D4s E4s G4s C5s G4s E4s C4s | xe re rq | C
+34 | C4s D4s E4s G4s C5s G5s G4s B4s | xe re rq | C
+35 | G4s A4s B4s D5s G5e re | / | G

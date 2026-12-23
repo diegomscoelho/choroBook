@@ -41,7 +41,7 @@ ordem: A 1-17 | A 2-16 18 | B 19-26 | B 19-25 27 | A 2-16 28 | C 29-44 | C 29-43
 26 | C6e G5e F5e E5s A4s~ | E4q rs G2s E2s C2s | C C/Bb
 27 | C6s G4s G5s E4s E5s C4s C5s A3s | xe re rq ; E4e re rq | C
 28 | C4q rs C5s D5s D#5s | C2e C3e B2e A2e | C
-29 | E5s B4s A#4s B4s E5s D5s C5e~ | G#2q rs B2s G2s E2s | E7/G#
+29 | E5s B4s A#4s B4s E5s D5s C5e~ | G#2q rs B2s G#2s E2s | E7/G#
 30 | C5q rs A4s B4s C5s | A2e. D3s C3s B2s A2s G2s | Am
 31 | D5s A4s G#4s A4s D5s C5s B4e | F#2q rs A2s F#2s D2s | D7/F#
 32 | rs F4s G4s F4s A4s F4s B4s F4s | G2q rs F2s E2s D2s | G7
