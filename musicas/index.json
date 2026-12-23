@@ -1008,6 +1008,14 @@
     "bpm": 72
   },
   {
+    "slug": "enigmatico",
+    "titulo": "Enigmático",
+    "compositor": "Altamiro Carrilho",
+    "genero": "Choro",
+    "tom": "Gm",
+    "bpm": 96
+  },
+  {
     "slug": "entao-chora-bandolim",
     "titulo": "Então, chora bandolim!",
     "compositor": "Luiz Otávio Braga",
@@ -1032,6 +1040,14 @@
     "bpm": 80
   },
   {
+    "slug": "espinha-de-bacalhau",
+    "titulo": "Espinha de bacalhau",
+    "compositor": "Severino Araújo",
+    "genero": "Choro",
+    "tom": "C",
+    "bpm": 88
+  },
+  {
     "slug": "espirito-infantil",
     "titulo": "Espírito infantil",
     "compositor": "Mú Carvalho",
@@ -1045,6 +1061,14 @@
     "compositor": "Claudionor Cruz e Pedro Caetano",
     "genero": "Choro-canção",
     "tom": "G",
+    "bpm": 66
+  },
+  {
+    "slug": "eu-quero-e-sossego",
+    "titulo": "Eu quero é sossego",
+    "compositor": "K-Ximbinho e Hianto de Almeida",
+    "genero": "Choro",
+    "tom": "Dm",
     "bpm": 66
   },
   {
@@ -1096,6 +1120,14 @@
     "bpm": 140
   },
   {
+    "slug": "feitico",
+    "titulo": "Feitiço",
+    "compositor": "Jacob do Bandolim",
+    "genero": "Choro",
+    "tom": "F",
+    "bpm": 96
+  },
+  {
     "slug": "flamengo",
     "titulo": "Flamengo",
     "compositor": "Bonfiglio de Oliveira",
@@ -1112,6 +1144,14 @@
     "bpm": 84
   },
   {
+    "slug": "flor-amorosa",
+    "titulo": "Flor amorosa",
+    "compositor": "Catulo da Paixão Cearense e Joaquim A. Callado",
+    "genero": "Choro",
+    "tom": "C",
+    "bpm": 88
+  },
+  {
     "slug": "flor-do-abacate",
     "titulo": "Flor do abacate",
     "compositor": "Álvaro Sandim",
@@ -1120,12 +1160,44 @@
     "bpm": 92
   },
   {
+    "slug": "fogo-na-roupa",
+    "titulo": "Fogo na roupa",
+    "compositor": "Altamiro Carrilho e Ary Duarte",
+    "genero": "Choro",
+    "tom": "G",
+    "bpm": 132
+  },
+  {
+    "slug": "forro-de-gala",
+    "titulo": "Forró de gala",
+    "compositor": "Jacob do Bandolim",
+    "genero": "Baião",
+    "tom": "C",
+    "bpm": 112
+  },
+  {
+    "slug": "gadu-namorando",
+    "titulo": "Gadú namorando",
+    "compositor": "Lalau e Alcyr Pires Vermelho",
+    "genero": "Choro",
+    "tom": "C",
+    "bpm": 112
+  },
+  {
     "slug": "gargalhada",
     "titulo": "Gargalhada",
     "compositor": "Pixinguinha",
     "genero": "Choro",
     "tom": "C",
     "bpm": 104
+  },
+  {
+    "slug": "garoto",
+    "titulo": "Garoto",
+    "compositor": "Antonio Carlos Jobim",
+    "genero": "Choro",
+    "tom": "Fm",
+    "bpm": 72
   },
   {
     "slug": "gaucho",
@@ -1144,12 +1216,44 @@
     "bpm": 92
   },
   {
+    "slug": "gloria",
+    "titulo": "Glória",
+    "compositor": "Pixinguinha",
+    "genero": "Valsa",
+    "tom": "F",
+    "bpm": 132
+  },
+  {
     "slug": "gostosinho",
     "titulo": "Gostosinho",
     "compositor": "Jacob do Bandolim",
     "genero": "Choro",
     "tom": "F",
     "bpm": 92
+  },
+  {
+    "slug": "grauna",
+    "titulo": "Graúna",
+    "compositor": "João Pernambuco e Turibio Santos",
+    "genero": "Choro",
+    "tom": "Am",
+    "bpm": 112
+  },
+  {
+    "slug": "harmonia-selvagem",
+    "titulo": "Harmonia selvagem",
+    "compositor": "Dante Santoro",
+    "genero": "Choro",
+    "tom": "G",
+    "bpm": 96
+  },
+  {
+    "slug": "haroldo-no-choro",
+    "titulo": "Haroldo no choro",
+    "compositor": "Abel Ferreira",
+    "genero": "Choro",
+    "tom": "F",
+    "bpm": 96
   },
   {
     "slug": "homenagem-a-velha-guarda",
@@ -1184,12 +1288,28 @@
     "bpm": 176
   },
   {
+    "slug": "implicante",
+    "titulo": "Implicante",
+    "compositor": "Jacob do Bandolim",
+    "genero": "Choro",
+    "tom": "D",
+    "bpm": 120
+  },
+  {
     "slug": "impressoes-do-choro",
     "titulo": "Impressões do choro",
     "compositor": "Leandro Braga",
     "genero": "Choro",
     "tom": "Cm",
     "bpm": 72
+  },
+  {
+    "slug": "inesquecivel",
+    "titulo": "Inesquecível",
+    "compositor": "Paulinho da Viola",
+    "genero": "Choro",
+    "tom": "Bm",
+    "bpm": 104
   },
   {
     "slug": "ingenuo",
@@ -1233,11 +1353,19 @@
   },
   {
     "slug": "lingua-de-preto",
-    "titulo": "Língua de preto",
+    "titulo": "Língua de preto (dueto)",
     "compositor": "Honorino Lopes",
     "genero": "Choro",
     "tom": "C",
     "bpm": 94
+  },
+  {
+    "slug": "lingua-de-preto-2",
+    "titulo": "Língua de preto",
+    "compositor": "Honório Lopes",
+    "genero": "Polca",
+    "tom": "C",
+    "bpm": 104
   },
   {
     "slug": "lua-joa",
@@ -1360,6 +1488,14 @@
     "bpm": 88
   },
   {
+    "slug": "mimosa",
+    "titulo": "Mimosa",
+    "compositor": "Jacob do Bandolim",
+    "genero": "Polca",
+    "tom": "Am",
+    "bpm": 96
+  },
+  {
     "slug": "minha-flauta-de-prata",
     "titulo": "Minha flauta de prata",
     "compositor": "Meira",
@@ -1376,6 +1512,14 @@
     "bpm": 84
   },
   {
+    "slug": "mistura-e-manda",
+    "titulo": "Mistura e manda",
+    "compositor": "Nelson Alves",
+    "genero": "Choro",
+    "tom": "D",
+    "bpm": 132
+  },
+  {
     "slug": "mitsuru-do-cavaco",
     "titulo": "Mitsuru do cavaco",
     "compositor": "Henrique Cazes",
@@ -1384,12 +1528,28 @@
     "bpm": 88
   },
   {
+    "slug": "modulando",
+    "titulo": "Modulando",
+    "compositor": "Rubens Leal Brito",
+    "genero": "Choro",
+    "tom": "F",
+    "bpm": 104
+  },
+  {
     "slug": "moleque-ronaldinho",
     "titulo": "Moleque Ronaldinho",
     "compositor": "Reco e Augusto Cezar",
     "genero": "Choro",
     "tom": "E",
     "bpm": 84
+  },
+  {
+    "slug": "murmurando",
+    "titulo": "Murmurando",
+    "compositor": "Fon-Fon e Mário Rossi",
+    "genero": "Choro",
+    "tom": "Dm",
+    "bpm": 104
   },
   {
     "slug": "musicos-e-poetas",
