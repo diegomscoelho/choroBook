@@ -400,6 +400,14 @@
     "bpm": 112
   },
   {
+    "slug": "choro-cubano",
+    "titulo": "Choro cubano",
+    "compositor": "Maurício Carrilho",
+    "genero": "Choro",
+    "tom": "C",
+    "bpm": 84
+  },
+  {
     "slug": "choro-da-saudade",
     "titulo": "Choro da saudade",
     "compositor": "Agustín Barrios",
@@ -414,6 +422,14 @@
     "genero": "Choro-canção",
     "tom": "D",
     "bpm": 120
+  },
+  {
+    "slug": "choro-negro",
+    "titulo": "Choro negro",
+    "compositor": "Paulinho da Viola e Fernando Costa",
+    "genero": "Choro",
+    "tom": "Gm",
+    "bpm": 52
   },
   {
     "slug": "choro-novo-em-do",
@@ -456,6 +472,46 @@
     "bpm": 82
   },
   {
+    "slug": "com-mais-de-mil",
+    "titulo": "Com mais de mil",
+    "compositor": "Canhoto da Paraíba",
+    "genero": "Choro",
+    "tom": "D",
+    "bpm": 88
+  },
+  {
+    "slug": "comigo-e-assim",
+    "titulo": "Comigo é assim",
+    "compositor": "Zé Menezes",
+    "genero": "Choro",
+    "tom": "D",
+    "bpm": 96
+  },
+  {
+    "slug": "compadre",
+    "titulo": "Compadre",
+    "compositor": "Luiz Marcelo Fortuna",
+    "genero": "Choro",
+    "tom": "Gm",
+    "bpm": 92
+  },
+  {
+    "slug": "confidencias",
+    "titulo": "Confidências",
+    "compositor": "Ernesto Nazareth",
+    "genero": "Valsa",
+    "tom": "Gm",
+    "bpm": 160
+  },
+  {
+    "slug": "conversa-fiada",
+    "titulo": "Conversa fiada",
+    "compositor": "Rogério Souza",
+    "genero": "Choro",
+    "tom": "D",
+    "bpm": 92
+  },
+  {
     "slug": "conversa-mole",
     "titulo": "Conversa mole",
     "compositor": "Radamés Gnattali",
@@ -472,11 +528,27 @@
     "bpm": 126
   },
   {
+    "slug": "coralina",
+    "titulo": "Coralina",
+    "compositor": "Carramona",
+    "genero": "Choro",
+    "tom": "Dm",
+    "bpm": 84
+  },
+  {
     "slug": "cuidado-colega",
     "titulo": "Cuidado colega",
     "compositor": "Pixinguinha e Benedito Lacerda",
     "genero": "Choro",
     "tom": "C",
+    "bpm": 92
+  },
+  {
+    "slug": "cuidado-violao",
+    "titulo": "Cuidado violão",
+    "compositor": "José Toledo",
+    "genero": "Choro",
+    "tom": "Gm",
     "bpm": 92
   },
   {
@@ -496,12 +568,60 @@
     "bpm": 96
   },
   {
+    "slug": "delicado",
+    "titulo": "Delicado",
+    "compositor": "Waldyr Azevedo",
+    "genero": "Baião",
+    "tom": "A",
+    "bpm": 104
+  },
+  {
+    "slug": "dengoso",
+    "titulo": "Dengoso",
+    "compositor": "Jonas Silva",
+    "genero": "Choro",
+    "tom": "C",
+    "bpm": 92
+  },
+  {
+    "slug": "depois-dos-arcos",
+    "titulo": "Depois dos arcos",
+    "compositor": "Afonso Machado, Luiz Moura e Paulinho Pinheiro",
+    "genero": "Choro",
+    "tom": "F",
+    "bpm": 58
+  },
+  {
     "slug": "descendo-a-serra",
-    "titulo": "Descendo a serra",
+    "titulo": "Descendo a serra (dueto)",
     "compositor": "Pixinguinha e Benedito Lacerda",
     "genero": "Choro",
     "tom": "C",
     "bpm": 106
+  },
+  {
+    "slug": "descendo-a-serra-2",
+    "titulo": "Descendo a serra",
+    "compositor": "Pixinguinha e Benedito Lacerda",
+    "genero": "Choro",
+    "tom": "C",
+    "bpm": 92
+  },
+  {
+    "slug": "destrocando-a-macaxeira",
+    "titulo": "Destroçando a macaxeira",
+    "compositor": "Hamilton de Holanda",
+    "genero": "Choro",
+    "tom": "C",
+    "bpm": 92
+  },
+  {
+    "slug": "dialogando",
+    "titulo": "Dialogando",
+    "compositor": "Ricardo Calafate",
+    "genero": "Choro",
+    "tom": "G",
+    "bpm": 88
   },
   {
     "slug": "displicente",
@@ -545,11 +665,19 @@
   },
   {
     "slug": "ele-e-eu",
-    "titulo": "Ele e eu",
+    "titulo": "Ele e eu (dueto)",
     "compositor": "Pixinguinha e Benedito Lacerda",
     "genero": "Polca-choro",
     "tom": "F",
     "bpm": 104
+  },
+  {
+    "slug": "ele-e-eu-2",
+    "titulo": "Ele e eu",
+    "compositor": "Pixinguinha e Benedito Lacerda",
+    "genero": "Choro",
+    "tom": "F",
+    "bpm": 92
   },
   {
     "slug": "enigma",
@@ -568,6 +696,14 @@
     "bpm": 80
   },
   {
+    "slug": "escorregando",
+    "titulo": "Escorregando",
+    "compositor": "Ernesto Nazareth",
+    "genero": "Tango brasileiro",
+    "tom": "C",
+    "bpm": 100
+  },
+  {
     "slug": "escovado",
     "titulo": "Escovado",
     "compositor": "Ernesto Nazareth",
@@ -576,12 +712,36 @@
     "bpm": 80
   },
   {
+    "slug": "espirito-infantil",
+    "titulo": "Espírito infantil",
+    "compositor": "Mú Carvalho",
+    "genero": "Choro",
+    "tom": "E",
+    "bpm": 84
+  },
+  {
+    "slug": "este-choro-e-o-meu-pranto",
+    "titulo": "Este choro é o meu pranto",
+    "compositor": "Claudionor Cruz e Pedro Caetano",
+    "genero": "Choro-canção",
+    "tom": "G",
+    "bpm": 66
+  },
+  {
     "slug": "eu-sou-do-barulho",
     "titulo": "Eu sou do barulho",
     "compositor": "Carolina Cardoso de Menezes",
     "genero": "Choro",
     "tom": "C",
     "bpm": 92
+  },
+  {
+    "slug": "evocacao-a-jacob",
+    "titulo": "Evocação a Jacob",
+    "compositor": "Avena de Castro",
+    "genero": "Choro",
+    "tom": "Dm",
+    "bpm": 60
   },
   {
     "slug": "flor-do-abacate",
