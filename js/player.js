@@ -57,7 +57,8 @@ for(const k in CH){$('o'+k).onclick=()=>{CH[k].on=!CH[k].on;levels()};$('v'+k).o
 let fing=[],shown=null;
 function finger(){
   const S=[+$('low').value,40,45,50,55,59,64],A=D.b;let prev=[],bk=[];
-  A.forEach((n,i)=>{const c=[];S.forEach((o,s)=>{const f=n[2]-o;if(f>=0&&f<=12)c.push({s,f})});const gap=i?n[0]-A[i-1][0]:9;
+  A.forEach((n,i)=>{const c=[];let nota=n[2];while(nota<S[0])nota+=12;while(nota>76)nota-=12; // fora do braço: mostra na oitava que cabe
+    S.forEach((o,s)=>{const f=nota-o;if(f>=0&&f<=12)c.push({s,f})});const gap=i?n[0]-A[i-1][0]:9;
     const cur=c.map(x=>{let b=1e9,bj=0,bh=2;const own=(x.f>5?(x.f-5)*.7:0)+(x.f?.15:0);if(!prev.length)return{...x,h:x.f||2,cost:own,j:0};
       prev.forEach((p,j)=>{const h=x.f?Math.max(Math.min(p.h,x.f),x.f-3,1):p.h,k=p.cost+own+Math.abs(h-p.h)*(gap<.6?1.1:.6)+Math.abs(x.s-p.s)*.12;if(k<b){b=k;bj=j;bh=h}});return{...x,h:bh,cost:b,j:bj}});
     bk.push(cur);prev=cur});
