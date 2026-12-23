@@ -1,12 +1,13 @@
 {
   "titulo": "Enclausurado",
-  "compositor": "",
+  "compositor": "Raphael Almeida",
   "genero": "Choro",
-  "fonte": "Transcrição de gravação em áudio",
+  "fonte": "Gravação: Regional Choro da Terra, Choros da Quarentena, vol. 1, 2021",
   "tom": "Am",
   "bpm": 67,
   "notas": [
-    "**Fonte:** melodia, cifra e violão de 7 cordas transcritos da gravação, por análise do áudio, ainda sem conferência de ouvido. Falta o nome do compositor.",
+    "**Fonte:** melodia, cifra e violão de 7 cordas transcritos da gravação do Regional Choro da Terra (Natal/RN), por análise do áudio, ainda sem conferência de ouvido. 7 cordas: Anchieta Menezes. Vídeo: https://youtu.be/am2hlpiLv24",
+    "**Partitura do grupo:** o livro Caderno de Composições do Regional Choro da Terra – Choros da Quarentena (2025) traz as 30 composições do disco duplo; serve para a conferência.",
     "**Repetições:** cada parte segue a primeira vez em que é tocada; as variações das outras vezes não estão escritas, a não ser no baixo do compasso 8 (2ª vez).",
     "**Conferir:** melodia dos compassos 20 e 36; tercinas de semicolcheia dos compassos 2, 8 e 30 (a 2ª nota do 2º tempo do 8 e a 5ª do 30); e as quiálteras dos compassos 21, 23 e 25."
   ]
