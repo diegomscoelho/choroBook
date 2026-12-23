@@ -3,6 +3,22 @@
   "compositor": "Catulo da Paixão Cearense e Joaquim A. Callado",
   "genero": "Choro",
   "fonte": "Songbook Choro, vol. 1, p. 142–143",
+  "versao": "Songbook, vol. 1",
   "tom": "C",
-  "bpm": 88
+  "bpm": 88,
+  "variacoes": [
+    {
+      "id": "milton-mori",
+      "nome": "Milton Mori",
+      "pautas": [
+        "melodia"
+      ],
+      "fonte": "Gravação de Milton Mori (bandolim), 2020",
+      "bpm": 66,
+      "notas": [
+        "**Fonte:** transcrita da gravação, por análise do áudio, ainda sem conferência de ouvido. A gravação está em Ré maior; aqui foi passada para Dó maior, o tom da versão base.",
+        "**Leitura:** o solo tem 113 compassos, na mesma forma da partitura. Floreios livres foram arredondados para fusas e tercinas; os trêmulos aparecem como notas longas."
+      ]
+    }
+  ]
 }

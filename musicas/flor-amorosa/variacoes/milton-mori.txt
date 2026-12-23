@@ -1,0 +1,129 @@
+# Variação da melodia: bandolim de Milton Mori, gravação de 2020. O solo muda a cada repetição, por isso está todo escrito, sem ritornelos.
+# Cada compasso traz o baixo e a cifra do compasso da base indicado depois do "=". O formato está explicado em js/gravura.js.
+armadura: 0=0 65=-1 97=0
+abre:
+fecha:
+casa1:
+casa2:
+dupla: 16 32 40 48 64 80 96
+letras: 1=A 17=A 33=B 41=B 49=A 65=C 81=C 97=A
+segno:
+paracoda:
+coda:
+estrela:
+textos:
+ordem: A 0-16 | A 17-32 | B 33-40 | B 41-48 | A 49-64 | C 65-80 | C 81-96 | A 97-111 | Fim 112
+
+0=0
+1=1 | G4s B4s A4s G#4s G4s B4s3 A4s3 G#4s3 G4s~
+2=2 | G4s E5t F5t E5s G4s~ G4q
+3=3 | G4s E5t F5t~ F5s G4s~ G4e G5e~
+4=4 | G5e. rs rs G5s G5s G5s~
+5=5 | G5s F5e Ab4s~ Ab4s F5s F5s F5s~
+6=6 | F5s E5e G4s~ G4s E5s E5s F#4+C5+E5s~
+7=7 | F#4+C5+E5e. D5s~ D5s A4s B4s D5s~
+8=8 | D5s C5s B4s A4s G4s B4s A4s3 G#4s3 G4s3~
+9=9 | G4s B4e. rs A4s G#4s G4s~
+10=10 | G4s E5t F5t E5s G4s~ G4q
+11=11 | rs F5t G5t F5s G4s~ G4s A4t B4t C5t D5t E5t F5t
+12=12 | G5s E4+Bb4+G5e. rs G5s G5s A4+G5s~
+13=13 | A4+G5e rt F5t G5t F5t rt Ab4s. F5s F5s~
+14=14 | F5t E5t F5t E5t~ E5s G4s~ G4s E5t E5t E5s F#4+C5+E5s~
+15=15 | F#4+C5+E5s D5s A4e C5s B4t A4t G4s B4t C5t~
+16=16 | C5s C5e rs rs B4s A4s G#4s
+17=1 | G4t G4t B4t B4t A4t A4t G#4t G#4t G4t G4t B4t B4t A4t A4t G#4t G#4t
+18=2 | G4s E5t F5t E5s G4s~ G4e E5t F5s.~
+19=3 | F5e. G4s~ G4e A4t B4t C5t3 D5t3 E5t3
+20=4 | F5t G5s. E4+Bb4+G5e rs G5t G5t G5e~
+21=5 | G5e rt F5t G5t F5t rt Ab4s. F5t F5t F5s~
+22=6 | F5e rt E5t F5s G4s E5s E5s F#4+C5+E5s~
+23=7 | F#4+C5+E5e. D5s~ D5s A4s B4s D5s~
+24=8 | D5s C5s B4s A4s G4s B4s A4s G#4s
+25=9 | G4t B4t A4t G#4t G4t B4t A4t G#4t G4t B4t A4t G#4t G4t B4t A4t G#4t
+26=10 | G4t C5t A4t G#4t G4t C5t A4t G#4t G4t C5t A4t G#4t G4t C5t A4t G#4t
+27=11 | G4t B4t A4t G#4t G4t B4t A4t G#4t G4s A4t B4t C5t D5t E5t F5t
+28=12 | G5e E4+Bb4+G5e rt G5t F#5t G5t A5t G5t F5t E5t
+29=13 | G5e F5t G5t F5s Ab4t F5t E5t F5t G5t F5t E5t D5t
+30=14 | F5e E5s G4s~ G4t E5t D#5t E5t F5t E5t D5t C#5t
+31=15 | E5s D5s A4s D5s C5s B4s A4t G4t C5s~
+32=17 | C5s D5s Eb5s E5s E4s E5s Eb5t D5t C5s~
+33=18 | C5s C5s B4s Bb4s A4e G#4s G4t F#4t
+34=19 | F4q rs D4t D#4t E4s F4s~
+35=20 | F4s E4e. rs E4t C5t G#4s B4s~
+36=21 | B4s A4s E4e~ E4s E5t Eb5t D5s C5s~
+37=22 | C5s C5s B4t Bb4t A4s~ A4s rt A4t G4s F#4t F4t~
+38=23 | F4q rs D4t D#4t E4s F4s~
+39=24 | F4s E4t D#4t E4s C5s~ C5s B4t C5t B4s A4s~
+40=25 | A4s A3t C4t E4t A4t C5t E5t A5s E5s Eb5s D5s
+41=18 | C5t D5t E5t C5t B4t C5t D5t B4t A4t B4t C5t A4t G4t A4t B4t G4t
+42=19 | F4t G4t A4t F4t E4t F4t G4t E4t D4t E4t F4t D4t C4t D4t E4t C4t
+43=20 | B3t C4t D4t B3t A3t B3t C4t A3t G#3t B3t D4t F4t G#4t B4t D5t G#4t
+44=21 | B4s A4s E4e~ E4s E5t Eb5t D5s C5s~
+45=22 | C5s C5s B4t Bb4t A4s~ A4e A4s G4s
+46=23 | G4t F4t~ F4e. rs D4t D#4t E4t F4s.~
+47=24 | F4s E4t D#4t E4s D#4t C5t~ C5s. B4t C5t B4t A4s~
+48=26 | A4e G#4s G4s~ G4s B4s A4t G#4t G4s~
+49=1 | G4s B4s A4s G#4s G4s B4e A4s~
+50=2 | A4s G#4s G4s E5t F5t E5s G4e.~
+51=3 | G4s F5e.~ F5s G4s F5t G5s.~
+52=4 | G5s E4+Bb4+G5e. rs G5s G5s A4+G5s~
+53=5 | A4+G5e rt F5t G5t F5t Ab4s F5s F5s F5s~
+54=6 | F5t E5t F5t E5s. G4s~ G4s E5s E5s F#4+C5+E5s~
+55=7 | F#4+C5+E5e. D5s~ D5s A4s B4s D5s~
+56=8 | D5s C5s B4s A4s G4s B4s A4s G#4s
+57=9 | F#4t G4t B4t A4t F#4t G4t B4t A4t F#4t G4t B4t A4t F#4t G4t B4t A4t
+58=10 | F#4t G4t A4t B4t C5t D5t E5t F5t G5q
+59=11 | F5t G5t A5t G5t F5t E5t D5t E5t F5t E5t D5t C5t B4t A4t G4s~
+60=12 | G4t A4t Bb4t A4t G4t F4t D4t E4t~ E4s E4+Bb4+G5s G5s G5s
+61=13 | C4+A4+G5e rt F5t G5t F5t Ab4s F5s F5s F5s~
+62=14 | F5e rt E5t F5t E5t G4s E5s E5s F#4+C5+E5s~
+63=15 | F#4+C5+E5s D5s A4s D5s C5s B4t A4t G4t Bb4t B4t C5t~
+64=27 | C5q C4s D4t E4t F4t G4t G#4t A4t~
+65=28 | A4e. C5s Bb4s A4t Bb4t A4t G4t F4t E4t~
+66=29 | E4s D#4s E4t D5t C5s~ C5e. D5s~
+67=30
+68=31 | D5s C5t A4t F4s C4s~ C4s D4t E4t F4s G4s
+69=32 | A4e. Bb4s~ Bb4s A4s G4t F4t E4s~
+70=33 | E4s A4s C5t F5t E5s~ E5e. D5t D#5t
+71=34 | E5t F5t E5s G#4s D5t D#5t E5s E5s G#4t A4s.~
+72=35 | A4s rt Bb4t B4t C5t E5s~ E5s D5s C5s Bb4s
+73=36 | A4s G#4t A4s Bb4t C5s~ C5t B4s Bb4t~ Bb4s A4t G4t
+74=37 | F4t E4s D#4t E4t D5t C5s~ C5e. E4+Bb4s~
+75=38 | E4+Bb4s C5s E4s. Bb4t D5s C5s E4s F4t3 A4t3 D5t3~
+76=39 | D5s C5s A4t F4t C4s~ C4s. B3t C4t D4t E4t F4t
+77=40 | G4t A4t~ A4e Bb4s~ Bb4s A4e C5s~
+78=41 | C5s. Bb4s E5t F5s F4s F4s G4t G#4t A4s~
+79=42 | A4s D5s C5t B4t Bb4s~ Bb4s E4s. G4t F4s~
+80=43 | F4s Eb4t D4t C4e F4t C4t D4t E4t F4s G4s
+81=28 | A4t G#4t A4s C5t B4t Bb4s~ Bb4s A4t Bb4t G4s F4t E4t~
+82=29 | E4s D#4s E4s D5t C#5t C5e. rt E4t
+83=30 | G4s C#5s C5s3 Bb4s3 G4s3 E4s3 D4s3 C#4s3 C4s3 B3s3 Bb3s3
+84=31 | A3s C4t D4t E4t3 F4t3 G4t3 A4t3 Bb4t3 B4t3 D5e C5e
+85=32 | rs A4t G#4t A4s C5t B4t Bb4s A4s G4t F4t E4s~
+86=33 | E4s A4s C5s F5s E5e. F5s~
+87=34 | F5t E5t F5t E5t D5t C5t B4t A4t G#4t A4t G#4t F4t E4t D4t C4t B3t
+88=35 | A3s. B3t C4t E4t C5t E5t A5s. C4t D4t E4t F4t G4t
+89=36 | A4t G#4t A4t B4t C5s. B4t~ B4s Bb4s A4s G4s
+90=37 | F4t E4s D#4t E4t D5t C5s~ C5e rt B4t D5s~
+91=38 | D5e C5s E4s~ E4s D5s C5t E4s D5t~
+92=39 | D5s C5s A4t F4t C4s~ C4s. B3t C4t D4t E4t F4t
+93=40 | G4t A4t~ A4e Bb4s Bb4s A4s Bb4t G#4t A4t C5t~
+94=41 | C5t Bb4s E5t F5e F4s F4s. G4t G#4t A4t~
+95=42 | A4s D5s C5t B4t Bb4s~ Bb4s E4s. G4t F4s~
+96=44 | F4e. rs rs B4s A4s G#4s
+97=1 | G4t G4t B4t B4t A4t A4t G#4t G#4t G4t G4t B4t B4t A4t A4t G#4t G#4t
+98=2 | G4s C5s A4t G#4s. G4s G5e F5s~
+99=3 | F5s D5s B4s A4s G4s F4s. D#4t E4s
+100=4 | D4t C4s Bb3t C4s E4t G4t Bb4s C5s E5t D5t C5s~
+101=5 | C5s F4t A4t G#4t A4s G5t~ G5s F5t C5s Ab4t G4t F4t~
+102=6 | F4s E4s G4e rs E5s E5s F#4+C5+E5s~
+103=7 | F#4+C5+E5e. D5s~ D5s A4s B4s D5s~
+104=8 | D5s C5s B4s A4s G4s B4s A4t G#4t G4s~
+105=9 | G4s B4s A4s G#4t3 A4t3 G#4t3 G4s B4s A4s A4t G#4t
+106=10 | G4e E5t F5t G4s~ G4e. E5t F5t~
+107=11 | F5e rt G4s.~ G4s F#4t G4t A4t B4t C5t D5t
+108=12 | E5t F5t G5e. rt G5t F#5t G5t A5t G5t A5t G5t
+109=13 | F5t E5t G5e F5s rt F5t E5t F5t G5t F5t G5t F5t
+110=14 | E5t D5t F5e E5s~ E5e E5s F5s
+111=15 | E5s D5s A4s D5t C5t~ C5s B4s A4s G4s
+112=45 | C5t E4s G4t C5t E5t G5s E5+C6q
