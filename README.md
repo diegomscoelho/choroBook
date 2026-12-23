@@ -17,6 +17,7 @@ No GitHub: Settings → Pages → Deploy from a branch → `main`, pasta `/ (roo
 - `index.html`, `js/lista.js`: página inicial, com busca por música, autor e tom
 - `musica.html`, `js/player.js`: player, igual para todas (`musica.html?m=<slug>`)
 - `js/gravura.js`: lê a transcrição e monta na hora a partitura (SVG), a sequência tocada e o MIDI; `js/glifos.json` tem os desenhos das notas e sinais
+- `js/pdf.js`: gera na hora, no navegador, o PDF da partitura com a versão e o tom escolhidos
 - Mudança de tom: `transpor()`, em `js/gravura.js`, muda notas, cifras e armadura antes de desenhar; não há arquivo por tom
 - `musicas/<slug>/musica.json`: título, autor, gênero, fonte, tom e andamento
 - `musicas/<slug>/transcricao.txt`: notas, cifras e forma da música

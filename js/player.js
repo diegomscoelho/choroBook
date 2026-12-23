@@ -1,5 +1,6 @@
 // Player compartilhado: a música vem de musicas/<slug>/ (?m=slug), montada em gravura.js; os sons, de sons/.
 import{montar,midi,tons,juntar,PAUTAS}from'./gravura.js';
+import{pdf}from'./pdf.js';
 const $=i=>document.getElementById(i),slug=new URLSearchParams(location.search).get('m')||'',dir='musicas/'+slug+'/';
 const ler=async(u,como='json')=>{const r=await fetch(u);if(!r.ok)throw Error(u+': '+r.status);return r[como]()};
 let D,INST,refaz,VAR=[],usa={},META; // usa: variação escolhida em cada pauta (melodia, baixo, cifra); sem ela, a versão base
@@ -17,9 +18,19 @@ const arquivo=(x,type)=>URL.createObjectURL(new Blob([x],{type}));
 let folha={};
 function arquivos(tom=''){
   for(const u of[folha.larga,folha.estreita,folha.mid])if(u)URL.revokeObjectURL(u);
-  folha={larga:arquivo(D.larga,'image/svg+xml'),estreita:arquivo(D.estreita,'image/svg+xml'),mid:arquivo(midi(D),'audio/midi')};$('mid').href=folha.mid;$('mid').download=[slug,...new Set(PAUTAS.map(p=>usa[p]).filter(Boolean))].join('-')+(tom&&'-'+tom.replace('#','s'))+'.mid'}
+  folha={larga:arquivo(D.larga,'image/svg+xml'),estreita:arquivo(D.estreita,'image/svg+xml'),mid:arquivo(midi(D),'audio/midi')};$('mid').href=folha.mid;arquivo.nome=[slug,...new Set(PAUTAS.map(p=>usa[p]).filter(Boolean))].join('-')+(tom&&'-'+tom.replace('#','s'));$('mid').download=arquivo.nome+'.mid'}
 arquivos();
-for(const i of['corpo','dock','mid'])$(i).hidden=false;
+/* PDF feito na hora, com a versão e o tom escolhidos */
+$('pdf').onclick=async()=>{
+  const b=$('pdf');if(b.disabled)return;b.disabled=true;
+  try{
+    const nome=p=>VAR.find(v=>v.id===usa[p])?.nome||META.versao||'original',ps=[['melodia','melodia'],['baixo','7 cordas'],['cifra','cifra']].map(([p,r])=>[r,nome(p)]);
+    const tom=+$('tom').value?tons(D.tom).find(t=>t[0]===+$('tom').value)[1]:D.tom,uma=ps.every(x=>x[1]===ps[0][1]);
+    const linha=!VAR.length?META.fonte:uma?'Versão: '+ps[0][1]:ps.map(([r,n])=>r+': '+n).join(' · ').replace(/^m/,'M');
+    const u=arquivo(await pdf(D.desenho,{titulo:D.titulo,autor:D.compositor,sub:[D.genero,'tom: '+tom,Math.round(D.bpm*rate/100)+' bpm'].filter(Boolean).join(' · '),linha}),'application/pdf');
+    const a=document.createElement('a');a.href=u;a.download=arquivo.nome+'.pdf';document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(u),60000);$('msg').textContent=''}
+  catch(e){console.error(e);$('msg').textContent='Não foi possível gerar o PDF.'}finally{b.disabled=false}};
+for(const i of['corpo','dock','mid','pdf'])$(i).hidden=false;
 const TC=D.tempos||2;let MAX=Math.max(...D.bars); // tempos por compasso, último compasso
 /* andamento, trecho e tom são guardados por música; o resto vale para todas */
 const KEY=k=>'choro-'+(['bpm','la','lb','tom'].includes(k)?slug+'-':'')+k;

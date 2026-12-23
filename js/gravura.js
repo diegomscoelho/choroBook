@@ -224,6 +224,7 @@ class Desenho{
     const fixo=soma(ini)+soma(fim)+soma(cols.flat().map(c=>c[1])),elast=soma(cols.flat().map(c=>c[2]));
     return{cai,k,x,cols,ini,fim,f:(this.W-.6-x-fixo)/elast}}
   sistema(ns){
+    (this.inicios??=[]).push([this.o.length,this.y*this.sp]); // onde começa cada linha, para o PDF
     const L=1.8,R=this.W-.6,M=this.medidas(ns),a0=ns[0];this.folga=Math.min(this.folga,M.f);
     const corre=(T,B,ym,yc,yt)=>{
       let x=M.x;
@@ -368,6 +369,7 @@ class Desenho{
     const elipse=(a,b,ang,volta)=>{const c=Math.cos(ang),q=Math.sin(ang);
       return'M'+seq(0,24).map(i=>{const t=volta*i*Math.PI/12,u=a*Math.cos(t),w=b*Math.sin(t);return this.f(x+CAB/2+u*c+w*q)+' '+this.f(y+u*q-w*c)}).join('L')+'z'};
     this.o.push(`<path d="${elipse(CAB/2+.03,.46,-.42,1)}${elipse(CAB/2-.1,.24,-.6,-1)}"/>`)}
+  paraPdf(){return{W:this.W*this.sp,H:this.H*this.sp,itens:this.o,sistemas:this.inicios,glifos:new Map([...this.usados].map(([k,i])=>[k,[i,GL[k]]])),extra:k=>GL[k]}}
   svg(){
     const w=this.f(this.W),h=this.f(this.H);
     return`<svg xmlns="http://www.w3.org/2000/svg" width="${w}" height="${h}" viewBox="0 0 ${w} ${h}"><defs>`+[...this.usados].map(([k,i])=>`<path id="${i}" d="${GL[k]}"/>`).join('')+'</defs>\n'+this.o.join('\n')+'\n</svg>\n'}
@@ -460,4 +462,4 @@ export function montar(meta,txt,g,s=0){
   let E;for(const sp of[3.4,3.2,3,2.8]){E=new Desenho(M,306.14,sp,linhas);if(E.folga>=.75)break} // celular: nota menor só quando alguma linha fica apertada
   const chaves=['m','b','c'].flatMap(o=>[...A.pos.keys()].filter(k=>k[0]===o));
   const pos=chaves.map(k=>[A,E].flatMap((D,i)=>{const p=D.pos.get(k);return[p[0]/D.W,p[1]/D.H,k[0]==='c'?p[2]/D.W:i?.0164:.0102]})); // nas notas, meia largura
-  return{...meta,...tocar(M,new Map(chaves.map((k,i)=>[k,i]))),tempos:M.TC,off:M.comp.get(0)?.len||0,pos,pbar:chaves.map(k=>+k.split(',')[1]-1),rw:A.W/A.H,rn:E.W/E.H,larga:A.svg(),estreita:E.svg(),linhas}}
+  return{...meta,...tocar(M,new Map(chaves.map((k,i)=>[k,i]))),tempos:M.TC,off:M.comp.get(0)?.len||0,pos,pbar:chaves.map(k=>+k.split(',')[1]-1),rw:A.W/A.H,rn:E.W/E.H,larga:A.svg(),estreita:E.svg(),desenho:A.paraPdf(),linhas}}
