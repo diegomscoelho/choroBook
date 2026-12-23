@@ -1,5 +1,5 @@
 // Página inicial: busca por música, autor e tom. Nada é listado até digitar algo ou escolher um botão.
-// Com partitura: musicas/index.json. Só no livro: musicas/catalogo.json.
+// Com partitura: musicas/index.json. Ainda sem partitura: musicas/catalogo.json.
 const $=i=>document.getElementById(i),el=(t,x,c)=>{const e=document.createElement(t);if(x!=null)e.textContent=x;if(c)e.className=c;return e};
 const norm=s=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().trim();
 const NOTA={C:'Dó',D:'Ré',E:'Mi',F:'Fá',G:'Sol',A:'Lá',B:'Si'};
@@ -21,10 +21,10 @@ try{
     const p=norm(q).split(/[^a-z0-9#]+/).filter(Boolean);return p.length?M.filter(m=>p.every(x=>m.palavras.some(y=>y.startsWith(x)))):[]};
   const linhaMusica=m=>{const li=el('li'),c=el(m.slug?'a':'div'),t=el('b',m.titulo),tom=el('em',cifra(m.tom));
     if(m.slug)c.href='musica.html?m='+encodeURIComponent(m.slug);tom.title=nomeTom(m.tom);
-    c.append(tom,t,el('span',[m.compositor,m.genero,m.fonte].filter(Boolean).join(' · ')));li.append(c);return li};
+    c.append(tom,t,el('span',[m.compositor,m.genero].filter(Boolean).join(' · ')));li.append(c);return li};
   const linhaGrupo=(nome,n,busca)=>{const li=el('li'),b=el('button');b.type='button';b.append(el('b',nome),el('span',n+(n===1?' música':' músicas')));b.onclick=()=>{ver='';$('busca').value=busca;mostra();$('busca').focus()};li.append(b);return li};
   const conta=(xs,q,f)=>{const c=new Map();for(const x of xs)c.set(x,(c.get(x)||0)+1);const p=norm(q);return[...c].filter(([x])=>norm(f(x)).includes(p))};
-  const partes=lista=>[[ 'Com partitura para tocar',lista.filter(m=>m.slug)],['Só no livro',lista.filter(m=>!m.slug)]].flatMap(([n,l])=>l.length?[el('li',n+' ('+l.length+')','sep'),...l.map(linhaMusica)]:[]);
+  const partes=lista=>[[ 'Com partitura para tocar',lista.filter(m=>m.slug)],['Ainda sem partitura',lista.filter(m=>!m.slug)]].flatMap(([n,l])=>l.length?[el('li',n+' ('+l.length+')','sep'),...l.map(linhaMusica)]:[]);
   let ver='';
   const mostra=()=>{const q=$('busca').value.trim();let itens=[],msg='';
     if(ver==='autores')itens=conta(M.flatMap(m=>m.autores),q,x=>x).sort((a,b)=>a[0].localeCompare(b[0],'pt-BR')).map(([a,n])=>linhaGrupo(a,n,a));

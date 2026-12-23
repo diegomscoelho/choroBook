@@ -5,7 +5,7 @@ const ler=async(u,como='json')=>{const r=await fetch(u);if(!r.ok)throw Error(u+'
 let D,INST,refaz;
 try{if(!/^[a-z0-9-]+$/.test(slug))throw Error('slug');const[meta,txt,glifos,inst]=await Promise.all([ler(dir+'musica.json'),ler(dir+'transcricao.txt','text'),ler('js/glifos.json'),ler('sons/instrumentos.json')]);INST=inst;refaz=s=>montar(meta,txt,glifos,s);D=refaz(0)}
 catch(e){$('titulo').textContent=e.transcricao?'Erro na transcrição':'Música não encontrada';if(e.transcricao)$('erro').textContent=e.message;$('erro').hidden=false;throw e}
-document.title=D.titulo+' · Choro Book';$('titulo').textContent=D.titulo;$('sub').textContent=[D.compositor,D.genero,D.fonte].filter(Boolean).join(' · ');
+document.title=D.titulo+' · Choro Book';$('titulo').textContent=D.titulo;$('sub').textContent=[D.compositor,D.genero].filter(Boolean).join(' · ');
 const arquivo=(x,type)=>URL.createObjectURL(new Blob([x],{type}));
 let folha={};
 function arquivos(tom=''){
