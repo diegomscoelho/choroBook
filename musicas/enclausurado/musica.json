@@ -2,14 +2,25 @@
   "titulo": "Enclausurado",
   "compositor": "Raphael Almeida",
   "genero": "Choro",
-  "fonte": "Gravação: Regional Choro da Terra, Choros da Quarentena, vol. 1, 2021",
+  "fonte": "Caderno de Composições do Regional Choro da Terra – Choros da Quarentena, p. 29",
   "tom": "Am",
   "bpm": 67,
+  "variacoes": [
+    {
+      "id": "fernando-regis",
+      "pauta": "melodia",
+      "nome": "Fernando Régis"
+    },
+    {
+      "id": "anchieta-menezes",
+      "pauta": "baixo",
+      "nome": "Anchieta Menezes"
+    }
+  ],
   "notas": [
-    "**Fonte:** melodia, cifra e violão de 7 cordas transcritos da gravação do Regional Choro da Terra (Natal/RN), por análise do áudio, ainda sem conferência de ouvido. 7 cordas: Anchieta Menezes. Vídeo: https://youtu.be/am2hlpiLv24",
-    "**Partitura do grupo:** o livro Caderno de Composições do Regional Choro da Terra – Choros da Quarentena (2025) traz as 30 composições do disco duplo; serve para a conferência.",
-    "**Repetições:** A e B seguem a primeira vez em que são tocados, a não ser no baixo do compasso 8 (2ª vez).",
-    "**Último A (A', compassos 38 a 53):** variação do bandolim de Fernando Régis, escrita por extenso, com o 7 cordas dessa vez.",
-    "**Conferir:** melodia dos compassos 20 e 36; tercinas de semicolcheia do baixo dos compassos 2, 8 e 30 (a 2ª nota do 2º tempo do 8 e a 5ª do 30); quiálteras da melodia nos compassos 21, 23, 25, 41, 43, 45, 47 e 49; e o baixo dos compassos 47 e 49 (2º tempo)."
+    "**Base:** melodia, cifra, forma e as frases escritas para o 7 cordas seguem a partitura original. Os números de compasso são os do livro.",
+    "**Variações:** transcritas da gravação do Regional Choro da Terra (Choros da Quarentena, vol. 1, 2021), por análise do áudio, ainda sem conferência de ouvido. Melodia: Fernando Régis. 7 cordas: Anchieta Menezes. Vídeo: https://youtu.be/am2hlpiLv24",
+    "**Conferir (Fernando Régis):** compasso 21 e as quiálteras dos compassos 22, 24, 26, 36, 42, 44, 46, 48 e 50.",
+    "**Conferir (Anchieta Menezes):** tercinas de semicolcheia dos compassos 3, 9 e 31 (a 2ª nota do 2º tempo do 9 e a 5ª do 31) e o 2º tempo dos compassos 48 e 50. O baixo do compasso 9 segue a 2ª vez."
   ]
 }

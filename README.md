@@ -20,6 +20,7 @@ No GitHub: Settings → Pages → Deploy from a branch → `main`, pasta `/ (roo
 - Mudança de tom: `transpor()`, em `js/gravura.js`, muda notas, cifras e armadura antes de desenhar; não há arquivo por tom
 - `musicas/<slug>/musica.json`: título, autor, gênero, fonte, tom e andamento
 - `musicas/<slug>/transcricao.txt`: notas, cifras e forma da música
+- `musicas/<slug>/variacoes/<id>.txt` (opcional): variações da melodia ou do 7 cordas, só com o que muda na versão base
 - `musicas/index.json`: lista das músicas com partitura, gerada por `tools/indice.py`
 - `musicas/catalogo.json`: músicas do livro sem partitura aqui (autor, tom e página), escrita à mão; ao transcrever uma delas, tire-a daqui
 - As explicações ficam só na página inicial (`index.html`). As `notas` do `musica.json` são guardadas, mas não aparecem no player.
@@ -30,6 +31,16 @@ No GitHub: Settings → Pages → Deploy from a branch → `main`, pasta `/ (roo
 1. Crie `musicas/<slug>/` com `musica.json` e `transcricao.txt` (copie de outra música; o formato está explicado no começo de `js/gravura.js`).
 2. Rode `python3 tools/indice.py` para ela aparecer na busca.
 3. Abra `musica.html?m=<slug>`. Se um compasso não fechar ou uma nota estiver mal escrita, a página diz qual.
+
+## Adicionar uma variação
+
+A `transcricao.txt` é a versão base, a que abre primeiro. Para uma variação, crie `musicas/<slug>/variacoes/<id>.txt` só com os compassos que mudam (formato no começo de `js/gravura.js`) e acrescente ao `musica.json`:
+
+    "variacoes": [{"id": "fernando-regis", "pauta": "melodia", "nome": "Fernando Régis"}]
+
+`pauta` é `melodia` ou `baixo`. O player mostra um seletor para cada pauta que tiver variação, e as duas podem ser combinadas. Exemplo: `musicas/enclausurado/`.
+
+## Importar
 
 Para importar várias de uma vez, de um `.zip` com pastas `NN_<slug>/` (`musica.txt` e `musica.json`): `python3 tools/importar.py sources/arquivo.zip` e depois `python3 tools/indice.py`. As que já existem ficam como estão, e as novas saem do catálogo.
 

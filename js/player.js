@@ -1,19 +1,23 @@
 // Player compartilhado: a música vem de musicas/<slug>/ (?m=slug), montada em gravura.js; os sons, de sons/.
-import{montar,midi,tons}from'./gravura.js';
+import{montar,midi,tons,juntar}from'./gravura.js';
 const $=i=>document.getElementById(i),slug=new URLSearchParams(location.search).get('m')||'',dir='musicas/'+slug+'/';
 const ler=async(u,como='json')=>{const r=await fetch(u);if(!r.ok)throw Error(u+': '+r.status);return r[como]()};
-let D,INST,refaz;
-try{if(!/^[a-z0-9-]+$/.test(slug))throw Error('slug');const[meta,txt,glifos,inst]=await Promise.all([ler(dir+'musica.json'),ler(dir+'transcricao.txt','text'),ler('js/glifos.json'),ler('sons/instrumentos.json')]);INST=inst;refaz=s=>montar(meta,txt,glifos,s);D=refaz(0)}
+let D,INST,refaz,VAR=[],usa={}; // usa: variação escolhida em cada pauta (melodia, baixo); sem ela, a versão base
+const guarda={get(p){try{return localStorage.getItem('choro-'+slug+'-var-'+p)||''}catch{return''}},set(p,v){try{localStorage.setItem('choro-'+slug+'-var-'+p,v)}catch{}}};
+try{if(!/^[a-z0-9-]+$/.test(slug))throw Error('slug');const[meta,txt,glifos,inst]=await Promise.all([ler(dir+'musica.json'),ler(dir+'transcricao.txt','text'),ler('js/glifos.json'),ler('sons/instrumentos.json')]);INST=inst;
+  VAR=await Promise.all((meta.variacoes||[]).map(async v=>({...v,txt:await ler(dir+'variacoes/'+v.id+'.txt','text')})));
+  for(const v of VAR)if(guarda.get(v.pauta)===v.id)usa[v.pauta]=v.id;
+  refaz=s=>montar(meta,juntar(txt,VAR.filter(v=>usa[v.pauta]===v.id).map(v=>v.txt)),glifos,s);D=refaz(0)}
 catch(e){$('titulo').textContent=e.transcricao?'Erro na transcrição':'Música não encontrada';if(e.transcricao)$('erro').textContent=e.message;$('erro').hidden=false;throw e}
 document.title=D.titulo+' · Choro Book';$('titulo').textContent=D.titulo;$('sub').textContent=[D.compositor,D.genero].filter(Boolean).join(' · ');
 const arquivo=(x,type)=>URL.createObjectURL(new Blob([x],{type}));
 let folha={};
 function arquivos(tom=''){
   for(const u of[folha.larga,folha.estreita,folha.mid])if(u)URL.revokeObjectURL(u);
-  folha={larga:arquivo(D.larga,'image/svg+xml'),estreita:arquivo(D.estreita,'image/svg+xml'),mid:arquivo(midi(D),'audio/midi')};$('mid').href=folha.mid;$('mid').download=slug+(tom&&'-'+tom.replace('#','s'))+'.mid'}
+  folha={larga:arquivo(D.larga,'image/svg+xml'),estreita:arquivo(D.estreita,'image/svg+xml'),mid:arquivo(midi(D),'audio/midi')};$('mid').href=folha.mid;$('mid').download=[slug,...Object.values(usa).filter(Boolean)].join('-')+(tom&&'-'+tom.replace('#','s'))+'.mid'}
 arquivos();
 for(const i of['corpo','dock','mid'])$(i).hidden=false;
-const TC=D.tempos||2,MAX=Math.max(...D.bars); // tempos por compasso, último compasso
+const TC=D.tempos||2;let MAX=Math.max(...D.bars); // tempos por compasso, último compasso
 /* andamento, trecho e tom são guardados por música; o resto vale para todas */
 const KEY=k=>'choro-'+(['bpm','la','lb','tom'].includes(k)?slug+'-':'')+k;
 const ls={get(k,d){try{return localStorage.getItem(KEY(k))??d}catch{return d}},set(k,v){try{localStorage.setItem(KEY(k),v)}catch{}}};
@@ -22,7 +26,7 @@ const ICON={play:'<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3l15 9
 /* canais: melodia, 7 cordas, cifra */
 const CH={m:{n:'Melodia',c:'#c8371f',t:'#fff',pan:.18,g:.9},b:{n:'7 cordas',c:'#0b8280',t:'#fff',pan:-.25,g:1.3},c:{n:'Cifra',c:'#f3bd5b',t:'#32101b',pan:.35,g:.72}};
 for(const k in CH){const v=+ls.get('w'+k,80);CH[k].vol=v>=0&&v<=100?v:80;CH[k].on=ls.get('o'+k,'1')!=='0'}
-const beats=[];D.bt.forEach((t,i)=>{if(i||!D.off)for(let k=0;k<D.tb[i];k++)beats.push([t+k,k?0:1])});
+let beats;const contaTempos=()=>{beats=[];D.bt.forEach((t,i)=>{if(i||!D.off)for(let k=0;k<D.tb[i];k++)beats.push([t+k,k?0:1])})};contaTempos();
 
 /* ---------- som: gravações reais, uma por nota ou a cada poucas notas ---------- */
 let AC=null,out=null,live=[],bank={},mel=ls.get('mel','clarinete');if(!INST[mel])mel='clarinete';
@@ -135,14 +139,25 @@ function setBpm(v){const x=pos();rate=v/D.bpm*100;$('bpm').value=v;ls.set('bpm',
 /* outro tom: a partitura, o som e o MIDI são montados de novo; os tempos não mudam, então a música segue de onde está */
 const TONS=tons(D.tom);$('tom').innerHTML=TONS.map(([s,n])=>'<option value="'+s+'">Tom: '+n.replace('b','♭').replace('#','♯')+(s?'':' (original)')+'</option>').join('');$('tom').value=0;
 function mudaTom(s){
-  const x=pos();D=refaz(s);arquivos(s?TONS.find(t=>t[0]===s)[1]:'');$('tom').value=s;ls.set('tom',s);
+  const x=Math.min(pos(),D.len);D=refaz(s);arquivos(s?TONS.find(t=>t[0]===s)[1]:'');$('tom').value=s;ls.set('tom',s);
   finger();shown=null;$('img').removeAttribute('src');art();if(playing){cut();wrap=null;arm(x,.12)}draw(true)}
 $('tom').onchange=()=>mudaTom(+$('tom').value);
+/* variações: a forma pode mudar, então a posição é a do mesmo ponto da música tocada */
+const partes=()=>{$('form').innerHTML=D.sec.map((x,i)=>'<button data-i="'+i+'">'+x[1]+'</button>').join('')};
+function mudaVersao(pauta,id){
+  const toca=playing;if(toca)stop();
+  usa[pauta]=id;guarda.set(pauta,id);if(rg)setLoop(false);
+  mudaTom(+$('tom').value);contaTempos();MAX=Math.max(...D.bars);for(const i of['la','lb']){$(i).max=MAX;if(+$(i).value>MAX)$(i).value=MAX}
+  q=Math.min(q,D.len-.01);partes();draw(true);if(toca)start(true)}
+for(const[pauta,rotulo,base]of[['melodia','Melodia','original'],['baixo','7 cordas','original']]){
+  const vs=VAR.filter(v=>v.pauta===pauta);if(!vs.length)continue;
+  const l=document.createElement('label'),s=document.createElement('select');l.append(rotulo,s);s.add(new Option(base,''));for(const v of vs)s.add(new Option(v.nome,v.id));
+  s.id='var-'+pauta;s.value=usa[pauta]||'';s.onchange=()=>mudaVersao(pauta,s.value);$('versoes').append(l);$('versoes').hidden=false}
 
 $('play').onclick=()=>playing?stop():start();
 $('wait').value=Math.max(0,Math.min(60,+ls.get('wait',3)||0));$('wait').onchange=()=>{$('wait').value=secs();ls.set('wait',secs())};
 for(const[i,d]of[['wm',-1],['wp',1]])$(i).onclick=()=>{$('wait').value=secs()+d;$('wait').onchange()};
-$('form').innerHTML=D.sec.map((x,i)=>'<button data-i="'+i+'">'+x[1]+'</button>').join('')+'';
+partes();
 $('form').onclick=e=>{const i=e.target.dataset.i;if(i!=null)go(D.sec[i][0])};
 $('seek').oninput=e=>{drag=true;$('time').textContent=mmss(e.target.value/1000*D.len/spd())+' / '+mmss(D.len/spd())};
 $('seek').onchange=e=>{drag=false;go(D.bt[barAt(e.target.value/1000*D.len)])};

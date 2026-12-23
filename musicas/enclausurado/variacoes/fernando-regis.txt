@@ -1,0 +1,37 @@
+# Variação da melodia: bandolim de Fernando Régis, na gravação do Regional Choro da Terra (2021). Só o que muda em relação à base.
+dupla: 2 20 38 54
+letras: 3=A 21=B 39=A
+segno:
+paracoda:
+coda:
+textos:
+ordem: A 1-18 | A 3-16 19-20 | B 21-36 | B 21-34 37-38 | A' 39-54
+
+20 | rq rs C5s B4t C5t B4t A4t
+21 | G4s F4s G5q.
+22 | rs G4s B4s D5s F5s E5s3 F5s3 G5s3 F5t G5t
+23 | F5s E5s G5q.
+24 | rs E4s A4s C5s E5s D5s3 E5s3 F5s3 E5t F5t
+25 | E5s D5s F5q.
+26 | rs E4s G#4s B4s D5s C5s3 D5s3 E5s3 D5s~
+27 | D5s C5s D#5g E5q.
+28 | rs A4s C4s E4s A3s C5e Bb4s~
+36 | rq rs C5s3 B4s3 Bb4s3 A4t G#4t
+38 | rs F5s E5s D5s C5s B4s A4s G4s
+
+39=3 | F4h
+40=4 | rs E5s D5s C5s B4s A4s G#4s F4s
+41=5 | E4e E4q.
+42=6 | rs E4s C4s E4s A4s3 C5s3 E5s3 D5s B4s~
+43=7 | B4e. D5s~ D5q
+44=8 | rs G#4s E4s G#4s B4s D5s3 E5s3 F5s3 E5t F5t
+45=9 | rs C5s A4q.
+46=10 | rs A4s C#5s E5s G5s F#5s3 F5s3 E5s3 F5s~
+47=11 | F5s D5s A4q.
+48=12 | rs G4s B4s D5s F5s E5s3 D5s3 D#5s3 E5s~
+49=13 | E5s C5s E4q.
+50=14 | rs E4s A4s E4s C5s A4s3 E5s3 C5s3 D5s~
+51=15 | D5e D5q.
+52=16
+53=39
+54=40

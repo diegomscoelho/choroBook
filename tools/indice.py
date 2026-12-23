@@ -14,6 +14,9 @@ for p in sorted(MUSICAS.glob("*/musica.json")):
         sys.exit(f"{p}: falta {falta}")
     if not (p.parent / "transcricao.txt").exists():
         sys.exit(f"{p.parent}: falta transcricao.txt")
-    itens.append({"slug": p.parent.name, **{k: v for k, v in d.items() if k not in ("notas", "fonte")}})
+    for v in d.get("variacoes", []):
+        if v.get("pauta") not in ("melodia", "baixo") or not v.get("nome") or not (p.parent / "variacoes" / f"{v.get('id')}.txt").exists():
+            sys.exit(f"{p}: variação incompleta ou sem arquivo: {v}")
+    itens.append({"slug": p.parent.name, **{k: v for k, v in d.items() if k not in ("notas", "fonte", "variacoes")}})
 (MUSICAS / "index.json").write_text(json.dumps(itens, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
 print(f"musicas/index.json: {len(itens)} música(s)")

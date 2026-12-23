@@ -15,6 +15,10 @@ Cabeçalho: compasso (2, 3 ou 4 tempos; 4 = 2/2; 1.5 = 3/8; sem ele, 2; "2 37=3 
            ordem (partes e compassos na ordem em que tocam), linhas (opcional: primeiro compasso de cada linha),
            abre/fecha (ritornelos), dupla, casa1, casa2, letras, segno, paracoda, paraestrela (sem ela, junto do paracoda), estrela, coda, textos,
            fim (tempo em que o último compasso para).
+Variações: musicas/<slug>/variacoes/<id>.txt, listadas em "variacoes" no musica.json. Trazem só o que muda na versão base:
+           "22 | melodia | baixo | cifra" troca os campos preenchidos (campo vazio = como na base); "39=3 | melodia" cria o compasso 39
+           a partir do 3 da base, já com as trocas; linha de cabeçalho substitui a da base, e vazia ("coda:") a retira.
+           Variações ligadas juntas (melodia e baixo) devem usar a mesma forma e a mesma numeração.
 O baixo é escrito em clave de sol com 8 embaixo (uma oitava acima do que soa). */
 const SP0=4.23; // espaço da pauta em que os glifos foram desenhados
 const DUR={t:.125,s:.25,e:.5,q:1,h:2,w:4},VIGAS={t:3,s:2,e:1},IDX={C:0,D:1,E:2,F:3,G:4,A:5,B:6},SEMI={C:0,D:2,E:4,F:5,G:7,A:9,B:11};
@@ -78,6 +82,23 @@ function ler(txt){
     c.c=(c.muda?'':bruto.get(n)[2]).split(/\s+/).filter(Boolean).map((x,i)=>{const[a,t]=x.split('@');abertura(a);if(i&&!t&&c.tc!==2)erro(onde+': falta o tempo em '+a);return[+(t||i),a]});
     comp.set(n,c)}
   return{cab,comp,TC}}
+
+/* ---------- variações ---------- */
+/* junta a versão base e as variações escolhidas numa transcrição só */
+export function juntar(base,vars){
+  if(!vars.length)return base;
+  const cab=new Map(),comp=new Map(),novos=new Map();
+  const le=(txt,ehBase)=>{for(const l of txt.split(/\r?\n/)){
+    if(!l.trim()||l.startsWith('#'))continue;
+    const m=l.match(/^(\d+)(?:=(\d+))?\s*(?:\||$)(.*)$/);
+    if(!m){const i=l.indexOf(':');if(i<0)erro('linha não entendida: '+l);const k=l.slice(0,i),v=l.slice(i+1).trim();v?cab.set(k,v):cab.delete(k);continue}
+    const n=+m[1],p=m[3].split('|').map(x=>x.trim()),campos=[0,1,2].map(i=>p[i]||'');
+    if(ehBase)comp.set(n,campos);
+    else if(m[2]){const v=novos.get(n)||{de:+m[2],campos:['','','']};if(v.de!==+m[2])erro('compasso '+n+': as variações escolhidas não têm a mesma forma');v.campos=v.campos.map((x,i)=>campos[i]||x);novos.set(n,v)}
+    else{if(!comp.has(n))erro('variação do compasso '+n+', que não existe na base');comp.set(n,comp.get(n).map((x,i)=>campos[i]||x))}}};
+  le(base,true);for(const v of vars)le(v,false);
+  const fim=new Map(comp);for(const[n,v]of novos){if(!comp.has(v.de))erro('cópia de um compasso que não existe: '+v.de);fim.set(n,comp.get(v.de).map((x,i)=>v.campos[i]||x))}
+  return[...[...cab].map(([k,v])=>k+': '+v),...[...fim].sort((a,b)=>a[0]-b[0]).map(([n,c])=>n+' | '+c.join(' | '))].join('\n')}
 
 /* ---------- outro tom ---------- */
 /* Tudo anda o mesmo número de quintas (f), o que conserva a escrita: terça continua terça, sensível continua sensível. */

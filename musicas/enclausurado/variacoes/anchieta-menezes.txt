@@ -1,0 +1,62 @@
+# Variação do baixo e da cifra: 7 cordas de Anchieta Menezes, na gravação do Regional Choro da Terra (2021). Só o que muda em relação à base.
+dupla: 2 20 38 54
+letras: 3=A 21=B 39=A
+segno:
+paracoda:
+coda:
+textos:
+ordem: A 1-18 | A 3-16 19-20 | B 21-36 | B 21-34 37-38 | A' 39-54
+
+3 | | B2e rs3 D#3s3 E3s3 F3s3 B2s3 C3s3 D3s3 G#2s3 A2s3 | Bm7(b5)
+4 | | B2q G#2q | E7/B E7/G#
+5 | | A2e. F3s E3s D3s C3s B2s | Am
+6 | | A2q A2q | Am
+7 | | =3 | Bm7(b5)
+8 | | B2q G#2q | E7/B E7/G#
+9 | | A2e rs3 G#2s3 A2s3 Bb2s3 E2s3 F2s3 G2s3 C#2s3 D2s3 | Am A7
+10 | | E2q G2q | A7/E A7/G
+11 | | D3e rt E3t F3t G3t A3t G3t F3t E3t D3t C3t B2t A2t | Dm
+12 | | G2q F2e D2e | G7 G7/F
+13 | | C2q rs E2s A2s B2s | C
+14 | | C3q C3q | Am/C
+15 | | =3 | Bm7(b5)
+16 | | B2q G#2q | E7/B E7/G#
+17 | | A2q E3s3 D3s3 B2s3 G#2s3 E2s3 D2s3 | Am E7
+19 | | A2q A2q | Am
+20 | | A2q A2s D2s E2s F#2s | Am D7
+21 | | G2s A2s B2s D3s B2s A2s G2s F#2s | G7
+22 | | F2q D2q | G7/F G7/D
+23 | | C2q rs E2s A2s B2s | C
+24 | | C3q C3s B2e E3s | Am/C
+25 | | F3q F3s E3s D3s C3s | Dm/F
+26 | | B2q G#2q | E7/B E7/G#
+27 | | A2s G#2s A2s B2s C3s B2s C3s E3s | Am
+28 | | A2q A2s E3s D3s C3s | Am
+29 | | Bb2q F2e E2e | Bb
+30 | | D2q F2q | Bb/D Bb/F
+31 | | A2e rs3 D3s3 E3s3 F3s3 B2s3 C3s3 D3s3 A2s3 B2s3 | Am
+32 | | C3q C3q | Am/C
+33 | | D2q F2s A2s D3s C3s | Dm Dm/F
+34 | | B2q G#2q | E7/B E7/G#
+35 | | A2s G#2s A2s B2s C3s B2s C3s D3s | Am
+36 | | E3s D3s C3s B2s A2s B2s A2s G#2s | Am
+37 | | A2q E3s3 D3s3 B2s3 G#2s3 E2s3 D2s3 | Am E7
+39 | | A2q C2e E2e | Am Am/C@1 E7@1.5
+40 | | A2h | Am
+
+39=3
+40=4
+41=5
+42=6
+43=7
+44=8
+45=9
+46=10 | | E2q C#2q | A7/E A7/C#
+47=11
+48=12 | | G2t B2t A2t F3t rt G3t F3t E3t D3t C3t B2t A2t G2e | G7
+49=13
+50=14 | | C3q G2q | Am/C Am/G
+51=15
+52=16
+53=39
+54=40
