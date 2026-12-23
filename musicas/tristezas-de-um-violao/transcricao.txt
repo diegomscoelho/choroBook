@@ -1,0 +1,52 @@
+# Transcrição: o formato está explicado em js/gravura.js
+armadura: 1=0
+abre: 18
+fecha: 33
+dupla: 1 16 34
+casa1: 33
+casa2: 34
+letras: 2=A 18=B
+segno: 2
+paracoda: 16
+coda: 35
+fim: 1
+textos: 34=D.S._al_Coda
+ordem: A 1-17 | B 18-33 | B 18-32 34 | A 2-16 | Coda 35-37
+
+1 | re. E5s D#5s E5s B4s C5s | / | E7
+2 | D5e. C5s B4s A4s D#4s E4s | / | Am A7
+3 | G4e. F4s E4s F4s A4s F4s | / | Dm
+4 | E4s G4s E4s D#4s~ D#4s A4s B4s A4s~ | / | G7(13) G7(#5)
+5 | A4s G4e E5s D#5s E5s B4s C5s | / | C7M E7
+6 | D5e. C5s B4s A4s D#4s E4s | / | Am A7
+7 | G4e. F4s E4s F4s A4s C5s | / | Dm
+8 | E5s C#5s A4s C#4s G#4s B4s G4s B4s | xq xe xe | F#m7 B7(13)@1 B7(b13)@1.5
+9 | F#4s F4s E4s E5s D#5s E5s B4s C5s | xe xe rq | E7(4,9) E7@0.5
+10 | D5s C5s D5s C5s B4s A4s D#4s E4s | / | Am A7
+11 | G4e. F4s E4s F4s A4s F4s | / | Dm
+12 | E4s G4s E4s D#4s~ D#4s A4s B4s A4s~ | / | G7(13) G7(b13)
+13 | A4s G4e A3s Bb3s C4s C#4s D4s | / | C7(4,9) C7
+14 | Eb4s C4s D4s Eb4s F4s G4s A4s B4s | / | F7
+15 | C5s G#4s A4s G4s~ G4s F#4e F4s~ | / | Am Cm6
+16 | F4s E4e D#4s~ D#4s F4s E4s B4s | xq xe xe | Bm7(b5) F7@1 E7@1.5
+17 | A4e D#4s E4s B4s A4s B3s C4s | / | Am
+18 | E4s C5e. rs B4e F#4s | / | C/E B7/D#
+19 | A4s B3s D4s G4s rs E4e B3s | / | G7/D G7(13)
+20 | D4s G3s B3s C4s rs B4e A4s | / | C/E Eb°
+21 | E5s E5e E5s~ E5q | / | Dm7(9)
+22 | rs E5e D5s rs C5e B4s | / | Bm7(11) E7
+23 | rs B4e A4s rs B4e A4s | / | Am B7
+24 | G#4q rs G#4e F#4s | / | E B7(13)
+25 | E4e re rq | xe re rq ; re A#2s B2s F#3s E3s D#3s E3s | E
+26 | rs F4e E4s~ E4s C5s G#4s B4s~ | G#3q rq | G#° E7(b9)
+27 | B4s A4s re rq | xe re rq ; re D2s Eb2s Bb2s Ab2s G2s Ab2s | Am
+28 | rs Bb4e Ab4s~ Ab4s F4s C4s Eb4s~ | Eb2q rq | Ab Ab/Gb
+29 | Eb4s F4s Ab3s Db4s rs C4s Db4s E4s~ | / | Db/F
+30 | E4s D4s C#4s D4s F#4s G4s A4s B4s | / | D/F#
+31 | C5q rs Bb4e Ab4s | / | Am Ab7
+32 | Bb4s Ab4s F4s Db4s B3s E4e G4s | / | Db G7(13)
+33 | C4e D#4s E4s B4s A4s B3s C4s | xe re rq | C
+34 | C4e. E5s D#5s E5s B4s C5s | / | C E7
+35 | A4e rs E5s D#5s E5s B4s C5s | xe re rq | Am
+36 | D5s C5s D#4s E4s B4s B3s C4s E4s~ | R | -
+37 | E4h | rs E3s F3s F#3s~ F#3q! | Am6

@@ -1345,11 +1345,19 @@
   },
   {
     "slug": "proezas-de-solon",
-    "titulo": "Proezas de Solon",
+    "titulo": "Proezas de Solon (dueto)",
     "compositor": "Pixinguinha e Benedito Lacerda",
     "genero": "Choro",
     "tom": "F",
     "bpm": 96
+  },
+  {
+    "slug": "proezas-de-solon-2",
+    "titulo": "Proezas de Solon",
+    "compositor": "Pixinguinha",
+    "genero": "Choro",
+    "tom": "F",
+    "bpm": 88
   },
   {
     "slug": "queixumes",
@@ -1368,6 +1376,14 @@
     "bpm": 150
   },
   {
+    "slug": "remeleixo",
+    "titulo": "Remeleixo",
+    "compositor": "Jacob do Bandolim",
+    "genero": "Choro",
+    "tom": "G",
+    "bpm": 92
+  },
+  {
     "slug": "ruth",
     "titulo": "Ruth",
     "compositor": "Antonio Gismonti",
@@ -1382,6 +1398,14 @@
     "genero": "Choro",
     "tom": "Dm",
     "bpm": 92
+  },
+  {
+    "slug": "samambaia",
+    "titulo": "Samambaia",
+    "compositor": "Cesar Camargo Mariano",
+    "genero": "Choro",
+    "tom": "C",
+    "bpm": 96
   },
   {
     "slug": "samba-de-morro",
@@ -1417,11 +1441,27 @@
   },
   {
     "slug": "segura-ele",
-    "titulo": "Segura ele",
+    "titulo": "Segura ele (dueto)",
     "compositor": "Pixinguinha e Benedito Lacerda",
     "genero": "Choro",
     "tom": "C",
     "bpm": 126
+  },
+  {
+    "slug": "segura-ele-2",
+    "titulo": "Segura ele",
+    "compositor": "Pixinguinha e Benedito Lacerda",
+    "genero": "Choro",
+    "tom": "C",
+    "bpm": 96
+  },
+  {
+    "slug": "sempre",
+    "titulo": "Sempre",
+    "compositor": "K-Ximbinho",
+    "genero": "Choro",
+    "tom": "F",
+    "bpm": 92
   },
   {
     "slug": "sera-que-e-isso",
@@ -1465,14 +1505,30 @@
   },
   {
     "slug": "so-para-moer",
-    "titulo": "Só para moer",
+    "titulo": "Só para moer (dueto)",
     "compositor": "Viriato Figueira",
     "genero": "Choro",
     "tom": "Cm",
     "bpm": 56
   },
   {
+    "slug": "so-para-moer-2",
+    "titulo": "Só para moer",
+    "compositor": "Viriato Figueira da Silva",
+    "genero": "Choro",
+    "tom": "Cm",
+    "bpm": 88
+  },
+  {
     "slug": "sofres-porque-queres",
+    "titulo": "Sofres porque queres (dueto)",
+    "compositor": "Pixinguinha e Benedito Lacerda",
+    "genero": "Choro",
+    "tom": "C",
+    "bpm": 88
+  },
+  {
+    "slug": "sofres-porque-queres-2",
     "titulo": "Sofres porque queres",
     "compositor": "Pixinguinha e Benedito Lacerda",
     "genero": "Choro",
@@ -1494,6 +1550,38 @@
     "genero": "Choro",
     "tom": "Gm",
     "bpm": 72
+  },
+  {
+    "slug": "sonoroso",
+    "titulo": "Sonoroso",
+    "compositor": "K-Ximbinho e Del Loro",
+    "genero": "Choro",
+    "tom": "Dm",
+    "bpm": 88
+  },
+  {
+    "slug": "sorriso-de-cristal",
+    "titulo": "Sorriso de cristal",
+    "compositor": "Erika Rego",
+    "genero": "Choro",
+    "tom": "F",
+    "bpm": 84
+  },
+  {
+    "slug": "tenebroso",
+    "titulo": "Tenebroso",
+    "compositor": "Ernesto Nazareth",
+    "genero": "Tango brasileiro",
+    "tom": "F",
+    "bpm": 80
+  },
+  {
+    "slug": "terna-saudade",
+    "titulo": "Terna saudade (Por um beijo)",
+    "compositor": "Anacleto de Medeiros e Catulo da Paixão Cearense",
+    "genero": "Valsa",
+    "tom": "D",
+    "bpm": 132
   },
   {
     "slug": "ternura",
@@ -1520,12 +1608,28 @@
     "bpm": 90
   },
   {
+    "slug": "treme-treme",
+    "titulo": "Treme-treme",
+    "compositor": "Jacob do Bandolim",
+    "genero": "Choro",
+    "tom": "C",
+    "bpm": 96
+  },
+  {
     "slug": "tres-estrelinhas",
     "titulo": "Três estrelinhas",
     "compositor": "Anacleto de Medeiros e Guimarães Martins",
     "genero": "Choro",
     "tom": "Dm",
     "bpm": 76
+  },
+  {
+    "slug": "tristezas-de-um-violao",
+    "titulo": "Tristezas de um violão",
+    "compositor": "Garoto",
+    "genero": "Choro",
+    "tom": "Am",
+    "bpm": 72
   },
   {
     "slug": "triunfando",
@@ -1542,6 +1646,22 @@
     "genero": "Choro",
     "tom": "Am",
     "bpm": 152
+  },
+  {
+    "slug": "tudo-danca",
+    "titulo": "Tudo dança",
+    "compositor": "Bonfiglio de Oliveira",
+    "genero": "Choro",
+    "tom": "D",
+    "bpm": 92
+  },
+  {
+    "slug": "tupinamba",
+    "titulo": "Tupinambá",
+    "compositor": "Ernesto Nazareth",
+    "genero": "Tango brasileiro",
+    "tom": "C",
+    "bpm": 84
   },
   {
     "slug": "um-a-zero",
@@ -1561,11 +1681,19 @@
   },
   {
     "slug": "urubata",
-    "titulo": "Urubatã",
+    "titulo": "Urubatã (dueto)",
     "compositor": "Pixinguinha e Benedito Lacerda",
     "genero": "Choro",
     "tom": "Am",
     "bpm": 80
+  },
+  {
+    "slug": "urubatan",
+    "titulo": "Urubatan",
+    "compositor": "Pixinguinha e Benedito Lacerda",
+    "genero": "Choro",
+    "tom": "Am",
+    "bpm": 92
   },
   {
     "slug": "valsa-da-noite",
@@ -1574,6 +1702,14 @@
     "genero": "Valsa",
     "tom": "G",
     "bpm": 130
+  },
+  {
+    "slug": "valsa-dos-anjos",
+    "titulo": "Valsa dos anjos",
+    "compositor": "Antonio Adolfo e Paulinho Tapajós",
+    "genero": "Valsa",
+    "tom": "G",
+    "bpm": 126
   },
   {
     "slug": "ve-se-gostas",
@@ -1592,11 +1728,35 @@
     "bpm": 66
   },
   {
+    "slug": "visitando-recife",
+    "titulo": "Visitando Recife",
+    "compositor": "Canhoto da Paraíba",
+    "genero": "Choro",
+    "tom": "F",
+    "bpm": 92
+  },
+  {
+    "slug": "voltei-ao-meu-lugar",
+    "titulo": "Voltei ao meu lugar",
+    "compositor": "Carioca",
+    "genero": "Choro",
+    "tom": "F",
+    "bpm": 80
+  },
+  {
     "slug": "vou-vivendo",
     "titulo": "Vou vivendo",
     "compositor": "Pixinguinha e Benedito Lacerda",
     "genero": "Choro",
     "tom": "F",
     "bpm": 88
+  },
+  {
+    "slug": "zinha",
+    "titulo": "Zinha",
+    "compositor": "Patápio Silva",
+    "genero": "Polca",
+    "tom": "D",
+    "bpm": 96
   }
 ]

@@ -1,0 +1,52 @@
+# Transcrição: o formato está explicado em js/gravura.js
+armadura: 0=-1
+abre: 1 18
+fecha: 16 33
+dupla: 14 34
+casa1: 16 33
+casa2: 17 34
+letras: 1=A 18=B
+segno: 1
+paracoda: 14
+coda: 35
+fim: 1
+textos: 34=D.S._al_Coda
+ordem: A 0-16 | A 1-15 17 | B 18-33 | B 18-32 34 | A 1-14 | Coda 35-36
+
+0 | rs C4s D4s C4s | rq | -
+1 | F3e F4s E4s Eb4e. Bb3s | / | F F7
+2 | D4s F4s Ab4s Bb4s C5e E4s G4s | / | Bb7
+3 | Bb4s C5s D5s E5s F5s G5s A5s E5s | / | C7
+4 | D5s C5s A4s F4s~ F4s C4s D4s C4s | / | F C7
+5 | F3s C4s D4s E4s F4e. C#4s | / | F
+6 | E4s F#4s A4s C#5s E5s E3s A3s B3s | / | A
+7 | D4s D#4s E4s G#4s B4s C#5s E5s C#5s | / | E7
+8 | B4e A4s G4s~ G4s C4s D4s C4s | / | A C7
+9 | F3e F4s E4s Eb4e. Bb3s | / | F F7
+10 | D4s F4s Ab4s Bb4s C5e E4s G4s | / | Bb7
+11 | Bb4s C5s D5s E5s F5s G5s A5s E5s | / | C7
+12 | D5s C5s A4s F4s Eb4e. A5s~ | / | F F7
+13 | A5s G5s A5s G5s C6e. A5s | / | Bb7M C/Bb
+14 | G5s F5s G5s F5s E5e D5s Db5s | / | F/A Bb°(b13)
+15 | C5s Bb4s C5s E5s A5s G5s E5s C5s | / | Gm7 C7
+16 | F5s C4e C4s C4s C4s D4s C4s | / | F C7
+17 | A4+C5+F5s rs A4+C5+F5s rs A3s Bb3s B3s C#4s | xe xe rq | F
+18 | D4s E4s F4s A4s B4s E4s F4s F#4s | / | Dm Dm6
+19 | G4s A4s Bb4s C#5s E5s F#4s G4s A4s | / | Gm Gm6
+20 | Bb4s C#5s E5s G5s C6e. Bb5s | / | A7 A7(b13)
+21 | A5q~ A5s A5s G5s F5s | / | Dm
+22 | A5s D5s E5s D5s A4s F4s G4s G#4s | / | Dm Bm7(b5)
+23 | A4s B4s C5s E5s B4s B4s C5s C#5s | / | Am Am(add9)
+24 | D5s E5s F5s G#5s E6e D6s G5s | / | E7
+25 | A5s C#6s G5+A5+E6e rs A4s Bb4s B4s | / | A7
+26 | C5h ; rs D5s Eb5s F#5s D6e C6s G4s | / | D7(b9)
+27 | Bb4s D5s A5e rs G4s G#4s A4s | / | Gm7(9)
+28 | Bb4h ; rs C5s D5s E5s C6e Bb5s F4s | / | C7
+29 | A4s C5s G5e rs F4s F#4s G4s | / | F7(9)
+30 | Ab4h ; rs Bb4s C5s D5s Bb5e Ab5s Eb4s | / | Bb7
+31 | G4s Bb4s F5e rs Eb4s F4s F#4s | / | Eb7(9)
+32 | G4h ; rs A4s Bb4s C#5s E5s C#5s E5s C#5s | / | A7
+33 | D5q A3s Bb3s B3s C#4s | / | Dm A7
+34 | D5q rs C4s D4s C4s | / | Dm C7
+35 | C5s Bb4s C5s E5s A5s G5s F5e~ | / | Gm7 C7
+36 | F5s C4s D4s C4s Eb4+A4+C5+F5q | / | F F7
