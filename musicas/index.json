@@ -666,6 +666,51 @@
     "bpm": 68
   },
   {
+    "slug": "negrinha",
+    "titulo": "Negrinha",
+    "compositor": "Joubert de Carvalho",
+    "genero": "Choro",
+    "fonte": "Songbook Choro, vol. 3, p. 142–143",
+    "tom": "Cm",
+    "bpm": 84
+  },
+  {
+    "slug": "no-coreto",
+    "titulo": "No coreto",
+    "compositor": "Pedro Amorim",
+    "genero": "Choro",
+    "fonte": "Songbook Choro, vol. 3, p. 144–145",
+    "tom": "C",
+    "bpm": 92
+  },
+  {
+    "slug": "no-na-garganta",
+    "titulo": "Nó na garganta",
+    "compositor": "Guinga",
+    "genero": "Choro",
+    "fonte": "Songbook Choro, vol. 3, p. 146–147",
+    "tom": "Cm",
+    "bpm": 66
+  },
+  {
+    "slug": "num-bate-papo",
+    "titulo": "Num bate-papo",
+    "compositor": "Índio do Cavaquinho",
+    "genero": "Choro",
+    "fonte": "Songbook Choro, vol. 3, p. 148–149",
+    "tom": "G",
+    "bpm": 88
+  },
+  {
+    "slug": "numa-seresta",
+    "titulo": "Numa seresta",
+    "compositor": "Luiz Americano",
+    "genero": "Choro",
+    "fonte": "Songbook Choro, vol. 3, p. 150–151",
+    "tom": "G",
+    "bpm": 76
+  },
+  {
     "slug": "o-gato-e-o-canario",
     "titulo": "O gato e o canário",
     "compositor": "Pixinguinha e Benedito Lacerda",
@@ -684,6 +729,60 @@
     "bpm": 110
   },
   {
+    "slug": "pardal-embriagado",
+    "titulo": "Pardal embriagado",
+    "compositor": "Patrocínio Gomes",
+    "genero": "Choro",
+    "fonte": "Songbook Choro, vol. 3, p. 152–153",
+    "tom": "C",
+    "bpm": 92
+  },
+  {
+    "slug": "perigoso",
+    "titulo": "Perigoso",
+    "compositor": "Orlando Silveira e Esmeraldino Salles",
+    "genero": "Choro",
+    "fonte": "Songbook Choro, vol. 3, p. 154–155",
+    "tom": "G",
+    "bpm": 72
+  },
+  {
+    "slug": "pimpolho",
+    "titulo": "Pimpolho",
+    "compositor": "José Paulo",
+    "genero": "Choro",
+    "fonte": "Songbook Choro, vol. 3, p. 156–157",
+    "tom": "D",
+    "bpm": 88
+  },
+  {
+    "slug": "pitoresco",
+    "titulo": "Pitoresco",
+    "compositor": "Guio de Morais",
+    "genero": "Choro",
+    "fonte": "Songbook Choro, vol. 3, p. 158–159",
+    "tom": "F",
+    "bpm": 84
+  },
+  {
+    "slug": "pra-dois-amores",
+    "titulo": "Pra dois amores",
+    "compositor": "Dininho e Celsinho Silva",
+    "genero": "Choro",
+    "fonte": "Songbook Choro, vol. 3, p. 160–161",
+    "tom": "Em",
+    "bpm": 116
+  },
+  {
+    "slug": "praca-sete",
+    "titulo": "Praça Sete",
+    "compositor": "Dino",
+    "genero": "Choro",
+    "fonte": "Songbook Choro, vol. 3, p. 162–163",
+    "tom": "E",
+    "bpm": 144
+  },
+  {
     "slug": "primeiro-amor",
     "titulo": "Primeiro amor",
     "compositor": "Patápio Silva",
@@ -700,6 +799,51 @@
     "fonte": "Choro duetos: Pixinguinha e Benedito Lacerda, vol. 1",
     "tom": "F",
     "bpm": 96
+  },
+  {
+    "slug": "queixumes",
+    "titulo": "Queixumes",
+    "compositor": "Avena de Castro",
+    "genero": "Choro",
+    "fonte": "Songbook Choro, vol. 3, p. 166–167",
+    "tom": "C",
+    "bpm": 66
+  },
+  {
+    "slug": "rapaziada-do-braz",
+    "titulo": "Rapaziada do Braz",
+    "compositor": "Alberto Marino",
+    "genero": "Valsa",
+    "fonte": "Songbook Choro, vol. 3, p. 168–169",
+    "tom": "Dm",
+    "bpm": 150
+  },
+  {
+    "slug": "ruth",
+    "titulo": "Ruth",
+    "compositor": "Antonio Gismonti",
+    "genero": "Valsa",
+    "fonte": "Songbook Choro, vol. 3, p. 170–171",
+    "tom": "Cm",
+    "bpm": 160
+  },
+  {
+    "slug": "sai-da-frente",
+    "titulo": "Sai da frente",
+    "compositor": "Abel Ferreira",
+    "genero": "Choro",
+    "fonte": "Songbook Choro, vol. 3, p. 172–173",
+    "tom": "Dm",
+    "bpm": 92
+  },
+  {
+    "slug": "samba-de-morro",
+    "titulo": "Samba de morro",
+    "compositor": "Altamiro Carrilho",
+    "genero": "Choro",
+    "fonte": "Songbook Choro, vol. 3, p. 174–175",
+    "tom": "C",
+    "bpm": 92
   },
   {
     "slug": "santinha",
