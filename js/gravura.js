@@ -32,7 +32,7 @@ const iguais=(a,b)=>a.length===b.length&&a.every((p,i)=>midiDe(p)===midiDe(b[i])
 const passo=p=>7*p[2]+IDX[p[0]],segundas=ps=>ps.some(p=>ps.some(q=>passo(q)-passo(p)===1)); // notas vizinhas não cabem na mesma coluna
 const midiDe=p=>12*(p[2]+1)+SEMI[p[0]]+p[1],temF=x=>'qhw'.includes(x.f);
 const VOZES=['m','m2','b','b2'],soa=x=>x.ps.length>0||x.x; // m2 e b2: segunda voz de cada pauta
-const TENSAO={'4':5,'b5':6,'#5':8,'b9':1,'9':2,'#9':3,'add9':2,'#11':6,'b13':8,'13':9,'6':9,'7M':11};
+const TENSAO={'4':5,'11':5,'b5':6,'#5':8,'b9':1,'9':2,'#9':3,'add9':2,'#11':6,'b13':8,'13':9,'6':9,'7M':11};
 
 function abertura(a){
   a=a.split('/')[0];if(ACORDES[a])return ACORDES[a];

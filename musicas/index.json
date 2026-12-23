@@ -234,6 +234,96 @@
     "bpm": 66
   },
   {
+    "slug": "chorei",
+    "titulo": "Chorei",
+    "compositor": "Pixinguinha e Benedito Lacerda",
+    "genero": "Choro",
+    "fonte": "Songbook Choro, vol. 3, p. 54–55",
+    "tom": "F",
+    "bpm": 88
+  },
+  {
+    "slug": "chorinho-da-vovo",
+    "titulo": "Chorinho da vovó",
+    "compositor": "Gilson Peranzzetta",
+    "genero": "Choro",
+    "fonte": "Songbook Choro, vol. 3, p. 56–57",
+    "tom": "F",
+    "bpm": 84
+  },
+  {
+    "slug": "choro-academico",
+    "titulo": "Choro acadêmico",
+    "compositor": "Nonato Luiz",
+    "genero": "Choro",
+    "fonte": "Songbook Choro, vol. 3, p. 58–59",
+    "tom": "D",
+    "bpm": 88
+  },
+  {
+    "slug": "choro-bandido",
+    "titulo": "Choro bandido",
+    "compositor": "Edu Lobo e Chico Buarque",
+    "genero": "Choro-canção",
+    "fonte": "Songbook Choro, vol. 3, p. 60–61",
+    "tom": "D",
+    "bpm": 112
+  },
+  {
+    "slug": "choro-da-saudade",
+    "titulo": "Choro da saudade",
+    "compositor": "Agustín Barrios",
+    "genero": "Choro",
+    "fonte": "Songbook Choro, vol. 3, p. 62–63",
+    "tom": "Gm",
+    "bpm": 76
+  },
+  {
+    "slug": "choro-de-mae",
+    "titulo": "Choro de mãe",
+    "compositor": "Wagner Tiso",
+    "genero": "Choro-canção",
+    "fonte": "Songbook Choro, vol. 3, p. 64–67",
+    "tom": "D",
+    "bpm": 120
+  },
+  {
+    "slug": "choro-novo-em-do",
+    "titulo": "Choro novo em Dó",
+    "compositor": "Waldyr Azevedo",
+    "genero": "Choro",
+    "fonte": "Songbook Choro, vol. 3, p. 68–69",
+    "tom": "C",
+    "bpm": 92
+  },
+  {
+    "slug": "choro-pro-ze",
+    "titulo": "Choro pro Zé",
+    "compositor": "Guinga e Aldir Blanc",
+    "genero": "Choro",
+    "fonte": "Songbook Choro, vol. 3, p. 70–71",
+    "tom": "Cm",
+    "bpm": 72
+  },
+  {
+    "slug": "choro-triste",
+    "titulo": "Choro triste",
+    "compositor": "Rogério Souza",
+    "genero": "Choro",
+    "fonte": "Songbook Choro, vol. 3, p. 74–75",
+    "tom": "Dm",
+    "bpm": 76
+  },
+  {
+    "slug": "choros-n-1",
+    "titulo": "Choros nº 1",
+    "compositor": "Heitor Villa-Lobos",
+    "genero": "Choro",
+    "fonte": "Songbook Choro, vol. 3, p. 72–73",
+    "tom": "Em",
+    "bpm": 84
+  },
+  {
     "slug": "cochichando",
     "titulo": "Cochichando",
     "compositor": "Pixinguinha, João de Barro e Alberto Ribeiro",
@@ -243,6 +333,15 @@
     "bpm": 82
   },
   {
+    "slug": "conversa-mole",
+    "titulo": "Conversa mole",
+    "compositor": "Radamés Gnattali",
+    "genero": "Choro",
+    "fonte": "Songbook Choro, vol. 3, p. 76–77",
+    "tom": "D",
+    "bpm": 92
+  },
+  {
     "slug": "coracao-que-sente",
     "titulo": "Coração que sente",
     "compositor": "Ernesto Nazareth",
@@ -250,6 +349,33 @@
     "fonte": "Songbook Choro, vol. 3, p. 78–79",
     "tom": "C",
     "bpm": 126
+  },
+  {
+    "slug": "cuidado-colega",
+    "titulo": "Cuidado colega",
+    "compositor": "Pixinguinha e Benedito Lacerda",
+    "genero": "Choro",
+    "fonte": "Songbook Choro, vol. 3, p. 80–81",
+    "tom": "C",
+    "bpm": 92
+  },
+  {
+    "slug": "danca-do-urso",
+    "titulo": "Dança do urso",
+    "compositor": "Candinho",
+    "genero": "Choro",
+    "fonte": "Songbook Choro, vol. 3, p. 82–83",
+    "tom": "C",
+    "bpm": 92
+  },
+  {
+    "slug": "davilicenca",
+    "titulo": "Davilicença",
+    "compositor": "Moraes Moreira e Armandinho",
+    "genero": "Choro",
+    "fonte": "Songbook Choro, vol. 3, p. 84–85",
+    "tom": "C",
+    "bpm": 96
   },
   {
     "slug": "descendo-a-serra",
@@ -270,6 +396,42 @@
     "bpm": 96
   },
   {
+    "slug": "doce-melodia",
+    "titulo": "Doce melodia",
+    "compositor": "Abel Ferreira",
+    "genero": "Choro",
+    "fonte": "Songbook Choro, vol. 3, p. 86–87",
+    "tom": "Eb",
+    "bpm": 72
+  },
+  {
+    "slug": "e-do-que-ha",
+    "titulo": "É do que há",
+    "compositor": "Luiz Americano",
+    "genero": "Choro",
+    "fonte": "Songbook Choro, vol. 3, p. 88–89",
+    "tom": "Am",
+    "bpm": 84
+  },
+  {
+    "slug": "e-segredo",
+    "titulo": "É segredo",
+    "compositor": "Viriato Figueira",
+    "genero": "Choro",
+    "fonte": "Songbook Choro, vol. 3, p. 90–91",
+    "tom": "C",
+    "bpm": 84
+  },
+  {
+    "slug": "ecos",
+    "titulo": "Ecos",
+    "compositor": "Joel Nascimento",
+    "genero": "Choro",
+    "fonte": "Songbook Choro, vol. 3, p. 92–93",
+    "tom": "Dm",
+    "bpm": 66
+  },
+  {
     "slug": "ele-e-eu",
     "titulo": "Ele e eu",
     "compositor": "Pixinguinha e Benedito Lacerda",
@@ -277,6 +439,15 @@
     "fonte": "Choro duetos: Pixinguinha e Benedito Lacerda, vol. 2",
     "tom": "F",
     "bpm": 104
+  },
+  {
+    "slug": "enigma",
+    "titulo": "Enigma",
+    "compositor": "Garoto",
+    "genero": "Choro",
+    "fonte": "Songbook Choro, vol. 3, p. 94–95",
+    "tom": "Am",
+    "bpm": 72
   },
   {
     "slug": "escovado",
