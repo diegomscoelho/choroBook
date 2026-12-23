@@ -11,7 +11,7 @@ Pauta:     R = compasso de pausa, S = pausa também da cifra, =5 = igual ao comp
            no baixo, "/" = só cifra (toca um baixo simples), "-" = só cifra, sem baixo na partitura.
 Cifra:     o 1º acorde vale do início; os outros levam o tempo: "Fm Bbm7@1 Eb7@2".
            Sem @, em 2/4, o 2º acorde entra no 2º tempo. "-" = sem acompanhamento.
-Cabeçalho: compasso (2, 3 ou 4 tempos; 4 = 2/2; sem ele, 2; "2 37=3 38=2" muda no meio), armadura (compasso=sustenidos, ou bemóis com sinal de menos),
+Cabeçalho: compasso (2, 3 ou 4 tempos; 4 = 2/2; 1.5 = 3/8; sem ele, 2; "2 37=3 38=2" muda no meio), armadura (compasso=sustenidos, ou bemóis com sinal de menos),
            ordem (partes e compassos na ordem em que tocam), linhas (opcional: primeiro compasso de cada linha),
            abre/fecha (ritornelos), dupla, casa1, casa2, letras, segno, paracoda, paraestrela (sem ela, junto do paracoda), estrela, coda, textos,
            fim (tempo em que o último compasso para).
@@ -147,7 +147,7 @@ class Desenho{
   armadura(n){return this.arm.filter(([k])=>k<=n).at(-1)[1]}
   mudaTempo(n){return n!==this.primeiro&&this.comp.get(n).tc!==this.comp.get(n-1).tc}
   poeTempo(x,ys,tc){const corta=tc===4;
-    for(const y0 of ys)for(const[q,dy]of[[corta?'2':String(tc),2],[corta?'2':'4',4]])
+    for(const y0 of ys)for(const[q,dy]of[[corta?'2':String(tc%1?tc*2:tc),2],[corta?'2':tc%1?'8':'4',4]])
       if('t'+q in GL)this.g('t'+q,x,y0+dy);else this.letra(q,x,y0+dy-.08,2.75,'font-family="serif" font-weight="900"')}
   /* sinais da mudança de armadura no compasso n: bequadros do que caiu e armadura nova */
   troca(n){
@@ -397,6 +397,7 @@ function tocar({cab,comp},num){
       const secos=secosDe(c),corta=secos[0]?.t<1&&c.b.every(x=>!x.ps.length)?0:Math.min(99,...secos.map(x=>x.t)); // ritmo que começa com pausa curta: ela cala o acompanhamento
       if(TC===2){golpes=[0,1].flatMap(t=>(ultimo&&!cab.fim?[0]:[0,.25,.75]).map(g=>[t+g,.25]));baixos=[[0,.875],[1,.875]]}
       else if(TC===3){golpes=ultimo?[[0,.8]]:[[1,.6],[2,.6]];baixos=[[0,1]]}
+      else if(TC===1.5){golpes=ultimo?[[0,.4]]:[[.5,.3],[1,.3]];baixos=[[0,.5]]}
       else{golpes=[[1,.7],[3,.7]];baixos=[[0,.9],[2,.9]]}
       const base=baixos.map(b=>b[0]);baixos.push(...c.c.filter(([t])=>!base.includes(t)).map(([t])=>[t,.5]));
       golpes=[...golpes.filter(g=>g[0]<corta),...secos.map(x=>[x.t,x.d])];
@@ -421,7 +422,7 @@ export function midi(D){
     ev.sort((a,b)=>a[0]-b[0]||a[1]-b[1]||a[2][0]-b[2][0]||a[2][1]-b[2][1]);
     const d=[];let ant=0;for(const[t,,e]of ev){d.push(...vlq(t-ant),...e);ant=t}
     d.push(0,255,47,0);return[...B('MTrk'),...be(d.length,4),...d]};
-  const TC=D.tempos,out=[bloco([[0,0,[255,81,3,...be(Math.round(6e7/D.bpm),3)]],[0,0,[255,88,4,TC===4?2:TC,TC===4?1:2,24,8]],...D.tb.flatMap((t,i)=>t===(D.tb[i-1]??TC)?[]:[[Math.round(D.bt[i]*480),0,[255,88,4,t===4?2:t,t===4?1:2,24,8]]])])];
+  const TC=D.tempos,out=[bloco([[0,0,[255,81,3,...be(Math.round(6e7/D.bpm),3)]],[0,0,[255,88,4,TC===4?2:TC,TC===4?1:2,24,8]],...D.tb.flatMap((t,i)=>t===(D.tb[i-1]??TC)?[]:[[Math.round(D.bt[i]*480),0,[255,88,4,t===4?2:t%1?t*2:t,t===4?1:t%1?3:2,24,8]]])])];
   [['Melodia',71,D.m],['Violao 7 cordas',24,D.b],['Cifra',24,D.c]].forEach(([nome,prog,ns],ch)=>{
     const ev=[[0,0,[255,3,nome.length,...B(nome)]],[0,0,[192|ch,prog]]];
     for(const[t,d,m,v]of ns){const a=Math.round(t*480);ev.push([a,2,[144|ch,m,Math.round(v*120)]],[Math.max(a+1,Math.round((t+d)*480)-8),1,[128|ch,m,0]])}

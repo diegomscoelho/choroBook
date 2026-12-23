@@ -450,6 +450,15 @@
     "bpm": 72
   },
   {
+    "slug": "entao-chora-bandolim",
+    "titulo": "Então, chora bandolim!",
+    "compositor": "Luiz Otávio Braga",
+    "genero": "Choro",
+    "fonte": "Songbook Choro, vol. 3, p. 96–97",
+    "tom": "Am",
+    "bpm": 80
+  },
+  {
     "slug": "escovado",
     "titulo": "Escovado",
     "compositor": "Ernesto Nazareth",
@@ -457,6 +466,33 @@
     "fonte": "Songbook Choro, vol. 3, p. 98–99",
     "tom": "A",
     "bpm": 80
+  },
+  {
+    "slug": "eu-sou-do-barulho",
+    "titulo": "Eu sou do barulho",
+    "compositor": "Carolina Cardoso de Menezes",
+    "genero": "Choro",
+    "fonte": "Songbook Choro, vol. 3, p. 100–101",
+    "tom": "C",
+    "bpm": 92
+  },
+  {
+    "slug": "flor-do-abacate",
+    "titulo": "Flor do abacate",
+    "compositor": "Álvaro Sandim",
+    "genero": "Polca",
+    "fonte": "Songbook Choro, vol. 3, p. 102–103",
+    "tom": "C",
+    "bpm": 92
+  },
+  {
+    "slug": "gargalhada",
+    "titulo": "Gargalhada",
+    "compositor": "Pixinguinha",
+    "genero": "Choro",
+    "fonte": "Songbook Choro, vol. 3, p. 104–105",
+    "tom": "C",
+    "bpm": 104
   },
   {
     "slug": "gaucho",
@@ -468,6 +504,33 @@
     "bpm": 84
   },
   {
+    "slug": "gostosinho",
+    "titulo": "Gostosinho",
+    "compositor": "Jacob do Bandolim",
+    "genero": "Choro",
+    "fonte": "Songbook Choro, vol. 3, p. 108–109",
+    "tom": "F",
+    "bpm": 92
+  },
+  {
+    "slug": "impressoes-do-choro",
+    "titulo": "Impressões do choro",
+    "compositor": "Leandro Braga",
+    "genero": "Choro",
+    "fonte": "Songbook Choro, vol. 3, p. 110–111",
+    "tom": "Cm",
+    "bpm": 72
+  },
+  {
+    "slug": "ingenuo",
+    "titulo": "Ingênuo",
+    "compositor": "Pixinguinha e Benedito Lacerda",
+    "genero": "Choro",
+    "fonte": "Songbook Choro, vol. 3, p. 112–113",
+    "tom": "F",
+    "bpm": 66
+  },
+  {
     "slug": "lingua-de-preto",
     "titulo": "Língua de preto",
     "compositor": "Honorino Lopes",
@@ -477,6 +540,42 @@
     "bpm": 94
   },
   {
+    "slug": "lua-joa",
+    "titulo": "Luá, joá",
+    "compositor": "Sebastião Tapajós",
+    "genero": "Choro",
+    "fonte": "Songbook Choro, vol. 3, p. 114–115",
+    "tom": "D",
+    "bpm": 92
+  },
+  {
+    "slug": "magoado",
+    "titulo": "Magoado",
+    "compositor": "Dilermando Reis",
+    "genero": "Choro",
+    "fonte": "Songbook Choro, vol. 3, p. 116–117",
+    "tom": "Am",
+    "bpm": 88
+  },
+  {
+    "slug": "magoas-de-cavaquinho",
+    "titulo": "Mágoas de cavaquinho",
+    "compositor": "Waldyr Azevedo",
+    "genero": "Choro",
+    "fonte": "Songbook Choro, vol. 3, p. 118–119",
+    "tom": "Gm",
+    "bpm": 66
+  },
+  {
+    "slug": "marceneiro-paulo",
+    "titulo": "Marceneiro Paulo",
+    "compositor": "Hélio Delmiro",
+    "genero": "Choro",
+    "fonte": "Songbook Choro, vol. 3, p. 120–121",
+    "tom": "Dm",
+    "bpm": 72
+  },
+  {
     "slug": "matuto",
     "titulo": "Matuto",
     "compositor": "Ernesto Nazareth",
@@ -484,6 +583,69 @@
     "fonte": "Choro duetos: Pixinguinha e Benedito Lacerda, vol. 2",
     "tom": "G",
     "bpm": 88
+  },
+  {
+    "slug": "melancolia",
+    "titulo": "Melancolia",
+    "compositor": "Luiz Eça",
+    "genero": "Choro",
+    "fonte": "Songbook Choro, vol. 3, p. 122–123",
+    "tom": "A",
+    "bpm": 72
+  },
+  {
+    "slug": "meu-chorinho",
+    "titulo": "Meu chorinho",
+    "compositor": "Jonas Silva",
+    "genero": "Choro",
+    "fonte": "Songbook Choro, vol. 3, p. 124–125",
+    "tom": "Dm",
+    "bpm": 84
+  },
+  {
+    "slug": "meu-tempo-de-garoto",
+    "titulo": "Meu tempo de garoto",
+    "compositor": "Cristovão Bastos e Paulinho da Viola",
+    "genero": "Choro",
+    "fonte": "Songbook Choro, vol. 3, p. 126–127",
+    "tom": "G",
+    "bpm": 88
+  },
+  {
+    "slug": "minha-gente",
+    "titulo": "Minha gente",
+    "compositor": "Pixinguinha",
+    "genero": "Choro",
+    "fonte": "Songbook Choro, vol. 3, p. 128–131",
+    "tom": "C",
+    "bpm": 84
+  },
+  {
+    "slug": "mitsuru-do-cavaco",
+    "titulo": "Mitsuru do cavaco",
+    "compositor": "Henrique Cazes",
+    "genero": "Choro",
+    "fonte": "Songbook Choro, vol. 3, p. 132–133",
+    "tom": "C",
+    "bpm": 88
+  },
+  {
+    "slug": "moleque-ronaldinho",
+    "titulo": "Moleque Ronaldinho",
+    "compositor": "Reco e Augusto Cezar",
+    "genero": "Choro",
+    "fonte": "Songbook Choro, vol. 3, p. 134–135",
+    "tom": "E",
+    "bpm": 84
+  },
+  {
+    "slug": "musicos-e-poetas",
+    "titulo": "Músicos e poetas",
+    "compositor": "Sivuca",
+    "genero": "Choro",
+    "fonte": "Songbook Choro, vol. 3, p. 136–137",
+    "tom": "G",
+    "bpm": 92
   },
   {
     "slug": "nao-gostei-de-seus-modos",
