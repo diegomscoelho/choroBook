@@ -1,0 +1,40 @@
+# Transcrição: o formato está explicado em js/gravura.js
+compasso: 4
+armadura: 1=0 19=3
+abre: 9 19
+fecha: 8 16 26
+dupla: 7 17 18
+casa1: 16
+casa2: 17
+letras: 1=A 9=B 19=C
+paracoda: 7
+coda: 18
+textos: 8=Fim 17=D.C.,_depois_⊕ 26=D.C._al_Fim
+ordem: A 1-8 | A 1-8 | B 9-16 | B 9-15 17 | A 1-7 18 | C 19-26 | C 19-26 | A 1-8
+
+1 | E5e A4e A4e B4e C5e D5s C5s B4e A4e | / | Am
+2 | G5e F5e D5e E5e F5h | rh re B2e C3e D3e | Dm
+3 | G#5e E5e E5e F#5e G#5e A5e B5e C6e | E3q rq rh | E7
+4 | B5e A5e E5e B5e A5h | rh re A2e B2e C#3e | Am
+5 | G5e F5e D5e E5e F5h | D3q rq B2e C3e D3e B2e | Dm
+6 | F5e E5e C5e D5e E5h | C3q rq A2e B2e C3e A2e | Am/C
+7 | E5e D5e B4e C5e E5e D5e B4e C5e | B2q rq rh | E7/B
+8 | A4e C5e E5e C5e A5q rq | xh xq rq | Am
+9 | A5e G5e B4e D5e G5q. A5e | / | G7
+10 | A5e G5e C5e E5e G5q. F5e | rh re C3e B2e A2e | C
+11 | F5e E5e G#4e B4e F5e E5e G#4e B4e | G#2q rq rh | E7/G#
+12 | F5e E5e A4e C5e E5h | rh re A2e G#2e G2e | Am
+13 | E5e D5e F4e A4e D5q. E5e | F2q rq rh | Dm/F
+14 | D5e C5e E4e G4e C5q. D5e | / | C
+15 | C5e B4e D4e E4e F4e G4e A4e B4e | / | G7
+16 | C5e B4e C5e D5e E5e F5e F#5e G5e | xw | C
+17 | C5e G4e E5e G4e C5q rq | xq xq xq xq | C G7@1 C@2 E7@3
+18 | A4e C5e E5e C5e A5q rq | xh xq rq | Am
+19 | A5e C#5e B#4e C#5e E5q. F#5e | / | A F#m@2
+20 | F#5e E5e D5e B4e G#4h | rh re E2e F#2e G#2e | Bm7 E7@2
+21 | B4e A4e G#4e A4e D5e C5e B4e A4e | A2q rq rh | Am C7@2 F7@3
+22 | A4e G#4e B4e G#4e E4e E5e F#5e G#5e | / | E7
+23 | A5e C#5e B#4e C#5e G5q. F#5e | / | A A#°@2
+24 | E5e D5e C#5e D5e F4q. D5e | / | Bm Dm/F@2
+25 | C#5e E5e E5e C#5e B4e D5e D5e B4e | xh xq xq | A B7@2 E7@3
+26 | A4e C#5e E5e C#5e A5q rq | xh xq rq | A

@@ -744,6 +744,54 @@
     "bpm": 60
   },
   {
+    "slug": "expansiva",
+    "titulo": "Expansiva",
+    "compositor": "Ernesto Nazareth",
+    "genero": "Valsa",
+    "tom": "D",
+    "bpm": 150
+  },
+  {
+    "slug": "faceira",
+    "titulo": "Faceira",
+    "compositor": "Ernesto Nazareth",
+    "genero": "Valsa",
+    "tom": "G",
+    "bpm": 150
+  },
+  {
+    "slug": "fala-baixinho",
+    "titulo": "Fala baixinho",
+    "compositor": "Pixinguinha e Hermínio Bello de Carvalho",
+    "genero": "Choro-canção",
+    "tom": "Bb",
+    "bpm": 66
+  },
+  {
+    "slug": "feia",
+    "titulo": "Feia",
+    "compositor": "Jacob do Bandolim",
+    "genero": "Valsa",
+    "tom": "D",
+    "bpm": 140
+  },
+  {
+    "slug": "flamengo",
+    "titulo": "Flamengo",
+    "compositor": "Bonfiglio de Oliveira",
+    "genero": "Choro",
+    "tom": "G",
+    "bpm": 88
+  },
+  {
+    "slug": "flausina",
+    "titulo": "Flausina",
+    "compositor": "Pedro Galdino",
+    "genero": "Choro",
+    "tom": "F",
+    "bpm": 84
+  },
+  {
     "slug": "flor-do-abacate",
     "titulo": "Flor do abacate",
     "compositor": "Álvaro Sandim",
@@ -768,12 +816,52 @@
     "bpm": 84
   },
   {
+    "slug": "gingando-no-choro",
+    "titulo": "Gingando no choro",
+    "compositor": "Jorge Cardoso",
+    "genero": "Choro",
+    "tom": "G",
+    "bpm": 92
+  },
+  {
     "slug": "gostosinho",
     "titulo": "Gostosinho",
     "compositor": "Jacob do Bandolim",
     "genero": "Choro",
     "tom": "F",
     "bpm": 92
+  },
+  {
+    "slug": "homenagem-a-velha-guarda",
+    "titulo": "Homenagem à Velha Guarda",
+    "compositor": "Sivuca e Paulo César Pinheiro",
+    "genero": "Choro",
+    "tom": "F",
+    "bpm": 84
+  },
+  {
+    "slug": "iara",
+    "titulo": "Iara (Rasga o coração)",
+    "compositor": "Anacleto de Medeiros e Catulo da Paixão Cearense",
+    "genero": "Schottisch",
+    "tom": "Am",
+    "bpm": 132
+  },
+  {
+    "slug": "igreja-da-penha",
+    "titulo": "Igreja da Penha",
+    "compositor": "Guinga",
+    "genero": "Valsa",
+    "tom": "F",
+    "bpm": 92
+  },
+  {
+    "slug": "imaginaria",
+    "titulo": "Imaginária",
+    "compositor": "Mário Sève e Suely Mesquita",
+    "genero": "Choro",
+    "tom": "Gm",
+    "bpm": 176
   },
   {
     "slug": "impressoes-do-choro",
@@ -790,6 +878,38 @@
     "genero": "Choro",
     "tom": "F",
     "bpm": 66
+  },
+  {
+    "slug": "intrigas-no-boteco-do-padilha",
+    "titulo": "Intrigas no Boteco do Padilha",
+    "compositor": "Luiz Americano",
+    "genero": "Choro",
+    "tom": "Bb",
+    "bpm": 96
+  },
+  {
+    "slug": "joquei-de-elefante",
+    "titulo": "Jóquei de elefante",
+    "compositor": "Dante Santoro",
+    "genero": "Choro",
+    "tom": "C",
+    "bpm": 100
+  },
+  {
+    "slug": "jurity",
+    "titulo": "Jurity",
+    "compositor": "Raul Silva",
+    "genero": "Choro",
+    "tom": "Dm",
+    "bpm": 96
+  },
+  {
+    "slug": "lamentos",
+    "titulo": "Lamentos",
+    "compositor": "Pixinguinha e Vinicius de Moraes",
+    "genero": "Choro",
+    "tom": "D",
+    "bpm": 72
   },
   {
     "slug": "lingua-de-preto",
@@ -832,10 +952,26 @@
     "bpm": 72
   },
   {
+    "slug": "mariana",
+    "titulo": "Mariana",
+    "compositor": "Irineu de Almeida",
+    "genero": "Choro",
+    "tom": "Am",
+    "bpm": 84
+  },
+  {
     "slug": "matuto",
-    "titulo": "Matuto",
+    "titulo": "Matuto (dueto)",
     "compositor": "Ernesto Nazareth",
     "genero": "Maxixe",
+    "tom": "G",
+    "bpm": 88
+  },
+  {
+    "slug": "matuto-2",
+    "titulo": "Matuto",
+    "compositor": "Ernesto Nazareth",
+    "genero": "Tango brasileiro",
     "tom": "G",
     "bpm": 88
   },
@@ -848,12 +984,36 @@
     "bpm": 72
   },
   {
+    "slug": "meu-avo",
+    "titulo": "Meu avô",
+    "compositor": "Rafael Rabello",
+    "genero": "Choro",
+    "tom": "Am",
+    "bpm": 88
+  },
+  {
+    "slug": "meu-caro-amigo",
+    "titulo": "Meu caro amigo",
+    "compositor": "Francis Hime e Chico Buarque",
+    "genero": "Choro",
+    "tom": "C",
+    "bpm": 96
+  },
+  {
     "slug": "meu-chorinho",
     "titulo": "Meu chorinho",
     "compositor": "Jonas Silva",
     "genero": "Choro",
     "tom": "Dm",
     "bpm": 84
+  },
+  {
+    "slug": "meu-sabia",
+    "titulo": "Meu sabiá",
+    "compositor": "Raul Silva",
+    "genero": "Choro",
+    "tom": "Dm",
+    "bpm": 88
   },
   {
     "slug": "meu-tempo-de-garoto",

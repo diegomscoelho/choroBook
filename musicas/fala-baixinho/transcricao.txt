@@ -1,0 +1,48 @@
+# Transcrição: o formato está explicado em js/gravura.js
+armadura: 0=-2
+abre: 1 18
+fecha: 16 33
+dupla: 34
+casa1: 16 33
+casa2: 17 34
+letras: 1=A 18=B
+segno: 1
+textos: 16=Fim 34=D.S._al_Fim
+fim: 1
+ordem: A 0-16 | A 1-15 17 | B 18-33 | B 18-32 34 | A 1-16
+
+0 | rq | rs E2s F2s G2s | -
+1 | rs D5s C#5s D5s F5s E5s Eb5s D5s | Ab2q rq | Ab°
+2 | C#5e. Bb5s A5q | rq E3s C#3s Bb2s G2s | G°
+3 | rs C5s B4s C5s Eb5s D5s Db5s C5s | F#2q rq | F#°
+4 | B4e. Ab5s G5q | rq rs D2s G2s F2s | F°
+5 | rs G5s A5s G5s Bb5q | E2q Db3s Bb2s G2s E2s | E°
+6 | rs D5s Eb5s D5s F5q | F2q rs D2s G2s F2s | Bb G7
+7 | rs D5s C5s Bb4s G4s A4s Bb4s G4s | E2q rq | C7
+8 | D5e. C5s~ C5q | rq rs E2s F2s G2s | F7
+9 | rs D5s C#5s D5s F5s E5s Eb5s D5s | Ab2q rq | Ab°
+10 | C#5e. Bb5s A5q | rq E3s C#3s Bb2s G2s | G°
+11 | rs C5s B4s C5s Eb5s D5s Db5s C5s | F#2q rq | F#°
+12 | B4e. Ab5s G5q | rq rs D2s G2s F2s | F°
+13 | rs G5s A5s G5s Bb5q | E2q Db3s Bb2s G2s E2s | E°
+14 | rs D5s Eb5s D5s G5e. D5s | F2q rs D2s G2s F2s | Bb G7
+15 | F5s Eb5s F5s Eb5s D5s C5s F5s D5s | Eb2q rq | Cm F7
+16 | Bb4q. re | rs G3s F3s D3s Bb2s E2s F2s G2s | Bb
+17 | Bb4q. re | re C3s C#3s D3s C3s Bb2s A2s | Bb D7
+18 | D5s C5s Bb4s A4s G4q | G2q rq | Gm
+19 | G5s F5s Eb5s D5s C5q | rq G3s Eb3s C3s Bb2s | Cm
+20 | A5s G5s F#5s Eb5s D5s C5s Bb4s A4s | A2q rq | D7
+21 | C5s Bb4s A4s C5s Bb4q | rq rs D2s E2s F#2s | Gm
+22 | D5s C5s Bb4s A4s G#4q | G2q rq | Gm G#°
+23 | F5s E5s D5s F5s A5q | rq rs F3s E3s D3s | Dm/A
+24 | E5s D5s C#5s E5s G5e. A5s | C#3q rq | A7
+25 | G5s F#5s A5s C5s Eb5q | rq rs C3s Bb2s A2s | D7
+26 | D5s C5s Bb4s A4s G4q | G2q rs A2s Bb2s D3s | Gm
+27 | G5s F5s Eb5s D5s C5q | C3q rs Eb3s C3s C#3s | Cm
+28 | A5s G5s F#5s Eb5s D5s C5s Bb4s A4s | D3q rq | D7
+29 | C5s B4s D5s C5s B4q | re B2s D3s F3s Ab3s G3s F3s | G7
+30 | C5s B4s C5s Eb5s A5q | Eb3q D3s C3s Bb2s A2s | Cm D7
+31 | Bb4s A4s Bb4s D5s G5e. Bb4s | G2q D3s Bb2s G2s F2s | Gm Gm/F
+32 | A4s C5s D5s Eb5s D5s G5s F#5s A5s | Eb2q rq | Cm/Eb D7
+33 | G5q. re | rs D2s E2s F#2s G2s A2s Bb2s D2s | Gm
+34 | G5q. re | rs Eb3s D3s Bb2s G2s E2s F2s G2s | Gm
