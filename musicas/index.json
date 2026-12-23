@@ -1016,11 +1016,35 @@
     "bpm": 88
   },
   {
+    "slug": "meu-sentimento",
+    "titulo": "Meu sentimento",
+    "compositor": "Dino e Orlando Silveira",
+    "genero": "Choro-canção",
+    "tom": "Am",
+    "bpm": 116
+  },
+  {
+    "slug": "meu-sonho",
+    "titulo": "Meu sonho",
+    "compositor": "Cristóvão Bastos e Jorginho do Pandeiro",
+    "genero": "Choro",
+    "tom": "D",
+    "bpm": 84
+  },
+  {
     "slug": "meu-tempo-de-garoto",
     "titulo": "Meu tempo de garoto",
     "compositor": "Cristovão Bastos e Paulinho da Viola",
     "genero": "Choro",
     "tom": "G",
+    "bpm": 88
+  },
+  {
+    "slug": "minha-flauta-de-prata",
+    "titulo": "Minha flauta de prata",
+    "compositor": "Meira",
+    "genero": "Choro",
+    "tom": "Dm",
     "bpm": 88
   },
   {
@@ -1056,12 +1080,36 @@
     "bpm": 92
   },
   {
+    "slug": "na-gloria",
+    "titulo": "Na Glória",
+    "compositor": "Ary Santos e Raul de Barros",
+    "genero": "Choro",
+    "tom": "F",
+    "bpm": 88
+  },
+  {
     "slug": "nao-gostei-de-seus-modos",
     "titulo": "Não gostei de seus modos",
     "compositor": "Moleque Diabo",
     "genero": "Choro",
     "tom": "Dm",
     "bpm": 76
+  },
+  {
+    "slug": "nao-me-toques",
+    "titulo": "Não me toques",
+    "compositor": "Zequinha de Abreu",
+    "genero": "Choro",
+    "tom": "Dm",
+    "bpm": 104
+  },
+  {
+    "slug": "nao-posso-mais",
+    "titulo": "Não posso mais",
+    "compositor": "Pixinguinha",
+    "genero": "Choro",
+    "tom": "Dm",
+    "bpm": 92
   },
   {
     "slug": "naquele-tempo",
@@ -1096,6 +1144,22 @@
     "bpm": 66
   },
   {
+    "slug": "no-tempo-do-vovo",
+    "titulo": "No tempo do vovô",
+    "compositor": "Toco Preto",
+    "genero": "Choro",
+    "tom": "F",
+    "bpm": 96
+  },
+  {
+    "slug": "noites-cariocas",
+    "titulo": "Noites cariocas",
+    "compositor": "Jacob do Bandolim",
+    "genero": "Choro",
+    "tom": "G",
+    "bpm": 96
+  },
+  {
     "slug": "num-bate-papo",
     "titulo": "Num bate-papo",
     "compositor": "Índio do Cavaquinho",
@@ -1112,20 +1176,76 @@
     "bpm": 76
   },
   {
+    "slug": "o-boemio",
+    "titulo": "O boêmio",
+    "compositor": "Anacleto de Medeiros e Catulo da Paixão Cearense",
+    "genero": "Tango brasileiro",
+    "tom": "D",
+    "bpm": 92
+  },
+  {
+    "slug": "o-despertar-da-montanha",
+    "titulo": "O despertar da montanha",
+    "compositor": "Eduardo Souto",
+    "genero": "Tango brasileiro",
+    "tom": "Dm",
+    "bpm": 72
+  },
+  {
     "slug": "o-gato-e-o-canario",
-    "titulo": "O gato e o canário",
+    "titulo": "O gato e o canário (dueto)",
     "compositor": "Pixinguinha e Benedito Lacerda",
     "genero": "Polca-choro",
     "tom": "F",
     "bpm": 144
   },
   {
+    "slug": "o-gato-e-o-canario-2",
+    "titulo": "O gato e o canário",
+    "compositor": "Pixinguinha e Benedito Lacerda",
+    "genero": "Choro",
+    "tom": "F",
+    "bpm": 100
+  },
+  {
+    "slug": "o-no",
+    "titulo": "O nó",
+    "compositor": "Candinho",
+    "genero": "Choro",
+    "tom": "C",
+    "bpm": 92
+  },
+  {
     "slug": "os-oito-batutas",
-    "titulo": "Os oito batutas",
+    "titulo": "Os oito batutas (dueto)",
     "compositor": "Pixinguinha e Benedito Lacerda",
     "genero": "Choro",
     "tom": "G",
     "bpm": 110
+  },
+  {
+    "slug": "os-oito-batutas-2",
+    "titulo": "Os oito batutas",
+    "compositor": "Pixinguinha",
+    "genero": "Choro",
+    "tom": "G",
+    "bpm": 96
+  },
+  {
+    "slug": "pagode-jazz-sardinhas-club",
+    "titulo": "Pagode Jazz Sardinha's Club",
+    "compositor": "Rodrigo Lessa e Eduardo Neves",
+    "genero": "Choro",
+    "tom": "Cm",
+    "bpm": 92
+  },
+  {
+    "slug": "paraty-dancante",
+    "titulo": "Paraty dançante",
+    "compositor": "Eduardo Souto",
+    "genero": "Choro",
+    "tom": "F",
+    "bpm": 96
   },
   {
     "slug": "pardal-embriagado",
@@ -1134,6 +1254,46 @@
     "genero": "Choro",
     "tom": "C",
     "bpm": 92
+  },
+  {
+    "slug": "paulista",
+    "titulo": "Paulista",
+    "compositor": "João dos Santos",
+    "genero": "Choro",
+    "tom": "D",
+    "bpm": 92
+  },
+  {
+    "slug": "pe-de-moleque",
+    "titulo": "Pé de moleque",
+    "compositor": "Jacob do Bandolim",
+    "genero": "Choro",
+    "tom": "A",
+    "bpm": 96
+  },
+  {
+    "slug": "pedacinhos-do-ceu",
+    "titulo": "Pedacinhos do céu",
+    "compositor": "Waldyr Azevedo",
+    "genero": "Choro",
+    "tom": "G",
+    "bpm": 66
+  },
+  {
+    "slug": "peguei-a-reta",
+    "titulo": "Peguei a reta",
+    "compositor": "Porfírio Costa",
+    "genero": "Choro",
+    "tom": "Eb",
+    "bpm": 92
+  },
+  {
+    "slug": "perfume-de-radames",
+    "titulo": "Perfume de Radamés",
+    "compositor": "Guinga",
+    "genero": "Choro",
+    "tom": "Fm",
+    "bpm": 72
   },
   {
     "slug": "perigoso",
