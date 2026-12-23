@@ -1,5 +1,13 @@
 [
   {
+    "slug": "a-ginga-do-mane",
+    "titulo": "A ginga do mané",
+    "compositor": "Jacob do Bandolim",
+    "genero": "Choro",
+    "tom": "Dm",
+    "bpm": 120
+  },
+  {
     "slug": "a-menina-do-sobrado",
     "titulo": "A menina do sobrado",
     "compositor": "Zequinha Reis",
@@ -14,6 +22,14 @@
     "genero": "Choro",
     "tom": "G",
     "bpm": 92
+  },
+  {
+    "slug": "a-vida-e-um-buraco",
+    "titulo": "A vida é um buraco",
+    "compositor": "Pixinguinha",
+    "genero": "Polca",
+    "tom": "C",
+    "bpm": 132
   },
   {
     "slug": "abismo-de-rosas",
@@ -57,11 +73,19 @@
   },
   {
     "slug": "aguenta-seu-fulgencio",
-    "titulo": "Aguenta, seu Fulgêncio",
+    "titulo": "Aguenta, seu Fulgêncio (dueto)",
     "compositor": "Jacob do Bandolim",
     "genero": "Choro",
     "tom": "C",
     "bpm": 120
+  },
+  {
+    "slug": "aguenta-seu-fulgencio-2",
+    "titulo": "Agüenta Seu Fulgêncio",
+    "compositor": "Jacob do Bandolim",
+    "genero": "Choro",
+    "tom": "D",
+    "bpm": 132
   },
   {
     "slug": "ainda-me-recordo",
@@ -80,6 +104,22 @@
     "bpm": 100
   },
   {
+    "slug": "alma-brasileira",
+    "titulo": "Alma brasileira",
+    "compositor": "Fernando Magalhães e Judas Isgorogota",
+    "genero": "Valsa",
+    "tom": "Dm",
+    "bpm": 132
+  },
+  {
+    "slug": "alvorada",
+    "titulo": "Alvorada",
+    "compositor": "Jacob do Bandolim",
+    "genero": "Choro",
+    "tom": "Dm",
+    "bpm": 112
+  },
+  {
     "slug": "amarelinho",
     "titulo": "Amarelinho",
     "compositor": "Téo de Oliveira e Elton Medeiros",
@@ -94,6 +134,22 @@
     "genero": "Choro",
     "tom": "C",
     "bpm": 92
+  },
+  {
+    "slug": "amigo-bandolim",
+    "titulo": "Amigo bandolim",
+    "compositor": "Cristóvão Bastos",
+    "genero": "Choro",
+    "tom": "Bm",
+    "bpm": 48
+  },
+  {
+    "slug": "amor-nao-se-compra",
+    "titulo": "Amor não se compra",
+    "compositor": "Bonfiglio de Oliveira",
+    "genero": "Choro",
+    "tom": "G",
+    "bpm": 96
   },
   {
     "slug": "amphibious",
@@ -120,6 +176,14 @@
     "bpm": 120
   },
   {
+    "slug": "ano-novo",
+    "titulo": "Ano novo",
+    "compositor": "Rildo Hora",
+    "genero": "Choro",
+    "tom": "Bb",
+    "bpm": 80
+  },
+  {
     "slug": "ansiedade",
     "titulo": "Ansiedade",
     "compositor": "Rossini Ferreira",
@@ -136,12 +200,36 @@
     "bpm": 76
   },
   {
+    "slug": "apanhei-te-cavaquinho",
+    "titulo": "Apanhei-te cavaquinho",
+    "compositor": "Ernesto Nazareth e Hubaldo",
+    "genero": "Choro",
+    "tom": "G",
+    "bpm": 120
+  },
+  {
+    "slug": "araponga",
+    "titulo": "Araponga",
+    "compositor": "Luiz Gonzaga",
+    "genero": "Choro-baião",
+    "tom": "Am",
+    "bpm": 120
+  },
+  {
     "slug": "arranca-toco",
     "titulo": "Arranca toco",
     "compositor": "Jayme Florence",
     "genero": "Choro",
     "tom": "G",
     "bpm": 92
+  },
+  {
+    "slug": "assanhado",
+    "titulo": "Assanhado",
+    "compositor": "Jacob do Bandolim",
+    "genero": "Samba-choro",
+    "tom": "A",
+    "bpm": 112
   },
   {
     "slug": "assim-mesmo",
@@ -152,12 +240,28 @@
     "bpm": 80
   },
   {
+    "slug": "atlantico",
+    "titulo": "Atlântico",
+    "compositor": "Ernesto Nazareth",
+    "genero": "Choro",
+    "tom": "G",
+    "bpm": 96
+  },
+  {
     "slug": "atraente",
-    "titulo": "Atraente",
+    "titulo": "Atraente (dueto)",
     "compositor": "Chiquinha Gonzaga",
     "genero": "Choro",
     "tom": "F",
     "bpm": 84
+  },
+  {
+    "slug": "atraente-2",
+    "titulo": "Atraente",
+    "compositor": "Chiquinha Gonzaga",
+    "genero": "Choro",
+    "tom": "F",
+    "bpm": 96
   },
   {
     "slug": "az-de-ouro",
@@ -184,12 +288,52 @@
     "bpm": 84
   },
   {
+    "slug": "beliscando",
+    "titulo": "Beliscando",
+    "compositor": "Paulinho da Viola",
+    "genero": "Choro",
+    "tom": "Dm",
+    "bpm": 96
+  },
+  {
     "slug": "bem-te-vi-atrevido",
     "titulo": "Bem-te-vi atrevido",
     "compositor": "Lina Pesce",
     "genero": "Choro",
     "tom": "D",
     "bpm": 104
+  },
+  {
+    "slug": "benzinho",
+    "titulo": "Benzinho",
+    "compositor": "Jacob do Bandolim",
+    "genero": "Choro",
+    "tom": "Dm",
+    "bpm": 104
+  },
+  {
+    "slug": "bole-bole",
+    "titulo": "Bole bole",
+    "compositor": "Jacob do Bandolim",
+    "genero": "Samba",
+    "tom": "G",
+    "bpm": 112
+  },
+  {
+    "slug": "boneca",
+    "titulo": "Boneca",
+    "compositor": "Benedito Lacerda e Aldo Cabral",
+    "genero": "Valsa",
+    "tom": "Cm",
+    "bpm": 104
+  },
+  {
+    "slug": "bonicrates-de-muletas",
+    "titulo": "Bonicrates de muletas",
+    "compositor": "Jacob do Bandolim",
+    "genero": "Choro",
+    "tom": "F",
+    "bpm": 144
   },
   {
     "slug": "bordoes-ao-luar",
@@ -254,6 +398,22 @@
     "genero": "Choro",
     "tom": "Dm",
     "bpm": 84
+  },
+  {
+    "slug": "cadencia",
+    "titulo": "Cadência",
+    "compositor": "Juventino Maciel",
+    "genero": "Choro",
+    "tom": "G",
+    "bpm": 88
+  },
+  {
+    "slug": "caminhando",
+    "titulo": "Caminhando",
+    "compositor": "Nelson Cavaquinho e Norival Bahia",
+    "genero": "Choro",
+    "tom": "F",
+    "bpm": 132
   },
   {
     "slug": "camundongo",
