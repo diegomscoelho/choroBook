@@ -760,6 +760,14 @@
     "bpm": 132
   },
   {
+    "slug": "saxofone-por-que-choras",
+    "titulo": "Saxofone, por que choras?",
+    "compositor": "Ratinho",
+    "genero": "Choro",
+    "tom": "Dm",
+    "bpm": 72
+  },
+  {
     "slug": "sedutor",
     "titulo": "Sedutor",
     "compositor": "Pixinguinha e Benedito Lacerda",
@@ -776,12 +784,44 @@
     "bpm": 126
   },
   {
+    "slug": "sera-que-e-isso",
+    "titulo": "Será que é isso?",
+    "compositor": "Copinha",
+    "genero": "Choro",
+    "tom": "Gm",
+    "bpm": 72
+  },
+  {
+    "slug": "serenata-no-joa",
+    "titulo": "Serenata no Joá",
+    "compositor": "Radamés Gnattali",
+    "genero": "Choro",
+    "tom": "Dm",
+    "bpm": 66
+  },
+  {
+    "slug": "seresteiro",
+    "titulo": "Seresteiro",
+    "compositor": "Benedito Lacerda e Oduvaldo Lacerda",
+    "genero": "Choro",
+    "tom": "Dm",
+    "bpm": 76
+  },
+  {
     "slug": "seu-lourenco-no-vinho",
     "titulo": "Seu Lourenço no vinho",
     "compositor": "Pixinguinha e Benedito Lacerda",
     "genero": "Choro",
     "tom": "C",
     "bpm": 120
+  },
+  {
+    "slug": "simplicidade",
+    "titulo": "Simplicidade",
+    "compositor": "Jacob do Bandolim",
+    "genero": "Choro",
+    "tom": "D",
+    "bpm": 72
   },
   {
     "slug": "so-para-moer",
@@ -800,6 +840,30 @@
     "bpm": 88
   },
   {
+    "slug": "solucando",
+    "titulo": "Soluçando",
+    "compositor": "Candinho",
+    "genero": "Choro",
+    "tom": "C",
+    "bpm": 84
+  },
+  {
+    "slug": "sonhando",
+    "titulo": "Sonhando",
+    "compositor": "K-Ximbinho",
+    "genero": "Choro",
+    "tom": "Gm",
+    "bpm": 72
+  },
+  {
+    "slug": "ternura",
+    "titulo": "Ternura",
+    "compositor": "K-Ximbinho",
+    "genero": "Choro",
+    "tom": "Cm",
+    "bpm": 60
+  },
+  {
     "slug": "teu-beijo",
     "titulo": "Teu beijo",
     "compositor": "Mario Alves",
@@ -816,6 +880,30 @@
     "bpm": 90
   },
   {
+    "slug": "tres-estrelinhas",
+    "titulo": "Três estrelinhas",
+    "compositor": "Anacleto de Medeiros e Guimarães Martins",
+    "genero": "Choro",
+    "tom": "Dm",
+    "bpm": 76
+  },
+  {
+    "slug": "triunfando",
+    "titulo": "Triunfando",
+    "compositor": "Marco César e João Lyra",
+    "genero": "Choro",
+    "tom": "G",
+    "bpm": 80
+  },
+  {
+    "slug": "tua-imagem",
+    "titulo": "Tua imagem",
+    "compositor": "Canhoto da Paraíba",
+    "genero": "Choro",
+    "tom": "Am",
+    "bpm": 152
+  },
+  {
     "slug": "um-a-zero",
     "titulo": "Um a zero",
     "compositor": "Pixinguinha e Benedito Lacerda",
@@ -824,12 +912,44 @@
     "bpm": 112
   },
   {
+    "slug": "um-chorinho-em-aldeia",
+    "titulo": "Um chorinho em aldeia",
+    "compositor": "Severino Araújo",
+    "genero": "Choro",
+    "tom": "C",
+    "bpm": 88
+  },
+  {
     "slug": "urubata",
     "titulo": "Urubatã",
     "compositor": "Pixinguinha e Benedito Lacerda",
     "genero": "Choro",
     "tom": "Am",
     "bpm": 80
+  },
+  {
+    "slug": "valsa-da-noite",
+    "titulo": "Valsa da noite",
+    "compositor": "Mário Sève",
+    "genero": "Valsa",
+    "tom": "G",
+    "bpm": 130
+  },
+  {
+    "slug": "ve-se-gostas",
+    "titulo": "Vê se gostas",
+    "compositor": "Waldyr Azevedo",
+    "genero": "Choro",
+    "tom": "G",
+    "bpm": 88
+  },
+  {
+    "slug": "velhos-choroes",
+    "titulo": "Velhos chorões",
+    "compositor": "Luciana Rabello",
+    "genero": "Choro",
+    "tom": "F",
+    "bpm": 66
   },
   {
     "slug": "vou-vivendo",

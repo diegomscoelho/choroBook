@@ -30,7 +30,7 @@ try{
     if(ver==='autores')itens=conta(M.flatMap(m=>m.autores),q,x=>x).sort((a,b)=>a[0].localeCompare(b[0],'pt-BR')).map(([a,n])=>linhaGrupo(a,n,a));
     else if(ver==='tons')itens=conta(M.map(m=>m.tom).filter(Boolean),q,x=>x+' '+nomeTom(x)).sort((a,b)=>'CDEFGAB'.indexOf(a[0][0])-'CDEFGAB'.indexOf(b[0][0])||a[0].localeCompare(b[0])).map(([t,n])=>linhaGrupo(cifra(t)+' · '+nomeTom(t),n,nomeTom(t)));
     else if(q||ver==='musicas')itens=partes(q?acha(q):M);
-    else msg=M.length+' músicas, '+com.length+' com partitura para tocar. Digite acima ou escolha uma lista.';
+    else msg=(sem.length?M.length+' músicas, ':'')+com.length+(sem.length?'':' músicas')+' com partitura para tocar. Digite acima ou escolha uma lista.';
     $('lista').replaceChildren(...itens);$('msg').textContent=msg||(itens.length?'':'Nada encontrado para “'+q+'”.');
     for(const b of $('ver').children)b.setAttribute('aria-pressed',b.dataset.v===ver);
     const u=new URLSearchParams();if(q)u.set('q',q);if(ver)u.set('ver',ver);history.replaceState(null,'',u.size?'?'+u:location.pathname)};
