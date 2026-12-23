@@ -1,0 +1,54 @@
+# Transcrição: o formato está explicado em js/gravura.js
+compasso: 2 37=3 38=4
+armadura: 1=-3
+abre: 6 23
+fecha: 21 30
+dupla: 5 19 33 35
+casa1: 21 28-30
+casa2: 22 31-33
+letras: 6=A 23=B
+segno: 6
+paracoda: 19
+coda: 34
+textos: 33=D.S._al_Coda
+ordem: Intro 1-5 | A 6-21 | A 6-20 22 | B 23-30 | B 23-27 31-33 | A 6-19 | Coda 34-39
+
+1 | D5s Eb5s D5e Bb4e. G4s~ | rq re. xs~ ; rq re. Bb3s~ | Bb7(b9,13)@1.75
+2 | G4h | xh~ ; Bb3s Bb2e Ab3s Ab2e G3s G2s~ | Bb7(b9,13)
+3 | rs Bb4s G4s F4s re. G4s | xe re rq ; G2e re rq | Bb7(b9,13)
+4 | Eb4s C4s re rq | S | -
+5 | rq rs G5e. | S | -
+6 | F#4s G4e. G5e G4s Ab4s~ | / | Cm7
+7 | Ab4e Ab5e Ab4s A4e Bb4s | / | Fm7
+8 | B4e C5s D5s~ D5s G5e G5s~ | / | G7
+9 | G5h | / | Cm7
+10 | D6s C6s G5s Eb5s D5s C5e B4s~ | / | Cm7
+11 | B4s D5s E5s G5s~ G5s F#5e E5s | / | G7M Em7(9)
+12 | C5s D5s E5s A5s F#5s D5e Ab5s~ | / | Am7 D7(9)
+13 | Ab5s G5e B4s~ B4e G5e | / | G7(#9)
+14 | F#4s G4e. G5e G4s Ab4s~ | / | Cm7(11)
+15 | Ab4e Ab5e Ab4s A4e Bb4s | / | Fm7(11)
+16 | B4e C5s D5s~ D5s Eb5s F5e | / | G7
+17 | F#5s G5e Ab5s Bb5e B5e | xq xe xe | C7M Cm7(11)@1 C7M@1.5
+18 | C6e3 Ab5e3 Eb5e3 D5q | / | Fm7(9) Bb7(13)
+19 | Bb5e3 F5e3 C5e3 Db5q | / | Eb6(9) A7(9,#11)
+20 | Gb5s F5e D5s B4s G4e C5s | / | D7(#9) G7
+21 | rq rs G5e. | / | Cm7
+22 | rq rs C6e. | / | Cm7
+23 | Ab5s Gb5e Eb5s C5e Ab4s G4s~ | / | Ab7(13)
+24 | G4s C5s Eb5s G5s~ G5s G5e Ab4s | / | Cm7
+25 | B4s D5e F5s~ F5s G5e. | / | G7(13) G7(b13)
+26 | G5e E5e rs C5e D5s | / | C7(b9)
+27 | G5s3 Gb5s3 F5s3 C5s D5s~ D5s C5e Eb5s~ | / | Fm7
+28 | Eb5s C5e G4s~ G4e. F#4s~ | / | Cm7
+29 | F#4s A4s C5s Eb5s~ Eb5s Eb5e F#4s | / | D7(b9)
+30 | G4s B4s Eb5s D5s~ D5s C6e. | / | G7 Cm7
+31 | Eb5s C5e G4s~ G4e. F#4s | / | Cm7
+32 | Ab4s C5e Eb5s D5s G4e C5s | / | D7(b9) G7
+33 | rq rs G5e. | / | Cm7
+34 | Gb5s F5e D5s B4s G4e C5s | xq xe. xs | D7(#9) G7@1 Cm7@1.75
+35 | R | S | -
+36 | D5s Eb5s D5e Bb4e. G4s~ | rq re. xs~ | Bb7(b9,13)@1.75
+37 | G4h Bb4e G4e | xh rq | Bb7(b9,13)
+38 | F4h. re3 G4e3 Eb4e3 | xh. rq | Ab7(#11,13)
+39 | C4w! | xw! | Cm7(11)

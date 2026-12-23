@@ -1,5 +1,13 @@
 [
   {
+    "slug": "a-menina-do-sobrado",
+    "titulo": "A menina do sobrado",
+    "compositor": "Zequinha Reis",
+    "genero": "Choro",
+    "tom": "F",
+    "bpm": 84
+  },
+  {
     "slug": "a-mocada-no-samba",
     "titulo": "A moçada no samba",
     "compositor": "Tico-Tico",
@@ -8,12 +16,36 @@
     "bpm": 92
   },
   {
+    "slug": "abismo-de-rosas",
+    "titulo": "Abismo de rosas",
+    "compositor": "Canhoto",
+    "genero": "Valsa",
+    "tom": "A",
+    "bpm": 132
+  },
+  {
+    "slug": "acariciando",
+    "titulo": "Acariciando",
+    "compositor": "Abel Ferreira",
+    "genero": "Choro",
+    "tom": "F",
+    "bpm": 72
+  },
+  {
     "slug": "acerta-o-passo",
-    "titulo": "Acerta o passo",
+    "titulo": "Acerta o passo (dueto)",
     "compositor": "Pixinguinha e Benedito Lacerda",
     "genero": "Choro",
     "tom": "C",
     "bpm": 110
+  },
+  {
+    "slug": "acerta-o-passo-2",
+    "titulo": "Acerta o passo",
+    "compositor": "Pixinguinha e Benedito Lacerda",
+    "genero": "Choro",
+    "tom": "C",
+    "bpm": 92
   },
   {
     "slug": "aeroporto-do-galeao",
@@ -56,6 +88,22 @@
     "bpm": 84
   },
   {
+    "slug": "ameno-reseda",
+    "titulo": "Ameno Resedá",
+    "compositor": "Ernesto Nazareth",
+    "genero": "Choro",
+    "tom": "C",
+    "bpm": 92
+  },
+  {
+    "slug": "amphibious",
+    "titulo": "Amphibious",
+    "compositor": "Moacir Santos",
+    "genero": "Choro",
+    "tom": "Cm",
+    "bpm": 88
+  },
+  {
     "slug": "andre-de-sapato-novo",
     "titulo": "André de sapato novo",
     "compositor": "André Victor Correia",
@@ -80,12 +128,28 @@
     "bpm": 88
   },
   {
+    "slug": "ao-nosso-amigo-esme",
+    "titulo": "Ao nosso amigo Esmê",
+    "compositor": "Laércio de Freitas",
+    "genero": "Choro",
+    "tom": "Gm",
+    "bpm": 76
+  },
+  {
     "slug": "arranca-toco",
     "titulo": "Arranca toco",
     "compositor": "Jayme Florence",
     "genero": "Choro",
     "tom": "G",
     "bpm": 92
+  },
+  {
+    "slug": "assim-mesmo",
+    "titulo": "Assim mesmo",
+    "compositor": "Luiz Americano",
+    "genero": "Choro",
+    "tom": "D",
+    "bpm": 80
   },
   {
     "slug": "atraente",
@@ -96,6 +160,14 @@
     "bpm": 84
   },
   {
+    "slug": "az-de-ouro",
+    "titulo": "Az de ouro",
+    "compositor": "João Ricardo, Paulo Henrique e Fumaça",
+    "genero": "Choro",
+    "tom": "C",
+    "bpm": 76
+  },
+  {
     "slug": "bate-boca",
     "titulo": "Bate boca",
     "compositor": "Tom Jobim",
@@ -104,12 +176,44 @@
     "bpm": 84
   },
   {
+    "slug": "batuque",
+    "titulo": "Batuque",
+    "compositor": "Henrique Alves de Mesquita",
+    "genero": "Choro",
+    "tom": "C",
+    "bpm": 84
+  },
+  {
+    "slug": "bem-te-vi-atrevido",
+    "titulo": "Bem-te-vi atrevido",
+    "compositor": "Lina Pesce",
+    "genero": "Choro",
+    "tom": "D",
+    "bpm": 104
+  },
+  {
+    "slug": "bordoes-ao-luar",
+    "titulo": "Bordões ao luar",
+    "compositor": "Tia Amélia",
+    "genero": "Choro",
+    "tom": "Am",
+    "bpm": 80
+  },
+  {
     "slug": "branca",
     "titulo": "Branca",
     "compositor": "Zequinha de Abreu",
     "genero": "Valsa",
     "tom": "Fm",
     "bpm": 132
+  },
+  {
+    "slug": "brasileirinho",
+    "titulo": "Brasileirinho",
+    "compositor": "Waldyr Azevedo",
+    "genero": "Choro",
+    "tom": "G",
+    "bpm": 112
   },
   {
     "slug": "brejeiro",
@@ -176,6 +280,22 @@
     "bpm": 84
   },
   {
+    "slug": "canhoto-da-paraiba",
+    "titulo": "Canhoto da Paraíba",
+    "compositor": "Dininho",
+    "genero": "Choro",
+    "tom": "A",
+    "bpm": 80
+  },
+  {
+    "slug": "carioquinha",
+    "titulo": "Carioquinha",
+    "compositor": "Waldyr Azevedo",
+    "genero": "Choro",
+    "tom": "Dm",
+    "bpm": 108
+  },
+  {
     "slug": "carioquinhas-no-choro",
     "titulo": "Carioquinhas no choro",
     "compositor": "Altamiro Carrilho",
@@ -184,12 +304,36 @@
     "bpm": 88
   },
   {
+    "slug": "chapeu-palheta",
+    "titulo": "Chapéu palheta",
+    "compositor": "Toninho Ferragutti",
+    "genero": "Choro",
+    "tom": "G",
+    "bpm": 84
+  },
+  {
     "slug": "cheguei",
-    "titulo": "Cheguei",
+    "titulo": "Cheguei (dueto)",
     "compositor": "Pixinguinha e Benedito Lacerda",
     "genero": "Choro",
     "tom": "F",
     "bpm": 100
+  },
+  {
+    "slug": "cheguei-2",
+    "titulo": "Cheguei",
+    "compositor": "Pixinguinha e Benedito Lacerda",
+    "genero": "Choro",
+    "tom": "F",
+    "bpm": 92
+  },
+  {
+    "slug": "cheio-de-dedos",
+    "titulo": "Cheio de dedos",
+    "compositor": "Guinga e Aldir Blanc",
+    "genero": "Choro",
+    "tom": "Cm",
+    "bpm": 76
   },
   {
     "slug": "chorando",
@@ -222,6 +366,22 @@
     "genero": "Choro",
     "tom": "F",
     "bpm": 84
+  },
+  {
+    "slug": "chorinho-pra-ele",
+    "titulo": "Chorinho pra ele",
+    "compositor": "Hermeto Pascoal",
+    "genero": "Choro",
+    "tom": "G",
+    "bpm": 100
+  },
+  {
+    "slug": "chorinho-pra-voce",
+    "titulo": "Chorinho pra você",
+    "compositor": "Severino Araújo",
+    "genero": "Choro",
+    "tom": "Am",
+    "bpm": 88
   },
   {
     "slug": "choro-academico",
