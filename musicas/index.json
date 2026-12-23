@@ -432,6 +432,14 @@
     "bpm": 84
   },
   {
+    "slug": "canarinho-teimoso",
+    "titulo": "Canarinho teimoso",
+    "compositor": "Altamiro Carrilho e Ary Duarte",
+    "genero": "Choro",
+    "tom": "G",
+    "bpm": 104
+  },
+  {
     "slug": "canhotinho",
     "titulo": "Canhotinho",
     "compositor": "Canhoto",
@@ -448,6 +456,22 @@
     "bpm": 80
   },
   {
+    "slug": "carinhoso",
+    "titulo": "Carinhoso",
+    "compositor": "Pixinguinha e João de Barro",
+    "genero": "Choro",
+    "tom": "F",
+    "bpm": 60
+  },
+  {
+    "slug": "carioca-1",
+    "titulo": "Carioca 1",
+    "compositor": "Nicanor Teixeira",
+    "genero": "Choro",
+    "tom": "D",
+    "bpm": 88
+  },
+  {
     "slug": "carioquinha",
     "titulo": "Carioquinha",
     "compositor": "Waldyr Azevedo",
@@ -462,6 +486,14 @@
     "genero": "Choro",
     "tom": "Am",
     "bpm": 88
+  },
+  {
+    "slug": "cem-anos-de-choro",
+    "titulo": "Cem anos de choro",
+    "compositor": "Capiba",
+    "genero": "Choro",
+    "tom": "Cm",
+    "bpm": 80
   },
   {
     "slug": "chapeu-palheta",
@@ -512,6 +544,14 @@
     "bpm": 66
   },
   {
+    "slug": "chorando-pra-pixinguinha",
+    "titulo": "Chorando pra Pixinguinha",
+    "compositor": "Toquinho e Vinícius de Moraes",
+    "genero": "Choro",
+    "tom": "Am",
+    "bpm": 96
+  },
+  {
     "slug": "chorei",
     "titulo": "Chorei",
     "compositor": "Pixinguinha e Benedito Lacerda",
@@ -526,6 +566,22 @@
     "genero": "Choro",
     "tom": "F",
     "bpm": 84
+  },
+  {
+    "slug": "chorinho-de-gafieira",
+    "titulo": "Chorinho de gafieira",
+    "compositor": "Astor da Silva",
+    "genero": "Choro",
+    "tom": "C",
+    "bpm": 104
+  },
+  {
+    "slug": "chorinho-do-sovaco-de-cobra",
+    "titulo": "Chorinho do Sovaco de Cobra",
+    "compositor": "Abel Ferreira",
+    "genero": "Choro",
+    "tom": "F",
+    "bpm": 104
   },
   {
     "slug": "chorinho-pra-ele",
@@ -584,6 +640,14 @@
     "bpm": 120
   },
   {
+    "slug": "choro-de-memorias",
+    "titulo": "Choro de memórias",
+    "compositor": "Paulinho da Viola",
+    "genero": "Choro",
+    "tom": "Gm",
+    "bpm": 80
+  },
+  {
     "slug": "choro-negro",
     "titulo": "Choro negro",
     "compositor": "Paulinho da Viola e Fernando Costa",
@@ -625,11 +689,19 @@
   },
   {
     "slug": "cochichando",
-    "titulo": "Cochichando",
+    "titulo": "Cochichando (dueto)",
     "compositor": "Pixinguinha, João de Barro e Alberto Ribeiro",
     "genero": "Choro",
     "tom": "Dm",
     "bpm": 82
+  },
+  {
+    "slug": "cochichando-2",
+    "titulo": "Cochichando",
+    "compositor": "Pixinguinha, João de Barro e Alberto Ribeiro",
+    "genero": "Choro",
+    "tom": "Dm",
+    "bpm": 104
   },
   {
     "slug": "com-mais-de-mil",
@@ -662,6 +734,14 @@
     "genero": "Valsa",
     "tom": "Gm",
     "bpm": 160
+  },
+  {
+    "slug": "conversa-de-botequim",
+    "titulo": "Conversa de botequim",
+    "compositor": "Noel Rosa e Vadico",
+    "genero": "Choro-samba",
+    "tom": "D",
+    "bpm": 104
   },
   {
     "slug": "conversa-fiada",
@@ -728,6 +808,22 @@
     "bpm": 96
   },
   {
+    "slug": "de-coracao-a-coracao",
+    "titulo": "De coração a coração",
+    "compositor": "Jacob do Bandolim e Luiz Bittencourt",
+    "genero": "Valsa",
+    "tom": "Em",
+    "bpm": 88
+  },
+  {
+    "slug": "de-limoeiro-a-mossoro",
+    "titulo": "De Limoeiro a Mossoró",
+    "compositor": "Jacob do Bandolim",
+    "genero": "Baião",
+    "tom": "C",
+    "bpm": 96
+  },
+  {
     "slug": "delicado",
     "titulo": "Delicado",
     "compositor": "Waldyr Azevedo",
@@ -742,6 +838,14 @@
     "genero": "Choro",
     "tom": "C",
     "bpm": 92
+  },
+  {
+    "slug": "dengoso-2",
+    "titulo": "Dengoso (2ª versão)",
+    "compositor": "João Pernambuco",
+    "genero": "Choro",
+    "tom": "D",
+    "bpm": 104
   },
   {
     "slug": "depois-dos-arcos",
@@ -776,6 +880,22 @@
     "bpm": 92
   },
   {
+    "slug": "desvairada",
+    "titulo": "Desvairada",
+    "compositor": "Garoto",
+    "genero": "Valsa",
+    "tom": "Dm",
+    "bpm": 240
+  },
+  {
+    "slug": "diabinho-maluco",
+    "titulo": "Diabinho maluco",
+    "compositor": "Jacob do Bandolim",
+    "genero": "Choro",
+    "tom": "G",
+    "bpm": 132
+  },
+  {
     "slug": "dialogando",
     "titulo": "Dialogando",
     "compositor": "Ricardo Calafate",
@@ -784,11 +904,43 @@
     "bpm": 88
   },
   {
+    "slug": "dinorah",
+    "titulo": "Dinorah",
+    "compositor": "Benedito Lacerda e José Ferreira Ramos",
+    "genero": "Choro",
+    "tom": "Dm",
+    "bpm": 120
+  },
+  {
     "slug": "displicente",
+    "titulo": "Displicente (dueto)",
+    "compositor": "Pixinguinha",
+    "genero": "Choro",
+    "tom": "F",
+    "bpm": 96
+  },
+  {
+    "slug": "displicente-2",
     "titulo": "Displicente",
     "compositor": "Pixinguinha",
     "genero": "Choro",
     "tom": "F",
+    "bpm": 112
+  },
+  {
+    "slug": "do-sorriso-das-mulheres-nasceram-as-flores",
+    "titulo": "Do sorriso das mulheres nasceram as flores",
+    "compositor": "Eduardo Souto e Lélio de Aragão",
+    "genero": "Polca",
+    "tom": "C",
+    "bpm": 60
+  },
+  {
+    "slug": "doce-de-coco",
+    "titulo": "Doce de coco",
+    "compositor": "Jacob do Bandolim",
+    "genero": "Choro",
+    "tom": "G",
     "bpm": 96
   },
   {
@@ -798,6 +950,14 @@
     "genero": "Choro",
     "tom": "Eb",
     "bpm": 72
+  },
+  {
+    "slug": "dr-sabe-tudo",
+    "titulo": "Dr. Sabe-tudo",
+    "compositor": "Dilermando Reis",
+    "genero": "Choro",
+    "tom": "E",
+    "bpm": 88
   },
   {
     "slug": "e-do-que-ha",

@@ -32,7 +32,7 @@ ordem: A 1-16 | A 1-15 17 | B 18-33 | B 18-32 34 | A 1-15 35 | C 36-51 | C 36-50
 18 | A5s F5e D5s A4s F4s D4s G3s~ | D3q C3q | Dm
 19 | G3s Bb4e A4s G4s F4s E4s D4s | Bb2e. A3s G3s F3s E3s D3s | Gm
 20 | C#4s E4s G4s Bb4s A4s C#5s E5s G5s | C#3q A2q | A7
-21 | F5s E5s D5s C#5s D5e A5e~ | F2q rs A2s B#2s C#3s | Dm
+21 | F5s E5s D5s C#5s D5e A5e~ | F2q rs A2s B2s C#3s | Dm
 22 | A5s F5e D5s A4s F4s D4s E4s~ | D3q B2q | Dm Bm7(b5)
 23 | E4s A4e B4s C5s D5s E5s F5s~ | C3s E3e Eb3s D3s C3s B2s A2s | Am
 24 | F5q rs A4s E5s D5s | G#2q E2q | E7
