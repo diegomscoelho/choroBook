@@ -1,0 +1,38 @@
+# Variação: partitura da Casa do Choro, adaptação de Luiz Flavio Alcofra (2014). Só o que muda em relação à base; o formato está explicado em js/gravura.js
+
+3 |  |  | Am7(b5) D7@1
+5 | G5s3 Bb5s3 G5s3 E5s3 G5s3 E5s3 C#5s3 E5s3 C#5s3 Bb4s3 C#5s3 Bb4s3 |  | Em7(b5) A7@1
+6 |  |  | Dm
+7 | G#3s B3s D4s E4s G#4s B4s D5s F5s
+11 |  |  | D7
+13 | G5s3 Bb5s3 G5s3 E5s3 G5s3 E5s3 C#5s3 E5s3 C#5s3 Bb4s3 C#5s3 Bb4s3 |  | Em7(b5)
+14 | A4s3 D5s3 A4s3 F4s3 A4s3 F4s3 D4s3 F4s3 D4s3 A3s3 G#3s3 A3s3 |  | Dm
+16 | D4q rs F4s G4s G#4s
+17 | D4q rq
+18 |  |  | C7
+19 |  |  | F6
+20 |  |  | C7
+21 |  |  | F6
+22 | G5s3 Bb5s3 G5s3 E5s3 G5s3 E5s3 C#5s3 E5s3 C#5s3 Bb4s3 C#5s3 Bb4s3 |  | A7
+23 |  |  | Dm
+26 |  |  | C7
+27 |  |  | F6
+28 |  |  | C7
+29 |  |  | F6
+31 |  |  | Gm G#°@1
+32 |  |  | F/A Gm@1 C7@1.5
+33 | F4q rq
+34 | F4q rs F4s G4s G#4s |  | F
+35 | D4s F4s Bb4s A4s D5q
+37 |  |  | D
+38 | B5s A5s F#5s D5s B4s A4s F#4s D4s |  | D
+39 | A4e Ab4e G4q
+40 |  |  | F#7
+41 | E5e Eb5e D5e E5e |  | Bm
+43 |  |  | Em A7@1
+46 | B5s A5s F#5s D#5s B4s A4s F#4s D#4s |  | B7
+49 |  |  | D Bm@1
+50 |  |  | Em A7@1
+51 | D5q rq |  | D
+52 | D5q rs F#4s G4s G#4s |  | D A7@1
+53 | D4s F4s Bb4s A4s D5q

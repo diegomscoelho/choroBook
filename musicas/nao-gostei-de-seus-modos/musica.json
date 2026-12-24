@@ -3,8 +3,24 @@
   "compositor": "Moleque Diabo",
   "genero": "Choro",
   "fonte": "Songbook Choro, vol. 3, p. 138–139",
+  "versao": "Songbook, vol. 3",
   "tom": "Dm",
   "bpm": 76,
+  "variacoes": [
+    {
+      "id": "casa-do-choro",
+      "nome": "Casa do Choro",
+      "pautas": [
+        "melodia",
+        "cifra"
+      ],
+      "fonte": "Casa do Choro, adaptação de Luiz Flavio Alcofra (2014)",
+      "notas": [
+        "**Título:** na partitura da Casa do Choro, “Não gostei dos seus modos”.",
+        "**Só melodia e cifra:** a partitura não traz baixaria; o 7 cordas é o da versão base."
+      ]
+    }
+  ],
   "notas": [
     "**Pauta de cima:** melodia, na altura do livro. **Pauta de baixo:** a parte da clave de fá passada para clave de sol com 8 embaixo, a escrita normal do violão. Soa na mesma altura do original.",
     "**Barras inclinadas:** compassos em que o livro traz só a cifra na pauta do baixo, sem baixaria escrita. Ali o canal da cifra toca também um baixo simples. **Notas em x:** convenção rítmica do acompanhamento, como no livro.",
