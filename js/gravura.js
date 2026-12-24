@@ -20,11 +20,16 @@ Variações: musicas/<slug>/variacoes/<id>.txt, listadas em "variacoes" no music
            a partir do 3 da base, já com as trocas; linha de cabeçalho substitui a da base, e vazia ("coda:") a retira.
            O player pega de cada variação só a coluna escolhida (melodia, baixo ou cifra) e o cabeçalho.
            Variações que mudam a forma só combinam entre si se usarem a mesma forma e a mesma numeração.
-O baixo é escrito em clave de sol com 8 embaixo (uma oitava acima do que soa). */
+O baixo é escrito em clave de sol com 8 embaixo (uma oitava acima do que soa).
+Leitura:   o leitor pode mudar só o desenho, sem mexer no som (ver VISTA): melodia para instrumento em si bemol, baixo em clave de fá,
+           tamanho das letras e compassos por linha. */
+/* letra: tamanho de cifras, letras de ensaio, números e textos (1 = normal); porLinha: compassos por linha (0 = automático);
+   sib: melodia escrita um tom acima, para instrumento em si bemol; fa: baixo em clave de fá, na altura que soa */
+const VISTA={letra:1,porLinha:0,sib:false,fa:false};
 const SP0=4.23; // espaço da pauta em que os glifos foram desenhados
 const DUR={t:.125,s:.25,e:.5,q:1,h:2,w:4},VIGAS={t:3,s:2,e:1},IDX={C:0,D:1,E:2,F:3,G:4,A:5,B:6},SEMI={C:0,D:2,E:4,F:5,G:7,A:9,B:11};
 const ALT={'':0,'#':1,b:-1,'##':2,bb:-2},QUINTAS='FCGDAEB';
-const POR_LINHA=4,GRAVE=36; // mínimo de compassos por linha; nota mais grave do violão (7ª em Dó)
+const LARGA=538.58,ESTREITA=306.14,GRAVE=36; // largura dos dois desenhos (computador e celular); nota mais grave do violão (7ª em Dó)
 const ACORDES={ // aberturas escolhidas à mão; as outras saem de abertura()
   'Am':[57,60,64],'E7':[62,64,68],'Dm':[57,62,65],'B7':[57,59,63],'A':[57,61,64],
   'F#7':[58,64,66],'Bm':[59,62,66],'D':[57,62,66],'D#°':[57,60,66],'Eb°':[57,60,66],
@@ -111,15 +116,25 @@ function quintas(tom,s){ // s semitons acima, com a armadura mais simples para o
   return[0,1,2].map(j=>s*7%12-12*j).sort((a,b)=>Math.abs(k+a)-Math.abs(k+b))[0]}
 /* os 12 tons, a partir de Dó: [semitons acima do original, nome] */
 export const tons=tom=>seq(0,12).map(s=>{const m=tom.match(/^([A-G])([#b]?)(m?)/);return[s,nomeNota(deQuinta(quinta(m[1],ALT[m[2]])+quintas(tom,s)))+m[3],(SEMI[m[1]]+ALT[m[2]]+s+12)%12]}).sort((a,b)=>a[2]-b[2]);
+const simples=(l,a,f)=>{let i=quinta(l,a)+f;const x=deQuinta(i)[1];if(Math.abs(x)>Math.max(1,Math.min(2,Math.abs(a))))i-=12*Math.sign(x);return deQuinta(i)};
+const mudaNotas=(ps,f,d)=>ps.map(p=>{const[l,a]=simples(p[0],p[1],f);return[l,a,Math.round((midiDe(p)+d-SEMI[l]-a)/12)-1]}); // f quintas no nome, d semitons na altura
+/* armadura andando f0 quintas, sem passar de 6 acidentes: [armadura nova, quintas que andam no compasso n] */
+function armaduraNova(armadura,f0){
+  const arm=armadura.split(/\s+/).map(x=>x.split('=').map(Number)).sort((a,b)=>a[0]-b[0]);
+  const trechos=arm.map(([n,k])=>[n,k+f0>6?f0-12:k+f0<-6?f0+12:f0,k]);
+  return[trechos.map(([n,f,k])=>n+'='+(k+f)).join(' '),n=>(trechos.filter(([a])=>a<=n).at(-1)||trechos[0])[1]]}
+/* só para o desenho: melodia um tom acima, como lê um instrumento em si bemol; o som sai da transcrição, que não muda */
+function paraSib(M){
+  const[armaduraMel,fDe]=armaduraNova(M.cab.armadura,2),comp=new Map();
+  for(const[n,c]of M.comp){const d={...c};for(const v of['m','m2'])if(lista(c[v]))d[v]=c[v].map(x=>({...x,ps:mudaNotas(x.ps,fDe(n),2)}));comp.set(n,d)}
+  return{...M,cab:{...M.cab,armaduraMel},comp}}
 function transpor(M,tom,s){
-  const f0=quintas(tom,s),arm=M.cab.armadura.split(/\s+/).map(x=>x.split('=').map(Number)).sort((a,b)=>a[0]-b[0]);
-  const trechos=arm.map(([n,k])=>[n,k+f0>6?f0-12:k+f0<-6?f0+12:f0,k]),fDe=n=>(trechos.filter(([a])=>a<=n).at(-1)||trechos[0])[1];
-  M.cab.armadura=trechos.map(([n,f,k])=>n+'='+(k+f)).join(' ');
-  const cs=[...M.comp.values()],simples=(l,a,f)=>{let i=quinta(l,a)+f;const x=deQuinta(i)[1];if(Math.abs(x)>Math.max(1,Math.min(2,Math.abs(a))))i-=12*Math.sign(x);return deQuinta(i)};
+  const f0=quintas(tom,s),[armadura,fDe]=armaduraNova(M.cab.armadura,f0);M.cab.armadura=armadura;
+  const cs=[...M.comp.values()];
   // para cima ou para baixo: o que deixa mais notas na região normal do instrumento
   const lado=(vs,lo,hi)=>{const ms=cs.flatMap(c=>vs.flatMap(v=>lista(c[v])?c[v].flatMap(x=>x.ps.map(midiDe)):[])),custo=d=>ms.filter(m=>m+d<lo||m+d>hi).length+Math.abs(d)*ms.length/60;return custo(s)<=custo(s-12)?s:s-12};
   const dm=lado(['m','m2'],55,88),db=lado(['b','b2'],GRAVE,64);
-  const muda=(x,f,d)=>{x.ps=x.ps.map(p=>{const[l,a]=simples(p[0],p[1],f);return[l,a,Math.round((midiDe(p)+d-SEMI[l]-a)/12)-1]})};
+  const muda=(x,f,d)=>{x.ps=mudaNotas(x.ps,f,d)};
   // baixaria: a frase que passaria da corda mais grave sobe inteira uma oitava
   const frases=[],de=new Map();let frase=[];const fecha=()=>{if(frase.length)frases.push(frase);frase=[]};
   const sobeOitava=()=>{
@@ -145,10 +160,11 @@ function glifos(g){
   CAB=LARG.cabeca[1]}
 
 class Desenho{
-  constructor({cab,comp,TC},largura,sp,quebras){
-    Object.assign(this,{cab,comp,TC,W:largura/sp,sp,o:[],pos:new Map(),usados:new Map(),sets:{},mapas:{},cols:new Map(),folga:9,y:1});
+  constructor({cab,comp,TC},largura,sp,quebras,vista=VISTA){
+    Object.assign(this,{cab,comp,TC,vista,L:vista.letra,W:largura/sp,sp,o:[],pos:new Map(),usados:new Map(),sets:{},mapas:{},cols:new Map(),folga:9,y:1});
     this.ns=[...comp.keys()];this.primeiro=this.ns[0];this.ultimo=this.ns.at(-1);
-    this.arm=[...this.mapa('armadura')].map(([k,v])=>[k,+v]).sort((a,b)=>a[0]-b[0]);
+    const arm=k=>[...this.mapa(k)].map(([n,v])=>[n,+v]).sort((a,b)=>a[0]-b[0]);
+    this.arm=arm('armadura');this.arms={b:this.arm,m:cab.armaduraMel?arm('armaduraMel'):this.arm}; // a melodia em si bemol tem armadura própria
     if(this.arm[0][0]>this.primeiro)erro('a armadura precisa começar no compasso '+this.primeiro);
     for(const n of this.ns)this.acidentes(n);
     if(!quebras)return;
@@ -164,28 +180,33 @@ class Desenho{
   pol(pts){this.o.push('<path d="M'+pts.map(([x,y])=>this.f(x)+' '+this.f(y)).join('L')+'z"/>')}
   curva(d,w=.12){this.o.push(`<path fill="none" stroke="#000" stroke-linecap="round" stroke-width="${this.f(w)}" d="${d.replace(/-?[\d.]+(?:e-?\d+)?/g,m=>this.f(+m))}"/>`)}
   letra(t,x,y,tam,atr){this.o.push(`<text x="${this.f(x)}" y="${this.f(y)}" ${atr} font-size="${this.f(tam)}">${esc(t)}</text>`)}
-  texto(t,x,y,anc='end'){this.letra(t,x,y,2.1,`text-anchor="${anc}" font-family="serif" font-style="italic"`)}
+  texto(t,x,y,anc='end'){this.letra(t,x,y,2.1*this.L,`text-anchor="${anc}" font-family="serif" font-style="italic"`)}
 
   temArm(n){return this.arm.some(([k])=>k===n)}
-  armadura(n){return this.arm.filter(([k])=>k<=n).at(-1)[1]}
+  armadura(n,p){return this.arms[p].filter(([k])=>k<=n).at(-1)[1]}
   mudaTempo(n){return n!==this.primeiro&&this.comp.get(n).tc!==this.comp.get(n-1).tc}
   poeTempo(x,ys,tc){const corta=tc===4;
     for(const y0 of ys)for(const[q,dy]of[[corta?'2':String(tc%1?tc*2:tc),2],[corta?'2':tc%1?'8':'4',4]])
       if('t'+q in GL)this.g('t'+q,x,y0+dy);else this.letra(q,x,y0+dy-.08,2.75,'font-family="serif" font-weight="900"')}
-  /* sinais da mudança de armadura no compasso n: bequadros do que caiu e armadura nova */
-  troca(n){
-    const k=this.armadura(n);if(!this.temArm(n)||n===this.primeiro)return[[],k];
-    const a=this.armadura(n-1);if(a===k)return[[],0];
+  /* sinais da mudança de armadura no compasso n, na pauta p: bequadros do que caiu e armadura nova */
+  troca(n,p){
+    const k=this.armadura(n,p);if(!this.temArm(n)||n===this.primeiro)return[[],k];
+    const a=this.armadura(n-1,p);if(a===k)return[[],0];
     return[seq(0,Math.abs(a)).filter(i=>a*k<=0||i>=Math.abs(k)).map(i=>[a,i]),k]}
-  poeArmadura(x,ys,cai,k){
+  /* as duas pautas juntas: {m, b, q}, com q = quantos sinais ocupa a maior; no começo da linha a armadura sempre aparece */
+  trocas(n,inicio){
+    const t={};for(const p of['m','b'])t[p]=inicio?[this.troca(n,p)[0],this.armadura(n,p)]:this.troca(n,p);
+    return{...t,q:Math.max(...[t.m,t.b].map(([cai,k])=>cai.length+Math.abs(k)))}}
+  poeArmadura(x,T,B,tr){return Math.max(this.sinaisArmadura(x,T,...tr.m),this.sinaisArmadura(x,B+(this.vista.fa?1:0),...tr.b))}
+  sinaisArmadura(x,y0,cai,k){
     const A={1:[0,1.5,-.5,1,2.5,.5,2],'-1':[2,.5,2.5,1,3,1.5,3.5]};
-    for(const[s,i,nome]of[...cai.map(([a,i])=>[a>0?1:-1,i,'n']),...seq(0,Math.abs(k)).map(i=>[k>0?1:-1,i,k>0?'#':'b'])]){for(const y0 of ys)this.g(nome,x,y0+A[s][i]);x+=1.05}
+    for(const[s,i,nome]of[...cai.map(([a,i])=>[a>0?1:-1,i,'n']),...seq(0,Math.abs(k)).map(i=>[k>0?1:-1,i,k>0?'#':'b'])]){this.g(nome,x,y0+A[s][i]);x+=1.05}
     return x}
   letrasCifra(a){
     const out=[];let ext=false;
     for(const ch of a){
-      ext=ext||ch==='(';const e=ext?.72:1,nome='c'+ch,w=(nome in GL?LARG[nome][1]-LARG[nome][0]:{M:1.95,a:1.28,d:1.28,',':.65}[ch]||1.12)*e+.22*e;
-      out.push([ch,nome,e,({'°':-.75,'#':-.75,b:-.45}[ch]||0)*e-(ext?.75:0),w]);if(ch===')')ext=false}
+      ext=ext||ch==='(';const e=(ext?.72:1)*this.L,nome='c'+ch,w=(nome in GL?LARG[nome][1]-LARG[nome][0]:{M:1.95,a:1.28,d:1.28,',':.65}[ch]||1.12)*e+.22*e;
+      out.push([ch,nome,e,({'°':-.75,'#':-.75,b:-.45}[ch]||0)*e-(ext?.75*this.L:0),w]);if(ch===')')ext=false}
     return out}
   /* posições rítmicas do compasso: [tempo, espaço fixo antes, largura elástica] */
   colunas(n){
@@ -205,8 +226,8 @@ class Desenho{
       if(falta>0){if(j<cols.length)cols[j][1]+=falta;else cols.push([null,falta,0])}});
     this.cols.set(n,cols);return cols}
   acidentes(n){
-    const k=this.armadura(n),base={};for(const c of k>0?QUINTAS.slice(0,k):[...QUINTAS].reverse().slice(0,-k))base[c]=k>0?1:-1;
     for(const pauta of['m','b']){
+      const k=this.armadura(n,pauta),base={};for(const c of k>0?QUINTAS.slice(0,k):[...QUINTAS].reverse().slice(0,-k))base[c]=k>0?1:-1;
       const est={},fila=[];
       for(const v of[pauta,pauta+'2']){const voz=this.comp.get(n)[v],av=this.comp.get(n-1)?.[v],ant=lista(av)?av.at(-1):null;if(lista(voz))voz.forEach((x,i)=>fila.push([x,i===0&&ant?.liga?ant:null]))}
       fila.sort((a,b)=>a[0].t-b[0].t);
@@ -217,12 +238,12 @@ class Desenho{
         x.ps.forEach((p,i)=>x.recuo.push(x.mostra[i]?x.ps.slice(0,i).filter((q,j)=>x.mostra[j]&&Math.abs(passo(p)-passo(q))<6).length:0))}}} // acidentes próximos, um ao lado do outro
   /* largura fixa, soma elástica e tudo o que vem antes do primeiro compasso */
   medidas(ns){
-    const a0=ns[0],cai=this.temArm(a0)&&a0!==this.primeiro?this.troca(a0)[0]:[],k=this.armadura(a0);
-    const x=1.8+.8+3.3+(cai.length+Math.abs(k))*1.05+(cai.length||k?.5:0)+(a0===this.primeiro||this.mudaTempo(a0)?2.6:0);
-    const ini=ns.map(n=>{const[c,kn]=n!==a0?this.troca(n):[[],0];return(this.tem('abre',n)?2.3:.9)+(n!==a0&&this.temArm(n)&&(c.length||kn)?(c.length+Math.abs(kn))*1.05+.5:0)+(n!==a0&&this.mudaTempo(n)?2.6:0)});
+    const a0=ns[0],arm=this.trocas(a0,true);
+    const x=1.8+.8+3.3+arm.q*1.05+(arm.q?.5:0)+(a0===this.primeiro||this.mudaTempo(a0)?2.6:0);
+    const ini=ns.map(n=>{const q=n!==a0&&this.temArm(n)?this.trocas(n).q:0;return(this.tem('abre',n)?2.3:.9)+(q?q*1.05+.5:0)+(n!==a0&&this.mudaTempo(n)?2.6:0)});
     const fim=ns.map(n=>this.tem('fecha',n)?1.7:.5),cols=ns.map(n=>this.colunas(n));
     const fixo=soma(ini)+soma(fim)+soma(cols.flat().map(c=>c[1])),elast=soma(cols.flat().map(c=>c[2]));
-    return{cai,k,x,cols,ini,fim,f:(this.W-.6-x-fixo)/elast}}
+    return{arm,x,cols,ini,fim,f:(this.W-.6-x-fixo)/elast}}
   sistema(ns){
     (this.inicios??=[]).push([this.o.length,this.y*this.sp]); // onde começa cada linha, para o PDF
     const L=1.8,R=this.W-.6,M=this.medidas(ns),a0=ns[0];this.folga=Math.min(this.folga,M.f);
@@ -239,14 +260,16 @@ class Desenho{
     this.ext={m:[0,4],b:[0,4]};corre(0,0,0,0,0);
     const[mt,mb]=this.ext.m,[bt,bb]=this.ext.b;this.o.length=qtd;this.pos=pos;
     const marcas=ns.some(n=>['casa1','casa2','segno','paracoda','paraestrela','estrela','coda'].some(q=>this.tem(q,n))||this.mapa('letras').has(n));
-    const sobe=Math.max(3.1,-mt+.9),T=this.y+(marcas?sobe+3.2:Math.max(3.6,-mt+1)); // linha de cima da melodia
-    const yc=T+Math.max(9.3,mb+2.4),B=yc+Math.max(1.9,-bt+.7),yt=B+Math.max(7.4,bb+2.4); // cifras, linha de cima do baixo, textos
+    const mais=Math.max(0,this.L-1),sobe=Math.max(3.1,-mt+.9),T=this.y+(marcas?sobe+3.2+2.5*mais:Math.max(3.6+1.7*mais,-mt+1)); // linha de cima da melodia
+    const yc=T+Math.max(9.3,mb+2.4)+1.8*mais,B=yc+Math.max(1.9,-bt+.7)+.4*mais,yt=B+Math.max(7.4,bb+2.4)+1.4*mais; // cifras, linha de cima do baixo, textos
     for(const y0 of[T,B])for(let i=0;i<5;i++)this.ret(L,y0+i-.055,R-L,.11);
     this.ret(L-.7,T-.3,.45,B+4.6-T);this.g('ponta_cima',L-.7,T-.3);this.g('ponta_baixo',L-.7,B+4.3);this.ret(L-.08,T,.16,B+4-T);
-    if(a0>1){let x=L-.2;for(const d of String(a0)){if('n'+d in GL)this.g('n'+d,x,T-1.9);else this.texto(d,x,T-1.9,'start');x+=1.15}}
-    let x=L+.8;for(const y0 of[T,B])this.g('clave',x,y0+3);
-    this.g('oito',x+1,B+7.2);x=this.poeArmadura(x+3.3,[T,B],M.cai,M.k);
-    if(a0===this.primeiro||this.mudaTempo(a0))this.poeTempo(x+(M.k?.5:0),[T,B],this.comp.get(a0).tc);
+    if(a0>1){let x=L-.2;for(const d of String(a0)){if('n'+d in GL)this.g('n'+d,x,T-1.9,this.L);else this.texto(d,x,T-1.9,'start');x+=1.15*this.L}}
+    else if(this.vista.sib)this.letra('Si♭',L-.2,T-1.9,2.1,'text-anchor="start" font-family="serif" font-style="italic"');
+    let x=L+.8;this.g('clave',x,T+3);
+    if(this.vista.fa)this.g('clavefa',x,B+1);else{this.g('clave',x,B+3);this.g('oito',x+1,B+7.2)}
+    x=this.poeArmadura(x+3.3,T,B,M.arm);
+    if(a0===this.primeiro||this.mudaTempo(a0))this.poeTempo(x+(M.arm.q?.5:0),[T,B],this.comp.get(a0).tc);
     corre(T,B,T-sobe,yc,yt);
     this.y=Math.max(B+4+3.6,B+bb+1.2,ns.some(n=>this.mapa('textos').has(n))?yt+.8:0)}
   ligas(ns,v,R){
@@ -257,8 +280,8 @@ class Desenho{
       const av=this.comp.get(n-1)?.[v];
       if(i===0&&n===ns[0]&&lista(av)){const a=av.at(-1);if(a.liga&&soa(x)&&iguais(a.ps,x.ps))arco(x.X-1.7,x.X+CAB*.3,x.Y)}})}
   compasso(n,x0,x1,xs,T,B,primeiro,ym,yc,yt){
-    const c=this.comp.get(n),alto=B+4-T,[cai,kn]=this.troca(n),pontos=x=>{for(const y0 of[T,B]){this.g('ponto',x,y0+1.5);this.g('ponto',x,y0+2.5)}};
-    if(!primeiro&&this.temArm(n)&&(cai.length||kn))x0=this.poeArmadura(x0+.6,[T,B],cai,kn)-.1;
+    const c=this.comp.get(n),alto=B+4-T,arm=this.trocas(n),pontos=x=>{for(const y0 of[T,B]){this.g('ponto',x,y0+1.5);this.g('ponto',x,y0+2.5)}};
+    if(!primeiro&&this.temArm(n)&&arm.q)x0=this.poeArmadura(x0+.6,T,B,arm)-.1;
     if(!primeiro&&this.mudaTempo(n)){this.poeTempo(x0+.6,[T,B],c.tc);x0+=2.6}
     if(this.tem('abre',n)){const a=x0+(primeiro?.1:0);this.ret(a,T,.5,alto);this.ret(a+.8,T,.16,alto);pontos(a+1.25)}
     if(this.tem('fecha',n)||n===this.ultimo){this.ret(x1-.5,T,.5,alto);this.ret(x1-.96,T,.16,alto);if(this.tem('fecha',n))pontos(x1-1.65)}
@@ -272,32 +295,32 @@ class Desenho{
       this.curva(`M${a+.7} ${b-.75}C${a+.3} ${b-1.4} ${a-.9} ${b-1.2} ${a-.65} ${b-.45}C${a-.4} ${b+.1} ${a+.5} ${b-.1} ${a+.65} ${b+.5}C${a+.8} ${b+1.2} ${a-.4} ${b+1.4} ${a-.7} ${b+.75}`,.3);
       this.curva(`M${a+.9} ${b-1.2}L${a-.9} ${b+1.2}`,.14);this.g('ponto',a-1.15,b+.1);this.g('ponto',a+.75,b-.1);mx+=2.9}
     if(this.mapa('letras').has(n)){
-      const q=this.mapa('letras').get(n),l='s'+q,w=l in GL?LARG[l][1]:2;
-      if(l in GL)this.g(l,mx+.4,ym);else this.letra(q,mx+.4,ym,2.7,'font-family="serif" font-weight="700"');
-      const a=mx,b=ym-2.4,e=w+.8,h=2.8;this.curva(`M${a} ${b}L${a+e} ${b}L${a+e} ${b+h}L${a} ${b+h}L${a} ${b}`)}
+      const q=this.mapa('letras').get(n),l='s'+q,z=this.L,w=(l in GL?LARG[l][1]:2)*z;
+      if(l in GL)this.g(l,mx+.4,ym,z);else this.letra(q,mx+.4,ym,2.7*z,'font-family="serif" font-weight="700"');
+      const a=mx,b=ym-2*z-.4,e=w+.8,h=2*z+.8;this.curva(`M${a} ${b}L${a+e} ${b}L${a+e} ${b+h}L${a} ${b+h}L${a} ${b}`)}
     if(this.tem('coda',n))this.g('coda',mx+1.4,ym-.9);
     if(this.tem('estrela',n))this.g('estrela',mx,ym);
     const ve=this.tem('paraestrela',n);if(this.tem('paracoda',n))this.g('coda',x1-(ve?4.6:1.9),ym-.9);if(ve)this.g('estrela',x1-2.4,ym);
     if(this.mapa('textos').has(n))this.texto(this.mapa('textos').get(n).replace(/_/g,' '),x1-.4,yt);
-    for(const[v,Y,oit]of[['m',T,0],['b',B,1]]){
+    for(const[v,Y,desl]of[['m',T,0],['b',B,this.vista.fa?12:7]]){ // desl: graus que a clave desloca em relação à de sol
       const dois=lista(c[v+'2']);
-      if(lista(c[v]))this.voz(c[v],xs,Y,v,n,oit,!dois?0:c[v].every(x=>!x.ps.length)&&v==='b'?2:-1);
+      if(lista(c[v]))this.voz(c[v],xs,Y,v,n,desl,!dois?0:c[v].every(x=>!x.ps.length)&&v==='b'?2:-1);
       else if(c[v]==='R'||c[v]==='S')this.ret((xs.get(0)+x1)/2-1,Y+1,1.3,.5);
       else for(let t=0;t<c.tc;t++)if(xs.has(t))this.g('barra',xs.get(t),Y+2);
-      if(dois)this.voz(c[v+'2'],xs,Y,v+'2',n,oit,v==='m'?1:0,c[v])}
+      if(dois)this.voz(c[v+'2'],xs,Y,v+'2',n,desl,v==='m'?1:0,c[v])}
     for(const[t,a]of c.c)this.pos.set('c,'+n+','+t,this.cifra(a,xs.get(t),yc))}
   cifra(a,x,y){
     const x0=x;
     for(const[ch,nome,e,dy,w]of this.letrasCifra(a)){if(nome in GL)this.g(nome,x-LARG[nome][0]*e,y+dy,e);else this.letra(ch,x,y+dy,2.3*e,'font-family="Helvetica,Arial,sans-serif"');x+=w}
-    const w=x-.22-x0;return[x0+w/2,y-.85,w]}
+    const w=x-.22-x0;return[x0+w/2,y-.85*this.L,w]}
   sinal(alt,x,y,e=1){
     if(alt===2)for(const q of[1,-1])this.curva(`M${x+.05} ${y-.42*q*e}L${x+.9*e} ${y+.42*q*e}`,.2);
     else if(alt===-2){this.g('b',x-.7*e,y,e);this.g('b',x+.1,y,e)}
     else this.g({1:'#','-1':'b',0:'n'}[alt],x,y,e)}
   /* dir: -1 = voz de cima (hastes para cima), 1 = voz de baixo, 2 = ritmo em x por cima da pauta, 0 = voz única */
-  voz(v,xs,Y,qual,n,oit,dir=0,outra=[]){
+  voz(v,xs,Y,qual,n,desl,dir=0,outra=[]){
     const ext=this.ext[qual[0]],yx=dir===2?Y-1.8:Y+2,yp=dir===2?-3.8:dir*2,ve=(...ys)=>{for(const y of ys){ext[0]=Math.min(ext[0],y-Y);ext[1]=Math.max(ext[1],y-Y)}};
-    const yn=p=>Y+4-(7*(p[2]+oit)+IDX[p[0]]-30)/2,G=CAB*.62;
+    const yn=p=>Y+4-(7*p[2]+IDX[p[0]]+desl-30)/2,G=CAB*.62;
     v.forEach((x,i)=>{
       let X=xs.get(x.t);
       if(!soa(x)){
@@ -376,8 +399,9 @@ class Desenho{
 }
 
 /* escolhe as linhas: pelo menos 4 compassos, de preferência começando nas partes */
-function quebrar(M){
-  const A=new Desenho(M,538.58,4.23),E=new Desenho(M,306.14,3.4),fim=A.ultimo+1,partes=A.mapa('letras'),melhor=new Map([[fim,[0,null]]]);
+function quebrar(M,vista){
+  const POR_LINHA=vista.letra>1?2:4; // letras maiores pedem linhas com menos compassos
+  const A=new Desenho(M,LARGA,4.23,null,vista),E=new Desenho(M,ESTREITA,3.4,null,vista),fim=A.ultimo+1,partes=A.mapa('letras'),melhor=new Map([[fim,[0,null]]]);
   for(let a=fim-POR_LINHA;a>=A.primeiro;a--)for(let b=a+POR_LINHA+(a===0?1:0);b<=Math.min(fim,a+9);b++){
     if(!melhor.has(b))continue;
     const ns=seq(a,b),fa=A.medidas(ns).f,fe=E.medidas(ns).f;
@@ -386,6 +410,16 @@ function quebrar(M){
   if(!melhor.has(A.primeiro))return[A.primeiro]; // música com menos de 4 compassos: uma linha só
   const out=[A.primeiro];while(melhor.get(out.at(-1))[1]!==fim)out.push(melhor.get(out.at(-1))[1]);
   return out}
+
+/* n compassos por linha, a pedido: as notas crescem quando sobra espaço e diminuem quando falta; se nem assim couber, usa menos compassos */
+function quebrarEm(M,largura,n,vista,tamanhos,folga){
+  const ns=[...M.comp.keys()],anacruse=ns[0]===0?1:0,total=ns.length-anacruse,D=tamanhos.map(sp=>[sp]);
+  for(;;n--){
+    const linhas=seq(0,Math.ceil(total/n)).map(i=>i*n),resto=total-linhas.at(-1);
+    if(linhas.length>1&&resto<n/2)linhas[linhas.length-1]=linhas.at(-2)+Math.ceil((n+resto)/2); // última linha curta demais: divide com a anterior
+    const ini=linhas.map((i,j)=>j?ns[i+anacruse]:ns[0]);let f;
+    for(const d of D){d[1]??=new Desenho(M,largura,d[0],null,vista);f=Math.min(...ini.map((a,j)=>d[1].medidas(seq(a,ini[j+1]??ns.at(-1)+1)).f));if(f>=folga)return[ini,d[0],n]}
+    if(f>=.45||n===1)return[ini,D.at(-1)[0],n]}}
 
 /* acordes secos do compasso; os ligados entre si viram um só */
 function secosDe(c){
@@ -448,18 +482,23 @@ export function midi(D){
     const d=[];let ant=0;for(const[t,,e]of ev){d.push(...vlq(t-ant),...e);ant=t}
     d.push(0,255,47,0);return[...B('MTrk'),...be(d.length,4),...d]};
   const TC=D.tempos,out=[bloco([[0,0,[255,81,3,...be(Math.round(6e7/D.bpm),3)]],[0,0,[255,88,4,TC===4?2:TC,TC===4?1:2,24,8]],...D.tb.flatMap((t,i)=>t===(D.tb[i-1]??TC)?[]:[[Math.round(D.bt[i]*480),0,[255,88,4,t===4?2:t%1?t*2:t,t===4?1:t%1?3:2,24,8]]])])];
-  [['Melodia',71,D.m],['Violao 7 cordas',24,D.b],['Cifra',24,D.c]].forEach(([nome,prog,ns],ch)=>{
+  [['Melodia',71,D.m],['Baixaria',24,D.b],['Cifra',24,D.c]].forEach(([nome,prog,ns],ch)=>{
     const ev=[[0,0,[255,3,nome.length,...B(nome)]],[0,0,[192|ch,prog]]];
     for(const[t,d,m,v]of ns){const a=Math.round(t*480);ev.push([a,2,[144|ch,m,Math.round(v*120)]],[Math.max(a+1,Math.round((t+d)*480)-8),1,[128|ch,m,0]])}
     out.push(bloco(ev))});
   return new Uint8Array([...B('MThd'),0,0,0,6,0,1,...be(out.length,2),1,224,...out.flat()])}
 
-/* tudo o que o player usa: notas, posições na partitura e os dois desenhos; s = semitons acima do tom original (0 a 11) */
-export function montar(meta,txt,g,s=0){
-  glifos(g);
-  const M=ler(txt);if(s)transpor(M,meta.tom,s);
-  const linhas=M.cab.linhas&&!s?M.cab.linhas.split(/\s+/).map(Number):quebrar(M),A=new Desenho(M,538.58,4.23,linhas);
-  let E;for(const sp of[3.4,3.2,3,2.8]){E=new Desenho(M,306.14,sp,linhas);if(E.folga>=.75)break} // celular: nota menor só quando alguma linha fica apertada
+/* tudo o que o player usa: notas, posições na partitura e os dois desenhos; s = semitons acima do tom original (0 a 11); vista: como o leitor quer ver (VISTA) */
+export function montar(meta,txt,g,s=0,vista){
+  glifos(g);vista={...VISTA,...vista};
+  const M=ler(txt);if(s)transpor(M,meta.tom,s);const V=vista.sib?paraSib(M):M; // V: o que se lê; M: o que soa
+  let A,E,porLinha=null;
+  if(vista.porLinha){
+    const[la,sa,na]=quebrarEm(V,LARGA,vista.porLinha,vista,[6.4,5.8,5.2,4.7,4.23,3.8,3.4,3],1.15),[le,se,ne]=quebrarEm(V,ESTREITA,vista.porLinha,vista,[5.6,5,4.5,4,3.6,3.2,2.8,2.4],.9);
+    A=new Desenho(V,LARGA,sa,la,vista);E=new Desenho(V,ESTREITA,se,le,vista);porLinha=[na,ne]}
+  else{
+    const linhas=M.cab.linhas&&!s&&vista.letra<=1?M.cab.linhas.split(/\s+/).map(Number):quebrar(V,vista);A=new Desenho(V,LARGA,4.23,linhas,vista);
+    for(const sp of[3.4,3.2,3,2.8]){E=new Desenho(V,ESTREITA,sp,linhas,vista);if(E.folga>=.75)break}} // celular: nota menor só quando alguma linha fica apertada
   const chaves=['m','b','c'].flatMap(o=>[...A.pos.keys()].filter(k=>k[0]===o));
   const pos=chaves.map(k=>[A,E].flatMap((D,i)=>{const p=D.pos.get(k);return[p[0]/D.W,p[1]/D.H,k[0]==='c'?p[2]/D.W:i?.0164:.0102]})); // nas notas, meia largura
-  return{...meta,...tocar(M,new Map(chaves.map((k,i)=>[k,i]))),tempos:M.TC,off:M.comp.get(0)?.len||0,pos,pbar:chaves.map(k=>+k.split(',')[1]-1),rw:A.W/A.H,rn:E.W/E.H,larga:A.svg(),estreita:E.svg(),desenho:A.paraPdf(),linhas}}
+  return{...meta,...tocar(M,new Map(chaves.map((k,i)=>[k,i]))),tempos:M.TC,off:M.comp.get(0)?.len||0,pos,pbar:chaves.map(k=>+k.split(',')[1]-1),rw:A.W/A.H,rn:E.W/E.H,larga:A.svg(),estreita:E.svg(),desenho:A.paraPdf(),porLinha,altoCifra:[A,E].map(X=>1.7*vista.letra/X.H)}}

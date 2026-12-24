@@ -18,25 +18,39 @@
 <p id="erro" hidden>Não foi possível abrir esta música. Confira o endereço e a conexão, ou volte para a lista.</p>
 <div id="corpo" hidden>
 <div id="versoes" role="group" aria-label="Versões" hidden></div>
-<div id="sheet" title="Toque num compasso para ouvir a partir dele"><img id="img" alt="Partitura com melodia em clave de sol, cifras e baixaria do violão de 7 cordas em clave de sol"><i id="dc" hidden></i><i id="dm" hidden></i><i id="db" hidden></i></div>
+<div id="sheet" title="Toque num compasso para ouvir a partir dele"><img id="img" alt="Partitura com melodia, cifras e baixaria do violão de 7 cordas"><i id="dc" hidden></i><i id="dm" hidden></i><i id="db" hidden></i></div>
 <p id="msg" role="status"></p>
 </div>
 </main>
 <div id="dock" hidden role="region" aria-label="Player">
 <div id="count" role="timer" aria-label="Segundos para começar" hidden></div>
 <div id="mix"></div>
-<svg id="neck" role="img" aria-label="Braço do violão de 7 cordas com a nota do baixo que está soando"></svg>
+<svg id="neckm" role="img" hidden></svg>
+<svg id="neck" role="img" hidden></svg>
 <div class="info"><span id="where"></span><b id="chord"></b></div>
 <div id="form" aria-label="Forma da música"></div>
 <div class="row"><button id="play" aria-label="Tocar"></button><input id="seek" type="range" min="0" max="1000" value="0" aria-label="Posição na música"><span class="tm" id="time">0:00</span><button id="more" aria-expanded="false">Ajustes</button></div>
 <div class="opts" id="opts">
+<div id="abas" role="group" aria-label="Ajustes"><button type="button" data-aba="tocar">Tocar</button><button type="button" data-aba="partitura">Partitura</button><button type="button" data-aba="instrumentos">Instrumentos</button></div>
+<section id="aba-tocar" aria-label="Tocar"><h2>Tocar</h2>
 <div class="wait" role="group" aria-label="Andamento"><label for="bpm">BPM</label><button id="bm" aria-label="Menos um BPM">−</button><input id="bpm" type="number" inputmode="numeric" min="30" max="200" step="1" value="76"><button id="bp" aria-label="Mais um BPM">+</button></div>
 <select id="tom" aria-label="Tom"></select>
 <button id="click" aria-pressed="false">Metrônomo</button>
 <div class="wait" role="group" aria-label="Pré-tempo"><label for="wait">Pré-tempo</label><button id="wm" aria-label="Menos um segundo">−</button><input id="wait" type="number" inputmode="numeric" min="0" max="60" step="1" value="3"><span>s</span><button id="wp" aria-label="Mais um segundo">+</button></div>
-<select id="low" aria-label="Afinação da 7ª corda"><option value="36">7ª em Dó</option><option value="35">7ª em Si</option></select>
 <div class="wait" role="group" aria-label="Trecho a repetir"><button id="loop" class="wide" aria-pressed="false">Repetir trecho</button><label for="la">do</label><input id="la" type="number" inputmode="numeric" min="1" step="1" value="1" aria-label="Repetir do compasso"><label for="lb">ao</label><input id="lb" type="number" inputmode="numeric" min="1" step="1" value="4" aria-label="Repetir até o compasso"></div>
-<select id="mel" aria-label="Instrumento da melodia"><option value="clarinete">Melodia: clarinete</option><option value="flauta">Melodia: flauta (8ª acima)</option><option value="violao">Melodia: violão</option></select>
+</section>
+<section id="aba-partitura" aria-label="Partitura"><h2>Partitura</h2>
+<div class="wait" role="group" aria-label="Tamanho das letras"><span>Letras</span><button id="lm" aria-label="Letras menores">−</button><output id="letra">100%</output><button id="lp" aria-label="Letras maiores">+</button></div>
+<div class="wait"><label for="linha">Compassos</label><select id="linha"><option value="0">automático</option><option value="1">1 por linha</option><option value="2">2 por linha</option><option value="3">3 por linha</option><option value="4">4 por linha</option><option value="5">5 por linha</option><option value="6">6 por linha</option><option value="7">7 por linha</option><option value="8">8 por linha</option></select></div><span id="cabem" role="status"></span>
+<div class="wait"><label for="cmel">Melodia</label><select id="cmel"><option value="do">clave de sol, em Dó</option><option value="sib">para instrumento em Si♭</option></select></div>
+<div class="wait"><label for="cbai">Baixaria</label><select id="cbai"><option value="sol">clave de sol (violão)</option><option value="fa">clave de fá (piano)</option></select></div>
+</section>
+<section id="aba-instrumentos" aria-label="Instrumentos"><h2>Instrumentos</h2>
+<div class="wait"><label for="verb">Baixaria</label><select id="verb"><option value="">não mostrar</option><option value="tab">tablatura 7 cordas</option><option value="braco">braço 7 cordas</option></select></div>
+<select id="low" aria-label="Afinação da 7ª corda"><option value="36">7ª em Dó</option><option value="35">7ª em Si</option></select>
+<div class="wait"><label for="verm">Melodia</label><select id="verm"><option value="">não mostrar</option><option value="braco">braço do bandolim</option></select></div>
+<div class="wait"><label for="mel">Som da melodia</label><select id="mel"><option value="clarinete">clarinete</option><option value="flauta">flauta (8ª acima)</option><option value="violao">violão</option></select></div>
+</section>
 </div></div>
 </body>
 </html>
