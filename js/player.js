@@ -8,7 +8,7 @@ let D,INST,refaz,VAR=[],usa={},META; // usa: variação escolhida em cada pauta 
 const KEY=k=>'choro-'+(['bpm','la','lb','tom'].includes(k)?slug+'-':'')+k;
 const ls={get(k,d){try{return localStorage.getItem(KEY(k))??d}catch{return d}},set(k,v){try{localStorage.setItem(KEY(k),v)}catch{}}};
 /* leitura: muda só o desenho da partitura (ver VISTA, em gravura.js) */
-const LETRA=[80,240,20],vista={letra:1,porLinha:0,sib:ls.get('sib')==='1',cifraSib:ls.get('cifrasib')==='1',fa:ls.get('fa')==='1'};
+const LETRA=[80,240,20],vista={letra:1,porLinha:0,sib:ls.get('sib')==='1',cifraSib:ls.get('cifrasib')==='1',fa:ls.get('fa')==='1',ver:[...'mcb'].filter(k=>ls.get('partes','mcb').includes(k)).join('')||'mcb'};
 {const l=+ls.get('letra',100),n=+ls.get('linha',0);if(l>=LETRA[0]&&l<=LETRA[1])vista.letra=l/100;if(n>=1&&n<=8&&n%1===0)vista.porLinha=n}
 const guarda={get(p){try{return localStorage.getItem('choro-'+slug+'-var-'+p)||''}catch{return''}},set(p,v){try{localStorage.setItem('choro-'+slug+'-var-'+p,v)}catch{}}};
 try{if(!/^[a-z0-9-]+$/.test(slug))throw Error('slug');const[meta,txt,glifos,inst]=await Promise.all([ler(dir+'musica.json'),ler(dir+'transcricao.txt','text'),ler('js/glifos.json'),ler('sons/instrumentos.json')]);INST=inst;META=meta;
@@ -21,6 +21,7 @@ catch(e){
   $('titulo').textContent=e.transcricao?'Erro na transcrição':'Música não encontrada';if(e.transcricao)$('erro').textContent=e.message;$('erro').hidden=false;throw e}
 document.title=D.titulo+' · Choro Book';$('titulo').textContent=D.titulo;$('sub').textContent=[D.compositor,D.genero].filter(Boolean).join(' · ');
 const arquivo=(x,type)=>URL.createObjectURL(new Blob([x],{type}));
+const PARTES=[['m','melodia'],['c','cifra'],['b','baixaria']];
 let folha={};
 function arquivos(tom=''){
   for(const u of[folha.larga,folha.estreita,folha.mid])if(u)URL.revokeObjectURL(u);
@@ -30,11 +31,12 @@ arquivos();
 $('pdf').onclick=async()=>{
   const b=$('pdf');if(b.disabled)return;b.disabled=true;
   try{
-    const nome=p=>VAR.find(v=>v.id===usa[p])?.nome||META.versao||'original',ps=[['melodia','melodia'],['baixo','baixaria'],['cifra','cifra']].map(([p,r])=>[r,nome(p)]);
+    const nome=p=>VAR.find(v=>v.id===usa[p])?.nome||META.versao||'original',ps=[['melodia','melodia'],['baixo','baixaria'],['cifra','cifra']].filter(([,r])=>vista.ver.includes(r[0])).map(([p,r])=>[r,nome(p)]);
     const tom=+$('tom').value?tons(D.tom).find(t=>t[0]===+$('tom').value)[1]:D.tom,uma=ps.every(x=>x[1]===ps[0][1]);
-    const linha=!VAR.length?META.fonte:uma?'Versão: '+ps[0][1]:ps.map(([r,n])=>r+': '+n).join(' · ').replace(/^m/,'M');
-    const u=arquivo(await pdf(D.folhas,{titulo:D.titulo,autor:D.compositor,sub:[D.genero,'tom: '+tom,vista.sib&&(vista.cifraSib?'melodia e cifras em Si♭':'melodia em Si♭'),Math.round(D.bpm*rate/100)+' bpm'].filter(Boolean).join(' · '),linha}),'application/pdf');
-    const a=document.createElement('a');a.href=u;a.download=arquivo.nome+'.pdf';document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(u),60000);$('msg').textContent=''}
+    const sib=vista.sib&&[vista.ver.includes('m')&&'melodia',vista.cifraSib&&vista.ver.includes('c')&&'cifras'].filter(Boolean).join(' e ');
+    const linha=!VAR.length?META.fonte:uma?'Versão: '+ps[0][1]:ps.map(([r,n])=>r+': '+n).join(' · ').replace(/^./,x=>x.toUpperCase());
+    const u=arquivo(await pdf(D.folhas,{titulo:D.titulo,autor:D.compositor,sub:[D.genero,'tom: '+tom,sib&&sib+' em Si♭',Math.round(D.bpm*rate/100)+' bpm'].filter(Boolean).join(' · '),linha}),'application/pdf');
+    const a=document.createElement('a');a.href=u;a.download=arquivo.nome+(vista.ver==='mcb'?'':'-'+PARTES.filter(([k])=>vista.ver.includes(k)).map(x=>x[1]).join('-'))+'.pdf';document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(u),60000);$('msg').textContent=''}
   catch(e){console.error(e);$('msg').textContent='Não foi possível gerar o PDF.'}finally{b.disabled=false}};
 for(const i of['corpo','dock','mid','pdf'])$(i).hidden=false;
 const TC=D.tempos||2;let MAX=Math.max(...D.bars); // tempos por compasso, último compasso
@@ -158,7 +160,8 @@ let last={},free=0,drag=false,wide=true;
 function dot(id,p,w){const k=wide?0:3,d=$(id);d.hidden=!p;if(!p)return;d.style.left=p[k]*100+'%';d.style.top=p[k+1]*100+'%';if(w){d.style.width='calc('+p[k+2]*100+'% + 10px)';d.style.marginLeft='calc('+-p[k+2]*50+'% - 5px)';d.style.height='max(22px,'+D.altoCifra[wide?0:1]*100+'% + 8px)'}}
 function draw(force){
   const x=pos(),e=x+1e-4,hm=Math.max(0,lo(D.hm,e)-1),hb=lo(D.hb,e)-1,c=lo(D.ch,e)-1,b=barAt(x),s=secAt(x);
-  if(force||hm!==last.hm){dot('dm',D.pos[D.hm[hm][1]]);follow(D.pos[D.hm[hm][1]][wide?1:4])}
+  if(force||hm!==last.hm){{const p=D.pos[D.hm[hm][1]];dot('dm',p);if(p)follow(p[wide?1:4])}}
+  if((force||b!==last.b)&&!vista.ver.includes('m'))follow(D.lugares.get(D.bars[b])[wide?1:4]);
   const bn=lo(D.b,e)-1,snd=bn>=0&&x<D.b[bn][0]+D.b[bn][1]+.02;const hbv=snd?hb:-1;
   if(force||hbv!==last.hb)dot('db',hbv<0?null:D.pos[D.hb[hbv][1]]);
   for(const k in BR)if(BR[k].ver){const i=lo(D[k],e)-1,soa=i>=0&&x<D[k][i][0]+D[k][i][1]+.02?i:null;if(BR[k].ver==='tab')rola(x,soa);else lit(k,soa)}
@@ -189,12 +192,18 @@ function mudaVista(){
   const s=+$('tom').value;D=refaz(s);arquivos(s?TONS.find(t=>t[0]===s)[1]:'');$('img').removeAttribute('src');art();leitura();free=0;draw(true)}
 function leitura(){
   const l=Math.round(vista.letra*100),n=vista.porLinha,cabem=D.porLinha?.[wide?0:1];
+  for(const[k]of PARTES)$('p'+k).setAttribute('aria-pressed',vista.ver.includes(k));
+  $('img').alt='Partitura com '+PARTES.filter(([k])=>vista.ver.includes(k)).map(x=>x[1]).join(', ');
   $('letra').textContent=l+'%';$('lm').disabled=l<=LETRA[0];$('lp').disabled=l>=LETRA[1];
   $('linha').value=n;$('cabem').textContent=n&&cabem<n?'só '+(cabem===1?'cabe 1':'cabem '+cabem)+' nesta tela':'';$('cmel').value=vista.sib?vista.cifraSib?'sibc':'sib':'do';$('cbai').value=vista.fa?'fa':'sol'}
 for(const[i,d]of[['lm',-1],['lp',1]])$(i).onclick=()=>{const l=Math.max(LETRA[0],Math.min(LETRA[1],Math.round(vista.letra*100)+d*LETRA[2]));vista.letra=l/100;ls.set('letra',l);mudaVista()};
 $('linha').onchange=()=>{vista.porLinha=+$('linha').value;ls.set('linha',vista.porLinha);mudaVista()};
 $('cmel').onchange=()=>{const v=$('cmel').value;vista.sib=v!=='do';vista.cifraSib=v==='sibc';ls.set('sib',vista.sib?1:0);ls.set('cifrasib',vista.cifraSib?1:0);mudaVista()};
 $('cbai').onchange=()=>{vista.fa=$('cbai').value==='fa';ls.set('fa',vista.fa?1:0);mudaVista()};
+/* partes que aparecem na partitura e no PDF; pelo menos uma */
+for(const[k,nome]of PARTES)$('p'+k).onclick=()=>{
+  const v=[...'mcb'].filter(x=>x===k?!vista.ver.includes(k):vista.ver.includes(x)).join('');if(!v)return;
+  vista.ver=v;ls.set('partes',v);mudaVista()};
 /* variações: a forma pode mudar, então a posição é a do mesmo ponto da música tocada */
 const partes=()=>{$('form').innerHTML=D.sec.map((x,i)=>'<button data-i="'+i+'">'+x[1]+'</button>').join('')};
 function mudaVersao(pauta,id){
@@ -228,7 +237,8 @@ const abas=[...document.querySelectorAll('#abas button')],aba=i=>{for(const b of
 for(const b of abas)b.onclick=()=>aba(b.dataset.aba);aba('tocar');
 $('more').onclick=()=>{const o=$('opts').classList.toggle('open');$('more').setAttribute('aria-expanded',o)};
 $('sheet').onclick=e=>{const r=$('sheet').getBoundingClientRect(),px=e.clientX-r.left,py=e.clientY-r.top,k=wide?0:3;let b=0,m=1e9;
-  D.pos.forEach((p,i)=>{const dx=p[k]*r.width-px,dy=(p[k+1]*r.height-py)*2.4,d=dx*dx+dy*dy;if(d<m){m=d;b=D.pbar[i]+1}});
+  const perto=(p,n)=>{if(!p)return;const dx=p[k]*r.width-px,dy=(p[k+1]*r.height-py)*2.4,d=dx*dx+dy*dy;if(d<m){m=d;b=n}};
+  D.pos.forEach((p,i)=>perto(p,D.pbar[i]+1));if(vista.ver!=='mcb')D.lugares.forEach(perto);
   const x=pos(),o=D.bars.map((v,i)=>v===b?D.bt[i]:-1).filter(i=>i>=0);go(o.find(i=>i>=x-6)??o[0]);if(!playing)start()};
 addEventListener('keydown',e=>{if(e.target.closest('input,select,button')||e.metaKey||e.ctrlKey||e.altKey)return;
   if(e.key===' '){e.preventDefault();playing?stop():start()}
