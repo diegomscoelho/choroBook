@@ -33,7 +33,7 @@ $('pdf').onclick=async()=>{
     const nome=p=>VAR.find(v=>v.id===usa[p])?.nome||META.versao||'original',ps=[['melodia','melodia'],['baixo','baixaria'],['cifra','cifra']].map(([p,r])=>[r,nome(p)]);
     const tom=+$('tom').value?tons(D.tom).find(t=>t[0]===+$('tom').value)[1]:D.tom,uma=ps.every(x=>x[1]===ps[0][1]);
     const linha=!VAR.length?META.fonte:uma?'Versão: '+ps[0][1]:ps.map(([r,n])=>r+': '+n).join(' · ').replace(/^m/,'M');
-    const u=arquivo(await pdf(D.desenho,{titulo:D.titulo,autor:D.compositor,sub:[D.genero,'tom: '+tom,vista.sib&&(vista.cifraSib?'melodia e cifras em Si♭':'melodia em Si♭'),Math.round(D.bpm*rate/100)+' bpm'].filter(Boolean).join(' · '),linha}),'application/pdf');
+    const u=arquivo(await pdf(D.folhas,{titulo:D.titulo,autor:D.compositor,sub:[D.genero,'tom: '+tom,vista.sib&&(vista.cifraSib?'melodia e cifras em Si♭':'melodia em Si♭'),Math.round(D.bpm*rate/100)+' bpm'].filter(Boolean).join(' · '),linha}),'application/pdf');
     const a=document.createElement('a');a.href=u;a.download=arquivo.nome+'.pdf';document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(u),60000);$('msg').textContent=''}
   catch(e){console.error(e);$('msg').textContent='Não foi possível gerar o PDF.'}finally{b.disabled=false}};
 for(const i of['corpo','dock','mid','pdf'])$(i).hidden=false;

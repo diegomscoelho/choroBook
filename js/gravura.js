@@ -161,8 +161,8 @@ function glifos(g){
   CAB=LARG.cabeca[1]}
 
 class Desenho{
-  constructor({cab,comp,TC},largura,sp,quebras,vista=VISTA){
-    Object.assign(this,{cab,comp,TC,vista,L:vista.letra,W:largura/sp,sp,o:[],pos:new Map(),usados:new Map(),sets:{},mapas:{},cols:new Map(),folga:9,y:1});
+  constructor({cab,comp,TC},largura,sp,quebras,vista=VISTA,grade=null){ // grade: compassos de largura fixa, para o PDF (ver Grade)
+    Object.assign(this,{cab,comp,TC,vista,grade,L:vista.letra,W:largura/sp,sp,o:[],pos:new Map(),usados:new Map(),sets:{},mapas:{},cols:new Map(),folga:9,y:1});
     this.ns=[...comp.keys()];this.primeiro=this.ns[0];this.ultimo=this.ns.at(-1);
     const arm=k=>[...this.mapa(k)].map(([n,v])=>[n,+v]).sort((a,b)=>a[0]-b[0]);
     this.arm=arm('armadura');this.arms={b:this.arm,m:cab.armaduraMel?arm('armaduraMel'):this.arm}; // a melodia em si bemol tem armadura própria
@@ -245,15 +245,37 @@ class Desenho{
     const fim=ns.map(n=>this.tem('fecha',n)?1.7:.5),cols=ns.map(n=>this.colunas(n));
     const fixo=soma(ini)+soma(fim)+soma(cols.flat().map(c=>c[1])),elast=soma(cols.flat().map(c=>c[2]));
     return{arm,x,cols,ini,fim,f:(this.W-.6-x-fixo)/elast}}
+  /* grade do PDF, com n compassos por linha: {s: largura de todo compasso, x: onde começa o primeiro da linha, cab: espaço da clave e da armadura,
+     anac: largura da anacruse, dentro: a anacruse ocupa o lugar de um compasso, ini: primeiro compasso de cada linha,
+     casas: compassos cheios demais, que ocupam mais de um lugar, fs: aperto de cada compasso} */
+  medeGrade(n){
+    const ns=this.ns,a=ns[0]===0?1:0,resto=ns.slice(a),pre=k=>this.medidas([k]).x,partes=(k,inicio)=>{const m=this.medidas(inicio||k===ns[0]?[k]:[k-1,k]),i=m.ini.length-1;return[m.ini[i]+m.fim[i]+soma(m.cols[i].map(z=>z[1])),soma(m.cols[i].map(z=>z[2]))]};
+    const anac=a?soma(partes(0,true)):0,monta=dentro=>{
+      let casas=new Map(),g;
+      for(let volta=0;volta<3;volta++){
+        const ini=[ns[0]];let usado=dentro?1:0;
+        resto.forEach((k,i)=>{const c=casas.get(k)||1;if(usado+c>n&&(i||a)&&k!==ini.at(-1)){ini.push(k);usado=0}usado+=c});
+        const cab=Math.max(...ini.slice(1).map(pre),0),x=Math.max(cab,pre(ns[0])+(dentro?0:anac)),s=(this.W-.6-x)/n,comeca=new Set(ini);
+        const mede=k=>{const[fixo,elast]=partes(k,comeca.has(k));let c=casas.get(k)||1;const f=q=>(q*s-fixo)/elast;return[c,f]};
+        g={n,ini,cab:cab||x-anac,x,s,anac,dentro,casas,fs:resto.map(k=>{const[c,f]=mede(k);return f(c)})};
+        const novas=new Map(casas);for(const k of resto){let[c,f]=mede(k);while(c<n&&f(c)<.6)c++;if(c>1)novas.set(k,c)}
+        if([...novas].every(([k,c])=>casas.get(k)===c))break;casas=novas}
+      return g};
+    let g=monta(false);if(a&&n>1&&anac>.45*g.s)g=monta(true);
+    return g}
   sistema(ns){
     (this.inicios??=[]).push([this.o.length,this.y*this.sp]); // onde começa cada linha, para o PDF
-    const L=1.8,R=this.W-.6,M=this.medidas(ns),a0=ns[0];this.folga=Math.min(this.folga,M.f);
+    const M=this.medidas(ns),a0=ns[0],G=this.grade;let L=1.8,R=this.W-.6,larg=null;this.folga=Math.min(this.folga,M.f);
+    if(G){ // compassos de largura fixa: a linha acaba onde acaba o último, sem esticar
+      const an=a0===0?1:0,x=G.x+(an&&G.dentro?G.s:0);
+      larg=ns.map((n,i)=>an&&!i?G.anac:G.s*(G.casas.get(n)||1));R=x+soma(larg.slice(an));
+      L=1.8+x-(an?G.anac:0)-(a0===this.primeiro?M.x:G.cab);M.x=x-(an?G.anac:0)}
     const corre=(T,B,ym,yc,yt)=>{
       let x=M.x;
       ns.forEach((n,i)=>{
-        const x0=x,xs=new Map();x+=M.ini[i];
-        for(const[t,antes,w]of M.cols[i]){x+=antes;if(t!==null)xs.set(t,x);x+=w*M.f}
-        x+=M.fim[i];if(i===ns.length-1)x=R;
+        const x0=x,xs=new Map(),f=larg?(larg[i]-M.ini[i]-M.fim[i]-soma(M.cols[i].map(z=>z[1])))/soma(M.cols[i].map(z=>z[2])):M.f;x+=M.ini[i];
+        for(const[t,antes,w]of M.cols[i]){x+=antes;if(t!==null)xs.set(t,x);x+=w*f}
+        x+=M.fim[i];if(larg)x=x0+larg[i];if(i===ns.length-1)x=R;
         this.compasso(n,x0,x,xs,T,B,i===0,ym,yc,yt)});
       for(const v of VOZES)this.ligas(ns,v,R)};
     // 1ª passada só mede até onde vão notas, hastes e vigas; a 2ª desenha
@@ -422,6 +444,18 @@ function quebrarEm(M,largura,n,vista,tamanhos,folga){
     for(const d of D){d[1]??=new Desenho(M,largura,d[0],null,vista);f=Math.min(...ini.map((a,j)=>d[1].medidas(seq(a,ini[j+1]??ns.at(-1)+1)).f));if(f>=folga)return[ini,d[0],n]}
     if(f>=.45||n===1)return[ini,D.at(-1)[0],n]}}
 
+/* diagramações possíveis para o PDF, com a largura útil da folha: compassos todos do mesmo tamanho, n por linha; pdf.js escolhe a que melhor enche as folhas.
+   Cada uma: {n, sp: tamanho da nota, custo: quanto se afasta do espaçamento ideal, desenha()} */
+function paraFolhas(M,vista,largura){
+  const out=[],pedido=vista.porLinha,max=Math.max(1,M.comp.size-(M.comp.has(0)?1:0));let reserva=null;
+  const tamanhos=pedido?[6.4,5.8,5.2,4.8,4.5,4.3,4.1,3.9,3.7,3.5,3.2,2.9,2.6]:[4.9,4.7,4.5,4.3,4.1,3.9,3.7,3.5];
+  for(let n=Math.min(pedido||8,max);n>=1&&!(pedido&&out.length);n--)for(const sp of tamanhos){
+    const g=new Desenho(M,largura,sp,null,vista).medeGrade(n),fs=[...g.fs].sort((a,b)=>a-b),min=fs[0],meio=fs[fs.length>>1];
+    const o={n,sp,custo:6*Math.log(sp/4.1)**2+.5*Math.log(Math.max(meio,.05)/1.25)**2+2*Math.max(0,.75-min)+(g.casas.size&&.6+3*g.casas.size/fs.length),
+      desenha:()=>({...new Desenho(M,largura,sp,g.ini,vista,g).paraPdf(),recuo:g.ini.length>1?(g.x-g.cab)*sp:0})}; // recuo: quanto a anacruse empurra as outras linhas
+    if(min>=.5)out.push(o);else if(!reserva||min>reserva[0])reserva=[min,o]}
+  return out.length?out:[reserva[1]]}
+
 /* acordes secos do compasso; os ligados entre si viram um só */
 function secosDe(c){
   const out=[];if(!lista(c.b))return out;
@@ -504,4 +538,4 @@ export function montar(meta,txt,g,s=0,vista){
   const pos=chaves.map(k=>[A,E].flatMap((D,i)=>{const p=D.pos.get(k);return[p[0]/D.W,p[1]/D.H,k[0]==='c'?p[2]/D.W:i?.0164:.0102]})); // nas notas, meia largura
   const som=tocar(M,new Map(chaves.map((k,i)=>[k,i])));
   if(V!==M)for(const x of som.ch){const[,n,t]=chaves[x[2]].split(',');x[1]=V.comp.get(+n).c.find(z=>z[0]===+t)[1]} // o nome mostrado no player é o da partitura
-  return{...meta,...som,tempos:M.TC,off:M.comp.get(0)?.len||0,pos,pbar:chaves.map(k=>+k.split(',')[1]-1),rw:A.W/A.H,rn:E.W/E.H,larga:A.svg(),estreita:E.svg(),desenho:A.paraPdf(),porLinha,altoCifra:[A,E].map(X=>1.7*vista.letra/X.H)}}
+  return{...meta,...som,tempos:M.TC,off:M.comp.get(0)?.len||0,pos,pbar:chaves.map(k=>+k.split(',')[1]-1),rw:A.W/A.H,rn:E.W/E.H,larga:A.svg(),estreita:E.svg(),folhas:largura=>paraFolhas(V,vista,largura),porLinha,altoCifra:[A,E].map(X=>1.7*vista.letra/X.H)}}

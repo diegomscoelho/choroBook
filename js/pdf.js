@@ -42,25 +42,36 @@ function item(s,usa){
   for(const p of partes){if(SIMBOLO[p]){const e=n2(tam/10.5);out.push(`q ${e} 0 0 ${e} ${n2(x+(p==='⊕'?tam*.45:tam*.1))} ${n2(y-(p==='⊕'?tam*.32:0))} cm /${usa(SIMBOLO[p])} Do Q`)}else out.push(escreve(p,x,y,fonte,tam));x+=larg(p)}
   return out.join('\n')}
 
-/* reparte os sistemas em folhas; diminui até 10% se isso economizar uma folha, e equilibra as folhas quando sobra espaço */
-function folhas(alturas,topo){
-  const util=A4[1]-MARGEM-RODAPE,base=(A4[0]-2*MARGEM);
-  const reparte=(e,lim)=>{const ps=[[]];let h=topo;for(let i=0;i<alturas.length;i++){const a=alturas[i]*e;if(h+a>lim&&ps.at(-1).length){ps.push([]);h=0}if(h+a>util+.01&&!ps.at(-1).length&&a>util)return null;ps.at(-1).push(i);h+=a}return ps};
+/* reparte as linhas em folhas e abre um pouco o espaço entre elas para a música chegar ao pé da página.
+   Devolve {ps: linhas de cada folha, vaos: espaço a mais entre as linhas de cada folha, branco: quanto sobra, somado, em folhas} */
+const UTIL=A4[1]-MARGEM-RODAPE,VAO=.3; // VAO: abertura máxima, em relação à altura média das linhas
+function reparte(alturas,topo){
+  const enche=lim=>{const ps=[[]];let h=topo;alturas.forEach((a,i)=>{if(h+a>lim+.01&&ps.at(-1).length){ps.push([]);h=0}ps.at(-1).push(i);h+=a});return ps};
+  const maximo=VAO*alturas.reduce((a,b)=>a+b,0)/alturas.length;
+  const mede=ps=>{
+    let branco=0;const vaos=ps.map((is,p)=>{const sobra=UTIL-(p?0:topo)-is.reduce((s,i)=>s+alturas[i],0),v=is.length>1?Math.max(0,Math.min(maximo,sobra/(is.length-1))):0;branco+=Math.max(0,sobra-v*(is.length-1))/UTIL;return v});
+    return{ps,vaos,branco}};
+  let melhor=mede(enche(UTIL)); // o máximo de linhas em cada folha: se sobrar branco, é só no fim da última
+  if(melhor.branco>.01)for(let lim=UTIL*.6;lim<UTIL;lim+=8){const ps=enche(lim);if(ps.length!==melhor.ps.length)continue;const m=mede(ps);if(m.branco<=.01){melhor=m;break}} // ou reparte por igual, se assim todas ficam cheias
+  return melhor}
+/* escolhe compassos por linha e tamanho da nota: poucas folhas, cheias até o fim, sem fugir muito do espaçamento ideal */
+function diagrama(opcoes,topo){
   let melhor=null;
-  for(let e=1;e>=.895;e-=.01){const ps=reparte(e,util);if(ps&&(!melhor||ps.length<melhor.ps.length))melhor={e,ps}}
-  melhor??={e:.8,ps:reparte(.8,util)||alturas.map((_,i)=>[i])};
-  if(melhor.ps.length>1)for(let lim=util*.5;lim<util;lim+=6){const ps=reparte(melhor.e,lim);if(ps&&ps.length===melhor.ps.length){melhor.ps=ps;break}}
-  return{...melhor,base}}
+  for(const o of opcoes.sort((a,b)=>a.custo-b.custo)){
+    if(melhor&&o.custo+.4>=melhor.custo)break; // nem com uma folha só e cheia ganharia
+    const d=o.desenha(),alturas=d.sistemas.map(([,y],i)=>(d.sistemas[i+1]?.[1]??d.H)-y),r=reparte(alturas,topo),custo=o.custo+.4*r.ps.length+2.5*r.branco;
+    if(!melhor||custo<melhor.custo)melhor={...r,d,alturas,custo,n:o.n,sp:o.sp}}
+  return melhor}
 
 async function comprime(bytes){
   if(typeof CompressionStream==='undefined')return null;
   try{return new Uint8Array(await new Response(new Blob([bytes]).stream().pipeThrough(new CompressionStream('deflate'))).arrayBuffer())}catch{return null}}
 
-/* desenho: {W, itens, sistemas:[[primeiro item, y]], H, glifos:Map(nome->[id, caminho]), extra:nome->caminho}; info: {titulo, autor, sub, linha} */
-export async function pdf(desenho,info){
-  const{W,H,itens,sistemas}=desenho,glifos=new Map(desenho.glifos),usa=nome=>{if(!glifos.has(nome))glifos.set(nome,['e'+glifos.size,desenho.extra(nome)]);return glifos.get(nome)[0]};
-  const alturas=sistemas.map(([,y],i)=>(sistemas[i+1]?.[1]??H)-y),k=(A4[0]-2*MARGEM)/W,topo=info.linha?62:50;
-  const{e,ps}=folhas(alturas.map(a=>a*k),topo),esc=k*e,x0=(A4[0]-W*esc)/2;
+/* folhas: largura útil -> diagramações possíveis (paraFolhas, em gravura.js); o desenho de cada uma: {itens, sistemas:[[primeiro item, y]], H, glifos:Map(nome->[id, caminho]), extra:nome->caminho, recuo}
+   info: {titulo, autor, sub, linha} */
+export async function pdf(folhas,info){
+  const topo=info.linha?62:50,{d:desenho,ps,vaos,alturas}=diagrama(folhas(A4[0]-2*MARGEM),topo);
+  const{itens,sistemas}=desenho,glifos=new Map(desenho.glifos),usa=nome=>{if(!glifos.has(nome))glifos.set(nome,['e'+glifos.size,desenho.extra(nome)]);return glifos.get(nome)[0]};
   const conteudos=ps.map((is,p)=>{
     const o=[`1 0 0 -1 0 ${A4[1]} cm`,'1 J'];let y=MARGEM;
     if(p===0){
@@ -72,7 +83,7 @@ export async function pdf(desenho,info){
       y+=topo}
     for(const i of is){
       const[a,ys]=sistemas[i],b=sistemas[i+1]?.[0]??itens.length;
-      o.push(`q ${esc.toFixed(5)} 0 0 ${esc.toFixed(5)} ${n2(x0)} ${n2(y-ys*esc)} cm`,...itens.slice(a,b).map(s=>item(s,usa)),'Q');y+=alturas[i]*esc}
+      o.push(`q 1 0 0 1 ${n2(MARGEM-(p?desenho.recuo/2:0))} ${n2(y-ys)} cm`,...itens.slice(a,b).map(s=>item(s,usa)),'Q');y+=alturas[i]+vaos[p]}
     if(ps.length>1){const r=limpa(info.titulo)+' - '+(p+1)+'/'+ps.length;o.push('0.35 g',escreve(r,(A4[0]-largura(r,'R',8.5))/2,A4[1]-20,'R',8.5))}
     return o.join('\n')});
   // objetos do arquivo

@@ -17,7 +17,7 @@ No GitHub: Settings → Pages → Deploy from a branch → `main`, pasta `/ (roo
 - `index.html`, `js/lista.js`: página inicial, com busca por música, autor e tom
 - `musica.html`, `js/player.js`: player, igual para todas (`musica.html?m=<slug>`)
 - `js/gravura.js`: lê a transcrição e monta na hora a partitura (SVG), a sequência tocada e o MIDI; `js/glifos.json` tem os desenhos das notas e sinais
-- `js/pdf.js`: gera na hora, no navegador, o PDF da partitura com a versão e o tom escolhidos
+- `js/pdf.js`: gera na hora, no navegador, o PDF da partitura com a versão e o tom escolhidos. A diagramação é própria, diferente da tela: compassos de largura fixa (só um compasso cheio demais ocupa dois lugares), linhas que não esticam e folhas cheias até o pé (`paraFolhas()`, em `js/gravura.js`, e `diagrama()`, em `js/pdf.js`)
 - Leitura (Ajustes → Partitura): tamanho das letras, compassos por linha, melodia para instrumento em si bemol (com ou sem as cifras) e baixaria em clave de fá; muda só o desenho e o PDF, nunca o som (`VISTA`, em `js/gravura.js`)
 - Braço e tablatura (Ajustes → Instrumentos): opcionais; a digitação é sugerida por `finger()`, em `js/player.js`
 - Mudança de tom: `transpor()`, em `js/gravura.js`, muda notas, cifras e armadura antes de desenhar; não há arquivo por tom
