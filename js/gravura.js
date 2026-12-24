@@ -285,6 +285,8 @@ class Desenho{
     const marcas=ns.some(n=>['casa1','casa2','segno','paracoda','paraestrela','estrela','coda'].some(q=>this.tem(q,n))||this.mapa('letras').has(n));
     const mais=Math.max(0,this.L-1),sobe=Math.max(3.1,-mt+.9),T=this.y+(marcas?sobe+3.2+2.5*mais:Math.max(3.6+1.7*mais,-mt+1)); // linha de cima da melodia
     const yc=T+Math.max(9.3,mb+2.4)+1.8*mais,B=yc+Math.max(1.9,-bt+.7)+.4*mais,yt=B+Math.max(7.4,bb+2.4)+1.4*mais; // cifras, linha de cima do baixo, textos
+    // para o PDF: linha de cima da melodia, linha de baixo do baixo e o que passa delas para cima e para baixo
+    this.inicios.at(-1).push(...[T,B+4,Math.max(marcas?sobe+2.6+2.5*mais:0,a0>1?3.5+1.7*mais:0,-mt),Math.max(bb-4,ns.some(n=>this.mapa('textos').has(n))?yt-B-3.4:0,0)].map(v=>v*this.sp));
     for(const y0 of[T,B])for(let i=0;i<5;i++)this.ret(L,y0+i-.055,R-L,.11);
     this.ret(L-.7,T-.3,.45,B+4.6-T);this.g('ponta_cima',L-.7,T-.3);this.g('ponta_baixo',L-.7,B+4.3);this.ret(L-.08,T,.16,B+4-T);
     if(a0>1){let x=L-.2;for(const d of String(a0)){if('n'+d in GL)this.g('n'+d,x,T-1.9,this.L);else this.texto(d,x,T-1.9,'start');x+=1.15*this.L}}
