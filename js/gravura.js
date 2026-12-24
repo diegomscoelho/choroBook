@@ -24,8 +24,8 @@ O baixo é escrito em clave de sol com 8 embaixo (uma oitava acima do que soa).
 Leitura:   o leitor pode mudar só o desenho, sem mexer no som (ver VISTA): melodia para instrumento em si bemol, baixo em clave de fá,
            tamanho das letras e compassos por linha. */
 /* letra: tamanho de cifras, letras de ensaio, números e textos (1 = normal); porLinha: compassos por linha (0 = automático);
-   sib: melodia escrita um tom acima, para instrumento em si bemol; fa: baixo em clave de fá, na altura que soa */
-const VISTA={letra:1,porLinha:0,sib:false,fa:false};
+   sib: melodia escrita um tom acima, para instrumento em si bemol; cifraSib: com ela, também as cifras; fa: baixo em clave de fá, na altura que soa */
+const VISTA={letra:1,porLinha:0,sib:false,cifraSib:false,fa:false};
 const SP0=4.23; // espaço da pauta em que os glifos foram desenhados
 const DUR={t:.125,s:.25,e:.5,q:1,h:2,w:4},VIGAS={t:3,s:2,e:1},IDX={C:0,D:1,E:2,F:3,G:4,A:5,B:6},SEMI={C:0,D:2,E:4,F:5,G:7,A:9,B:11};
 const ALT={'':0,'#':1,b:-1,'##':2,bb:-2},QUINTAS='FCGDAEB';
@@ -118,15 +118,16 @@ function quintas(tom,s){ // s semitons acima, com a armadura mais simples para o
 export const tons=tom=>seq(0,12).map(s=>{const m=tom.match(/^([A-G])([#b]?)(m?)/);return[s,nomeNota(deQuinta(quinta(m[1],ALT[m[2]])+quintas(tom,s)))+m[3],(SEMI[m[1]]+ALT[m[2]]+s+12)%12]}).sort((a,b)=>a[2]-b[2]);
 const simples=(l,a,f)=>{let i=quinta(l,a)+f;const x=deQuinta(i)[1];if(Math.abs(x)>Math.max(1,Math.min(2,Math.abs(a))))i-=12*Math.sign(x);return deQuinta(i)};
 const mudaNotas=(ps,f,d)=>ps.map(p=>{const[l,a]=simples(p[0],p[1],f);return[l,a,Math.round((midiDe(p)+d-SEMI[l]-a)/12)-1]}); // f quintas no nome, d semitons na altura
+const mudaCifra=(a,f)=>a.replace(/^([A-G])([#b]?)/,(_,l,q)=>{let r=simples(l,ALT[q],f);if(['E#','B#','Cb','Fb'].includes(nomeNota(r)))r=deQuinta(quinta(...r)-12*Math.sign(r[1]));return nomeNota(r)}).replace(/\/([A-G])([#b]?)$/,(_,l,q)=>'/'+nomeNota(simples(l,ALT[q],f)));
 /* armadura andando f0 quintas, sem passar de 6 acidentes: [armadura nova, quintas que andam no compasso n] */
 function armaduraNova(armadura,f0){
   const arm=armadura.split(/\s+/).map(x=>x.split('=').map(Number)).sort((a,b)=>a[0]-b[0]);
   const trechos=arm.map(([n,k])=>[n,k+f0>6?f0-12:k+f0<-6?f0+12:f0,k]);
   return[trechos.map(([n,f,k])=>n+'='+(k+f)).join(' '),n=>(trechos.filter(([a])=>a<=n).at(-1)||trechos[0])[1]]}
 /* só para o desenho: melodia um tom acima, como lê um instrumento em si bemol; o som sai da transcrição, que não muda */
-function paraSib(M){
+function paraSib(M,cifras){
   const[armaduraMel,fDe]=armaduraNova(M.cab.armadura,2),comp=new Map();
-  for(const[n,c]of M.comp){const d={...c};for(const v of['m','m2'])if(lista(c[v]))d[v]=c[v].map(x=>({...x,ps:mudaNotas(x.ps,fDe(n),2)}));comp.set(n,d)}
+  for(const[n,c]of M.comp){const d={...c};for(const v of['m','m2'])if(lista(c[v]))d[v]=c[v].map(x=>({...x,ps:mudaNotas(x.ps,fDe(n),2)}));if(cifras)d.c=c.c.map(([t,a])=>[t,mudaCifra(a,fDe(n))]);comp.set(n,d)}
   return{...M,cab:{...M.cab,armaduraMel},comp}}
 function transpor(M,tom,s){
   const f0=quintas(tom,s),[armadura,fDe]=armaduraNova(M.cab.armadura,f0);M.cab.armadura=armadura;
@@ -149,7 +150,7 @@ function transpor(M,tom,s){
     for(const v of['m','m2'])if(lista(c[v]))for(const x of c[v])muda(x,f,dm);
     const b=c.b2||c.b;if(!lista(b))fecha();else for(const x of b)if(x.ps.length)frase.push([x,f]);else fecha();
     if(c.b2&&lista(c.b))for(const x of c.b)if(x.ps.length)muda(x,f,db);
-    c.c=c.c.map(([t,a])=>[t,a.replace(/^([A-G])([#b]?)/,(_,l,q)=>{let r=simples(l,ALT[q],f);if(['E#','B#','Cb','Fb'].includes(nomeNota(r)))r=deQuinta(quinta(...r)-12*Math.sign(r[1]));return nomeNota(r)}).replace(/\/([A-G])([#b]?)$/,(_,l,q)=>'/'+nomeNota(simples(l,ALT[q],f)))])}
+    c.c=c.c.map(([t,a])=>[t,mudaCifra(a,f)])}
   fecha();sobeOitava()}
 
 /* ---------- partitura ---------- */
@@ -491,7 +492,7 @@ export function midi(D){
 /* tudo o que o player usa: notas, posições na partitura e os dois desenhos; s = semitons acima do tom original (0 a 11); vista: como o leitor quer ver (VISTA) */
 export function montar(meta,txt,g,s=0,vista){
   glifos(g);vista={...VISTA,...vista};
-  const M=ler(txt);if(s)transpor(M,meta.tom,s);const V=vista.sib?paraSib(M):M; // V: o que se lê; M: o que soa
+  const M=ler(txt);if(s)transpor(M,meta.tom,s);const V=vista.sib?paraSib(M,vista.cifraSib):M; // V: o que se lê; M: o que soa
   let A,E,porLinha=null;
   if(vista.porLinha){
     const[la,sa,na]=quebrarEm(V,LARGA,vista.porLinha,vista,[6.4,5.8,5.2,4.7,4.23,3.8,3.4,3],1.15),[le,se,ne]=quebrarEm(V,ESTREITA,vista.porLinha,vista,[5.6,5,4.5,4,3.6,3.2,2.8,2.4],.9);
@@ -501,4 +502,6 @@ export function montar(meta,txt,g,s=0,vista){
     for(const sp of[3.4,3.2,3,2.8]){E=new Desenho(V,ESTREITA,sp,linhas,vista);if(E.folga>=.75)break}} // celular: nota menor só quando alguma linha fica apertada
   const chaves=['m','b','c'].flatMap(o=>[...A.pos.keys()].filter(k=>k[0]===o));
   const pos=chaves.map(k=>[A,E].flatMap((D,i)=>{const p=D.pos.get(k);return[p[0]/D.W,p[1]/D.H,k[0]==='c'?p[2]/D.W:i?.0164:.0102]})); // nas notas, meia largura
-  return{...meta,...tocar(M,new Map(chaves.map((k,i)=>[k,i]))),tempos:M.TC,off:M.comp.get(0)?.len||0,pos,pbar:chaves.map(k=>+k.split(',')[1]-1),rw:A.W/A.H,rn:E.W/E.H,larga:A.svg(),estreita:E.svg(),desenho:A.paraPdf(),porLinha,altoCifra:[A,E].map(X=>1.7*vista.letra/X.H)}}
+  const som=tocar(M,new Map(chaves.map((k,i)=>[k,i])));
+  if(V!==M)for(const x of som.ch){const[,n,t]=chaves[x[2]].split(',');x[1]=V.comp.get(+n).c.find(z=>z[0]===+t)[1]} // o nome mostrado no player é o da partitura
+  return{...meta,...som,tempos:M.TC,off:M.comp.get(0)?.len||0,pos,pbar:chaves.map(k=>+k.split(',')[1]-1),rw:A.W/A.H,rn:E.W/E.H,larga:A.svg(),estreita:E.svg(),desenho:A.paraPdf(),porLinha,altoCifra:[A,E].map(X=>1.7*vista.letra/X.H)}}

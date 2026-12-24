@@ -8,7 +8,7 @@ let D,INST,refaz,VAR=[],usa={},META; // usa: variação escolhida em cada pauta 
 const KEY=k=>'choro-'+(['bpm','la','lb','tom'].includes(k)?slug+'-':'')+k;
 const ls={get(k,d){try{return localStorage.getItem(KEY(k))??d}catch{return d}},set(k,v){try{localStorage.setItem(KEY(k),v)}catch{}}};
 /* leitura: muda só o desenho da partitura (ver VISTA, em gravura.js) */
-const LETRA=[80,240,20],vista={letra:1,porLinha:0,sib:ls.get('sib')==='1',fa:ls.get('fa')==='1'};
+const LETRA=[80,240,20],vista={letra:1,porLinha:0,sib:ls.get('sib')==='1',cifraSib:ls.get('cifrasib')==='1',fa:ls.get('fa')==='1'};
 {const l=+ls.get('letra',100),n=+ls.get('linha',0);if(l>=LETRA[0]&&l<=LETRA[1])vista.letra=l/100;if(n>=1&&n<=8&&n%1===0)vista.porLinha=n}
 const guarda={get(p){try{return localStorage.getItem('choro-'+slug+'-var-'+p)||''}catch{return''}},set(p,v){try{localStorage.setItem('choro-'+slug+'-var-'+p,v)}catch{}}};
 try{if(!/^[a-z0-9-]+$/.test(slug))throw Error('slug');const[meta,txt,glifos,inst]=await Promise.all([ler(dir+'musica.json'),ler(dir+'transcricao.txt','text'),ler('js/glifos.json'),ler('sons/instrumentos.json')]);INST=inst;META=meta;
@@ -33,7 +33,7 @@ $('pdf').onclick=async()=>{
     const nome=p=>VAR.find(v=>v.id===usa[p])?.nome||META.versao||'original',ps=[['melodia','melodia'],['baixo','baixaria'],['cifra','cifra']].map(([p,r])=>[r,nome(p)]);
     const tom=+$('tom').value?tons(D.tom).find(t=>t[0]===+$('tom').value)[1]:D.tom,uma=ps.every(x=>x[1]===ps[0][1]);
     const linha=!VAR.length?META.fonte:uma?'Versão: '+ps[0][1]:ps.map(([r,n])=>r+': '+n).join(' · ').replace(/^m/,'M');
-    const u=arquivo(await pdf(D.desenho,{titulo:D.titulo,autor:D.compositor,sub:[D.genero,'tom: '+tom,vista.sib&&'melodia em Si♭',Math.round(D.bpm*rate/100)+' bpm'].filter(Boolean).join(' · '),linha}),'application/pdf');
+    const u=arquivo(await pdf(D.desenho,{titulo:D.titulo,autor:D.compositor,sub:[D.genero,'tom: '+tom,vista.sib&&(vista.cifraSib?'melodia e cifras em Si♭':'melodia em Si♭'),Math.round(D.bpm*rate/100)+' bpm'].filter(Boolean).join(' · '),linha}),'application/pdf');
     const a=document.createElement('a');a.href=u;a.download=arquivo.nome+'.pdf';document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(u),60000);$('msg').textContent=''}
   catch(e){console.error(e);$('msg').textContent='Não foi possível gerar o PDF.'}finally{b.disabled=false}};
 for(const i of['corpo','dock','mid','pdf'])$(i).hidden=false;
@@ -190,10 +190,10 @@ function mudaVista(){
 function leitura(){
   const l=Math.round(vista.letra*100),n=vista.porLinha,cabem=D.porLinha?.[wide?0:1];
   $('letra').textContent=l+'%';$('lm').disabled=l<=LETRA[0];$('lp').disabled=l>=LETRA[1];
-  $('linha').value=n;$('cabem').textContent=n&&cabem<n?'só '+(cabem===1?'cabe 1':'cabem '+cabem)+' nesta tela':'';$('cmel').value=vista.sib?'sib':'do';$('cbai').value=vista.fa?'fa':'sol'}
+  $('linha').value=n;$('cabem').textContent=n&&cabem<n?'só '+(cabem===1?'cabe 1':'cabem '+cabem)+' nesta tela':'';$('cmel').value=vista.sib?vista.cifraSib?'sibc':'sib':'do';$('cbai').value=vista.fa?'fa':'sol'}
 for(const[i,d]of[['lm',-1],['lp',1]])$(i).onclick=()=>{const l=Math.max(LETRA[0],Math.min(LETRA[1],Math.round(vista.letra*100)+d*LETRA[2]));vista.letra=l/100;ls.set('letra',l);mudaVista()};
 $('linha').onchange=()=>{vista.porLinha=+$('linha').value;ls.set('linha',vista.porLinha);mudaVista()};
-$('cmel').onchange=()=>{vista.sib=$('cmel').value==='sib';ls.set('sib',vista.sib?1:0);mudaVista()};
+$('cmel').onchange=()=>{const v=$('cmel').value;vista.sib=v!=='do';vista.cifraSib=v==='sibc';ls.set('sib',vista.sib?1:0);ls.set('cifrasib',vista.cifraSib?1:0);mudaVista()};
 $('cbai').onchange=()=>{vista.fa=$('cbai').value==='fa';ls.set('fa',vista.fa?1:0);mudaVista()};
 /* variações: a forma pode mudar, então a posição é a do mesmo ponto da música tocada */
 const partes=()=>{$('form').innerHTML=D.sec.map((x,i)=>'<button data-i="'+i+'">'+x[1]+'</button>').join('')};
