@@ -1,0 +1,38 @@
+# Variação do 7 cordas: baixaria sugerida pelo Claude Opus 5.6, com base no jeito de tocar de Anchieta Menezes em Enclausurado e Choro da manga.
+# Não foi tocada por ele nem escrita pelos autores.
+
+1 | | D3e. A2s F2e A2e |
+2 | | C#3e. E2s A2e G2s A2s |
+3 | | Bb2e. F2s Ab2e F2s F#2s |
+4 | | G2e E2e A2s G2s F2s E2s |
+5 | | D2q D3s C3s B2s G#2s |
+6 | | A2q C3s3 B2s3 A2s3 G2s3 F#2s3 E2s3 |
+7 | | D#2q A3s3 F#3s3 D#3s3 B2s3 A2s3 B2s3 |
+8 | | Bb2q A2s G2s E2s C#2s |
+9 | | D2e. A2s D3s E3s F3s D3s |
+10 | | C#3q G2q |
+11 | | F2q Bb2e Ab2e |
+12 | | G2e Bb2e A2s F#2s D2s F#2s |
+13 | | G2e. D2s E2e G2e |
+14 | | A2e. C3s D3e. F2s |
+15 | | Eb2e. Bb2s A2e. C#3s |
+16 | | D3e rt E3t F3t G3t A3t G3t F3t E3t D3t C#3t Bb2t A2t |
+17 | | D3q C3s3 Bb2s3 G2s3 E2s3 C2s3 E2s3 |
+18 | | F2q A2e C3e |
+19 | | C2q rs E2s G2s A2s |
+20 | | Bb2q F2s Bb2s C3s D3s |
+21 | | C#3e. A2s C3e A2s F#2s |
+22 | | G2e Bb2e A2s G2s E2s C#2s |
+23 | | D2e. F2s A2s D3s F3s D3s |
+24 | | C#3q B2e G#2e |
+25 | | A2q C3s Bb2s G2s E2s |
+26 | | F2s E2s F2s G2s A2s G2s A2s C3s |
+27 | | C3q E3s3 C3s3 G2s3 E2s3 G2s3 A2s3 |
+28 | | Bb2q F2s Bb2s D3s Bb2s |
+29 | | A2q F2e Eb2e |
+30 | | D2q Db2q |
+31 | | C2e. E2s F#2e A2e |
+32 | | G2e. Bb2s C3e E2e |
+33 | | F2q C2e E2e |
+34 | | F2q A3s3 G3s3 E3s3 C#3s3 A2s3 C#3s3 |
+35 | | D3s A2s F2s E2s D2q |

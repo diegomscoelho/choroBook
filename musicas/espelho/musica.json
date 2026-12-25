@@ -8,6 +8,16 @@
   "bpm": 60,
   "notas": [
     "**7 cordas:** a partitura traz só melodia e cifra.",
-    "**Forma:** a partitura tem D.C. e Coda, mas não marca o ponto de saída; aqui a volta ao A sai no fim do compasso 15."
+    "**Forma:** a partitura tem D.C. e Coda, mas não marca o ponto de saída; aqui a volta ao A sai no fim do compasso 15.",
+    "**7 cordas Opus 5.6:** baixaria sugerida por IA (Claude Opus 5.6), com base nas execuções de Anchieta Menezes em Enclausurado e Choro da manga, ainda sem revisão. Não foi tocada por ele."
+  ],
+  "variacoes": [
+    {
+      "id": "opus-5-6",
+      "nome": "Opus 5.6",
+      "pautas": [
+        "baixo"
+      ]
+    }
   ]
 }
