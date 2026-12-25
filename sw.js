@@ -10,7 +10,10 @@ self.addEventListener('activate',e=>e.waitUntil((async()=>{
 const chave=u=>{u=new URL(u);u.search=u.hash='';return u.href.replace(/index\.html$/,'')};
 async function responde(e){
   const c=await caches.open(NOME),url=new URL(e.request.url),fora=url.origin!==location.origin,k=fora?e.request.url:chave(url),copia=await c.match(k);
-  const rede=async()=>{const r=await fetch(e.request);if(r.status===200)await c.put(k,r.clone()).catch(()=>{});return r};
+  // no-cache: pergunta sempre ao site se mudou, para não misturar página nova com estilo ou código antigo
+  const rede=async()=>{let r=await(fora?fetch(e.request):fetch(e.request,{cache:'no-cache'}));
+    if(!fora&&r.status===200){const h=new Headers(r.headers);h.set('cache-control','no-cache');r=new Response(r.body,{status:200,headers:h})} // senão a aba reaproveita o arquivo antigo da memória
+    if(r.status===200)await c.put(k,r.clone()).catch(()=>{});return r};
   if(copia&&(fora||k.endsWith('.mp3')))return copia; // fontes e sons não mudam a toda hora
   if(!copia)return rede();
   if(!navigator.onLine||Date.now()<ruimAte)return copia;
