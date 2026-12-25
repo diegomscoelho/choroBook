@@ -1,0 +1,62 @@
+# Variação do 7 cordas e da cifra: arranjo de Alessandro Penezzi, da partitura para violão de 7 cordas.
+# A forma é a mesma da base; o arranjo acrescenta a anacruse (compasso 0).
+armadura: 0=-1 36=-2 53=-1
+ordem: A 0-16 | A 1-15 17 | B 18-33 | B 18-32 34 | A 1-15 35 | C 36-51 | C 36-50 52 | A 1-15 53
+abre: 1 18 36
+segno: 1
+textos: 34=D.S._al_Coda 52=D.S._ao_✻
+
+0 | | rs B2s D3s C3s Bb2s G2s E2s C2s |
+1 | | F2e C2s D2s Eb2e. Eb2s | F Eb°@1
+2 | | E2q A2s G2s F2s E2s | C7/E A7@1
+3 | | D2e. A2s G2s F2s E2s D2s | Dm
+4 | | C#2q A2e C#2e | A7/C# A7@1
+5 | | D2s F2s Bb2s A2s Ab2q | Bb/D Bb/Ab@1
+6 | | A2s C3s F3s E3s D3s C3s Bb2s A2s | F/A
+7 | | G2q D2q | G7 G7/D@1
+8 | | C2q C3s Bb2s Ab2s G2s | C7
+9 | | F2q C2s Ab2s G2s F2s | Fm
+10 | | E2q C2s E2s G2s C3s | C7/E
+11 | | Bb2s Ab2s G2s F2s Eb2q | Bbm Eb7@1
+12 | | Ab2q F2s G2s G#2s A2s | Ab
+13 | | Bb2e A2s Bb2s B2e. B2s | Bbm B°@1
+14 | | C3e C#3e D3e D2e | F/C Dm@1
+15 | | G2s Bb2s D3s F3s E3q | Gm7 C7/E@1
+16 | | E3s F3s E3s D3s C3s Bb2s A2s G2s | F
+17 | | F2s C2s F2s Bb2s A2s D3s C#3s E3s | F
+18 | | D3q F2s E2s Eb2s D2s | Dm Dm/F@1
+19 | | C#2q A2s Bb2s A2s G2s | A7/C# A7@1
+20 | | F#2q rs D2s E2s F#2s | D7/F#
+21 | | G2e. D2s G2s A2s Bb2s D3s | Gm
+22 | | E3q rs Bb2s A2s G2s | Em7(b5)
+23 | | F2s A2s D3s E3s F3s D3s Db3s C3s | Dm/F
+24 | | B2q G#2q | E7/B E7/G#@1
+25 | | A2s Bb2s G2s A2s F2s G2s E2s F2s | A7
+26 | | D2e. F2s~ F2s E2s Eb2s D2s | Dm
+27 | | C#2e. E2s~ E2s Eb2s D2s C#2s | A7/C#
+28 | | C2e. Eb3s~ Eb3s D3s C3s B2s | C°
+29 | | Bb2e. D3s Bb2s G2s Gb2s F2s | Gm/Bb
+30 | | E2q C#2q | Em7(b5) A7/C#@1
+31 | | D3s A3s F3s D3s C3e. C3s | Dm Dm/C@1
+32 | | B2e Bb2e A2e C#2e | E7 A7@1
+33 | | D2s F2s A2s Bb2s A2s G2s F2s E2s | Dm
+34 | | D2e Db2e C2e E2e | Dm C7@1
+35 | | F2q F2s G2s G#2s A2s | F
+36 | | Bb2q rs D3s C3s Bb2s | Bb
+37 | | A2q D3s Eb3s D3s C3s | D7/A
+38 | | B2s Ab2s G2s Gb2s F2e. F2s | G7/B G7/F@1
+39 | | Eb2q G2s F2s Eb2s D2s | Cm/Eb Cm/G@1
+40 | | C2e. C3s Bb2e. Bb2s | Cm Cm/Bb@1
+41 | | A2q C3s Bb2s A2s G2s | F7/A F7/C@1
+42 | | F2q F2s G2s F2s Eb2s | F
+43 | | D2s F2s Bb2s D3s F3s F2s E2s Eb2s | Bb/D
+44 | | D2q Bb2e3 A2e3 G2e3 | Bb/D
+45 | | F#2s A2s D3s Db3s C3e. C3s | D7/F# D7/C@1
+46 | | B2s D3s B2s Ab2s G2s F2s Eb2s D2s | G7/B
+47 | | C2q rs Bb2s A2s Ab2s | Cm
+48 | | G2e. G2s E2e. E2s | Eb/G A7/E@1
+49 | | F2e F#2e G2s F2s Eb2s D2s | Bb/F G7@1
+50 | | C2e. C2s F2q | Cm F@1
+51 | | rs Bb3s A3s G3s F3s3 G3s3 F3s3 Eb3s3 D3s3 C3s3 | Bb
+52 | | Bb2e B2e C3e C2e | Bb B@.5 C7@1
+53 | | F2s A2s D3s C3s F3s re. | F

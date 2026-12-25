@@ -3,8 +3,20 @@
   "compositor": "Pixinguinha e Benedito Lacerda",
   "genero": "Choro",
   "fonte": "Choro duetos: Pixinguinha e Benedito Lacerda, vol. 1",
+  "versao": "Duetos, vol. 1",
   "tom": "F",
   "bpm": 88,
+  "variacoes": [
+    {
+      "id": "alessandro-penezzi",
+      "nome": "Alessandro Penezzi",
+      "pautas": [
+        "baixo",
+        "cifra"
+      ],
+      "fonte": "Arranjo de Alessandro Penezzi para violão de 7 cordas"
+    }
+  ],
   "notas": [
     "**Pauta de baixo:** o contraponto do duo, na altura do livro, para violão de 7 cordas."
   ]
