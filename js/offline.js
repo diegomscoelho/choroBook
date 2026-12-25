@@ -3,7 +3,7 @@
 const NOME='chorobook-1',DIA=864e5; // o mesmo NOME em sw.js
 const FIXOS=['./','musica.html','sobre.html','manifest.webmanifest','favicon.ico','css/base.css','css/lista.css','css/player.css','css/sobre.css',
   'js/tema.js','js/lista.js','js/player.js','js/gravura.js','js/pdf.js','js/offline.js','js/glifos.json',
-  'icones/logo.webp','icones/logo-escuro.webp','icones/favicon-96.png','icones/icone-192.png','icones/diego.webp','icones/julia.webp',
+  'icones/logo.webp','icones/logo-escuro.webp','icones/favicon-96.png','icones/icone-192.png','icones/diego.webp','icones/julia.webp','icones/instrumentos.webp',
   'sons/instrumentos.json','sons/violao.mp3','sons/clarinete.mp3','sons/flauta.mp3','musicas/index.json','musicas/catalogo.json'];
 const BASE=new URL('..',import.meta.url).href,abs=u=>new URL(u,BASE).href;
 const le=k=>{try{return localStorage.getItem('choro-offline-'+k)}catch{return null}},guarda=(k,v)=>{try{v===null?localStorage.removeItem('choro-offline-'+k):localStorage.setItem('choro-offline-'+k,v)}catch{}};
