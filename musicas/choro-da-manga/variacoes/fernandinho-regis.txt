@@ -1,4 +1,4 @@
-# Variação da melodia: Fernandinho Régis, ao vivo, tirada do áudio por análise de computador, ainda sem conferência de ouvido.
+# Variação da melodia: Fernandinho Régis, gravação de 2021, tirada do áudio por análise de computador, ainda sem conferência de ouvido.
 # Forma como foi tocada, por extenso: A 1-16, A 43-58, B 18-41, B 59-82, A final 83-100 (98 e 99 = arpejos do final).
 abre:
 fecha:

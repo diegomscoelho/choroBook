@@ -16,14 +16,14 @@
     },
     {
       "id": "fernandinho-regis",
-      "nome": "Fernandinho Régis (ao vivo)",
+      "nome": "Fernandinho Régis (2021)",
       "pautas": [
         "melodia"
       ]
     },
     {
       "id": "anchieta-menezes",
-      "nome": "Anchieta Menezes (ao vivo)",
+      "nome": "Anchieta Menezes (2021)",
       "pautas": [
         "baixo",
         "cifra"
@@ -33,6 +33,6 @@
   "notas": [
     "A partitura traz só a melodia, sem cifra nem 7 cordas.",
     "**Cifra Opus 5.6:** harmonia sugerida por IA (Claude Opus 5.6) a partir da melodia, ainda sem revisão. Não é a harmonia do compositor.",
-    "**Ao vivo:** transcrição da gravação de Fernandinho Régis (melodia) e Anchieta Menezes (7 cordas), por análise do áudio, ainda sem conferência de ouvido. Vídeo: https://youtu.be/fa-oSytlYog"
+    "**2021:** transcrição da gravação de 2021 de Fernandinho Régis (melodia) e Anchieta Menezes (7 cordas), por análise do áudio, ainda sem conferência de ouvido. Vídeo: https://youtu.be/fa-oSytlYog"
   ]
 }
