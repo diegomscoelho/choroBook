@@ -608,6 +608,14 @@
     "bpm": 84
   },
   {
+    "slug": "choro-da-manga",
+    "titulo": "Choro da manga",
+    "compositor": "Fernandinho Régis",
+    "genero": "Choro",
+    "tom": "Am",
+    "bpm": 80
+  },
+  {
     "slug": "choro-da-saudade",
     "titulo": "Choro da saudade",
     "compositor": "Agustín Barrios",
