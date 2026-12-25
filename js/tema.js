@@ -8,3 +8,4 @@
     b.onclick=()=>{if(escuro())delete raiz.dataset.theme;else raiz.dataset.theme='dark';try{localStorage.setItem('choro-tema',escuro()?'escuro':'claro')}catch{}rotulo()};
   });
 }
+addEventListener('beforeinstallprompt',e=>{e.preventDefault();self.convite=e;dispatchEvent(new Event('convite'))}); // convite para instalar, usado pelo botão da página inicial

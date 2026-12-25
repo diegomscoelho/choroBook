@@ -23,8 +23,13 @@
 </head>
 <body>
 <main>
-<div class="barra"><h1 class="logo"><img class="claro" src="icones/logo.webp" width="526" height="651" alt="Choro Book"><img class="escuro" src="icones/logo-escuro.webp" width="526" height="651" alt="Choro Book"></h1><button id="tema" type="button">Modo escuro</button></div>
+<header>
+<h1 class="logo"><img class="claro" src="icones/logo.webp" width="526" height="651" alt="Choro Book"><img class="escuro" src="icones/logo-escuro.webp" width="526" height="651" alt="Choro Book"></h1>
+<div class="barra"><a class="botao" href="sobre.html">Sobre</a><button id="tema" type="button">Modo escuro</button></div>
 <p>Partituras de choro para ouvir e tocar junto: melodia, cifra e violão de 7 cordas.</p>
+</header>
+<button id="instalar" type="button" hidden>Instalar o app</button>
+<p id="dica" hidden>No iPhone ou iPad, toque em Compartilhar, no navegador, e depois em “Adicionar à Tela de Início”.</p>
 <details>
 <summary>Como ler e ouvir</summary>
 <p><b>Buscar:</b> digite parte do nome da música, do autor ou o tom, como “Dm”, “Ré menor” ou “Sol maior”. Os botões Músicas, Autores e Tons mostram a lista completa de cada um.</p>
@@ -38,11 +43,12 @@
 <p><b>Tom:</b> escolha outro tom no player, e a partitura, as cifras, o som e o MIDI mudam juntos. A escolha fica guardada para cada música. Frases do baixo que passariam da corda mais grave sobem uma oitava.</p>
 <p><b>MIDI e PDF:</b> os dois botões baixam a música com as versões e o tom escolhidos. O PDF é feito na hora, no próprio navegador.</p>
 <p><b>Celular:</b> andamento, tom, metrônomo, repetição e pré-tempo ficam no botão Ajustes. Lá também se escolhem o tamanho das letras, os compassos por linha, a tablatura ou o braço do 7 cordas e o braço do bandolim.</p>
-<p><b>Sem internet:</b> instale o app pelo navegador (no Chrome, menu ⋮ → Instalar app; no iPhone, Compartilhar → Adicionar à Tela de Início) e abra uma vez com internet, até aparecer “Pronto para usar sem internet”. Sem instalar, use o botão Baixar no fim desta página.</p>
+<p><b>Sem internet:</b> na lista, o botão com a seta ao lado de cada música guarda essa música no aparelho; na página da música, use o botão Offline. Tocar de novo no botão tira a música do aparelho. No fim da página inicial dá para baixar todas. O botão Baixadas mostra só as que estão no aparelho.</p>
+<p><b>Instalar:</b> use o botão Instalar o app, no alto desta página, quando o navegador permitir. No Chrome, também pelo menu ⋮; no iPhone, em Compartilhar → Adicionar à Tela de Início.</p>
 <p><b>Som:</b> gravações reais, nota a nota. Violão: Spanish Classical Guitar, do projeto FreePats. Clarinete e flauta: VSCO 2 Community Edition, da Versilian Studios. Os dois bancos são de domínio público (CC0).</p>
 </details>
 <input id="busca" type="search" placeholder="Buscar música, autor ou tom" aria-label="Buscar música, autor ou tom" autocomplete="off">
-<div id="ver" role="group" aria-label="Ver a lista por"><button type="button" data-v="musicas">Músicas</button><button type="button" data-v="autores">Autores</button><button type="button" data-v="tons">Tons</button></div>
+<div id="ver" role="group" aria-label="Ver a lista por"><button type="button" data-v="musicas">Músicas</button><button type="button" data-v="autores">Autores</button><button type="button" data-v="tons">Tons</button><button type="button" data-v="baixadas" hidden>Baixadas</button></div>
 <p id="msg" role="status">Carregando…</p>
 <ul id="lista"></ul>
 <p id="offline" role="status" hidden><span></span><button type="button" hidden>Baixar</button></p>

@@ -27,7 +27,8 @@ No GitHub: Settings → Pages → Deploy from a branch → `main`, pasta `/ (roo
 - `musicas/index.json`: lista das músicas com partitura, gerada por `tools/indice.py`
 - `musicas/catalogo.json`: músicas do livro sem partitura aqui (autor, tom e página), escrita à mão; ao transcrever uma delas, tire-a daqui
 - As explicações ficam só na página inicial (`index.html`). As `notas` do `musica.json` são guardadas, mas não aparecem no player.
-- `sw.js`, `js/offline.js`: uso sem internet. O primeiro responde com a cópia guardada quando não há rede; o segundo baixa tudo (as músicas saem de `musicas/index.json`, então basta rodar `tools/indice.py`). Ao criar um arquivo novo de código, imagem ou som, ponha-o em `FIXOS`, em `js/offline.js`
+- `sw.js`, `js/offline.js`: uso sem internet. O primeiro responde com a cópia guardada quando não há rede; o segundo guarda as músicas escolhidas (uma a uma ou todas, a partir de `musicas/index.json`) e cuida do botão de instalar. Ao criar um arquivo novo de código, imagem ou som, ponha-o em `FIXOS`, em `js/offline.js`
+- `sobre.html`: quem faz o app
 - `icones/`, `favicon.ico`, `manifest.webmanifest`: logo (`logo.webp`; `logo-escuro.webp` no modo escuro), ícones do app instalado, da aba do navegador (só a clave, para ler em tamanho pequeno) e imagem de prévia de links (`previa.jpg`, com o endereço do GitHub Pages escrito em `index.html` e `musica.html`)
 - `sons/`: gravações dos instrumentos, compartilhadas
 

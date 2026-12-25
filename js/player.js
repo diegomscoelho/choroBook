@@ -1,8 +1,11 @@
 // Player compartilhado: a música vem de musicas/<slug>/ (?m=slug), montada em gravura.js; os sons, de sons/.
 import{montar,midi,tons,juntar,PAUTAS}from'./gravura.js';
 import{pdf}from'./pdf.js';
+import{pode,estado,alterna}from'./offline.js';
 const $=i=>document.getElementById(i),slug=new URLSearchParams(location.search).get('m')||'',dir='musicas/'+slug+'/';
 const ler=async(u,como='json')=>{const r=await fetch(u);if(!r.ok)throw Error(u+': '+r.status);return r[como]()};
+if(pode){const b=$('off'),pinta=()=>{const e=estado(slug);b.dataset.e=e;b.setAttribute('aria-pressed',e==='sim');b.title=e==='sim'?'No aparelho; toque para tirar':e?'Baixando…':'Baixar para tocar sem internet'};
+  addEventListener('offline-mudou',pinta);pinta();b.onclick=async()=>{const ok=await alterna(slug);$('msg').textContent=!ok?'Não foi possível baixar. Verifique a conexão.':estado(slug)?'Pronta para tocar sem internet neste aparelho.':'Tirada deste aparelho.'}}
 let D,INST,refaz,VAR=[],usa={},META; // usa: variação escolhida em cada pauta (melodia, baixo, cifra); sem ela, a versão base
 /* andamento, trecho e tom são guardados por música; o resto vale para todas */
 const KEY=k=>'choro-'+(['bpm','la','lb','tom'].includes(k)?slug+'-':'')+k;
@@ -18,7 +21,7 @@ try{if(!/^[a-z0-9-]+$/.test(slug))throw Error('slug');const[meta,txt,glifos,inst
 catch(e){
   // endereço antigo, de quando a mesma música tinha mais de uma entrada
   if(!e.transcricao){const m=(await ler('musicas/index.json').catch(()=>[])).find(m=>m.antigos?.includes(slug));if(m){location.replace('musica.html?m='+m.slug);await new Promise(()=>{})}}
-  $('titulo').textContent=e.transcricao?'Erro na transcrição':'Música não encontrada';if(e.transcricao)$('erro').textContent=e.message;$('erro').hidden=false;throw e}
+  $('titulo').textContent=e.transcricao?'Erro na transcrição':navigator.onLine?'Música não encontrada':'Música não baixada';if(!e.transcricao&&!navigator.onLine)$('erro').textContent='Você está sem internet, e esta música não está neste aparelho. Com internet, baixe-a pelo botão Offline.';if(e.transcricao)$('erro').textContent=e.message;$('erro').hidden=false;throw e}
 document.title=D.titulo+' · Choro Book';$('titulo').textContent=D.titulo;$('sub').textContent=[D.compositor,D.genero].filter(Boolean).join(' · ');
 const arquivo=(x,type)=>URL.createObjectURL(new Blob([x],{type}));
 const PARTES=[['m','melodia'],['c','cifra'],['b','baixaria']];
@@ -38,7 +41,7 @@ $('pdf').onclick=async()=>{
     const u=arquivo(await pdf(D.folhas,{titulo:D.titulo,autor:D.compositor,sub:[D.genero,'tom: '+tom,sib&&sib+' em Si♭',Math.round(D.bpm*rate/100)+' bpm'].filter(Boolean).join(' · '),linha}),'application/pdf');
     const a=document.createElement('a');a.href=u;a.download=arquivo.nome+(vista.ver==='mcb'?'':'-'+PARTES.filter(([k])=>vista.ver.includes(k)).map(x=>x[1]).join('-'))+'.pdf';document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(u),60000);$('msg').textContent=''}
   catch(e){console.error(e);$('msg').textContent='Não foi possível gerar o PDF.'}finally{b.disabled=false}};
-for(const i of['corpo','dock','mid','pdf'])$(i).hidden=false;
+for(const i of['corpo','dock','mid','pdf',...pode?['off']:[]])$(i).hidden=false;
 const TC=D.tempos||2;let MAX=Math.max(...D.bars); // tempos por compasso, último compasso
 const NN=['Dó','Dó♯','Ré','Mi♭','Mi','Fá','Fá♯','Sol','Sol♯','Lá','Si♭','Si'];
 const ICON={play:'<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3l15 9-15 9z"/></svg>',pause:'<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3h5v18H5zM14 3h5v18h-5z"/></svg>'};
