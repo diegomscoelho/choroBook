@@ -46,7 +46,7 @@ input[type=range]{height:32px;accent-color:var(--sp);margin:0}.row input,.opts i
 .opts .wait input{flex:none;width:52px;height:38px;border:1px solid #8d5a5f;border-radius:7px;background:transparent;text-align:center;font-size:16px;appearance:textfield;-moz-appearance:textfield}.wait input::-webkit-inner-spin-button{display:none}
 #dock>#count{position:absolute;right:16px;bottom:calc(100% + 16px);width:104px;height:104px;margin:0;border-radius:50%;background:var(--wood);color:var(--sp);border:5px solid var(--sp);display:grid;place-items:center;font-size:58px;line-height:1;font-weight:700;font-variant-numeric:tabular-nums;z-index:4;pointer-events:none}#dock>#count[hidden]{display:none}
 @media(max-width:699px){#more{display:block;flex:none;border:1px solid #8d5a5f;border-radius:7px;background:transparent;padding:0 12px;font-size:14px}.opts:not(.open){display:none}#dock:not(:has(.open)) #mix input{display:none}#neck{height:76px}#neckm{height:64px}#mix{gap:5px}}
-.back{display:inline-block;padding:6px 0;margin-bottom:6px;color:inherit}
+.back img{flex:none}.back{display:inline-flex;align-items:center;gap:8px;padding:6px 0;margin-bottom:6px;color:inherit}
 #erro{font-size:18px}
 [hidden]{display:none!important}
 /* computador: player num painel à direita; abaixo disso ele fica embaixo */

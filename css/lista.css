@@ -17,3 +17,6 @@ details{margin:0 0 24px}summary{cursor:pointer;font-weight:500;padding:10px 0}de
 #lista em{float:right;margin-left:12px;font-style:normal;font-weight:700;font-size:18px;line-height:1.45}
 #lista .sep{padding:18px 4px 6px;font-size:15px;font-weight:500;border-bottom:2px solid var(--ink)}
 [hidden]{display:none!important}
+/* logo: a versão escura só troca a cor das letras */
+.barra:has(.logo){align-items:flex-start}.logo{line-height:0}.logo img{width:clamp(150px,38vw,210px);height:auto}
+.logo .escuro,:root[data-theme=dark] .logo .claro{display:none}:root[data-theme=dark] .logo .escuro{display:inline}

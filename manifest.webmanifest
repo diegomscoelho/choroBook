@@ -1,0 +1,17 @@
+{
+  "name": "Choro Book",
+  "short_name": "Choro Book",
+  "description": "Partituras de choro para ouvir e tocar junto: melodia, cifra e violão de 7 cordas.",
+  "lang": "pt-BR",
+  "id": "./",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#32101b",
+  "icons": [
+    {"src": "icones/icone-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any"},
+    {"src": "icones/icone-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any"},
+    {"src": "icones/icone-recorte-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+  ]
+}

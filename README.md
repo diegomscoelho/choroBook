@@ -27,6 +27,7 @@ No GitHub: Settings → Pages → Deploy from a branch → `main`, pasta `/ (roo
 - `musicas/index.json`: lista das músicas com partitura, gerada por `tools/indice.py`
 - `musicas/catalogo.json`: músicas do livro sem partitura aqui (autor, tom e página), escrita à mão; ao transcrever uma delas, tire-a daqui
 - As explicações ficam só na página inicial (`index.html`). As `notas` do `musica.json` são guardadas, mas não aparecem no player.
+- `icones/`, `favicon.ico`, `manifest.webmanifest`: logo (`logo.webp`; `logo-escuro.webp` no modo escuro), ícones do app instalado, da aba do navegador (só a clave, para ler em tamanho pequeno) e imagem de prévia de links (`previa.jpg`, com o endereço do GitHub Pages escrito em `index.html` e `musica.html`)
 - `sons/`: gravações dos instrumentos, compartilhadas
 
 ## Adicionar uma música
