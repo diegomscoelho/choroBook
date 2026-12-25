@@ -1,0 +1,44 @@
+# Variação da cifra: harmonia sugerida pelo Claude Opus 5.6 a partir da melodia; não vem do compositor nem de gravação.
+
+1 | | | Am
+2 | | | Dm
+3 | | | G7
+4 | | | C
+5 | | | Am
+6 | | | Em
+7 | | | B7
+8 | | | E7
+9 | | | Am A7
+10 | | | Dm
+11 | | | G7
+12 | | | C
+13 | | | F7
+14 | | | Bb
+15 | | | E7
+16 | | | Am E7
+17 | | | Am
+18 | | | G7
+19 | | | G7
+20 | | | C
+21 | | | C
+22 | | | A7
+23 | | | A7(b9)
+24 | | | Dm
+25 | | | Dm
+26 | | | G#°
+27 | | | E7
+28 | | | Am
+29 | | | Am
+30 | | | B7
+31 | | | B7(b9)
+32 | | | E7(b9)
+33 | | | Em7(b5)
+34 | | | A7(b9)
+35 | | | D7(b9)
+36 | | | G7(b9)
+37 | | | A7(b9)
+38 | | | F#°
+39 | | | C/G Am
+40 | | | Dm7 G7
+41 | | | C
+42 | | | C E7
