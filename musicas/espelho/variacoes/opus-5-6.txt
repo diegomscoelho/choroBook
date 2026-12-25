@@ -3,8 +3,8 @@
 armadura: 0=-1
 ordem: A 0-16 | A 1-15 17 | B 18-33 | B 18-32 34 | A 1-15 | Coda 35
 
-0 | | A2e E3s3 D3s3 C#3s3 Bb2s3 A2s3 C#3s3 |
-1 | | D3e. A2s F2e A2e |
+0 | | rs A3s G3s E3s C#3s Bb2s G2s E2s |
+1 | | D2e. A2s F2e A2e |
 2 | | C#3e. E2s A2e G2s A2s |
 3 | | Bb2e. F2s Ab2e F2s F#2s |
 4 | | G2e E2e A2s G2s F2s E2s |
@@ -37,5 +37,5 @@ ordem: A 0-16 | A 1-15 17 | B 18-33 | B 18-32 34 | A 1-15 | Coda 35
 31 | | C2e. E2s F#2e A2e |
 32 | | G2e. Bb2s C3e E2e |
 33 | | F2q C2e E2e |
-34 | | F2q A3s3 G3s3 E3s3 C#3s3 A2s3 C#3s3 |
+34 | | F2q A3s3 G3s3 E3s3 C#3s3 A2s3 E2s3 |
 35 | | D3s A2s F2s E2s D2q |
