@@ -19,6 +19,7 @@
 <meta name="description" content="Partituras de choro para ouvir e tocar junto: melodia, cifra e violão de 7 cordas.">
 <link rel="stylesheet" href="css/lista.css">
 <script type="module" src="js/lista.js"></script>
+<script type="module" src="js/offline.js"></script>
 </head>
 <body>
 <main>
@@ -37,12 +38,14 @@
 <p><b>Tom:</b> escolha outro tom no player, e a partitura, as cifras, o som e o MIDI mudam juntos. A escolha fica guardada para cada música. Frases do baixo que passariam da corda mais grave sobem uma oitava.</p>
 <p><b>MIDI e PDF:</b> os dois botões baixam a música com as versões e o tom escolhidos. O PDF é feito na hora, no próprio navegador.</p>
 <p><b>Celular:</b> andamento, tom, metrônomo, repetição e pré-tempo ficam no botão Ajustes. Lá também se escolhem o tamanho das letras, os compassos por linha, a tablatura ou o braço do 7 cordas e o braço do bandolim.</p>
+<p><b>Sem internet:</b> instale o app pelo navegador (no Chrome, menu ⋮ → Instalar app; no iPhone, Compartilhar → Adicionar à Tela de Início) e abra uma vez com internet, até aparecer “Pronto para usar sem internet”. Sem instalar, use o botão Baixar no fim desta página.</p>
 <p><b>Som:</b> gravações reais, nota a nota. Violão: Spanish Classical Guitar, do projeto FreePats. Clarinete e flauta: VSCO 2 Community Edition, da Versilian Studios. Os dois bancos são de domínio público (CC0).</p>
 </details>
 <input id="busca" type="search" placeholder="Buscar música, autor ou tom" aria-label="Buscar música, autor ou tom" autocomplete="off">
 <div id="ver" role="group" aria-label="Ver a lista por"><button type="button" data-v="musicas">Músicas</button><button type="button" data-v="autores">Autores</button><button type="button" data-v="tons">Tons</button></div>
 <p id="msg" role="status">Carregando…</p>
 <ul id="lista"></ul>
+<p id="offline" role="status" hidden><span></span><button type="button" hidden>Baixar</button></p>
 </main>
 </body>
 </html>
