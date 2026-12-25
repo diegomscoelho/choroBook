@@ -5,3 +5,5 @@ article img{flex:none;width:clamp(112px,30vw,170px);height:auto;clip-path:polygo
 article h2{margin:0;font-size:22px;line-height:1.2}article p{margin:4px 0 6px}
 a{color:inherit;overflow-wrap:anywhere}
 .faixa{display:block;width:100%;height:auto;margin-top:28px;border-radius:8px}
+.acoes{display:flex;gap:8px}.gh svg{width:22px;height:22px;fill:currentColor}
+@media(max-width:370px){.back img{display:none}}
