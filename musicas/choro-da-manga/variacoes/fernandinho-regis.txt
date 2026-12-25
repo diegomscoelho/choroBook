@@ -1,0 +1,76 @@
+# Variação da melodia: Fernandinho Régis, ao vivo, tirada do áudio por análise de computador, ainda sem conferência de ouvido.
+# Forma como foi tocada, por extenso: A 1-16, A 43-58, B 18-41, B 59-82, A final 83-100 (98 e 99 = arpejos do final).
+abre:
+fecha:
+casa1:
+casa2:
+segno:
+textos:
+ordem: A 1-16 | A 43-58 | B 18-41 | B 59-82 | A 83-100
+desdobra: sim
+
+1 | B5s A5s E5s C5s B4s A4s G#4s A4s
+4 | D5s B4s C5s E5s~ E5s E5e E5s
+16 | A5s C5e A5s rs B5s C6s G#5s
+43=1 | B5s A5s E5s C5s B4s A4s G#4s A4s
+44=2 | G5e3 F#5e3 F5e3 A5e F5s E5s~
+45=3 | E5s C#5s D5s G5s D5s E5s D5e
+46=4 | rs B4s C5s E5s D5s E5s D5s C5s~
+47=5 | C5s B4e A4s E4s A4s C5s E5s
+48=6 | 
+49=7 | 
+50=8 | 
+51=9 | 
+52=10 | F5s A5s D5s F5s A5s E5e D5s~
+53=11 | D5s G4s A4s A#4s B4e D5s G5s
+54=12 | E5s F5e G4s E5e. D5s
+55=13 | 
+56=14 | 
+57=15 | 
+58=17 | A5e. A5s~ A5s A5s G#5s A5s
+21 | G5e. Bb5s~ Bb5s A5e G#5s
+36 | Ab5s F5s Ab5s F5s D5s F5s Ab5s G5s~
+38 | Gb5s Eb5s Gb5s Eb5s C5s A4s F#4s D#4s
+41 | C5e. E5s~ E5s E5s A5s G#5s
+59=18 | 
+60=19 | 
+61=20 | 
+62=21 | G5s E5s G5s Bb5s~ Bb5s G5s G#5s A5s~
+63=22 | A5s E5s G5s F5s E5s D5s E5s C#5s
+64=23 | 
+65=24 | 
+66=25 | 
+67=26 | 
+68=27 | 
+69=28 | 
+70=29 | 
+71=30 | 
+72=31 | 
+73=32 | 
+74=33 | 
+75=34 | 
+76=35 | 
+77=36 | Ab5s F5s Ab5s F5s D5s F5s Ab5s G5s~
+78=37 | 
+79=38 | Gb5s Eb5s Gb5s Eb5s C5s A4s F#4s D#4s
+80=39 | 
+81=40 | 
+82=42 | C5e. B5s C6e G#5s B5s~
+83=1 | B5s A5s E5e B4s A4s G#4s A4s
+84=2 | 
+85=3 | E5s C#5s D5s G5s~ G5s E5e D5s~
+86=4 | D5s C5s B4s C5s E5e. E5s
+87=5 | 
+88=6 | 
+89=7 | 
+90=8 | 
+91=9 | 
+92=10 | F5s A5s D5s F5s~ F5s E5e D5s~
+93=11 | D5s G4s A4s A#4s B4s D5s D5s G5s
+94=12 | E5s F5e G4s E5e. D5s
+95=13 | 
+96=14 | 
+97=15 | 
+98=16 | A5s C5s E5s A5s G5s B4s D5s G5s
+99=15 | F5s A4s C5s F5s E5s F#5s G5s G#5s
+100=17 | A5h

@@ -20,6 +20,8 @@ Variações: musicas/<slug>/variacoes/<id>.txt, listadas em "variacoes" no music
            a partir do 3 da base, já com as trocas; linha de cabeçalho substitui a da base, e vazia ("coda:") a retira.
            O player pega de cada variação só a coluna escolhida (melodia, baixo ou cifra) e o cabeçalho.
            Variações que mudam a forma só combinam entre si se usarem a mesma forma e a mesma numeração.
+           "desdobra: sim" escreve a música por extenso, na ordem de "ordem", com os compassos renumerados (gravação em que cada repetição
+           é tocada de um jeito); esvazie abre, fecha, casa1, casa2, segno, paracoda, coda e textos. Letras e barras duplas saem da ordem.
 O baixo é escrito em clave de sol com 8 embaixo (uma oitava acima do que soa).
 Leitura:   o leitor pode mudar só o desenho, sem mexer no som (ver VISTA): melodia para instrumento em si bemol, baixo em clave de fá,
            tamanho das letras, compassos por linha e quais partes aparecem (melodia, cifra, baixaria). */
@@ -106,7 +108,22 @@ export function juntar(base,vars){
     else{if(!comp.has(n))erro('variação do compasso '+n+', que não existe na base');comp.set(n,comp.get(n).map((x,i)=>campos[i]||x))}}};
   le(base);for(const v of vars)le(v.txt,PAUTAS.indexOf(v.pauta));
   const fim=new Map(comp);for(const[n,v]of novos){if(!comp.has(v.de))erro('cópia de um compasso que não existe: '+v.de);fim.set(n,comp.get(v.de).map((x,i)=>v.campos[i]||x))}
+  if(cab.has('desdobra'))desdobrar(cab,fim);
   return[...[...cab].map(([k,v])=>k+': '+v),...[...fim].sort((a,b)=>a[0]-b[0]).map(([n,c])=>n+' | '+c.join(' | '))].join('\n')}
+
+/* escreve a música por extenso, na ordem em que toca: numera os compassos de 1 em diante e refaz ordem, letras, barras duplas e armadura */
+function desdobrar(cab,comp){
+  if(/=/.test(cab.get('compasso')||''))erro('desdobra: não aceita mudança de compasso');
+  const arm=(cab.get('armadura')||'').split(/\s+/).filter(Boolean).map(x=>x.split('=').map(Number)).sort((a,b)=>a[0]-b[0]),armDe=n=>(arm.filter(([k])=>k<=n).at(-1)||arm[0])[1];
+  const campo=(n,i)=>{for(let q=0;;q++){const x=comp.get(n)?.[i]??erro('ordem: o compasso '+n+' não existe');if(!x.startsWith('='))return x;if(q>50)erro('compasso '+n+': cópia em círculo');n=+x.slice(1)}};
+  const novo=new Map(),ordem=[],letras=[],dupla=[],armadura=[];let t=1;
+  const poe=(k,n)=>{novo.set(k,[0,1,2].map(i=>campo(n,i)));const a=armDe(n);if(!armadura.length||+armadura.at(-1).split('=')[1]!==a)armadura.push(k+'='+a)};
+  if(comp.has(0))poe(0,0);
+  for(const p of cab.get('ordem').split('|')){const[nome,...tr]=p.trim().split(/\s+/),ini=t;for(const x of tr)for(const n of faixa(x))poe(t++,n);
+    ordem.push(nome+' '+ini+'-'+(t-1));letras.push(ini+'='+nome);dupla.push(t-1)}
+  comp.clear();for(const[k,v]of novo)comp.set(k,v);
+  for(const k of['desdobra','linhas'])cab.delete(k);
+  cab.set('ordem',ordem.join(' | '));cab.set('letras',letras.join(' '));cab.set('armadura',armadura.join(' '));if(dupla.length>1)cab.set('dupla',dupla.slice(0,-1).join(' '))}
 
 /* ---------- outro tom ---------- */
 /* Tudo anda o mesmo número de quintas (f), o que conserva a escrita: terça continua terça, sensível continua sensível. */

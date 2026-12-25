@@ -1,0 +1,109 @@
+# Variação do 7 cordas e da cifra: Anchieta Menezes, ao vivo, tirada do áudio por análise de computador, ainda sem conferência de ouvido.
+# Forma como foi tocada, por extenso: A 1-16, A 43-58, B 18-41, B 59-82, A final 83-100 (98 e 99 = arpejos do final).
+abre:
+fecha:
+casa1:
+casa2:
+segno:
+textos:
+ordem: A 1-16 | A 43-58 | B 18-41 | B 59-82 | A 83-100
+desdobra: sim
+
+1 | | A2q C3e. A2s | Am
+2 | | A2s D3e F3s F2s A2e G2s | Dm
+3 | | G2s G2e. G2s G2e G2s | G7
+4 | | G2s E3s D3s C3s B2s D3s C3s G#2s | C E7/B
+5 | | A2q F#2s A2s F#2s G2s | Am F#m7(b5)
+6 | | G2q G2e. A2s | Em
+7 | | F#2e. A2s F#2e A2e | B7
+8 | | E2s G#3e G#3s D3s G#3e. | E7 E7/D
+9 | | A2q A2q | A7
+10 | | D3s A3s G3s A2s Bb2s F3s D3s C3s | Dm Dm7
+11 | | B2s G3e. G2e E2s D2s | G7
+12 | | G2s C2e E2s Bb2e A2s G2s | C C7/Bb
+13 | | A2q A2s F2s G2s A2s | F/A F
+14 | | Bb2q Bb2s C3s A2s A2s | Bb Bb7M
+15 | | G#2s E2e G2s G#2e G2s A2s | E7
+16 | | A2q E2s E2s F#2s G#2s | Am E7
+43=1 | | A2q G2e A2e | Am
+44=2 | | A2s D2e F2s F2s A2s F2e | Dm
+45=3 | | G2q G2e F2e | G7
+46=4 | | C3s E3s D3s C3s G#2s E2s G#2s B2s | C E7/B
+47=5 | | A2q F#2e A2s F#2s | Am F#m7(b5)
+48=6 | | E2e. G2s G2e. G2s | Em
+49=7 | | F#2e. A2s F#2e A2e | B7
+50=8 | | E2q D3s G#3e. | E7 E7/D
+51=9 | | C#3s A2s A2e A2s G2s A2s A2s | A7
+52=10 | | A2q Bb2s E3s D3s G2s | Dm Dm7
+53=11 | | G2e B2s G2s G2s G2e. | G7
+54=12 | | C2e. E2s Bb2e A2s G2s | C C7/Bb
+55=13 | | A2q F2e A2s A2s | F/A F
+56=14 | | Bb2e. A2s Bb2s C3s B2s A2s | Bb Bb7M
+57=15 | | E2e. E2s E2e. G2s | E7
+58=17 | | A2e. A2s~ A2s E2s F2s F#2s | Am
+18 | | G2e. G2s G2s G2e. | G7
+19 | | G2e F2s G2s G2e. D2s | G7
+20 | | C2s C3e G2s G2e. E2s | C
+21 | | C3s G3s E3s G3s G2s F3s E3e | C C7
+22 | | A2e C#3s Bb2s A2s C#3s Bb2s A2s | A7
+23 | | G2s A2s A2s G2s G2e. D2s | A7/G
+24 | | F2e. D2s E2s A2s E2s A2s | Dm A7/G
+25 | | D3e. A2s Bb2s F3e E2s~ | Dm
+26 | | E2q G#2s E2s D3s E3s | E7
+27 | | E3s G#3s B3s G#2s G#2e. G2s | E7
+28 | | A2s G#2s A2s B2s C3s B2s C3s A2s | Am Am/C
+29 | | A2s D3s C3s A2s G2q | Am
+30 | | B2e. A2s F#2s B2s Bb2e | B7 B7/F#
+31 | | A2s B2e A2s A2s F#2e G2s | B7
+32 | | E2q E2s E2e. | E7
+33 | | G#2s E2e G2s G#2s B2e. | E7
+34 | | Bb2q Bb2e. A2s | Bb°
+35 | | A2q A2q | A°
+36 | | G#2q G#2q | G#°
+37 | | G2e. Bb2s G2q | G°
+38 | | F#2e. Eb3s F#2s A3s F#2e | F#°
+39 | | G2e C3s E3s A2q | C/G Am7
+40 | | D3s A2e G2s G2e. G3s | Dm G7
+41 | | C3e G2s Bb2s C3s E2s F2s F#2s | C
+59=18 | | G2s G2s G2e G2s G2s G2s G2s | G7
+60=19 | | F2s G2s F2s G2s G2q | G7
+61=20 | | C3s G3e G2s G2q | C
+62=21 | | C3s G3s E3s G3s C3s G3e G2s | C C7
+63=22 | | A2s A2e. A2e. G#2s | A7
+64=23 | | G2q G2q | A7/G
+65=24 | | F2e. G2s A2s G3e G2s~ | Dm A7/G
+66=25 | | G2s A3s G2e G2s F2e E2s~ | Dm
+67=26 | | E2q E2q | E7
+68=27 | | E2q G#2s E2s G#2s G2s | E7
+69=28 | | A2q A2s C3e A2s | Am Am/C
+70=29 | | A2q A2e E2e | Am
+71=30 | | B2e. A2s F#2s B2e Bb2s | B7 B7/F#
+72=31 | | A2s B2e A2s F#2e. G2s | B7
+73=32 | | E2e B2e B2q | E7
+74=33 | | E3q E2e. Bb2s | E7
+75=34 | | Bb2s A2s Bb2s C#3s Bb2e. G2s | Bb°
+76=35 | | A2s G#2s A2s C3s A2e. G#2s | A°
+77=36 | | G#2e. B2s G#2e F2e | G#°
+78=37 | | G2e Bb2s Bb2s G2e E2e | G°
+79=38 | | F#2e. A2s A2s F#2e. | F#°
+80=39 | | G2s C3s G2s G2s A2q | C/G Am7
+81=40 | | A2e. G2s G2s G2e. | Dm G7
+82=42 | | C3q G#2q | C E7
+83=1 | | A2q C3s A2e.~ | Am
+84=2 | | A2s D2e F2s F2e. G2s | Dm
+85=3 | | G2q G2e. D3s | G7
+86=4 | | C3s G3s D3s C3s G#2s E2e. | C E7/B
+87=5 | | A2e E2e F#2q | Am F#m7(b5)
+88=6 | | G2q G2e. G2s | Em
+89=7 | | D#3e B2e F#2s B2e A2s | B7
+90=8 | | E2e. G2s~ G2s A2s B2e | E7 E7/D
+91=9 | | A2q A2q | A7
+92=10 | | D3s A2s D3s F3s C3e A2s A2s | Dm Dm7
+93=11 | | G2e. G2s G2s G2e. | G7
+94=12 | | C2e. C3s Bb2s C2s Bb2s G3s | C C7/Bb
+95=13 | | A2e F2s A2s F2s F2s G2s A2s | F/A F
+96=14 | | Bb2e G3s Bb2s Bb2s A2s G2s F2s | Bb Bb7M
+97=15 | | E2q G#2e G2e | E7
+98=16 | | A2q G2q | Am G
+99=15 | | F2q E2q | F E7
+100=17 | | A2h | Am
