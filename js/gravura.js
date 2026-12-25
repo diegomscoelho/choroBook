@@ -18,6 +18,7 @@ Cabeçalho: compasso (2, 3 ou 4 tempos; 4 = 2/2; 1.5 = 3/8; sem ele, 2; "2 37=3 
 Variações: musicas/<slug>/variacoes/<id>.txt, listadas em "variacoes" no musica.json. Trazem só o que muda na versão base:
            "22 | melodia | baixo | cifra" troca os campos preenchidos (campo vazio = como na base); "39=3 | melodia" cria o compasso 39
            a partir do 3 da base, já com as trocas; linha de cabeçalho substitui a da base, e vazia ("coda:") a retira.
+           "0 | | baixo" cria uma anacruse que a base não tem (com ela, ponha também armadura e ordem a partir do 0).
            O player pega de cada variação só a coluna escolhida (melodia, baixo ou cifra) e o cabeçalho.
            Variações que mudam a forma só combinam entre si se usarem a mesma forma e a mesma numeração.
            "desdobra: sim" escreve a música por extenso, na ordem de "ordem", com os compassos renumerados (gravação em que cada repetição
@@ -105,12 +106,19 @@ export function juntar(base,vars){
     const n=+m[1],p=m[3].split('|').map(x=>x.trim()),campos=[0,1,2].map(i=>ehBase||i===col?p[i]||'':'');
     if(ehBase)comp.set(n,campos);
     else if(m[2]){const v=novos.get(n)||{de:+m[2],campos:['','','']};if(v.de!==+m[2])erro('compasso '+n+': as variações escolhidas não têm a mesma forma');v.campos=v.campos.map((x,i)=>campos[i]||x);novos.set(n,v)}
-    else{if(!comp.has(n))erro('variação do compasso '+n+', que não existe na base');comp.set(n,comp.get(n).map((x,i)=>campos[i]||x))}}};
+    else{if(n===0&&!comp.has(0)){if(!campos.some(Boolean))continue;comp.set(0,anacruseVazia(campos))}
+      if(!comp.has(n))erro('variação do compasso '+n+', que não existe na base');comp.set(n,comp.get(n).map((x,i)=>campos[i]||x))}}};
   le(base);for(const v of vars)le(v.txt,PAUTAS.indexOf(v.pauta));
   const fim=new Map(comp);for(const[n,v]of novos){if(!comp.has(v.de))erro('cópia de um compasso que não existe: '+v.de);fim.set(n,comp.get(v.de).map((x,i)=>v.campos[i]||x))}
   if(cab.has('desdobra'))desdobrar(cab,fim);
   return[...[...cab].map(([k,v])=>k+': '+v),...[...fim].sort((a,b)=>a[0]-b[0]).map(([n,c])=>n+' | '+c.join(' | '))].join('\n')}
 
+/* anacruse que só existe na variação: as outras pautas ganham pausas do mesmo tamanho */
+function anacruseVazia(campos){
+  const c=campos[0]||campos[1];if(!c)erro('a anacruse precisa de notas');
+  let d=arr(soma(notas(c.split(';')[0],'compasso 0').map(x=>x.d)),4);const p=[];
+  for(const[f,v]of[['q',1],['e',.5],['s',.25],['t',.125]])while(d>=v-1e-4){p.unshift('r'+f);d-=v} // pausas curtas antes, para fechar no tempo
+  return[p.join(' '),p.join(' '),'-']}
 /* escreve a música por extenso, na ordem em que toca: numera os compassos de 1 em diante e refaz ordem, letras, barras duplas e armadura */
 function desdobrar(cab,comp){
   if(/=/.test(cab.get('compasso')||''))erro('desdobra: não aceita mudança de compasso');
@@ -118,9 +126,8 @@ function desdobrar(cab,comp){
   const campo=(n,i)=>{for(let q=0;;q++){const x=comp.get(n)?.[i]??erro('ordem: o compasso '+n+' não existe');if(!x.startsWith('='))return x;if(q>50)erro('compasso '+n+': cópia em círculo');n=+x.slice(1)}};
   const novo=new Map(),ordem=[],letras=[],dupla=[],armadura=[];let t=1;
   const poe=(k,n)=>{novo.set(k,[0,1,2].map(i=>campo(n,i)));const a=armDe(n);if(!armadura.length||+armadura.at(-1).split('=')[1]!==a)armadura.push(k+'='+a)};
-  if(comp.has(0))poe(0,0);
-  for(const p of cab.get('ordem').split('|')){const[nome,...tr]=p.trim().split(/\s+/),ini=t;for(const x of tr)for(const n of faixa(x))poe(t++,n);
-    ordem.push(nome+' '+ini+'-'+(t-1));letras.push(ini+'='+nome);dupla.push(t-1)}
+  for(const p of cab.get('ordem').split('|')){const[nome,...tr]=p.trim().split(/\s+/),ini=t;for(const x of tr)for(const n of faixa(x))n===0?poe(0,0):poe(t++,n);
+    ordem.push(nome+' '+(ini===1&&novo.has(0)?0:ini)+'-'+(t-1));letras.push(ini+'='+nome);dupla.push(t-1)}
   comp.clear();for(const[k,v]of novo)comp.set(k,v);
   for(const k of['desdobra','linhas'])cab.delete(k);
   cab.set('ordem',ordem.join(' | '));cab.set('letras',letras.join(' '));cab.set('armadura',armadura.join(' '));if(dupla.length>1)cab.set('dupla',dupla.slice(0,-1).join(' '))}
