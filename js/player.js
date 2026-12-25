@@ -6,7 +6,7 @@ const $=i=>document.getElementById(i),slug=new URLSearchParams(location.search).
 const ler=async(u,como='json')=>{const r=await fetch(u);if(!r.ok)throw Error(u+': '+r.status);return r[como]()};
 if(pode){const b=$('off'),pinta=()=>{const e=estado(slug);b.dataset.e=e;b.setAttribute('aria-pressed',e==='sim');b.title=e==='sim'?'No aparelho; toque para tirar':e?'Baixando…':'Baixar para tocar sem internet'};
   addEventListener('offline-mudou',pinta);pinta();b.onclick=async()=>{const ok=await alterna(slug);$('msg').textContent=!ok?'Não foi possível baixar. Verifique a conexão.':estado(slug)?'Pronta para tocar sem internet neste aparelho.':'Tirada deste aparelho.'}}
-let D,INST,refaz,VAR=[],usa={},META; // usa: variação escolhida em cada pauta (melodia, baixo, cifra); sem ela, a versão base
+let D,INST,refaz,VAR=[],usa={},META,semCifra=false; // usa: variação escolhida em cada pauta (melodia, baixo, cifra); sem ela, a versão base
 /* andamento, trecho e tom são guardados por música; o resto vale para todas */
 const KEY=k=>'choro-'+(['bpm','la','lb','tom'].includes(k)?slug+'-':'')+k;
 const ls={get(k,d){try{return localStorage.getItem(KEY(k))??d}catch{return d}},set(k,v){try{localStorage.setItem(KEY(k),v)}catch{}}};
@@ -17,6 +17,9 @@ const guarda={get(p){try{return localStorage.getItem('choro-'+slug+'-var-'+p)||'
 try{if(!/^[a-z0-9-]+$/.test(slug))throw Error('slug');const[meta,txt,glifos,inst]=await Promise.all([ler(dir+'musica.json'),ler(dir+'transcricao.txt','text'),ler('js/glifos.json'),ler('sons/instrumentos.json')]);INST=inst;META=meta;
   VAR=await Promise.all((meta.variacoes||[]).map(async v=>({...v,txt:await ler(dir+'variacoes/'+v.id+'.txt','text')})));
   for(const p of PAUTAS)if(VAR.some(v=>v.pautas.includes(p)&&v.id===guarda.get(p)))usa[p]=guarda.get(p);
+  // base sem nenhuma cifra: a cifra é a da primeira variação que a traz, e a base não entra no seletor de cifra
+  semCifra=VAR.some(v=>v.pautas.includes('cifra'))&&txt.split(/\r?\n/).filter(l=>/^\d+\s*\|/.test(l)).every(l=>['','-'].includes((l.split('|')[3]||'').trim()));
+  if(semCifra)usa.cifra??=VAR.find(v=>v.pautas.includes('cifra')).id;
   refaz=s=>montar(meta,juntar(txt,PAUTAS.filter(p=>usa[p]).map(p=>({pauta:p,txt:VAR.find(v=>v.id===usa[p]).txt}))),glifos,s,vista);try{D=refaz(0)}catch(e){if(!PAUTAS.some(p=>usa[p]))throw e;usa={};D=refaz(0)}}
 catch(e){
   // endereço antigo, de quando a mesma música tinha mais de uma entrada
@@ -216,8 +219,8 @@ function mudaVersao(pauta,id){
   mudaTom(+$('tom').value);contaTempos();MAX=Math.max(...D.bars);for(const i of['la','lb']){$(i).max=MAX;if(+$(i).value>MAX)$(i).value=MAX}
   q=Math.min(q,D.len-.01);partes();draw(true);if(toca)start(true)}
 for(const[pauta,rotulo]of[['melodia','Melodia'],['baixo','Baixaria'],['cifra','Cifra']]){
-  const vs=VAR.filter(v=>v.pautas.includes(pauta));if(!vs.length)continue;
-  const l=document.createElement('label'),s=document.createElement('select');l.append(rotulo,s);s.add(new Option(META.versao||'Original',''));for(const v of vs)s.add(new Option(v.nome,v.id));
+  const vs=VAR.filter(v=>v.pautas.includes(pauta));if(!vs.length&&!(semCifra&&pauta==='melodia'))continue;
+  const l=document.createElement('label'),s=document.createElement('select');l.append(rotulo,s);if(!(semCifra&&pauta==='cifra'))s.add(new Option(META.versao||'Original',''));for(const v of vs)s.add(new Option(v.nome,v.id));
   s.id='var-'+pauta;s.value=usa[pauta]||'';s.onchange=()=>mudaVersao(pauta,s.value);$('versoes').append(l);$('versoes').hidden=false}
 
 $('play').onclick=()=>playing?stop():start();
