@@ -60,7 +60,7 @@ const linha=document.getElementById('offline'),texto=linha?.querySelector('span'
 function mostra(){
   if(!linha||!pode)return;const n=quantas(),tudo=le('tudo')&&n&&!aviso;linha.hidden=false;
   texto.textContent=todas!==null?'Baixando todas as músicas: '+todas+'%':aviso||(tudo?'Todas as '+n+' músicas estão neste aparelho, prontas para tocar sem internet.':
-    n?n+(n===1?' música neste aparelho, pronta':' músicas neste aparelho, prontas')+' para tocar sem internet.':'Para tocar sem internet, baixe só as músicas que quiser, no botão ao lado de cada uma, ou todas de uma vez (cerca de 3,5 MB).');
+    n?n+(n===1?' música neste aparelho, pronta':' músicas neste aparelho, prontas')+' para tocar sem internet.':'Também dá para guardar todas de uma vez (cerca de 3,5 MB).');
   botao.hidden=todas!==null;botao.textContent=tudo?'Remover todas':'Baixar todas';botao.onclick=tudo?removeTodas:baixaTodas}
 
 if(pode)(async()=>{

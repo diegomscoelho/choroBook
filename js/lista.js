@@ -1,6 +1,6 @@
 // Página inicial: busca por música, autor e tom. Nada é listado até digitar algo ou escolher um botão.
 // Com partitura: musicas/index.json. Ainda sem partitura: musicas/catalogo.json.
-import{pode,estado,alterna,quantas}from'./offline.js';
+import{estado,quantas}from'./offline.js';
 const $=i=>document.getElementById(i),el=(t,x,c)=>{const e=document.createElement(t);if(x!=null)e.textContent=x;if(c)e.className=c;return e};
 const norm=s=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().trim();
 const NOTA={C:'Dó',D:'Ré',E:'Mi',F:'Fá',G:'Sol',A:'Lá',B:'Si'};
@@ -20,11 +20,9 @@ try{
   const acha=q=>{const t=lerTom(q);if(t)return M.filter(m=>m.tom===t);
     const autor=M.filter(m=>m.autores.some(a=>norm(a)===norm(q)));if(autor.length)return autor;
     const p=norm(q).split(/[^a-z0-9#]+/).filter(Boolean);return p.length?M.filter(m=>p.every(x=>m.palavras.some(y=>y.startsWith(x)))):[]};
-  const pintaBx=b=>{const e=estado(b.dataset.slug);b.dataset.e=e;b.setAttribute('aria-pressed',e==='sim');b.title=e==='sim'?'No aparelho; toque para tirar':e?'Baixando…':'Baixar para tocar sem internet'};
-  const botaoBx=m=>{const b=el('button',null,'bx');b.type='button';b.dataset.slug=m.slug;b.setAttribute('aria-label','Sem internet: '+m.titulo);b.innerHTML='<svg viewBox="0 0 24 24" aria-hidden="true"><path class="seta" d="M12 4v11m-5-5 5 5 5-5M5 20h14"/><path class="certo" d="m5 12.500 4.500 4.500L19 7.500"/></svg>';b.onclick=()=>alterna(m.slug);pintaBx(b);return b};
   const linhaMusica=m=>{const li=el('li'),c=el(m.slug?'a':'div'),t=el('b',m.titulo),tom=el('em',cifra(m.tom));
     if(m.slug)c.href='musica.html?m='+encodeURIComponent(m.slug);tom.title=nomeTom(m.tom);
-    c.append(tom,t,el('span',[m.compositor,m.genero].filter(Boolean).join(' · ')));li.append(c);if(m.slug&&pode){li.className='mus';li.append(botaoBx(m))}return li};
+    c.append(tom,t,el('span',[m.compositor,m.genero].filter(Boolean).join(' · ')));li.append(c);return li};
   const linhaGrupo=(nome,n,busca)=>{const li=el('li'),b=el('button');b.type='button';b.append(el('b',nome),el('span',n+(n===1?' música':' músicas')));b.onclick=()=>{ver='';$('busca').value=busca;mostra();$('busca').focus()};li.append(b);return li};
   const conta=(xs,q,f)=>{const c=new Map();for(const x of xs)c.set(x,(c.get(x)||0)+1);const p=norm(q);return[...c].filter(([x])=>norm(f(x)).includes(p))};
   const partes=lista=>[[ 'Com partitura para tocar',lista.filter(m=>m.slug)],['Ainda sem partitura',lista.filter(m=>!m.slug)]].flatMap(([n,l])=>l.length?[el('li',n+' ('+l.length+')','sep'),...l.map(linhaMusica)]:[]);
@@ -40,6 +38,5 @@ try{
     const u=new URLSearchParams();if(q)u.set('q',q);if(ver)u.set('ver',ver);history.replaceState(null,'',u.size?'?'+u:location.pathname)};
   const u=new URLSearchParams(location.search);$('busca').value=u.get('q')||'';ver=['musicas','autores','tons','baixadas'].includes(u.get('ver'))?u.get('ver'):'';
   $('busca').oninput=mostra;$('ver').onclick=e=>{const v=e.target.dataset.v;if(!v)return;ver=ver===v?'':v;mostra()};mostra();
-  // a linha que saiu continua à vista em Baixadas até a lista mudar, para dar para voltar atrás
-  addEventListener('offline-mudou',()=>{for(const b of document.querySelectorAll('.bx'))pintaBx(b);$('ver').querySelector('[data-v=baixadas]').hidden=ver!=='baixadas'&&!quantas()});
+  addEventListener('offline-mudou',()=>{if(ver==='baixadas')mostra();$('ver').querySelector('[data-v=baixadas]').hidden=ver!=='baixadas'&&!quantas()});
 }catch(e){console.error(e);$('msg').textContent='Não foi possível carregar a lista. Verifique a conexão e recarregue a página.'}

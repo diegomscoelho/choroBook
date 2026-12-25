@@ -22,9 +22,6 @@ header{display:grid;grid-template-columns:auto 1fr;grid-template-rows:auto 1fr;c
 header .barra{justify-content:flex-end;gap:8px}header p{margin:0;align-self:center;max-width:36ch}
 .logo .escuro,:root[data-theme=dark] .logo .claro{display:none}:root[data-theme=dark] .logo .escuro{display:inline}
 #instalar{width:100%;border:0;border-radius:8px;background:var(--sp);color:#32101b;font-weight:700}#dica{margin:8px 0 0}
-#lista .mus{display:flex;align-items:center;border-bottom:1px solid var(--ink)}#lista .mus a{flex:1;border:0}
-#lista .bx{flex:none;display:grid;place-items:center;width:48px;height:48px;padding:0;margin-left:4px;border:0;border-radius:8px}
-#lista .bx[data-e=sim]{background:var(--ink);color:var(--paper)}
 @media(max-width:399px){#ver{gap:6px}#ver button{padding:0 4px;font-size:15px}}
-#offline{display:flex;align-items:center;justify-content:space-between;gap:12px;margin:24px 0 0;font-size:15px}
+#offline{display:flex;align-items:center;justify-content:space-between;gap:12px;margin:0 0 16px}
 #offline button{flex:none;border:2px solid var(--ink);border-radius:8px;background:transparent;padding:0 14px;font-weight:500}

@@ -43,7 +43,8 @@
 <p><b>Tom:</b> escolha outro tom no player, e a partitura, as cifras, o som e o MIDI mudam juntos. A escolha fica guardada para cada música. Frases do baixo que passariam da corda mais grave sobem uma oitava.</p>
 <p><b>MIDI e PDF:</b> os dois botões baixam a música com as versões e o tom escolhidos. O PDF é feito na hora, no próprio navegador.</p>
 <p><b>Celular:</b> andamento, tom, metrônomo, repetição e pré-tempo ficam no botão Ajustes. Lá também se escolhem o tamanho das letras, os compassos por linha, a tablatura ou o braço do 7 cordas e o braço do bandolim.</p>
-<p><b>Sem internet:</b> na lista, o botão com a seta ao lado de cada música guarda essa música no aparelho; na página da música, use o botão Offline. Tocar de novo no botão tira a música do aparelho. No fim da página inicial dá para baixar todas. O botão Baixadas mostra só as que estão no aparelho.</p>
+<p><b>Sem internet:</b> na página de cada música, o botão Offline guarda essa música no aparelho; tocar de novo tira. As guardadas aparecem no botão Baixadas, nesta página.</p>
+<p id="offline" role="status" hidden><span></span><button type="button" hidden>Baixar</button></p>
 <p><b>Instalar:</b> use o botão Instalar o app, no alto desta página, quando o navegador permitir. No Chrome, também pelo menu ⋮; no iPhone, em Compartilhar → Adicionar à Tela de Início.</p>
 <p><b>Som:</b> gravações reais, nota a nota. Violão: Spanish Classical Guitar, do projeto FreePats. Clarinete e flauta: VSCO 2 Community Edition, da Versilian Studios. Os dois bancos são de domínio público (CC0).</p>
 </details>
@@ -51,7 +52,6 @@
 <div id="ver" role="group" aria-label="Ver a lista por"><button type="button" data-v="musicas">Músicas</button><button type="button" data-v="autores">Autores</button><button type="button" data-v="tons">Tons</button><button type="button" data-v="baixadas" hidden>Baixadas</button></div>
 <p id="msg" role="status">Carregando…</p>
 <ul id="lista"></ul>
-<p id="offline" role="status" hidden><span></span><button type="button" hidden>Baixar</button></p>
 </main>
 </body>
 </html>
