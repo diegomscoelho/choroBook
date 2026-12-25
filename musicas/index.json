@@ -1015,6 +1015,14 @@
     "bpm": 80
   },
   {
+    "slug": "espelho",
+    "titulo": "Espelho",
+    "compositor": "Diego M. Coelho e Raphael Almeida",
+    "genero": "Choro",
+    "tom": "Dm",
+    "bpm": 60
+  },
+  {
     "slug": "espinha-de-bacalhau",
     "titulo": "Espinha de bacalhau",
     "compositor": "Severino Araújo",
@@ -1777,6 +1785,14 @@
     "genero": "Choro",
     "tom": "Eb",
     "bpm": 92
+  },
+  {
+    "slug": "pelos-olhos",
+    "titulo": "Pelos olhos",
+    "compositor": "Diego M. Coelho",
+    "genero": "Valsa",
+    "tom": "Am",
+    "bpm": 168
   },
   {
     "slug": "perfume-de-radames",

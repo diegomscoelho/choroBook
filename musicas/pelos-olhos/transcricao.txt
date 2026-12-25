@@ -1,0 +1,89 @@
+# Partitura de Diego M. Coelho. O formato está explicado em js/gravura.js
+compasso: 3
+armadura: 1=0
+abre: 2 36
+fecha: 33 67
+dupla: 35 68
+casa1: 32-33 67
+casa2: 34-35 68
+letras: 2=A 36=B
+segno: 2
+paracoda: 31
+coda: 69
+textos: 68=D.S._al_Coda
+ordem: A 1-33 | A 2-31 34-35 | B 36-67 | B 36-66 68 | A 2-31 | Coda 69-74
+
+1 | rq A3q C4q | R | -
+2 | E4h. | / | Am
+3 | C5q B4q A4q | / | Am7
+4 | F4h.~ | / | Dm
+5 | F4h. | / | Dm7
+6 | D4e E4e F4e G#4e A4e G#4e | / | E7
+7 | B4q A4q C5q | / | E7(b9)
+8 | E4h.~ | / | Am
+9 | E4h. | / | E7
+10 | E4h. | / | Am
+11 | C5q B4q A4q | / | Am7
+12 | B4h. | / | Em
+13 | rq A4q Ab4q | / |
+14 | G4e D4e E4e F4e E4e D4e | / | G
+15 | F4h G4q | / | G#°
+16 | F4h. | / | Am
+17 | rq A3q C4q | / | E7
+18 | E4h. | / | Am
+19 | C5q B4q A4q | / | Am7
+20 | F4h.~ | / | Dm
+21 | F4h. | / | Dm7
+22 | D4e E4e F4e G#4e A4e G#4e | / | E7
+23 | B4q A4q C5q | / | E7(b9)
+24 | E4h. | / | Gm6
+25 | G4h. | / | A7
+26 | D4e E4e F4e G4e A4e B4e | / | Dm
+27 | D5e C5e B4e C5e B4e A4e | / | G7(9)
+28 | C4e D4e E4e F4e A4e B4e | / | C6
+29 | C5e B4e A4e C5e B4e A4e | / | F
+30 | B3e C4e D4e E4e F4e G4e | / | Bm7(b5)
+31 | G#4h B4q | / | E7
+32 | A4h. | / | Am
+33 | rq A3q C4q | / | E7(#9)
+34 | A4h. | / | Am
+35 | rq A3q Ab3q | / |
+36 | G3e A3e B3e C4e D4e E4e | / | G7(9)
+37 | F4h G4q | / | G7
+38 | F4h. | / | C6
+39 | E4h. | / | C
+40 | G3e A3e B3e F4e E4e D4e | / | G7
+41 | F4h G4q | / | G7(9)
+42 | E5h. | / | C
+43 | C#5h. | / | A7
+44 | E5e D5e C#5e E5e D5e C#5e | / | Dm
+45 | D5h. | / |
+46 | D5e C5e B4e D5e C5e B4e | / | Am
+47 | C5h. | / |
+48 | C5e B4e A4e C5e B4e A4e | / | F
+49 | B4h G#4q | / | G7 G#°@2
+50 | B4h. | / | Am7(9)
+51 | A4q A3q Ab3q | / |
+52 | G3e A3e B3e C4e D4e E4e | / | G7(9)
+53 | F4h G4q | / | G7
+54 | F4h. | / | C6
+55 | E4h. | / | C
+56 | G3e A3e B3e F4e E4e D4e | / | G
+57 | A4q G4q D4q | / | G7(9)
+58 | F4q E4q D4q | / | C
+59 | E4h. | / | C7
+60 | A3q A#3q B3q | / | F
+61 | C4q B3q A3q | / | F#°
+62 | G3h C4q | / | C/G
+63 | E4h. | / | A7
+64 | F4e E4e D4e B3e C4e D4e | / | Dm
+65 | E4h B3q | / | E7
+66 | A3h. | / | Am
+67 | rq A3q Ab3q | / |
+68 | rq A3q C4q | / | E7(b9)
+69 | A4q E4q C4q | / | Am
+70 | F4q E4q D4q | / | Dm
+71 | G#4h B4q | / | G#°
+72 | A4h.~ | / | Am
+73 | A4h. | / |
+74 | A3+E4+B4h. | / | Am7(9)
