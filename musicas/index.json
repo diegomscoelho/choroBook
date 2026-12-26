@@ -2961,6 +2961,17 @@
     "bpm": 116
   },
   {
+    "slug": "pra-voce",
+    "titulo": "Pra você",
+    "compositor": "Jacob do Bandolim",
+    "genero": "Choro",
+    "tom": "Dm",
+    "bpm": 66,
+    "tags": [
+      "SongBook Jacob"
+    ]
+  },
+  {
     "slug": "praca-sete",
     "titulo": "Praça Sete",
     "compositor": "Dino",
