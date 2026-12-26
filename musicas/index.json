@@ -597,6 +597,17 @@
     "bpm": 80
   },
   {
+    "slug": "buscape",
+    "titulo": "Buscapé",
+    "compositor": "Jacob do Bandolim",
+    "genero": "Frevo",
+    "tom": "C",
+    "bpm": 132,
+    "tags": [
+      "SongBook Jacob"
+    ]
+  },
+  {
     "slug": "cabeca-de-porco",
     "titulo": "Cabeça de porco",
     "compositor": "Anacleto de Medeiros",
@@ -811,6 +822,17 @@
     "genero": "Choro",
     "tom": "Cm",
     "bpm": 76
+  },
+  {
+    "slug": "chinelo-velho",
+    "titulo": "Chinelo velho",
+    "compositor": "Jacob do Bandolim",
+    "genero": "Choro",
+    "tom": "Dm",
+    "bpm": 90,
+    "tags": [
+      "SongBook Jacob"
+    ]
   },
   {
     "slug": "chora-negrinho",
