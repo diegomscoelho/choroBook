@@ -2718,6 +2718,17 @@
     "bpm": 104
   },
   {
+    "slug": "orgulhoso",
+    "titulo": "Orgulhoso",
+    "compositor": "Jacob do Bandolim",
+    "genero": "Choro",
+    "tom": "C",
+    "bpm": 94,
+    "tags": [
+      "SongBook Jacob"
+    ]
+  },
+  {
     "slug": "os-cinco-companheiros",
     "titulo": "Os cinco companheiros",
     "compositor": "Pixinguinha",
