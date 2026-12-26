@@ -201,7 +201,10 @@
     "compositor": "Jacob do Bandolim",
     "genero": "Choro",
     "tom": "Dm",
-    "bpm": 112
+    "bpm": 112,
+    "tags": [
+      "SongBook Jacob"
+    ]
   },
   {
     "slug": "amapa",
@@ -291,6 +294,17 @@
     "genero": "Choro",
     "tom": "Gm",
     "bpm": 76
+  },
+  {
+    "slug": "ao-quaresma-e-ao-mauro",
+    "titulo": "Ao Quaresma e ao Mauro",
+    "compositor": "Jacob do Bandolim",
+    "genero": "Valsa",
+    "tom": "Am",
+    "bpm": 96,
+    "tags": [
+      "SongBook Jacob"
+    ]
   },
   {
     "slug": "ao-som-dos-violoes",
