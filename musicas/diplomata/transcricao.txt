@@ -1,0 +1,52 @@
+# Transcrição: o formato está explicado em js/gravura.js
+armadura: 0=-2
+abre: 1 3 20
+fecha: 2 18 35
+dupla: 19 36
+casa1: 18 35
+casa2: 19 36
+letras: 3=A 20=B
+segno: 3
+paracoda: 17
+coda: 37
+textos: 36=D.S._al_Coda
+ordem: Intro 0-2 1-2 | A 3-18 | A 3-17 19 | B 20-35 | B 20-34 36 | A 3-17 | Coda 37
+
+0 | rs D4s E4s F#4s | / | -
+1 | G4e. G4s Bb4e. Bb4s | / | Gm
+2 | A4s Eb5e Eb5s rs D4s E4s F#4s | / | D7/A
+3 | rs Bb4s Bb4s Bb4s Bb4s Bb4e Bb4s | / | Gm Gm/Bb
+4 | rs A4s C5s Bb4s A4e re | / | D7/A
+5 | rs C5s C5s C5s C5s C5e C5s | / | D7/F# D7
+6 | rs Bb4s A4s C5s Bb4e re | / | Gm
+7 | rs D5s D5s D5s D5s D5e D5s | / | G7/B G7
+8 | rs C5s B4s D5s C5e re | / | C7
+9 | rs F4s G4s A4s C5s D5e Bb4s | / | F/A
+10 | rs Bb4s C5s C#5s D5e re | / | Bb
+11 | =3 | / | Gm Gm/Bb
+12 | =4 | / | D7/A
+13 | rs D4s F#4s A4s C5s Bb4s A4s D5s~ | / | D7/F D7
+14 | D5q D5e. D5s~ | / | Gm G7/B
+15 | D5s C5s B4s D5s C5e. C5s~ | / | Cm F7
+16 | C5s Bb4s A4s C5s Bb4e. Ab4s~ | / | Bb Eb7
+17 | Ab4s C5s Ab4s G4s F#4s G4s A4s Bb4s | / | Ab D7
+18 | G4q. re | / | Gm
+19 | G4q. re | / | Gm
+20 | A4q F5e. Eb5s~ | / | F7 F7/Eb
+21 | Eb5s D5s C#5s Eb5s D5q | / | Bb/D
+22 | F#4q D5e. C5s~ | / | D7/F# D7
+23 | C5s Bb4s A4s C5s Bb4q | / | Gm
+24 | Bb4q C5e. D5s~ | / | Eb E°
+25 | D5s C5s Bb4s G4s F4q | / | Bb/F
+26 | rs D5s C5s D5s C5q | / | C7/E F#7@1.5
+27 | =26 | / | F7
+28 | =20 | / | F7 F7/Eb
+29 | =21 | / | Bb/D
+30 | =22 | / | D7/F# D7
+31 | =23 | / | Gm
+32 | rs G4s A4s Bb4s A4s G4e F4s~ | / | Eb E°
+33 | F4s D4s F4s Bb4s F4s D4s F4s Bb4s | / | Bb/F G7
+34 | G4s E4s G4s Bb4s A4s F4s A4s C5s | / | C7 F7
+35 | Bb4q rq | / | Bb
+36 | Bb4q rq | / | Bb
+37 | G4q. re | / | Gm

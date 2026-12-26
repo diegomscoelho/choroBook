@@ -1451,6 +1451,14 @@
     "bpm": 120
   },
   {
+    "slug": "diplomata",
+    "titulo": "Diplomata",
+    "compositor": "Pixinguinha",
+    "genero": "Choro",
+    "tom": "Gm",
+    "bpm": 80
+  },
+  {
     "slug": "discreta",
     "titulo": "Discreta",
     "compositor": "Aurélio Cavalcanti",
