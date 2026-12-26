@@ -1,5 +1,5 @@
 # Transcrição: o formato está explicado em js/gravura.js
-armadura: 1=0
+armadura: 0=0
 abre: 17 35
 fecha: 32 58
 casa1: 32 57-58
