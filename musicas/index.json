@@ -2383,6 +2383,17 @@
     ]
   },
   {
+    "slug": "mimoso",
+    "titulo": "Mimoso",
+    "compositor": "Jacob do Bandolim",
+    "genero": "Choro",
+    "tom": "Dm",
+    "bpm": 84,
+    "tags": [
+      "SongBook Jacob"
+    ]
+  },
+  {
     "slug": "minha-flauta-de-prata",
     "titulo": "Minha flauta de prata",
     "compositor": "Meira",
