@@ -1563,6 +1563,17 @@
     "bpm": 96
   },
   {
+    "slug": "feitico-valsa",
+    "titulo": "Feitiço (valsa)",
+    "compositor": "Jacob do Bandolim",
+    "genero": "Valsa",
+    "tom": "C",
+    "bpm": 96,
+    "tags": [
+      "SongBook Jacob"
+    ]
+  },
+  {
     "slug": "flamengo",
     "titulo": "Flamengo",
     "compositor": "Bonfiglio de Oliveira",

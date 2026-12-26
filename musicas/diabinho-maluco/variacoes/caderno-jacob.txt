@@ -1,0 +1,43 @@
+# Variação: Caderno de Composições de Jacob do Bandolim, vol. 1. Só o que muda em relação à base; o formato está explicado em js/gravura.js
+
+1 | G4e F#4s G4s A4s G4s A4s B4s~ | | G6 D7/A
+2 | B4s D4s E4s F#4s G4s A4s A#4s B4s | | G6/B
+3 | E5e A#4s B4s E5s A#4s B4s E5s~ | | G6 E7
+4 | E5s D5s C5s B4s A4s G4s F#4s E4s | | Am7
+5 |  | | B7/D# B7
+7 |  | | A7/C# A7
+9 | G4e F#4s G4s A4s G4s A4s B4s~ | | G6 D7/A
+10 | B4s D4s E4s F#4s G4s A4s A#4s B4s | | G6/B
+11 |  | | G/F
+12 |  | | C/E
+13 |  | | C A7/C#
+14 |  | | G6/D E7
+15 |  | | Am7 D7
+16 |  | | G6
+17 | G3s A3s B3s D4s G4s C5s B4s C5s | | G6
+18 | B4q~ B4s C5s B4s C5s | | B7/D# B7
+20 | E5q~ E5s F5s E5s F5s | | E7/G# E7
+22 |  | | Am/C Am6
+23 |  | | Em/B
+26 | B4q~ B4s C5s B4s C5s | | B7/D# B7
+28 | E5q~ E5s F5s E5s F5s | | E7/G# E7
+30 |  | | Am/C Am6
+31 |  | | Em/B
+35 | G3q rs E5s F5s F#5s | | G6
+38 |  | | F6 A7/E
+40 |  | | Dm G7
+41 |  | | C
+42 | D4s F#4s A4s D5s C#5s C5e B4s~ | | D7/F# D7
+44 |  | | C E7/B
+45 |  | | Am C7/G
+46 |  | | F6 A7/E
+47 |  | | Dm
+48 |  | | F6 D7/F#
+49 |  | | C/E Am7
+51 |  | | C G7
+52 | C5q rs D4s E4s F#4s
+53 | G3s A3s B3s D4s G4s A5s G5s A5s | | G G/F
+54 | G5e. B4s A4s B4s A4e~ | | C/E A7/C#
+55 | A4s F#4s E4s F#4s E4e. B3s | | G6/D E7
+56 |  | | Am7 D7
+57 | G3s A3s B3s D4s G4s A5s G5s A5s | | G G/F

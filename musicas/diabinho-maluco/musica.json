@@ -4,5 +4,18 @@
   "genero": "Choro",
   "fonte": "Songbook Choro, vol. 1, p. 122–123",
   "tom": "G",
-  "bpm": 132
+  "bpm": 132,
+  "versao": "Songbook Choro, vol. 1",
+  "variacoes": [
+    {
+      "id": "caderno-jacob",
+      "nome": "Caderno de Jacob, vol. 1",
+      "pautas": [
+        "melodia",
+        "cifra"
+      ],
+      "fonte": "Caderno de Composições de Jacob do Bandolim, vol. 1, p. 38–39",
+      "bpm": 124
+    }
+  ]
 }
