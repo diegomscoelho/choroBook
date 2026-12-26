@@ -1,0 +1,58 @@
+# Transcrição: o formato está explicado em js/gravura.js
+compasso: 3/4
+armadura: 1=1
+abre: 1
+fecha: 16
+letras: 1=A 17=B
+fim: 16
+textos: 48=D.C._e_Fim
+ordem: A 1-16 | A 1-16 | B 17-48 | A 1-16
+
+1 | B3e C4e C#4e D4e E4e D4e | / | G
+2 | C#4e D4e D#4e E4e F#4e E4e | / | A7
+3 | D4e E4e E#4e F#4e B4e A4e | / | D/C
+4 | G4e A4e A#4e B4e E5e D5e | / | G/B
+5 | B4e C5e C#5e D5e A5e G5e | / | G
+6 | F#4e G4e G#4e A4e G5e F#5e | / | D/A
+7 | E4e E#4e F#4e G4e F#5e E5e | / | A7
+8 | D4e E4e E#4e F#4e E5e D5e | / | D7/F#
+9 | B3e C4e C#4e D4e E4e D4e | / | G
+10 | C#4e D4e D#4e E4e F#4e E4e | / | A7
+11 | D4e E4e E#4e F#4e B4e A4e | / | D/C
+12 | G4e A4e A#4e B4e E5e D5e | / | G7/B
+13 | G5e C#5e E5e Bb4e C#5e G4e | / | C#°
+14 | B4e D4e G4e B3e D4e G3e | / | G/D
+15 | A3e C4e D4e F#4e B4e A4e | / | D7
+16 | G4q G4q rq | / | G
+17 | B4e A#4e B4e C#5e D#5e B4e | / | B/A
+18 | E5e B5e E5e G5e B4e E5e | / | Em/G
+19 | D#5e F#5e A4e C5e F#4e A4e | / | B7(b9)
+20 | G4e B4e E5e E5e F#5e G5e | / | Em7
+21 | A4e G#4e A4e B4e C#5e A4e | / | A/G
+22 | D5e F#5e A4e D5e F#4e A4e | / | D/F#
+23 | G4e B4e E4e G4e C#4e E4e | / | Em7 A7@2
+24 | D4q D4q rq | / | D
+25 | C4e D4e D5e D4e D5e D4e | / | D7
+26 | B3e D4e D5e D4e D5e D4e | / | G
+27 | A3e D4e D5e D4e D5e D4e | / | D7
+28 | G#3e D4e D5e D4e D5e D4e | / | D°
+29 | A3e E4e D5e C5e B4e A4e | / | Am/C
+30 | G3e D4e C5e B4e A4e G4e | / | G/B
+31 | C4e D4e B4e A4e G4e F#4e | / | D7/F#
+32 | G4q G4q rq | / | G
+33 | B4e A#4e B4e C#5e D#5e B4e | / | B/A
+34 | E5e B5e E5e G5e B4e E5e | / | Em/G
+35 | D#5e F#5e A4e C5e F#4e A4e | / | B7(b9)
+36 | G4e B4e E5e E5e F#5e G5e | / | Em7
+37 | A4e G#4e A4e B4e C#5e A4e | / | A/G
+38 | D5e F#5e A4e D5e F#4e A4e | / | D/F#
+39 | G4e B4e E4e G4e C#4e E4e | / | Em7 A7@2
+40 | D4q D4q rq | / | D
+41 | C5e E5e E5e E5e E5e E5e | / | D7
+42 | B4e E5e E5e E5e E5e E5e | / | G/D
+43 | A4e E5e E5e E5e E5e E5e | / | D7
+44 | G#4e E5e E5e E5e E5e E5e | / | E/D
+45 | A3e E4e D5e C5e B4e A4e | / | Am/C
+46 | G3e D4e C5e B4e A4e G4e | / | G/B
+47 | C4e D4e B4e A4e G4e F#4e | / | D7
+48 | G4q G4q rq | / | G
