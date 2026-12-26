@@ -1,0 +1,108 @@
+# Transcrição: o formato está explicado em js/gravura.js
+compasso: 3
+armadura: 1=-2 65=1
+abre: 1 33 65
+fecha: 32 64 96
+letras: 1=A 33=B 65=C
+paracoda: 32
+coda: 65
+fim: 32
+textos: 64=D.C._al_Coda 96=D.C._e_Fim
+ordem: A 1-32 | A 1-32 | B 33-64 | B 33-64 | A 1-32 | Coda 65-96 65-96 | A 1-32
+
+1 | rq Bb5q Bb5q | / | Gm
+2 | Bb5q A5q G5q | / | Gm/F
+3 | Bb5h A5q~ | / | A7/E
+4 | A5q G5q F#5q | / | Cm6/Eb
+5 | A5h G5q~ | / | Gm/D
+6 | G5q F5q Eb5q | / | Eb/Db
+7 | Eb5h D5q~ | / | C°
+8 | D5q C#5q D5q | / | D7
+9 | Eb5h D5q~ | / | G7/B
+10 | D5q C#5q D5q | / | G/F
+11 | F5h Eb5q~ | / | Cm/Eb
+12 | Eb5q D5q Eb5q | / | Cm
+13 | G5h F5q | / | F7/A
+14 | E5h Eb5q | / | C7 F7@2
+15 | F5g Eb5h D5q | / | Bb
+16 | F5g Eb5h D5q | / | D7/A
+17 | rq Bb5q Bb5q | / | Gm
+18 | Bb5q A5q G5q | / | Gm/F
+19 | Bb5h A5q~ | / | A7/E
+20 | A5q G5q F#5q | / | Cm6/Eb
+21 | A5h G5q~ | / | Gm/D
+22 | G5q F5q Eb5q | / | Eb/Db
+23 | Eb5h D5q~ | / | C°
+24 | D5q C#5q D5q | / | D7
+25 | Eb5h D5q~ | / | G7/B
+26 | D5q C#5q D5q | / | G/F
+27 | F5q Eb5q D5q | / | Cm/Eb
+28 | C5q Bb4q Ab4q | / | Ab
+29 | G4q A4q Bb4q | / | Gm
+30 | D5h F#4q | / | D7/F#
+31 | G4q rq D5q | / | Gm D7@2
+32 | G5q rq rq | / | Gm
+33 | D5q A4q C5q | / | Bb
+34 | Bb4h G4q | / | Gm
+35 | Eb5q B4q D5q | / | Cm
+36 | C5h A4q | / | F7/A
+37 | F5q C#5q Eb5q | / | Bb/D
+38 | D5h Bb4q | / | Bb7
+39 | G5q D5q F5q | / | Eb
+40 | Eb5h C5q | / | F/Eb
+41 | E5q F5q C6q | / | Bb/D
+42 | Bb5q F5q. D5e | / | Bb/Ab
+43 | D5h. | / | Eb/G
+44 | C5h. | / | Cm
+45 | F#5q G5q D6q | / | C7
+46 | C6q F#5q G5q | / | C7/G
+47 | Bb5h. | / | Ebm6/Gb
+48 | A5h. | / | F7
+49 | Bb5q F5q Ab5q | / | Bb7/F
+50 | Gb5h Db5q | / | Ebm
+51 | D5q Eb5q F4q | / | Ab7
+52 | F4h Db5q | / | Db7
+53 | Bb5q F5q Ab5q | / | Gb
+54 | Gb5h Db5q | / | Ebm
+55 | D5q Eb5q F4q | / | Ab7
+56 | F4h Db5q | / | Db7
+57 | Bb5q A5q Bb5q | / | Gb7
+58 | Bb4q A4q Bb4q | / | Bb7/F
+59 | Ab5h. | / | Ebm
+60 | Gb5q F5q Eb5q | / | Cm7(b5)
+61 | D5q F4q Eb5q | / | Bb/F
+62 | D5h C5q | / | F7
+63 | Bb4q A4e Bb4e D5e F4e | / | Bb
+64 | Bb4q rq rq | / | Bb
+65 | rq A5q A5q | / | D7
+66 | A5e3 B5e3 A5e3 G5q. F#5e | / | D/C
+67 | A5h G5q~ | / | G/B
+68 | G5q F#5q E5q | / | Bb°
+69 | G5h F#5q~ | / | Am7
+70 | F#5q E5q D5q | / | D7/F#
+71 | F#5h E5q~ | / | G6
+72 | E5q D5q B4q | / | E7/G#
+73 | D5h C5q | / | Am7
+74 | Eb5q B5q. A5e | / | Cm6
+75 | D5h. | / | G/B
+76 | C#5q A5q. G5e | / | Bb°
+77 | C5h. | / | Am7
+78 | C5q G5q. F#5e | / | D7/F#
+79 | B4h.~ | / | G
+80 | B4q C5q Db5q | / | G G°@2
+81 | Eb5h.~ | / | Ab
+82 | Eb5q D5q Eb5q | / | A°
+83 | F5h.~ | / | Bb
+84 | F5q E5q F5q | / | B°
+85 | G5h.~ | / | C7
+86 | G5q F#5q G5q | / | C#°
+87 | A5h.~ | / | D7
+88 | A5q G#5q A5q | / | D7/F#
+89 | C6q Bb5q A5q | / | Cm6/Eb
+90 | G5q F5q Eb5q | / | Cm6
+91 | D5h. | / | G/B
+92 | E5q F#5q G5q | / | Em7
+93 | A5q E5q G5q | / | A7
+94 | G5e3 A5e3 G5e3 F#5q D5q | / | D/C
+95 | A5q rq D5q | / | A°/G
+96 | G5q rq rq | / | G

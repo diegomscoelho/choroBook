@@ -3860,6 +3860,17 @@
     ]
   },
   {
+    "slug": "vigilia",
+    "titulo": "Vigília",
+    "compositor": "Jacob do Bandolim",
+    "genero": "Valsa",
+    "tom": "Gm",
+    "bpm": 160,
+    "tags": [
+      "SongBook Jacob"
+    ]
+  },
+  {
     "slug": "visitando-recife",
     "titulo": "Visitando Recife",
     "compositor": "Canhoto da Paraíba",
