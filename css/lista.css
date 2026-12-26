@@ -25,3 +25,6 @@ header .barra{justify-content:flex-end;gap:8px}header p{margin:0;align-self:cent
 @media(max-width:399px){#ver{gap:6px}#ver button{padding:0 4px;font-size:15px}}
 #offline{display:flex;align-items:center;justify-content:space-between;gap:12px;margin:0 0 16px}
 #offline button{flex:none;border:2px solid var(--ink);border-radius:8px;background:transparent;padding:0 14px;font-weight:500}
+/* sorteio: escuro nos dois temas; no escuro, um tom acima do fundo */
+#sorteio{display:block;width:100%;min-height:64px;margin-top:8px;border:0;border-radius:8px;background:var(--wood);color:var(--on);font-size:22px;font-weight:700}
+:root[data-theme=dark] #sorteio{background:var(--wood2)}#sorteio:hover{background:var(--wood2)}
