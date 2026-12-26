@@ -13,14 +13,14 @@
         "baixo",
         "cifra"
       ],
-      "fonte": "Arranjo de Milton Mori, parte de violão de 7 cordas",
+      "fonte": "Arranjo de Milton Mori, parte de violão de 7 cordas (condensada)",
       "bpm": 65
     }
   ],
   "notas": [
     "**Compasso 25:** a partitura traz só 5 notas na primeira sextina; foi completada com um Sol, como na segunda.",
     "**Compassos 28 e 29:** o Fá está natural, como escrito, apesar do D7 e do D#°; talvez seja Fá#.",
-    "**Parte B:** na base, o ritornelo volta ao compasso 25, onde a partitura tem o sinal; no arranjo de Milton Mori, a parte repete inteira.",
-    "**Milton Mori:** por extenso, com 5 compassos de introdução. Onde a parte traz só a cifra, o app toca um baixo simples; onde não traz cifra, vale a da base. Na volta final do A, a armadura foi trocada para dois bemóis (a parte segue com um sustenido e acidentes). Nos compassos 62 a 65, a nota aguda ligada foi escrita mais curta do que na parte, para a pauta ficar legível."
+    "**Parte B:** o ritornelo volta ao compasso 25, onde a partitura tem o sinal; na parte de Milton Mori, a parte repete inteira.",
+    "**Milton Mori:** a parte original tem 118 compassos por extenso; aqui foi condensada na forma da partitura, com a passagem mais cheia de cada trecho. Da introdução ficou só o último compasso, como anacruse. O compasso 31 usa uma frase de D7 de outro ponto da parte. Onde a parte traz só a cifra, o app toca um baixo simples; onde não traz cifra, vale a da base."
   ]
 }

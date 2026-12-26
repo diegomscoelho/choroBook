@@ -17,7 +17,7 @@ Cabeçalho: compasso (2, 3 ou 4 tempos; 4 = 2/2; 1.5 = 3/8; sem ele, 2; "2 37=3 
            fim (tempo em que o último compasso para).
 Variações: musicas/<slug>/variacoes/<id>.txt, listadas em "variacoes" no musica.json. Trazem só o que muda na versão base:
            "22 | melodia | baixo | cifra" troca os campos preenchidos (campo vazio = como na base); "39=3 | melodia" cria o compasso 39
-           a partir do 3 da base, já com as trocas; "1=- | | baixo" cria um compasso só de pausas (introdução que a base não tem); linha de cabeçalho substitui a da base, e vazia ("coda:") a retira.
+           a partir do 3 da base, já com as trocas; linha de cabeçalho substitui a da base, e vazia ("coda:") a retira.
            "0 | | baixo" cria uma anacruse que a base não tem (com ela, ponha também armadura e ordem a partir do 0).
            O player pega de cada variação só a coluna escolhida (melodia, baixo ou cifra) e o cabeçalho.
            Variações que mudam a forma só combinam entre si se usarem a mesma forma e a mesma numeração.
@@ -101,15 +101,15 @@ export function juntar(base,vars){
   const cab=new Map(),comp=new Map(),novos=new Map(),forma=new Map();
   const le=(txt,col)=>{const ehBase=col===undefined;for(const l of txt.split(/\r?\n/)){
     if(!l.trim()||l.startsWith('#'))continue;
-    const m=l.match(/^(\d+)(?:=(\d+|-))?\s*(?:\||$)(.*)$/);
+    const m=l.match(/^(\d+)(?:=(\d+))?\s*(?:\||$)(.*)$/);
     if(!m){const i=l.indexOf(':');if(i<0)erro('linha não entendida: '+l);const k=l.slice(0,i),v=l.slice(i+1).trim();if(!ehBase){if((forma.get(k)??v)!==v)erro('as variações escolhidas não têm a mesma forma');forma.set(k,v)}v?cab.set(k,v):cab.delete(k);continue}
     const n=+m[1],p=m[3].split('|').map(x=>x.trim()),campos=[0,1,2].map(i=>ehBase||i===col?p[i]||'':'');
     if(ehBase)comp.set(n,campos);
-    else if(m[2]){const de=m[2]==='-'?'-':+m[2],v=novos.get(n)||{de,campos:['','','']};if(v.de!==de)erro('compasso '+n+': as variações escolhidas não têm a mesma forma');v.campos=v.campos.map((x,i)=>campos[i]||x);novos.set(n,v)}
-    else{if(n===0&&!comp.has(0)){if(!campos.some(Boolean))continue;comp.set(0,anacruseVazia(campos))}
+    else if(m[2]){const v=novos.get(n)||{de:+m[2],campos:['','','']};if(v.de!==+m[2])erro('compasso '+n+': as variações escolhidas não têm a mesma forma');v.campos=v.campos.map((x,i)=>campos[i]||x);novos.set(n,v)}
+    else{if(n===0&&!comp.has(0)){if(campos.some(Boolean))comp.set(0,anacruseVazia(campos).map((x,i)=>campos[i]||x));else if(/^ordem:.*\s0(-|\s|$)/m.test(txt)&&(p[0]||p[1]))comp.set(0,anacruseVazia(p));continue}
       if(!comp.has(n))erro('variação do compasso '+n+', que não existe na base');comp.set(n,comp.get(n).map((x,i)=>campos[i]||x))}}};
   le(base);for(const v of vars)le(v.txt,PAUTAS.indexOf(v.pauta));
-  const fim=new Map(comp);for(const[n,v]of novos){const c=v.de==='-'?['R','R','-']:comp.get(v.de)??erro('cópia de um compasso que não existe: '+v.de);fim.set(n,c.map((x,i)=>v.campos[i]||x))}
+  const fim=new Map(comp);for(const[n,v]of novos){if(!comp.has(v.de))erro('cópia de um compasso que não existe: '+v.de);fim.set(n,comp.get(v.de).map((x,i)=>v.campos[i]||x))}
   if(cab.has('desdobra'))desdobrar(cab,fim);
   return[...[...cab].map(([k,v])=>k+': '+v),...[...fim].sort((a,b)=>a[0]-b[0]).map(([n,c])=>n+' | '+c.join(' | '))].join('\n')}
 
