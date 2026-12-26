@@ -1,0 +1,49 @@
+# Variação: baixarias de Alessandro Penezzi (7 cordas). Só o que muda em relação à base; o formato está explicado em js/gravura.js
+
+4 |  | rs D3s C3s B2s Bb2s G2s E2s C2s
+5 |  | F2q rs C3s Bb2s A2s
+6 |  | Ab2q D2q
+7 |  | F2e. G2s A2s C3s F3s G3s
+8 |  | A3s G3s F3s E3s D3s C3s B2s Bb2s
+9 |  | A2q C3s B2s Bb2s A2s
+10 |  | Ab2q G2q
+11 |  | A2q D2s E2s F2s D2s
+12 |  | G2s F2s E2s D2s C2s D2s E2s C2s
+13 |  | F2q rs A2s G2s F2s
+14 |  | E2q D2q
+15 |  | C2q E3s D3s C3s B2s
+16 |  | A2q rs C3s B2s A2s
+17 |  | G#2q B2s G#2s E2s Eb2s
+18 |  | D2q E2q
+19 |  | A2e. A2s Ab2q
+20 |  | G2s F2s E2s D2s C2e C3e
+21 |  | F2q C3s B2s Bb2s A2s
+22 |  | Ab2s D2s F2s Ab2s B2q
+23 |  | C3s A3s G3s F3s E3s G3s F3s E3s
+24 |  | D3s F3s E3s D3s C3s Bb2s A2s G2s
+25 |  | F2e. C2s D2s E2s F2s G2s
+26 |  | Ab2s B2s D3s F3s E3s C3s Bb2s G2s
+27 |  | F2e C2s F2s A2s C3s F3s A3s
+28 |  | G3s E3s C#3s Bb2s A2s G2s F2s E2s
+29 |  | D2e. E2s F2s A2s D3s E3s
+30 |  | F3e re rq
+31 |  | Ab2q rs Bb2s A2s Ab2s
+32 |  | G2q C#2s E2s A2s C#2s
+33 |  | D2q F2q
+34 |  | D3e C3e Bb2e A2e
+35 |  | Ab2s D2s F2s Ab2s B2s D3s F3s Ab3s
+36 |  | A3s G3s E3s C#3s A2s G2s F2s E2s
+37 |  | Eb2e. G2s C3s Bb2s A2s G2s
+38 |  | F#2q D2q
+39 |  | G2s F#2s G2s A2s Bb2s D3s G3s A3s
+40 |  | Bb3q E2q
+41 |  | D2q rs G2s G#2s A2s
+42 |  | Bb2q F2q
+43 |  | A2s C#3s E3s G3s Bb3s A3s G3s F3s
+44 |  | E3s D3s C#3s Bb2s A2s G2s F2s E2s
+45 |  | D2q rs G2s G#2s A2s
+46 |  | B2q A2e C#2e
+47 |  | D2e. D2s C#2e. C#2s
+48 |  | C2s E2s G2s C3s Bb2s G2s E2s C2s
+49 |  | F2s A2s D3s C3s B2s C3s D3s E3s
+52 |  | F3s C2e C2s F2q

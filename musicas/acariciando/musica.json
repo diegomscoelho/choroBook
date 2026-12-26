@@ -4,5 +4,20 @@
   "genero": "Choro",
   "fonte": "Songbook Choro, vol. 2, p. 18–19",
   "tom": "F",
-  "bpm": 72
+  "bpm": 72,
+  "variacoes": [
+    {
+      "id": "penezzi",
+      "nome": "Alessandro Penezzi",
+      "pautas": [
+        "baixo"
+      ],
+      "fonte": "Baixarias de Alessandro Penezzi (alessandropenezzi.com)",
+      "notas": [
+        "**Só 7 cordas:** melodia e cifra continuam as da versão base; as cifras da partitura diferem em alguns compassos.",
+        "**Coda:** a partitura tem 2 compassos e a base tem 4; o primeiro entra no compasso 49 e o último no 52.",
+        "**Anacruse:** entra no compasso 4, o último da introdução."
+      ]
+    }
+  ]
 }
