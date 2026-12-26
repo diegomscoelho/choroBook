@@ -3219,6 +3219,17 @@
     ]
   },
   {
+    "slug": "saltitante",
+    "titulo": "Saltitante",
+    "compositor": "Jacob do Bandolim",
+    "genero": "Choro",
+    "tom": "Dm",
+    "bpm": 98,
+    "tags": [
+      "SongBook Jacob"
+    ]
+  },
+  {
     "slug": "samambaia",
     "titulo": "Samambaia",
     "compositor": "Cesar Camargo Mariano",
