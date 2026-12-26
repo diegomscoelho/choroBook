@@ -3110,7 +3110,10 @@
     "compositor": "Jacob do Bandolim",
     "genero": "Choro",
     "tom": "G",
-    "bpm": 92
+    "bpm": 92,
+    "tags": [
+      "SongBook Jacob"
+    ]
   },
   {
     "slug": "remexendo",

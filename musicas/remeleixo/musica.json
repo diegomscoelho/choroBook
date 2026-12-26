@@ -7,5 +7,24 @@
   "bpm": 92,
   "notas": [
     "**Forma:** o livro não numera as casas; pelas ligaduras e pela harmonia, a 1ª casa da parte A são os compassos 38 a 40 e a da parte B, 70 e 71."
+  ],
+  "versao": "Songbook Choro, vol. 2",
+  "tags": [
+    "SongBook Jacob"
+  ],
+  "variacoes": [
+    {
+      "id": "caderno-jacob-2",
+      "nome": "Caderno de Jacob, vol. 2",
+      "pautas": [
+        "melodia",
+        "cifra"
+      ],
+      "fonte": "Caderno de Composições de Jacob do Bandolim, vol. 2, p. 92–93",
+      "bpm": 108,
+      "notas": [
+        "Esta versão tem forma própria: escolha melodia e cifra juntas."
+      ]
+    }
   ]
 }
