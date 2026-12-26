@@ -38,7 +38,7 @@ try{
     for(const b of $('ver').children){b.setAttribute('aria-pressed',b.dataset.v===ver);if(b.dataset.v==='baixadas')b.hidden=ver!=='baixadas'&&!quantas()}
     const u=new URLSearchParams();if(q)u.set('q',q);if(ver)u.set('ver',ver);history.replaceState(null,'',u.size?'?'+u:location.pathname)};
   const u=new URLSearchParams(location.search);$('busca').value=u.get('q')||'';ver=['musicas','autores','tons','baixadas'].includes(u.get('ver'))?u.get('ver'):'';
-  // "Quero choro!": abre um choro com partitura, ao acaso; sem internet, só entre os baixados, se houver algum
+  // "Me dá um choro!": abre um choro com partitura, ao acaso; sem internet, só entre os baixados, se houver algum
   $('sorteio').onclick=()=>{const choros=com.filter(m=>/^choro/i.test(m.genero)),aqui=navigator.onLine?[]:choros.filter(m=>estado(m.slug)),l=aqui.length?aqui:choros;
     location.href='musica.html?m='+encodeURIComponent(l[Math.floor(Math.random()*l.length)].slug)};
   $('busca').oninput=mostra;$('ver').onclick=e=>{const v=e.target.dataset.v;if(!v)return;ver=ver===v?'':v;mostra()};mostra();
