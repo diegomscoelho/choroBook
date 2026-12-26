@@ -4,5 +4,24 @@
   "genero": "Choro",
   "fonte": "Songbook Choro, vol. 3, p. 188–189",
   "tom": "D",
-  "bpm": 72
+  "bpm": 72,
+  "versao": "Songbook Choro, vol. 3",
+  "tags": [
+    "SongBook Jacob"
+  ],
+  "variacoes": [
+    {
+      "id": "caderno-jacob-2",
+      "nome": "Caderno de Jacob, vol. 2",
+      "pautas": [
+        "melodia",
+        "cifra"
+      ],
+      "fonte": "Caderno de Composições de Jacob do Bandolim, vol. 2, p. 114–115",
+      "bpm": 96,
+      "notas": [
+        "Esta versão tem forma própria: escolha melodia e cifra juntas."
+      ]
+    }
+  ]
 }

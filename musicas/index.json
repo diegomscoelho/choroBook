@@ -3446,7 +3446,10 @@
     "compositor": "Jacob do Bandolim",
     "genero": "Choro",
     "tom": "D",
-    "bpm": 72
+    "bpm": 72,
+    "tags": [
+      "SongBook Jacob"
+    ]
   },
   {
     "slug": "so-para-moer",
