@@ -8,6 +8,17 @@
     "bpm": 96
   },
   {
+    "slug": "a-boro-boracica",
+    "titulo": "A boro-boracica",
+    "compositor": "Aurélio Cavalcanti",
+    "genero": "Choro",
+    "tags": [
+      "JP2L"
+    ],
+    "tom": "F",
+    "bpm": 84
+  },
+  {
     "slug": "a-dengosa",
     "titulo": "A dengosa",
     "compositor": "Joaquim A. Callado",
@@ -16,6 +27,39 @@
       "JP2L"
     ],
     "tom": "C",
+    "bpm": 84
+  },
+  {
+    "slug": "a-favela-vai-abaixo",
+    "titulo": "A favela vai abaixo",
+    "compositor": "Sinhô",
+    "genero": "Samba",
+    "tags": [
+      "JP2L"
+    ],
+    "tom": "G",
+    "bpm": 92
+  },
+  {
+    "slug": "a-fonte-do-lambary",
+    "titulo": "A fonte do Lambary",
+    "compositor": "Ernesto Nazareth",
+    "genero": "Polca",
+    "tags": [
+      "JP2L"
+    ],
+    "tom": "G",
+    "bpm": 84
+  },
+  {
+    "slug": "a-gata-borralheira",
+    "titulo": "A gata borralheira",
+    "compositor": "Henrique Alves de Mesquita",
+    "genero": "Choro",
+    "tags": [
+      "JP2L"
+    ],
+    "tom": "F",
     "bpm": 84
   },
   {
@@ -97,6 +141,17 @@
     ]
   },
   {
+    "slug": "ai-morcego",
+    "titulo": "Aí, morcego!",
+    "compositor": "Irineu de Almeida",
+    "genero": "Choro",
+    "tags": [
+      "JP2L"
+    ],
+    "tom": "C",
+    "bpm": 84
+  },
+  {
     "slug": "ainda-me-recordo",
     "titulo": "Ainda me recordo",
     "compositor": "Benedito Lacerda e Pixinguinha",
@@ -106,6 +161,17 @@
     "antigos": [
       "ainda-me-recordo-dueto"
     ]
+  },
+  {
+    "slug": "alayde",
+    "titulo": "Alayde",
+    "compositor": "Pedro Galdino",
+    "genero": "Choro",
+    "tags": [
+      "JP2L"
+    ],
+    "tom": "F",
+    "bpm": 84
   },
   {
     "slug": "alma-brasileira",
@@ -122,6 +188,17 @@
     "genero": "Choro",
     "tom": "Dm",
     "bpm": 112
+  },
+  {
+    "slug": "amapa",
+    "titulo": "Amapá",
+    "compositor": "Juca Storoni",
+    "genero": "Choro",
+    "tags": [
+      "JP2L"
+    ],
+    "tom": "Am",
+    "bpm": 84
   },
   {
     "slug": "amarelinho",
@@ -242,6 +319,17 @@
     "bpm": 80
   },
   {
+    "slug": "atirada",
+    "titulo": "Atirada",
+    "compositor": "Aurélio Cavalcanti",
+    "genero": "Choro",
+    "tags": [
+      "JP2L"
+    ],
+    "tom": "C",
+    "bpm": 84
+  },
+  {
     "slug": "atlantico",
     "titulo": "Atlântico",
     "compositor": "Ernesto Nazareth",
@@ -267,6 +355,17 @@
     "genero": "Choro",
     "tom": "C",
     "bpm": 76
+  },
+  {
+    "slug": "bambino",
+    "titulo": "Bambino",
+    "compositor": "Ernesto Nazareth",
+    "genero": "Tango brasileiro",
+    "tags": [
+      "JP2L"
+    ],
+    "tom": "F",
+    "bpm": 80
   },
   {
     "slug": "bate-boca",
@@ -307,6 +406,28 @@
     "genero": "Choro",
     "tom": "Dm",
     "bpm": 104
+  },
+  {
+    "slug": "boas-festas",
+    "titulo": "Boas festas",
+    "compositor": "Mário Álvares",
+    "genero": "Choro",
+    "tags": [
+      "JP2L"
+    ],
+    "tom": "C",
+    "bpm": 84
+  },
+  {
+    "slug": "boemia-terra",
+    "titulo": "Boêmia terra",
+    "compositor": "Irineu de Almeida",
+    "genero": "Choro",
+    "tags": [
+      "JP2L"
+    ],
+    "tom": "C",
+    "bpm": 84
   },
   {
     "slug": "bole-bole",
@@ -390,6 +511,17 @@
     "genero": "Choro",
     "tom": "C",
     "bpm": 80
+  },
+  {
+    "slug": "cabocla",
+    "titulo": "Cabocla",
+    "compositor": "Mário Álvares",
+    "genero": "Choro",
+    "tags": [
+      "JP2L"
+    ],
+    "tom": "G",
+    "bpm": 84
   },
   {
     "slug": "cabore",
@@ -507,6 +639,28 @@
     "bpm": 88
   },
   {
+    "slug": "carlotinha",
+    "titulo": "Carlotinha",
+    "compositor": "Abdon Milanez",
+    "genero": "Choro",
+    "tags": [
+      "JP2L"
+    ],
+    "tom": "F",
+    "bpm": 84
+  },
+  {
+    "slug": "catrapus",
+    "titulo": "Catrapus",
+    "compositor": "Ernesto Nazareth",
+    "genero": "Tango brasileiro",
+    "tags": [
+      "JP2L"
+    ],
+    "tom": "A",
+    "bpm": 84
+  },
+  {
     "slug": "cem-anos-de-choro",
     "titulo": "Cem anos de choro",
     "compositor": "Capiba",
@@ -540,6 +694,17 @@
     "genero": "Choro",
     "tom": "Cm",
     "bpm": 76
+  },
+  {
+    "slug": "chora-negrinho",
+    "titulo": "Chora, negrinho",
+    "compositor": "Pedro Galdino",
+    "genero": "Choro",
+    "tags": [
+      "JP2L"
+    ],
+    "tom": "C",
+    "bpm": 84
   },
   {
     "slug": "chorando",
@@ -713,6 +878,17 @@
     "bpm": 84
   },
   {
+    "slug": "circumscis-flautica",
+    "titulo": "Circumscis flautica",
+    "compositor": "Abdon Milanez",
+    "genero": "Choro",
+    "tags": [
+      "JP2L"
+    ],
+    "tom": "G",
+    "bpm": 84
+  },
+  {
     "slug": "cochichando",
     "titulo": "Cochichando",
     "compositor": "Pixinguinha, João de Barro e Alberto Ribeiro",
@@ -757,6 +933,28 @@
     ],
     "tom": "C",
     "bpm": 84
+  },
+  {
+    "slug": "conceicao-mario-alvares",
+    "titulo": "Conceição",
+    "compositor": "Mário Álvares",
+    "genero": "Choro",
+    "tags": [
+      "JP2L"
+    ],
+    "tom": "G",
+    "bpm": 84
+  },
+  {
+    "slug": "confessa-meu-bem",
+    "titulo": "Confessa, meu bem!",
+    "compositor": "Sinhô",
+    "genero": "Samba",
+    "tags": [
+      "JP2L"
+    ],
+    "tom": "D",
+    "bpm": 92
   },
   {
     "slug": "confidencias",
@@ -807,6 +1005,17 @@
     "bpm": 84
   },
   {
+    "slug": "cosmopolita",
+    "titulo": "Cosmopolita",
+    "compositor": "Abdon Milanez",
+    "genero": "Choro",
+    "tags": [
+      "JP2L"
+    ],
+    "tom": "G",
+    "bpm": 84
+  },
+  {
     "slug": "cuidado-colega",
     "titulo": "Cuidado colega",
     "compositor": "Pixinguinha e Benedito Lacerda",
@@ -821,6 +1030,17 @@
     "genero": "Choro",
     "tom": "Gm",
     "bpm": 92
+  },
+  {
+    "slug": "dainea",
+    "titulo": "Dainéa",
+    "compositor": "Irineu de Almeida",
+    "genero": "Choro",
+    "tags": [
+      "JP2L"
+    ],
+    "tom": "C",
+    "bpm": 84
   },
   {
     "slug": "danca-do-urso",
