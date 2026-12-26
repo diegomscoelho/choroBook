@@ -2081,6 +2081,17 @@
     "bpm": 72
   },
   {
+    "slug": "lembrancas",
+    "titulo": "Lembranças",
+    "compositor": "Jacob do Bandolim",
+    "genero": "Choro",
+    "tom": "Am",
+    "bpm": 64,
+    "tags": [
+      "SongBook Jacob"
+    ]
+  },
+  {
     "slug": "lingua-de-preto",
     "titulo": "Língua de preto",
     "compositor": "Honorino Lopes",
