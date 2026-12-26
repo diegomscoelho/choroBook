@@ -2772,6 +2772,17 @@
     "bpm": 92
   },
   {
+    "slug": "para-encher-tempo",
+    "titulo": "Para encher tempo",
+    "compositor": "Jacob do Bandolim",
+    "genero": "Choro",
+    "tom": "C",
+    "bpm": 90,
+    "tags": [
+      "SongBook Jacob"
+    ]
+  },
+  {
     "slug": "para-eu-ser-feliz",
     "titulo": "Para eu ser feliz",
     "compositor": "Jacob do Bandolim",
