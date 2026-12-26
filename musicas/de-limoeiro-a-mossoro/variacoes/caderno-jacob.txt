@@ -1,0 +1,144 @@
+# Variação: Caderno de Composições de Jacob do Bandolim, vol. 1. Forma própria, compassos do caderno + 100; o formato está explicado em js/gravura.js
+desdobra: sim
+armadura: 101=0 147=-3 156=0
+ordem: Intro 101-103 104 101-103 105 | A 106-121 | B 122-129 122-128 130 | A 131-146 | C 147-154 147-153 155 | Variações 156-219 220-227 220-227
+abre:
+fecha:
+casa1:
+casa2:
+dupla:
+letras:
+segno:
+paracoda:
+estrela:
+coda:
+textos:
+fim:
+
+101=1 | rh | | C
+102=1 | rh | | C
+103=1 | rh | | G7
+104=1 | rh | | G7
+105=1 | rq G5q | | G7
+106=1 | Bb5h~ | | C7
+107=1 | Bb5q. A5e | | C7
+108=1 | A5q F5q~ | | F7
+109=1 | F5q. E5e | | F7
+110=1 | G5h~ | | G7
+111=1 | G5q. F5e | | G7
+112=1 | E5q C5q~ | | C
+113=1 | C5q. G5e | | C
+114=1 | Bb5h~ | | C7
+115=1 | Bb5h | | C7
+116=1 | A5e. C6s~ C6e A5e | | F7
+117=1 | F5q. E5e | | F7
+118=1 | G5h~ | | G7
+119=1 | G5q. F5e | | G7
+120=1 | E5q C5q~ | | C
+121=1 | C5q. C5e | | C
+122=1 | E5h~ | | C7
+123=1 | E5e3 D5e3 C5e3 E5e3 D5e3 C5e3 | | C7
+124=1 | Eb5h~ | | F7
+125=1 | Eb5e3 D5e3 C5e3 Eb5e3 D5e3 C5e3 | | F7
+126=1 | D5h~ | | G7
+127=1 | D5e3 C5e3 B4e3 D5e3 C5e3 B4e3 | | G7
+128=1 | D5q C5q~ | | C
+129=1 | C5q. C5e | | C
+130=1 | C5q. Bb4+G5e | | C
+131=1 | E5+Bb5h~ | | C7
+132=1 | E5+Bb5q. A5e | | C7
+133=1 | C5+A5q A4+F5q~ | | F7
+134=1 | A4+F5q. E5e | | F7
+135=1 | B4+G5h~ | | G7
+136=1 | B4+G5q. A4+F5e | | G7
+137=1 | G4+E5q E4+C5q~ | | C
+138=1 | E4+C5q. Bb4+G5e | | C
+139=1 | E5+Bb5h~ | | C7
+140=1 | E5+Bb5h | | C7
+141=1 | C5+A5e. C6s~ C6e C5+A5e | | F7
+142=1 | A4+F5q. E5e | | F7
+143=1 | B4+G5h~ | | G7
+144=1 | B4+G5q. A4+F5e | | G7
+145=1 | G4+E5q E4+C5q~ | | C
+146=1 | E4+C5q. G5e | | C
+147=1 | C6h~ | | Cm
+148=1 | C6e3 B5e3 G5e3 Bb5e3 A5e3 Eb5e3 | | Cm
+149=1 | G5q F5q~ | | Fm6
+150=1 | F5q. D5e | | Fm6
+151=1 | G5h~ | | G7
+152=1 | G5e3 F#5e3 D5e3 F5e3 Eb5e3 B4e3 | | G7
+153=1 | D5q C5q~ | | Cm
+154=1 | C5q. G5e | | Cm
+155=1 | C5q rs G5s Ab5s A5s | | Cm
+156=1 | Bb5s C6s Bb5s G5s E5s C5s Bb4s G4s | | C7
+157=1 | E4e3 G4e3 Bb4e3 D5e3 C5e3 Bb4e3 | | C7
+158=1 | A4e. F4s A4s C5s Eb5s D5s | | F7
+159=1 | C5s G5s F5s Eb5s D5e3 C5e3 D5e3 | | F7
+160=1 | B4q rs D5s F5s A5s | | G7
+161=1 | G5e A5s G5s A5s G5s G5s F5s | | G7
+162=1 | E5q rs E5s F5s F#5s | | C
+163=1 | G5s E5s D5s C5s B4s C5s E5s G5s | | C
+164=1 | C6s C6s C6s C5s E5s G5s Bb5s Bb5s | | C7
+165=1 | Bb5s C5s E5s G5s Bb5s C6s Bb5s C6s | | C7
+166=1 | A5q rs G5s F5s E5s | | F7
+167=1 | Eb5e3 F5e3 A5e3 D6e C6e | | F7
+168=1 | B5e. A5s G5s B5s A5s G5s~ | | G7
+169=1 | G5s B5e A5s G5s F5s E5s D5s | | G7
+170=1 | C5e. G4s G4s G4s G4s G4s | | C
+171=1 | C5s G4s G4s G4s D#5g E5e C5e | | C
+172=1 | D#5g E5e C5e D#5g E5e C5e | | C7
+173=1 | D#5g E5e C5e D#5g E5e C5e | | C7
+174=1 | G#4g A4e F4e G#4g A4e F4e | | F7
+175=1 | G#4g A4e F4e G#4g A4e G4e | | F7
+176=1 | rs G5s B4s Bb4s A4s F5s A4s Ab4s | | G7
+177=1 | G4s E5s G4s F#4s F4s D5s E4+C5e | | G7
+178=1 | re C5e D#5g E5e C5e | | C
+179=1 | D#5g E5e C5s D#5g E5s~ E5s C5s D#5g E5e | | C
+180=1 | C5s D#5g E5e C5s D#5g E5e C5s D#5g E5s~ | | C7
+181=1 | E5s C5s D#5g E5s C5s D#5g E5s C5s D5g E5e | | C7
+182=1 | rs F4e. G#4g A4e F4s G#4g A4s~ | | F7
+183=1 | A4s F4s G#4g A4e F4s G#4g A4e G4s | | F7
+184=1 | rs G5s B4s Bb4s A4s F5s A4s Ab4s | | G7
+185=1 | G4s E5s G4s Gb4s F4s D5e E4+C5s~ | | G7
+186=1 | E4+C5h~ | | C
+187=1 | E4+C5e. G5s A5s G5s F#5s G5s | | C
+188=1 | Bb5h~ | | C7
+189=1 | Bb5q Bb5g A5q | | C7
+190=1 | Bb5g A5q F5q~ | | F7
+191=1 | F5q rs E5s F5s F#5s | | F7
+192=1 | G5e3 A5e3 G5e3 A5e3 G5e3 A5e3 | | G7
+193=1 | G5s A5s G5s A5s G5s A5s G5s F5s | | G7
+194=1 | E5e. C5s~ C5q~ | | C
+195=1 | C5q rs G5s A5s G5s | | C
+196=1 | Bb5e3 A5e3 G5e3 Bb5e3 A5e3 G5e3 | | C7
+197=1 | Bb5e3 A5e3 G5e3 Bb5e3 A5e3 G5e3 | | C7
+198=1 | G#5s A5e A5s~ A5s G5e F5s~ | | F7
+199=1 | F5q rs E5s F5s F#5s | | F7
+200=1 | G5e A5s G5s A5s G5s A5s G5s | | G7
+201=1 | A5s G5e.~ G5e G5g F5e | | G7
+202=1 | E5e. C5s~ C5q~ | | C
+203=1 | C5q rs E5s F5s F#5s | | C
+204=1 | G5s Bb5e F#5s A5s G5s E5s C5s | | C7
+205=1 | Bb4s F#4s A4s G4s E4s C4s Bb3s G3s | | C7
+206=1 | A3s C4s Eb4s F4s A4s C5s Eb5s G5s | | F7
+207=1 | rs F5e Eb5s C5s A4s A#4s B4s | | F7
+208=1 | rs G5s B4s Bb4s A4s F5s A4s Ab4s | | G7
+209=1 | G4s E5s G4s Gb4s F4s D5e C5s | | G7
+210=1 | rs C5s D5s D#5s E5s B4s C5s A4s | | C
+211=1 | G4e. E5s~ E5s F5s F#5s G5s~ | | C
+212=1 | G5s Bb5e F#5s A5s G5s E5s C5s | | C7
+213=1 | Bb4s F#4s A4s G4s E4q | | C7
+214=1 | rs Eb4s F4s A4s C5s Eb5e Eb4s | | F7
+215=1 | F4s A4s C5s Eb5s~ Eb5s A4s A#4s B4s~ | | F7
+216=1 | B4s G5s G#5s A5s~ A5s G5s F5s D5s~ | | G7
+217=1 | D5s B4s A4s G4s~ G4s E5s D5s C5s~ | | G7
+218=1 | C5h~ | | C
+219=1 | C5q rs G5s A5s G5s | | C
+220=1 | A5s G5s A5s G5s Bb5q | | C7
+221=1 | rs A5s G5s Bb5s A5s G5s Bb5s G5s | | C7
+222=1 | G#5s A5s G5s F5s~ F5q~ | | F7
+223=1 | F5q rs E5s F5s F#5s | | F7
+224=1 | G5e A5s G5s A5s G5s A5s G5s | | G7
+225=1 | A5s G5s A5s G5s A5s G5s G5s F5s | | G7
+226=1 | E5s C5s C5s C5s~ C5q~ | | C
+227=1 | C5q rs G5s A5s G5s | | C

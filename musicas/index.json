@@ -1194,7 +1194,10 @@
     "compositor": "Jacob do Bandolim",
     "genero": "Baião",
     "tom": "C",
-    "bpm": 96
+    "bpm": 96,
+    "tags": [
+      "SongBook Jacob"
+    ]
   },
   {
     "slug": "delicado",
