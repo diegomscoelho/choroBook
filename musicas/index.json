@@ -2607,6 +2607,17 @@
     ]
   },
   {
+    "slug": "nosso-romance",
+    "titulo": "Nosso romance",
+    "compositor": "Jacob do Bandolim",
+    "genero": "Choro",
+    "tom": "C",
+    "bpm": 62,
+    "tags": [
+      "SongBook Jacob"
+    ]
+  },
+  {
     "slug": "nostalgia",
     "titulo": "Nostalgia",
     "compositor": "Jacob do Bandolim",
