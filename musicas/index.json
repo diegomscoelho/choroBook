@@ -2752,6 +2752,28 @@
     "bpm": 92
   },
   {
+    "slug": "saliente",
+    "titulo": "Saliente",
+    "compositor": "Jacob do Bandolim",
+    "genero": "Choro",
+    "tom": "G",
+    "bpm": 116,
+    "tags": [
+      "SongBook Jacob"
+    ]
+  },
+  {
+    "slug": "saloes-imperiais",
+    "titulo": "Salões imperiais",
+    "compositor": "Jacob do Bandolim",
+    "genero": "Valsa",
+    "tom": "F",
+    "bpm": 88,
+    "tags": [
+      "SongBook Jacob"
+    ]
+  },
+  {
     "slug": "samambaia",
     "titulo": "Samambaia",
     "compositor": "Cesar Camargo Mariano",
@@ -2789,7 +2811,10 @@
     "compositor": "Jacob do Bandolim",
     "genero": "Frevo",
     "tom": "Dm",
-    "bpm": 144
+    "bpm": 144,
+    "tags": [
+      "SongBook Jacob"
+    ]
   },
   {
     "slug": "sarau-para-radames",

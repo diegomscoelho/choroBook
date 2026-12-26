@@ -4,5 +4,21 @@
   "genero": "Frevo",
   "fonte": "Songbook Choro, vol. 1, p. 214–215",
   "tom": "Dm",
-  "bpm": 144
+  "bpm": 144,
+  "versao": "Songbook Choro, vol. 1",
+  "tags": [
+    "SongBook Jacob"
+  ],
+  "variacoes": [
+    {
+      "id": "caderno-jacob",
+      "nome": "Caderno de Jacob, vol. 1",
+      "pautas": [
+        "melodia",
+        "cifra"
+      ],
+      "fonte": "Caderno de Composições de Jacob do Bandolim, vol. 1, p. 112–113",
+      "bpm": 138
+    }
+  ]
 }

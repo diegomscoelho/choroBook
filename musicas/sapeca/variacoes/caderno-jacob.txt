@@ -1,0 +1,27 @@
+# Variação: Caderno de Composições de Jacob do Bandolim, vol. 1. Só o que muda em relação à base; o formato está explicado em js/gravura.js
+
+2 |  | | A7/E
+3 |  | | Dm/F
+4 |  | | A7/E
+5 |  | | D7/F#
+8 |  | | A7/C#
+10 |  | | A7/E
+11 |  | | Dm/F
+12 |  | | A7/E
+13 |  | | D7/F#
+15 |  | | Dm/F
+16 |  | | A7/E
+18 | rs A4s D5s F5s A5e G5e
+19 | A#5e E5e G5e C#5e
+23 |  | | Dm/F
+25 |  | | A7/C#
+26 | F5e A5e F#5e D5e
+27 | A5e F#5e D5e A5e~
+28 | A5e G5e F#5e Eb5e
+29 | D5e D5e D5e D5e~
+30 | D5e G5e rs F#4s G4s A4s
+32 |  | | Dm/F
+33 |  | | A7/E
+36 |  | | Dm/F
+38 | rs A4s D5s F5s A5e G5e
+40 | rq F4+D5+A5q!
