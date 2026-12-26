@@ -347,7 +347,10 @@
     "compositor": "Jacob do Bandolim",
     "genero": "Samba-choro",
     "tom": "A",
-    "bpm": 112
+    "bpm": 112,
+    "tags": [
+      "SongBook Jacob"
+    ]
   },
   {
     "slug": "assim-mesmo",
@@ -472,6 +475,17 @@
     ]
   },
   {
+    "slug": "bisbilhoteiro",
+    "titulo": "Bisbilhoteiro",
+    "compositor": "Jacob do Bandolim",
+    "genero": "Choro",
+    "tom": "G",
+    "bpm": 80,
+    "tags": [
+      "SongBook Jacob"
+    ]
+  },
+  {
     "slug": "boas-festas",
     "titulo": "Boas festas",
     "compositor": "Mário Álvares",
@@ -503,6 +517,17 @@
     ],
     "tom": "C",
     "bpm": 84
+  },
+  {
+    "slug": "bola-preta",
+    "titulo": "Bola preta",
+    "compositor": "Jacob do Bandolim",
+    "genero": "Choro",
+    "tom": "Dm",
+    "bpm": 126,
+    "tags": [
+      "SongBook Jacob"
+    ]
   },
   {
     "slug": "bole-bole",
