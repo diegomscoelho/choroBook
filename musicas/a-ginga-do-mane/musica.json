@@ -7,5 +7,18 @@
   "bpm": 120,
   "tags": [
     "SongBook Jacob"
+  ],
+  "versao": "Songbook Choro, vol. 1",
+  "variacoes": [
+    {
+      "id": "caderno-jacob",
+      "nome": "Caderno de Jacob, vol. 1",
+      "pautas": [
+        "melodia",
+        "cifra"
+      ],
+      "fonte": "Caderno de Composições de Jacob do Bandolim, vol. 1, p. 4–5",
+      "bpm": 112
+    }
   ]
 }

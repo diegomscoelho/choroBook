@@ -1,0 +1,65 @@
+# Variação: Caderno de Composições de Jacob do Bandolim, vol. 1. Só o que muda em relação à base; o formato está explicado em js/gravura.js
+
+2 |  | | Dm/F Dm
+3 |  | | A7/E
+4 | G5s F5s E5s F5s G5s E5e D5+F5s~ | | A7/C#
+5 | D5+F5q~ D5+F5s E5s D5s E5s
+6 | F5s E5s D5s E5s F5s D5e C#5+E5s~ | | Bb/Ab
+7 | C#5+E5q~ C#5+E5s D5s C#5s D5s
+8 | E5q~ E5e. C5+F#5s~ | | F7@0.25 E7@0.75 Eb7@1.25 D7@1.75
+9 | C5+F#5q~ C5+F#5s E5s D5s E5s
+10 | F#5s E5s D5s E5s F#5s D5e G3+D4+B4+G5s~ | | D7/F#
+11 | G3+D4+B4+G5e. F#5s G5s A5s Bb5s A5s
+12 |  | | Gm/Bb Gm
+13 |  | | E7/G#
+14 | G#5s F#5s E5s F#5s G#5s E5e A5s~
+15 | A5h ; rs A3s C#4s E4s A4s G#4s G4s F4s
+16 | rq rs F5s G5s G#5s ; E4s D4s C#4s B3s A3s G3s F3s E3s
+17 | A5q~ A5s G5s F5s G5s ; D3e. D4s~ D4q
+18 | A5s G5s F5s G5s A5s F5e C#5+G5s~
+19 | C#5+G5q~ C#5+G5s F5s E5s F5s
+20 | G5s F5s E5s F5s G5s E5e D5+F5s~ | | A7/C#
+21 | D5+F5q~ D5+F5s E5s D5s E5s
+22 | F5s E5s D5s E5s F5s D5e C#5+E5s~ | | Bb/Ab
+23 | C#5+E5q~ C#5+E5s D5s C#5s D5s
+24 | E5q~ E5e. C5+F#5s~ | | F7@0.25 E7@0.75 Eb7@1.25 D7@1.75
+25 | C5+F#5q~ C5+F#5s E5s D5s E5s
+26 |  | | D7 D/C
+27 | A5q~ A5e. G5s~ | | Gm/Bb
+28 |  | | Gm Em7(b5)
+30 | Eb5s F5s G5s C#5s~ C#5s D5s E5s D4+D5s~ | | Eb A7
+31 | D4+D5h~ ; rq rs F3s G3s G#3s
+32 | rq rs F5s G5s G#5s ; A3s G#3s A3s Bb3s A3s G3s F3s E3s
+33 | D4+D5h~
+34 | D4+D5q rq
+37 | C5h
+38 | rq rs Bb4s C5s C#5s
+41 |  | | F/A
+42 |  | | F
+43 |  | | F7@0.25 Eb7@1
+44 | C6q~ C6s Bb5s A5s D4+D5s~ | | D7 D/C
+45 | D4+D5q A5q | | G7/B
+46 | G5q~ G5s E5s F5s F#5s
+47 | G5q~ G5s F#5s G5s Bb5s~ ; re. Bb4s~ Bb4q | | C7
+48 |  | | C7 C/Bb
+49 |  | | F/A
+50 |  | | F/C
+51 | C5q~ C5e. C5s~
+52 | C5q~ C5e. C5s~
+53 | C5h
+54 | rq rs Bb4s C5s C#5s
+55 | D4+D5q~ D4+D5s C#5s D5s C#5+E5s~ | | Gm
+56 | C#5+E5q~ C#5+E5s C#5s A4s A4+F5s~
+57 | A4+F5q~ A4+F5s E5s F5s C5+F#5s~
+58 | C5+F#5q~ C5+F#5s E#5s F#5s G3+D4+B4+G5s~
+59 | G3+D4+B4+G5h~ | | Gm
+60 | G3+D4+B4+G5s F#5s G5s G#5s~ G#5s F##5s G#5s A5s~ | | G#°
+62 | rs C6e A5s F5s G5s A5s D4+D5s~ | | D7
+63 | D4+D5q~ D4+D5q
+64 | Bb4+A5q~ Bb4+A5s Bb4+A5e A4+F5s~ | | C7
+65 | A4+F5h~
+66 | rq rs A4s Bb4s B4s | | C7
+67 | A4+F5h ; rq rs Bb4e A4s
+68 | rq rs F5s G5s G#5s ; G4s E4s C#4s Bb3s A3s G3s F3s E3s
+69 | D4+D5h~ ; D3s C#3s E3s D3s F3s E3s G3s F3s
+70 | D4+D5q F4+D5e re ; A3s G3s Bb3s A3s D4e re | | Dm

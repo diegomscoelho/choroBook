@@ -1,0 +1,64 @@
+# Variação: Caderno de Composições de Jacob do Bandolim, vol. 1. Só o que muda em relação à base; o formato está explicado em js/gravura.js
+desdobra: sim
+ordem: Intro 0-4 | A 5-20 | A 5-19 21 | B 22-37 | B 22-33 58-60 38 | A 5-19 39 | C 40-55 | C 40-54 56 | A 5-18 | Coda 57 61
+abre:
+fecha:
+casa1:
+casa2:
+segno:
+paracoda:
+estrela:
+coda:
+textos:
+
+1 |  | | Gm6
+2 |  | | Gm6
+3 | D3s E3s A3s B3s E4s F4s G4s G#4s
+4 | A4q rs C#5s D5s D#5s
+5 |  | | Gm6
+6 |  | | Dm/F
+7 | Bb4s D4s D#4s E4s C5s B4s Bb4s A4s~ | | A7/E A7@1
+8 | A4s F4s D4s B3s A3s C#5s D5s D#5s | | Dm6
+9 |  | | Gm6
+10 |  | | Dm/F
+11 |  | | Am/E B7/F#@1 E7/G#@1.5
+13 |  | | Gm6
+14 |  | | Dm/F
+15 |  | | A7/E A7@1
+16 |  | | Dm D/C
+17 |  | | Gm/Bb Gm
+18 |  | | Dm/F Dm
+19 | B3s A#3s B3s C#4s~ C#4s B#3s C#4s D4s~
+21 | D4s E4s F4s A4s D5e C3e
+22 | D5s Db5s C5s C4s D4s D#4s E4s C5s
+23 |  | | F6
+26 |  | | B°
+30 | D5s Db5s C5s C4s D4s D#4s E4s C5s
+31 |  | | C7
+32 |  | | F6
+33 |  | | A7
+34 | B3e C4e C#4e D4e | | Dm
+35 | D#4e E4e F4e F#4e~ | | B°
+36 | F#4s A4s Bb4s B4s D5s C5e F4s~
+37 | F4q rq | | C7
+38 |  | | F6
+40 |  | | D6
+42 | G#3e F#4s E4s G3e F#4s E4s~
+43 | E4s D4s F#4s B4s A4s A4s B4s B#4s | | D6
+44 | C#5e A4s C#5s C5s A4s C5s B4s~ | | F#m7 F7@1
+46 | B4s D5s B4s Bb4s~ Bb4s Db5s Bb4s A4s~ | | Em7 Eb7@1
+47 | A4s C#5s A4s F#4s C#4s A4s B4s B#4s | | D6
+48 |  | | D6
+49 |  | | B7
+50 |  | | E7 A7
+51 |  | | D7 D/C
+52 |  | | G7/B C/Bb
+53 |  | | F7/A Bb/Ab
+54 | Eb4e G4s A4s Bb4s A4s C#4s D4s~
+55 | D4s A4s B4s B#4s C#5q | | D6
+56 |  | | D6
+57 | B3s A#3s B3s C#4s~ C#4s B#3s C#4e | | E7 A7
+58=34 | B3s C4s C#4s D4s~ D4s D#4s E4s F4s~ | | B°
+59=35 | F4s F#4s G4s G#4s~ G#4s A4s Bb4s B4s~
+60=36 | B4s D5s C5s Bb4s G4s E4s A4s G4s | | C7
+61=57 | A3+F4+C#5e. A3+F4+C#5s~ A3+F4+C#5q | | Dm(7M)
