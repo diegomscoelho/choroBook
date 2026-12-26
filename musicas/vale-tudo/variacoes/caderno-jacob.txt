@@ -1,0 +1,96 @@
+# Variação: Caderno de Composições de Jacob do Bandolim, vol. 1. Forma própria, compassos do caderno + 100; o formato está explicado em js/gravura.js
+desdobra: sim
+armadura: 101=3
+abre: 102 115 142 159 171 175 179
+fecha: 113 130 157 166 174 178 182
+casa1: 113 129-130 157 166
+casa2: 114 131-132 158 167
+letras: 102=A 115=B 142=C 159=D
+segno: 102
+paracoda: 111
+coda: 141
+textos: 140=D.S._al_Coda 182=ad_libitum
+ordem: A 101-113 | A 102-112 114 | B 115-130 | B 115-128 131-140 | A 102-111 | Coda 141 | C 142-157 | C 142-156 158 | D 159-166 | D 159-165 167-170 | Final 171-174 | Final 171-174 | Final 175-178 | Final 175-178 | Final 179-182
+
+101=1 | rs C#5e D5s E5s F#5s G#5s A5s | | A
+102=1 | B5e re rs A5s G#5s F#5s | | Bm
+103=1 | B5s A5s G#5s F#5s B5s A5s G#5s F#5s | | E7 E/D
+104=1 | E5s A5e F#5s E5e C#5e | | A/C#
+105=1 | A4q~ A4s F#4e B4s~ | | A/C# C°
+106=1 | B4s E5e D5s B4e G#4e | | Bm
+107=1 | F#4q~ F#4s E4e A4s~ | | E7 E/D
+108=1 | A4s A5e F#5s E5e C#5e | | A/C#
+109=1 | A4q~ A4s F#4e B4s~ | | A/C# C°
+110=1 | B4s E5e D5s B4e G#4e | | Bm
+111=1 | F#4q~ F#4s E4e A4s~ | | E7
+112=1 | A4h | | A
+113=1 | rs C#5e D5s E5s F#5s G#5s A5s | | A
+114=1 | rs C#6e C#6s C#6s C#6e A5s~ | | A
+115=1 | A5s F#5e G#5s B5s G#5s B5s G#5s | | Bm
+116=1 | F#5s D5s F#5s G#5s B5s G#5e F#5s~ | | E7 E/D
+117=1 | F#5s E5e A5s F#5e E5e | | A/C#
+118=1 | rs C#6e C#6s C#6s C#6e A5s~ | | A
+119=1 | A5s F#5e G#5s B5s G#5s B5s G#5s | | Bm
+120=1 | F#5s D5s F#5s G#5s B5s G#5e F#5s~ | | E7 E/D
+121=1 | F#5s E5e A5s F#5e E5e | | A/C#
+122=1 | rs G5e G5s G5s F#5s C#5s E5s~ | | G7 F#7
+123=1 | E5s D5e C#5s D5q | | Bm
+124=1 | rs F5e F5s F5s E5s B4s D5s~ | | Dm6/F E7
+125=1 | D5s C#5e B#4s C#5q | | A
+126=1 | rs G5e G5s G5s F#5s C#5s E5s~ | | G7 F#7
+127=1 | E5s D5e C#5s D5q | | Bm
+128=1 | rs F5e F5s F5s E5s G#4s A4s~ | | Dm6/F E7
+129=1 | A4q rq | | A
+130=1 | rs C#6e C#6s C#6s C#6e A5s~ | | A
+131=1 | A4e. C#5s F#5e. C#5s | | A
+132=1 | F#5e. C#5s F#5e. C#5s | | A
+133=1 | F#5s E5e D5s B4s G#4e E4s | | Bm
+134=1 | C#5q~ C#5s B4e A4s~ | | E7
+135=1 | A4e. C#5s F#5e. C#5s | | A
+136=1 | F#5e. C#5s F#5e. C#5s | | A
+137=1 | F#5s E5e D5s B4s G#4e E4s | | Bm
+138=1 | C#5q~ C#5s B4e A4s~ | | E7
+139=1 | A4h | | A
+140=1 | rs C#5e D5s E5s F#5s G#5s A5s | | A
+141=1 | A4q rs A5s G#5s F#5s | | A
+142=1 | A5s G#5s F#5s A5s G#5s F#5e D5s~ | | A
+143=1 | D5s B4e.~ B4s G#5s F#5s E5s | | Bm
+144=1 | G#5s F#5s E5s G#5s F#5s E5e F#5s~ | | E7
+145=1 | F#5s E5e C#5s A4s A5s G#5s F#5s | | A
+146=1 | A5s G#5s F#5s A5s G#5s F#5e D5s~ | | A
+147=1 | D5s B4e.~ B4s G#5s F#5s E5s | | Bm
+148=1 | G#5s F#5s E5s G#5s F#5s E5e F#5s~ | | E7
+149=1 | F#5s E5s D5s C#5s D5s C#5s B4s A4s | | A
+150=1 | B4s A4s G#4s F#4s~ F#4s E4e E4s~ | | A
+151=1 | E4s F#4s G#4s A4s B4s C#5s D5s E5s | | E7
+152=1 | C#5q~ C#5s B4e A4s~ | | E7
+153=1 | A4s F#5e.~ F#5s E5s D5s C#5s | | A
+154=1 | D5s C#5s B4s A4s G#4s F#4e E4s~ | | A
+155=1 | E4s F#4s G#4s A4s B4s C#5s D5s E5s | | E7
+156=1 | C#5q~ C#5s B4e A4s~ | | E7
+157=1 | A4s A5e. rs A5s G#5s F#5s | | A
+158=1 | A4q rs E5s F#5s G#5s | | A
+159=1 | A5s G#5e F#5s E5s D5s C#5s B4s~ | | A
+160=1 | B4s D5e F#5s B5s Bb5s A5s G#5s~ | | Bm
+161=1 | G#5s F#5e E5s D5s C#5s B4s A4s~ | | E7
+162=1 | A4s C#5e E5s A5e re | | A
+163=1 | R | | A
+164=1 | R | | E7
+165=1 | R | | E7
+166=1 | rq rs E5s F#5s G#5s | | A
+167=1 | R | | A
+168=1 | R | | A
+169=1 | R | | E7
+170=1 | R | | E7
+171=1 | rs F#5s E5s C#5s F#5e re | | A
+172=1 | rs F#5s E5s C#5s F#5e re | | A
+173=1 | rs F#5s E5s D5s F#5e re | | E7
+174=1 | rs F#5s E5s D5s F#5e re | | E7
+175=1 | rs B#4+E#5e C#5+F#5s rq | | A
+176=1 | rs B#4+E#5e C#5+F#5s rq | | A
+177=1 | rs C#5+E#5e D5+F#5s rq | | E7
+178=1 | rs C#5+E#5e D5+F#5s rq | | E7
+179=1 | C#6h | | A
+180=1 | C#6h | | A
+181=1 | C#6h | | E7
+182=1 | C#6h | | E7

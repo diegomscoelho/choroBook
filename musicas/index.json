@@ -3217,7 +3217,21 @@
     "compositor": "Jacob do Bandolim",
     "genero": "Samba",
     "tom": "A",
-    "bpm": 112
+    "bpm": 112,
+    "tags": [
+      "SongBook Jacob"
+    ]
+  },
+  {
+    "slug": "valsa",
+    "titulo": "Valsa",
+    "compositor": "Jacob do Bandolim e Valdo de Abreu",
+    "genero": "Valsa",
+    "tom": "C",
+    "bpm": 100,
+    "tags": [
+      "SongBook Jacob"
+    ]
   },
   {
     "slug": "valsa-da-noite",
@@ -3250,6 +3264,17 @@
     "genero": "Choro",
     "tom": "G",
     "bpm": 88
+  },
+  {
+    "slug": "velhos-amigos",
+    "titulo": "Velhos amigos",
+    "compositor": "Jacob do Bandolim",
+    "genero": "Choro",
+    "tom": "F",
+    "bpm": 54,
+    "tags": [
+      "SongBook Jacob"
+    ]
   },
   {
     "slug": "velhos-choroes",
