@@ -1624,6 +1624,17 @@
     ]
   },
   {
+    "slug": "eu-e-voce",
+    "titulo": "Eu e você",
+    "compositor": "Jacob do Bandolim",
+    "genero": "Choro",
+    "tom": "D",
+    "bpm": 96,
+    "tags": [
+      "SongBook Jacob"
+    ]
+  },
+  {
     "slug": "eu-quero-e-sossego",
     "titulo": "Eu quero é sossego",
     "compositor": "K-Ximbinho e Hianto de Almeida",
@@ -1688,7 +1699,10 @@
     "compositor": "Jacob do Bandolim",
     "genero": "Valsa",
     "tom": "D",
-    "bpm": 140
+    "bpm": 140,
+    "tags": [
+      "SongBook Jacob"
+    ]
   },
   {
     "slug": "feitico",

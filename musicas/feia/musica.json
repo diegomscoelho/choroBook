@@ -4,5 +4,24 @@
   "genero": "Valsa",
   "fonte": "Songbook Choro, vol. 2, p. 102–103",
   "tom": "D",
-  "bpm": 140
+  "bpm": 140,
+  "versao": "Songbook Choro, vol. 2",
+  "tags": [
+    "SongBook Jacob"
+  ],
+  "variacoes": [
+    {
+      "id": "caderno-jacob-2",
+      "nome": "Caderno de Jacob, vol. 2",
+      "pautas": [
+        "melodia",
+        "cifra"
+      ],
+      "fonte": "Caderno de Composições de Jacob do Bandolim, vol. 2, p. 34–35",
+      "bpm": 190,
+      "notas": [
+        "Esta versão tem forma própria: escolha melodia e cifra juntas."
+      ]
+    }
+  ]
 }
