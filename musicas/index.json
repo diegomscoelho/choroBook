@@ -68,7 +68,10 @@
     "compositor": "Jacob do Bandolim",
     "genero": "Choro",
     "tom": "Dm",
-    "bpm": 120
+    "bpm": 120,
+    "tags": [
+      "SongBook Jacob"
+    ]
   },
   {
     "slug": "a-menina-do-sobrado",
@@ -119,6 +122,17 @@
     "bpm": 92,
     "antigos": [
       "acerta-o-passo-2"
+    ]
+  },
+  {
+    "slug": "adylia",
+    "titulo": "Adylia",
+    "compositor": "Jacob do Bandolim",
+    "genero": "Valsa",
+    "tom": "G",
+    "bpm": 80,
+    "tags": [
+      "SongBook Jacob"
     ]
   },
   {
@@ -279,6 +293,17 @@
     "bpm": 76
   },
   {
+    "slug": "ao-som-dos-violoes",
+    "titulo": "Ao som dos violões",
+    "compositor": "Jacob do Bandolim",
+    "genero": "Choro",
+    "tom": "C",
+    "bpm": 80,
+    "tags": [
+      "SongBook Jacob"
+    ]
+  },
+  {
     "slug": "apanhei-te-cavaquinho",
     "titulo": "Apanhei-te cavaquinho",
     "compositor": "Ernesto Nazareth e Hubaldo",
@@ -357,6 +382,17 @@
     "bpm": 76
   },
   {
+    "slug": "baboseira",
+    "titulo": "Baboseira",
+    "compositor": "Jacob do Bandolim",
+    "genero": "Choro",
+    "tom": "C",
+    "bpm": 100,
+    "tags": [
+      "SongBook Jacob"
+    ]
+  },
+  {
     "slug": "bambino",
     "titulo": "Bambino",
     "compositor": "Ernesto Nazareth",
@@ -405,7 +441,21 @@
     "compositor": "Jacob do Bandolim",
     "genero": "Choro",
     "tom": "Dm",
-    "bpm": 104
+    "bpm": 104,
+    "tags": [
+      "SongBook Jacob"
+    ]
+  },
+  {
+    "slug": "biruta",
+    "titulo": "Biruta",
+    "compositor": "Jacob do Bandolim",
+    "genero": "Partido alto",
+    "tom": "C",
+    "bpm": 108,
+    "tags": [
+      "SongBook Jacob"
+    ]
   },
   {
     "slug": "boas-festas",
@@ -417,6 +467,17 @@
     ],
     "tom": "C",
     "bpm": 84
+  },
+  {
+    "slug": "boas-vidas",
+    "titulo": "Boas vidas",
+    "compositor": "Jacob do Bandolim",
+    "genero": "Choro",
+    "tom": "C",
+    "bpm": 88,
+    "tags": [
+      "SongBook Jacob"
+    ]
   },
   {
     "slug": "boemia-terra",
@@ -435,7 +496,10 @@
     "compositor": "Jacob do Bandolim",
     "genero": "Samba",
     "tom": "G",
-    "bpm": 112
+    "bpm": 112,
+    "tags": [
+      "SongBook Jacob"
+    ]
   },
   {
     "slug": "boneca",
@@ -537,7 +601,10 @@
     "compositor": "Jacob do Bandolim",
     "genero": "Choro",
     "tom": "Dm",
-    "bpm": 84
+    "bpm": 84,
+    "tags": [
+      "SongBook Jacob"
+    ]
   },
   {
     "slug": "cadencia",
@@ -605,6 +672,17 @@
     ],
     "tom": "Dm",
     "bpm": 84
+  },
+  {
+    "slug": "caricia",
+    "titulo": "Carícia",
+    "compositor": "Jacob do Bandolim",
+    "genero": "Choro",
+    "tom": "Gm",
+    "bpm": 62,
+    "tags": [
+      "SongBook Jacob"
+    ]
   },
   {
     "slug": "carinhoso",

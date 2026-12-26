@@ -4,5 +4,8 @@
   "genero": "Choro",
   "fonte": "Songbook Choro, vol. 1, p. 82–83",
   "tom": "Dm",
-  "bpm": 104
+  "bpm": 104,
+  "tags": [
+    "SongBook Jacob"
+  ]
 }
