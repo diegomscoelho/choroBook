@@ -2872,6 +2872,17 @@
     "bpm": 168
   },
   {
+    "slug": "pensando-em-voce",
+    "titulo": "Pensando em você",
+    "compositor": "Jacob do Bandolim e Henrique Orcinoli",
+    "genero": "Tango-canção",
+    "tom": "C",
+    "bpm": 54,
+    "tags": [
+      "SongBook Jacob"
+    ]
+  },
+  {
     "slug": "perfume-de-radames",
     "titulo": "Perfume de Radamés",
     "compositor": "Guinga",

@@ -1,0 +1,44 @@
+# Transcrição: o formato está explicado em js/gravura.js
+armadura: 0=0
+letras: 1=A
+segno: 5
+textos: 19=Fim 36=D.S.
+ordem: A 0-36 | A 5-19
+
+0 | A4s B4s A4s G#4s A4s | / | -
+1 | C5s E4s D#4s E4s B4e. A4s | / | C A7
+2 | G4s F4s G#3s A3s E4e. D4s | / | Dm G7
+3 | C4q rq;re. E3s D#3s F#3s B3s A3s | / | C F#°
+4 | re. E4s D4s B3s C4s B4s;G3q rq | / | G7
+5 | A4e. E4s A4e. E4s | / | C Eb°
+6 | A4e. E4s D4s B3s C4s B4s | / | C/E Eb°
+7 | A4h~;re. D3s C#3s E3s A3s E3s | / | Dm A7
+8 | A4e. F4s E4s C#4s D4s C5s;D3q rq | / | Dm
+9 | B4e. D4s B4e. D4s | / | G7
+10 | B4e. F4s E4s C#4s D4s B4s | / | G7
+11 | A4h~;re. E3s D#3s F#3s B3s A3s | / | C F#°
+12 | A4e. E4s D4s B3s C4s B4s;G3q rq | / | G7
+13 | A4e. E4s A4e. E4s | / | C/E Eb°
+14 | Bb4e. A4s G4s F4s E4s G4s | / | Em7(b5) A7
+15 | F4h~;re. F3s E3s D3s C#3s E3s | / | Dm A7
+16 | F4e. A4s B4s A4s G#4s A4s;D3q rq | / | Dm F#°
+17 | C5s E4s D#4s E4s B4e. A4s | / | C/G A7
+18 | G4s F4s G#3s A3s E4e. D4s | / | Dm7 G7
+19 | C4h~;re. E3s A3s G3s F#3s G3s | / | C
+20 | C4e. E4s D#4s E4s C5s E4s;E3e re rq | / | C
+21 | D#4e. B4s B4e. A4s | / | B7/F# F7
+22 | G#4e. D4s C#4s D4s B4s D4s | / | E7
+23 | C4e. E4s A4q~;re. C4s D4s D#4s E4s C4s | / | Am
+24 | A4e. A4s G#4s A4s E5s A4s;A3e re rq | / | Am
+25 | G4e. E5s E5q~ | / | Gm6/Bb
+26 | E5e. G4s F#4s G4s A4s G4s | / | A7/C# A7
+27 | F4e. A4s D5q~ | / | Dm
+28 | D5e. D4s E4s F4s E4s D4s | / | Dm
+29 | B4h~ | / | Dm6
+30 | B4e. B4s A#4s B4s D5s C5s | / | Dm6/F
+31 | B4e. A4s E4q~ | / | Am/E
+32 | E4e. A4s B4s C5s B4s A4s | / | Am/E
+33 | F#4q. B4e | / | B7 B7/D#
+34 | A4e. A4s G#4s F#4e G#4s | / | E7(4) E7
+35 | A4q Ab4q | / | Am Ab
+36 | G4e. E4s D4s B3s C4s B4s | / | G7
