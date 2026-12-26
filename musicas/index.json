@@ -1802,12 +1802,45 @@
     "bpm": 66
   },
   {
+    "slug": "inocencia",
+    "titulo": "Inocência",
+    "compositor": "Jacob do Bandolim / Luiz Bittencourt",
+    "genero": "Samba-canção",
+    "tom": "E",
+    "bpm": 54,
+    "tags": [
+      "SongBook Jacob"
+    ]
+  },
+  {
     "slug": "intrigas-no-boteco-do-padilha",
     "titulo": "Intrigas no Boteco do Padilha",
     "compositor": "Luiz Americano",
     "genero": "Choro",
     "tom": "Bb",
     "bpm": 96
+  },
+  {
+    "slug": "jamais",
+    "titulo": "Jamais",
+    "compositor": "Jacob do Bandolim / Luiz Bittencourt",
+    "genero": "Samba-canção",
+    "tom": "C",
+    "bpm": 50,
+    "tags": [
+      "SongBook Jacob"
+    ]
+  },
+  {
+    "slug": "jeitoso",
+    "titulo": "Jeitoso",
+    "compositor": "Jacob do Bandolim",
+    "genero": "Choro",
+    "tom": "Em",
+    "bpm": 80,
+    "tags": [
+      "SongBook Jacob"
+    ]
   },
   {
     "slug": "joquei-de-elefante",
@@ -1842,6 +1875,17 @@
     "bpm": 104,
     "antigos": [
       "lingua-de-preto-2"
+    ]
+  },
+  {
+    "slug": "longe-dos-carinhos-teus",
+    "titulo": "Longe dos carinhos teus",
+    "compositor": "Jacob do Bandolim",
+    "genero": "Samba",
+    "tom": "C",
+    "bpm": 78,
+    "tags": [
+      "SongBook Jacob"
     ]
   },
   {
@@ -1881,6 +1925,17 @@
     "genero": "Choro",
     "tom": "Am",
     "bpm": 88
+  },
+  {
+    "slug": "magoas",
+    "titulo": "Mágoas",
+    "compositor": "Jacob do Bandolim",
+    "genero": "Choro",
+    "tom": "G",
+    "bpm": 56,
+    "tags": [
+      "SongBook Jacob"
+    ]
   },
   {
     "slug": "magoas-de-cavaquinho",

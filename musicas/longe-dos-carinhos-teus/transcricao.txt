@@ -1,0 +1,52 @@
+# Transcrição: o formato está explicado em js/gravura.js
+armadura: 1=0
+abre: 17 27
+fecha: 24 42
+casa1: 23-24
+casa2: 25-26
+letras: 1=A 17=B 27=C
+textos: 42=D.C.
+ordem: A 1-16 | B 17-24 | B 17-22 25-26 | C 27-42 | C 27-42 | A 1-16
+
+1 | G3s G3e A3s~ A3s A3e C4s~ | / | C
+2 | C4s C4e E4s~ E4s E4e A3s~ | / | Am
+3 | A3s A3e B3s~ B3s B3e D4s~ | / | D7/F#
+4 | D4s D4e F4s~ F4s F4e B3s~ | / | Dm/F
+5 | B3s B3e D4s~ D4s D4e F4s~ | / | G7
+6 | F4s F4e B4s~ B4s B4e A4s~ | / | G7
+7 | A4h | / | Eb°
+8 | G4q rq | / | G7/D
+9 | G4s A4e. G4e E4e | / | C
+10 | D4q. D4e | / | F#°
+11 | G4h | / | G7
+12 | B3h | / | G7
+13 | rs C5e. A4e F4e | / | G7/D
+14 | E4q. D4e | / | G7
+15 | A4h | / | D#°
+16 | G4h | / | C7
+17 | A4s A4e B4s~ B4s A4e G#4s~ | / | F
+18 | G#4s G#4e G#4s~ G#4s A4e G4s~ | / | E7 E/D
+19 | G4s G4e A4s~ A4s G4e F#4s~ | / | A7/C# A7
+20 | F#4s F#4e G4s~ G4s F#4e F4s~ | / | D7 D/C
+21 | F4s G4e G4s G4s F#4e F4s | / | G7/B G7
+22 | E4q~ E4s D4e C4s~ | / | D7(9) G7
+23 | C4h~ | / | C
+24 | C4h | / | C7
+25 | C4h~ | / | C
+26 | C4h | / | C
+27 | D5h | / | G7(9)
+28 | C#5h | / | Bb°
+29 | D5h~ | / | G7/B
+30 | D5h | / | G7
+31 | E5q. G4e | / | C
+32 | D#5q. G4e | / | G7(#5)
+33 | E5h~ | / | C
+34 | E5h | / | C7
+35 | D5h | / | F
+36 | C5q~ C5e. C5s~ | / | Fm6/Ab
+37 | C5s A4s G4s C5s A4e. G4s | / | C/G
+38 | C5s A4s G4s C5s A4s G4e D4s~ | / | Am7
+39 | D4q re D4e | / | D7/F#
+40 | C5e. B4s~ B4e A4e | / | D7/F#
+41 | G4q G4q | / | G7 G°
+42 | G3h | / | G7
