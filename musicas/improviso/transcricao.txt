@@ -1,0 +1,57 @@
+# Transcrição: o formato está explicado em js/gravura.js
+armadura: 1=-2 28=-3
+abre: 1 18 28
+fecha: 16 25 43
+dupla: 15 17 26
+casa1: 16 25 43
+casa2: 17 26 44
+letras: 1=A 18=B 28=C
+paracoda: 15
+coda: 27
+textos: 16=Fim 26=D.C._al_Coda 44=D.C._ao_Fim
+ordem: A 1-16 | A 1-15 17 | B 18-25 | B 18-24 26 | A 1-15 27 | C 28-43 | C 28-42 44 | A 1-16
+
+1 | D5s F4s Db5s F4s C5s F4s Bb4e~ | / | Bb
+2 | Bb4e A4e A4s G#4s A4e | / | Cm7
+3 | Eb5s F4s D5s F4s Db5s F4s C5e~ | / | F7
+4 | C5e Bb4e Bb4s A4s Bb4e | / | Bb6
+5 | Ab5s F5s D5s B4s Ab4s F4s D4s B3s | / | B°
+6 | D4s C4s Eb4s G4s C5e. Bb4s | / | Cm
+7 | Bb4s A4s C4s Eb4s A4s G4s F4s Eb4s | / | F7
+8 | C#4s D4s E4s F4s G4s A4s Bb4s C5s | / | Bb° F7
+9 | =1 | / | Bb6
+10 | =2 | / | Cm7
+11 | =3 | / | F7
+12 | =4 | / | Bb6
+13 | B3s D4s F4s Ab4s B4s D5s F5s Ab5s | / | B°
+14 | G5s D5s Eb5s B4s C5s Bb4s A4s G4s | / | Cm Cm/Eb
+15 | E4s F4s D5s C5s G#4s A4s D5s C5s | / | Bb/D F7/C
+16 | Bb4e D5e Bb4q | / | Bb6
+17 | Bb4e D5e Bb4e. D5s | / | Bb6
+18 | Eb5s D5s F#4s D5s G4s D5s A4s D5s | / | D7 C@1 D7@1.5
+19 | Bb4e G4e G4s F#4s G4s Eb5s | / | Gm
+20 | D5e A4s Bb4s C5s C#5s D5s A4s | / | D7
+21 | Bb4e G4e G4s A4s Bb4s C5s | / | Gm
+22 | Db5s Eb4s D5e~ D5s C5s B4s A4s | / | C7
+23 | G#4s A4s G5s F5s F#4s G4s E5s D5s | / | F Gm
+24 | E4s F4s D5s C5s D#4s E4s A4s G4s | / | F/A C7
+25 | F4e A4e F4e. D5s | / | F
+26 | F4s G5s F5s E5s Eb5s C5s A4s F4s | / | F F7
+27 | Bb4e D5e Bb4q | / | Bb6 Bb7
+28 | G4s Eb4s Bb3s F#4s G4s Eb4s Bb4s Bb3s | / | Eb
+29 | =28 | / | Eb
+30 | Ab4s D4s Bb3s E4s F4s D4s Bb3s Eb4s | / | Bb7
+31 | D4s Bb3s Ab3s C5s Bb4s F4s D4s Ab4s | / | Bb7
+32 | G4s Eb4s Bb3s F#4s G4s Eb4s A4s Eb4s | / | Eb Am7(b5)
+33 | Bb4s G4s D4s A4s Bb4s G4s C5s G4s | / | Gm/Bb Gm
+34 | D5s F#4s D4s C5s Bb4s G4s D4s A4s | / | D7/A
+35 | G4s D5s Db5s C5s B4s Bb4s A4s Ab4s | / | Gm Bb7
+36 | =28 | / | Eb
+37 | G4s Eb4s Bb3s F#4s G4s Eb4s Bb3s Bb4s | / | Eb
+38 | Ab4s D4s Bb3s G4s F4s D4s Bb3s E4s | / | Bb7
+39 | F4s Bb3s Ab3s C5s Bb4s D4s Bb3s Ab4s | / | Bb7
+40 | G4s Eb4s Bb3s G4s B4s G4s F4s B4s | / | Eb G7
+41 | D5s C5s B4s C5s F5s Eb5s D5s C5s | / | Cm A°
+42 | Bb4s Eb5s G4s C5s Bb4s Ab4s C4s D4s | / | Eb/Bb Bb7
+43 | Eb4e A3s Bb3s C4s D4s Eb4s F4s | / | Eb Bb7
+44 | Eb4e G4e Eb4q | / | Eb

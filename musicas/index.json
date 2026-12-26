@@ -1248,6 +1248,17 @@
     "bpm": 92
   },
   {
+    "slug": "da-me-um-beijo",
+    "titulo": "Dá-me um beijo?",
+    "compositor": "Aurélio Cavalcanti",
+    "genero": "Choro",
+    "tags": [
+      "JP2L"
+    ],
+    "tom": "G",
+    "bpm": 84
+  },
+  {
     "slug": "dainea",
     "titulo": "Dainéa",
     "compositor": "Irineu de Almeida",
@@ -1305,6 +1316,17 @@
     "bpm": 104
   },
   {
+    "slug": "dengosa-abdon-milanez",
+    "titulo": "Dengosa",
+    "compositor": "Abdon Milanez",
+    "genero": "Choro",
+    "tags": [
+      "JP2L"
+    ],
+    "tom": "C",
+    "bpm": 84
+  },
+  {
     "slug": "dengoso",
     "titulo": "Dengoso",
     "compositor": "Jonas Silva",
@@ -1359,6 +1381,17 @@
     "bpm": 240
   },
   {
+    "slug": "dezenove-de-abril",
+    "titulo": "Dezenove de abril",
+    "compositor": "Carramona",
+    "genero": "Choro",
+    "tags": [
+      "JP2L"
+    ],
+    "tom": "G",
+    "bpm": 168
+  },
+  {
     "slug": "diabinho-maluco",
     "titulo": "Diabinho maluco",
     "compositor": "Jacob do Bandolim",
@@ -1386,6 +1419,17 @@
     "bpm": 120
   },
   {
+    "slug": "discreta",
+    "titulo": "Discreta",
+    "compositor": "Aurélio Cavalcanti",
+    "genero": "Choro",
+    "tags": [
+      "JP2L"
+    ],
+    "tom": "G",
+    "bpm": 84
+  },
+  {
     "slug": "displicente",
     "titulo": "Displicente",
     "compositor": "Pixinguinha",
@@ -1395,6 +1439,28 @@
     "antigos": [
       "displicente-2"
     ]
+  },
+  {
+    "slug": "diva-carramona",
+    "titulo": "Diva",
+    "compositor": "Carramona",
+    "genero": "Choro",
+    "tags": [
+      "JP2L"
+    ],
+    "tom": "F",
+    "bpm": 84
+  },
+  {
+    "slug": "djalma",
+    "titulo": "Djalma",
+    "compositor": "Mário Álvares",
+    "genero": "Choro",
+    "tags": [
+      "JP2L"
+    ],
+    "tom": "C",
+    "bpm": 84
   },
   {
     "slug": "do-sorriso-das-mulheres-nasceram-as-flores",
@@ -1435,12 +1501,34 @@
     ]
   },
   {
+    "slug": "dona-sebastiana",
+    "titulo": "Dona Sebastiana",
+    "compositor": "Abdon Milanez",
+    "genero": "Lundu",
+    "tags": [
+      "JP2L"
+    ],
+    "tom": "C",
+    "bpm": 84
+  },
+  {
     "slug": "dr-sabe-tudo",
     "titulo": "Dr. Sabe-tudo",
     "compositor": "Dilermando Reis",
     "genero": "Choro",
     "tom": "E",
     "bpm": 88
+  },
+  {
+    "slug": "e-agora",
+    "titulo": "É agora!",
+    "compositor": "Aurélio Cavalcanti",
+    "genero": "Choro",
+    "tags": [
+      "JP2L"
+    ],
+    "tom": "C",
+    "bpm": 84
   },
   {
     "slug": "e-do-que-ha",
@@ -1605,6 +1693,17 @@
     "bpm": 84
   },
   {
+    "slug": "esta-se-coando",
+    "titulo": "Está se coando",
+    "compositor": "Anacleto de Medeiros",
+    "genero": "Choro",
+    "tags": [
+      "JP2L"
+    ],
+    "tom": "F",
+    "bpm": 84
+  },
+  {
     "slug": "este-choro-e-o-meu-pranto",
     "titulo": "Este choro é o meu pranto",
     "compositor": "Claudionor Cruz e Pedro Caetano",
@@ -1651,6 +1750,17 @@
     "bpm": 92
   },
   {
+    "slug": "euphrasia",
+    "titulo": "Euphrasia",
+    "compositor": "Viriato Figueira da Silva",
+    "genero": "Choro",
+    "tags": [
+      "JP2L"
+    ],
+    "tom": "C",
+    "bpm": 84
+  },
+  {
     "slug": "evocacao-a-jacob",
     "titulo": "Evocação a Jacob",
     "compositor": "Avena de Castro",
@@ -1692,6 +1802,17 @@
     "tags": [
       "SongBook Jacob"
     ]
+  },
+  {
+    "slug": "fantasia-ao-luar",
+    "titulo": "Fantasia ao luar",
+    "compositor": "Carramona",
+    "genero": "Choro",
+    "tags": [
+      "JP2L"
+    ],
+    "tom": "C",
+    "bpm": 84
   },
   {
     "slug": "feia",
@@ -1759,6 +1880,28 @@
     "bpm": 92
   },
   {
+    "slug": "floraux",
+    "titulo": "Floraux",
+    "compositor": "Ernesto Nazareth",
+    "genero": "Tango brasileiro",
+    "tags": [
+      "JP2L"
+    ],
+    "tom": "Bm",
+    "bpm": 84
+  },
+  {
+    "slug": "flores-da-vida",
+    "titulo": "Flores da vida",
+    "compositor": "Patápio Silva",
+    "genero": "Choro",
+    "tags": [
+      "JP2L"
+    ],
+    "tom": "G",
+    "bpm": 84
+  },
+  {
     "slug": "fogo-na-roupa",
     "titulo": "Fogo na roupa",
     "compositor": "Altamiro Carrilho e Ary Duarte",
@@ -1811,6 +1954,17 @@
     "genero": "Choro",
     "tom": "Fm",
     "bpm": 72
+  },
+  {
+    "slug": "garoto-ernesto-nazareth",
+    "titulo": "Garoto",
+    "compositor": "Ernesto Nazareth",
+    "genero": "Tango brasileiro",
+    "tags": [
+      "JP2L"
+    ],
+    "tom": "Dm",
+    "bpm": 84
   },
   {
     "slug": "gaucho",
@@ -1967,6 +2121,17 @@
     "bpm": 72
   },
   {
+    "slug": "improviso",
+    "titulo": "Improviso",
+    "compositor": "Joaquim A. Callado",
+    "genero": "Choro",
+    "tags": [
+      "JP2L"
+    ],
+    "tom": "Bb",
+    "bpm": 84
+  },
+  {
     "slug": "inesquecivel",
     "titulo": "Inesquecível",
     "compositor": "Paulinho da Viola",
@@ -2000,6 +2165,17 @@
     "genero": "Choro",
     "tom": "Bb",
     "bpm": 96
+  },
+  {
+    "slug": "isaltina",
+    "titulo": "Isaltina",
+    "compositor": "Galdino Barreto",
+    "genero": "Choro",
+    "tags": [
+      "JP2L"
+    ],
+    "tom": "G",
+    "bpm": 84
   },
   {
     "slug": "isto-e-nosso",
@@ -2046,6 +2222,17 @@
     ]
   },
   {
+    "slug": "jocosa",
+    "titulo": "Jocosa",
+    "compositor": "Pedro Galdino",
+    "genero": "Choro",
+    "tags": [
+      "JP2L"
+    ],
+    "tom": "F",
+    "bpm": 84
+  },
+  {
     "slug": "joquei-de-elefante",
     "titulo": "Jóquei de elefante",
     "compositor": "Dante Santoro",
@@ -2060,6 +2247,17 @@
     "genero": "Choro",
     "tom": "Dm",
     "bpm": 96
+  },
+  {
+    "slug": "kananga-do-japao",
+    "titulo": "Kananga do Japão",
+    "compositor": "Sinhô",
+    "genero": "Samba",
+    "tags": [
+      "JP2L"
+    ],
+    "tom": "C",
+    "bpm": 92
   },
   {
     "slug": "la-duchesse",
@@ -2101,6 +2299,17 @@
     "antigos": [
       "lingua-de-preto-2"
     ]
+  },
+  {
+    "slug": "linguagem-do-coracao",
+    "titulo": "Linguagem do coração",
+    "compositor": "Joaquim A. Callado",
+    "genero": "Choro",
+    "tags": [
+      "JP2L"
+    ],
+    "tom": "G",
+    "bpm": 84
   },
   {
     "slug": "longe-dos-carinhos-teus",
@@ -2229,6 +2438,17 @@
     "tags": [
       "SongBook Jacob"
     ]
+  },
+  {
+    "slug": "medrosa",
+    "titulo": "Medrosa",
+    "compositor": "Anacleto de Medeiros",
+    "genero": "Choro",
+    "tags": [
+      "JP2L"
+    ],
+    "tom": "Dm",
+    "bpm": 84
   },
   {
     "slug": "melancolia",

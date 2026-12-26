@@ -1,0 +1,53 @@
+# Transcrição: o formato está explicado em js/gravura.js
+compasso: 4
+armadura: 0=1 18=2 27=1 28=0
+abre: 1 18 28
+fecha: 16 25 35
+dupla: 15 17 26
+casa1: 16 25 35
+casa2: 17 26 36
+letras: 1=A 18=B 28=C
+segno: 1
+paracoda: 15
+coda: 27
+textos: 16=Fim 26=D.S._al_Coda 36=D.S._ao_Fim
+fim: 2.5
+ordem: A 0-16 | A 1-15 17 | B 18-25 | B 18-24 26 | A 1-15 27 | C 28-35 | C 28-34 36 | A 1-16
+
+0 | rh re D4e E4e F#4e | - | -
+1 | A4e G4e F#4e G4e C5e B4e A#4e B4e | / | G D7/A@2
+2 | E5h~ E5e D5e B4e G4e | / | G/B
+3 | E4q. D4e A4e G4e D4e E4e | / | G6
+4 | F#4h~ F#4e G4e G#4e A4e | / | D7/A
+5 | B4h~ B4e A4e F#4e D4e | / | Am7
+6 | C4q D4e E4e F#4e A4e G4e F#4e | / | D7
+7 | E4e D4e C5e B4e A4e B4e C5e A4e | / | D7/F#
+8 | D5e B4e G4e B4e A4e D4e E4e F#4e | / | G6 D7@2
+9 | =1 | / | G6
+10 | F5h~ F5e E5e D#5e E5e | / | Bm7(b5)
+11 | E5e B4e G#4e E5e D5e C5e B4e D5e | / | E7
+12 | C5e G#4e A4e B4e C5e B4e C5e D5e | / | Am7
+13 | Eb5h~ Eb5e C5e D5e Eb5e | / | Cm6
+14 | D5e B4e G4e B4e D4e B4e C5e B4e | / | G/B E/D@2
+15 | A4e E4e F#4e G4e F#4e A4e E5e D5e | / | A7/C# D7@2
+16 | G4q D5q G5e D4e E4e F#4e | / | G
+17 | G4q D5q G5e F#4e G4e G#4e | / | G A7@3
+18 | A4e B4e C#5e D5e C#5e E5e D5e C#5e | / | D6 A/G@2
+19 | B4q. A4e B4e A4e F#4e D4e | / | D6/F#
+20 | A4q. G4e F#4e E4e D#4e E4e | / | A7/C# A7@2
+21 | A4h~ A4e F#4e G4e A4e | / | D D/F#@2
+22 | Bb4q. C5e D5e D5e C5e Bb4e | / | Gm Em7(b5)@2
+23 | A4q. F#4e G4e F#4e B4e F#4e | / | D/A B7@2
+24 | F#4e E4e B3e E4e D4e C#4e F#4e. E4s | / | E7 A7@2
+25 | D4q A4q D5e F#4e G4e G#4e | / | D A7@2
+26 | D4q A4q D5e D4e E4e F#4e | / | D D7@2
+27 | G4q D5q G5h | / | G G7(9)@2
+28 | E5q. D#5e E5e G5e F5e E5e | / | C
+29 | E5q. D5e C#5e D5e A4e D5e | / | Dm/C
+30 | C5q. B4e A4e G4e F#4e A4e | / | C°
+31 | C5q E4q G4e G4e C5e D5e | / | C G/B@2
+32 | E5e D5e C#5e Bb4e A4e G#4e A4e F5e | / | Bb° A7(b9)@2
+33 | E5e D5e C#5e D5e A4e B4e C5e D5e | / | Dm D7/F#@2
+34 | C5e E4e F4e F#4e A4e G4e D4e E4e | / | C/G G7(9)@2
+35 | C4e G4e F#4e G4e A4e B4e C5e D5e | / | C G7(9)@2
+36 | C4q G4q C5e D4e E4e F#4e | / | C D7@2
