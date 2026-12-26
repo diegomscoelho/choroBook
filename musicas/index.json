@@ -916,6 +916,17 @@
     "bpm": 80
   },
   {
+    "slug": "choro-de-varanda",
+    "titulo": "Choro de varanda",
+    "compositor": "Jacob do Bandolim",
+    "genero": "Choro",
+    "tom": "G",
+    "bpm": 106,
+    "tags": [
+      "SongBook Jacob"
+    ]
+  },
+  {
     "slug": "choro-negro",
     "titulo": "Choro negro",
     "compositor": "Paulinho da Viola e Fernando Costa",
@@ -954,6 +965,17 @@
     "genero": "Choro",
     "tom": "Em",
     "bpm": 84
+  },
+  {
+    "slug": "chuva",
+    "titulo": "Chuva",
+    "compositor": "Jacob do Bandolim",
+    "genero": "Choro-canção",
+    "tom": "C",
+    "bpm": 50,
+    "tags": [
+      "SongBook Jacob"
+    ]
   },
   {
     "slug": "circumscis-flautica",
@@ -1043,6 +1065,17 @@
     "bpm": 160
   },
   {
+    "slug": "consciencia",
+    "titulo": "Consciência",
+    "compositor": "Jacob do Bandolim",
+    "genero": "Samba",
+    "tom": "Am",
+    "bpm": 78,
+    "tags": [
+      "SongBook Jacob"
+    ]
+  },
+  {
     "slug": "conversa-de-botequim",
     "titulo": "Conversa de botequim",
     "compositor": "Noel Rosa e Vadico",
@@ -1092,6 +1125,17 @@
     ],
     "tom": "G",
     "bpm": 84
+  },
+  {
+    "slug": "cristal",
+    "titulo": "Cristal",
+    "compositor": "Jacob do Bandolim",
+    "genero": "Choro",
+    "tom": "Gm",
+    "bpm": 66,
+    "tags": [
+      "SongBook Jacob"
+    ]
   },
   {
     "slug": "cuidado-colega",
@@ -1328,6 +1372,17 @@
     "bpm": 84
   },
   {
+    "slug": "encantamento",
+    "titulo": "Encantamento",
+    "compositor": "Jacob do Bandolim",
+    "genero": "Valsa",
+    "tom": "G",
+    "bpm": 144,
+    "tags": [
+      "SongBook Jacob"
+    ]
+  },
+  {
     "slug": "enclausurado",
     "titulo": "Enclausurado",
     "compositor": "Raphael Almeida",
@@ -1419,6 +1474,17 @@
     "bpm": 66
   },
   {
+    "slug": "estimulo-n-1",
+    "titulo": "Estímulo nº 1",
+    "compositor": "Jacob do Bandolim",
+    "genero": "Estudo",
+    "tom": "Dm",
+    "bpm": 70,
+    "tags": [
+      "SongBook Jacob"
+    ]
+  },
+  {
     "slug": "eu-quero-e-sossego",
     "titulo": "Eu quero é sossego",
     "compositor": "K-Ximbinho e Hianto de Almeida",
@@ -1465,6 +1531,17 @@
     "genero": "Choro-canção",
     "tom": "Bb",
     "bpm": 66
+  },
+  {
+    "slug": "falta-me-voce",
+    "titulo": "Falta-me você",
+    "compositor": "Jacob do Bandolim",
+    "genero": "Choro",
+    "tom": "F",
+    "bpm": 54,
+    "tags": [
+      "SongBook Jacob"
+    ]
   },
   {
     "slug": "feia",
