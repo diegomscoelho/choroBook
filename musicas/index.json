@@ -2629,6 +2629,17 @@
     ]
   },
   {
+    "slug": "novos-tempos",
+    "titulo": "Novos tempos",
+    "compositor": "Jacob do Bandolim",
+    "genero": "Choro",
+    "tom": "D",
+    "bpm": 40,
+    "tags": [
+      "SongBook Jacob"
+    ]
+  },
+  {
     "slug": "num-bate-papo",
     "titulo": "Num bate-papo",
     "compositor": "Índio do Cavaquinho",
