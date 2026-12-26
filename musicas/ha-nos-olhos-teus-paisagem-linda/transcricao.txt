@@ -1,0 +1,85 @@
+# Transcrição: o formato está explicado em js/gravura.js
+compasso: 3/4
+armadura: 0=2 35=3 69=2
+abre: 1 35
+fecha: 32 66
+casa1: 31-32 65-66
+casa2: 33-34 67-68
+letras: 1=A 35=B
+segno: 1
+paracoda: 30
+coda: 69
+textos: 68=D.S._al_Coda
+ordem: A 0-32 | A 1-30 33-34 | B 35-66 | B 35-64 67-68 | A 1-30 | Coda 69-70
+
+0 | rq E#4e F#4e A4e F#5e | / | -
+1 | E5h D5q | / | D6
+2 | C#5h B4q | / | D°
+3 | B4h A4q | / | A7/C#
+4 | rq E#4e F#4e A4e F#5e | / | A7
+5 | E5h D5q | / | D6
+6 | A4h B4q | / | D/F#@2 F°@1
+7 | C#5h. | / | A7/E
+8 | rq F#5e E#5e F#5e C#5e | / | F#/E
+9 | E5h D5q | / | Bm/D
+10 | rq C#5e B#4e C#5e G#4e | / | C#7/G#
+11 | B4h A4q | / | F#m
+12 | rq A4e B4e C#5e D5e | / | Dm6/F
+13 | E5h C#5q | / | A/E
+14 | E5h B#4q | / | E7(#5)
+15 | E5h. | / | A7
+16 | rq E#4e F#4e A4e F#5e | / | A7
+17 | E5h D5q | / | D6
+18 | C#5h B4q | / | D°
+19 | B4h A4q | / | A7/C#
+20 | rq B4e A4e C5e B4e | / | Am6/C
+21 | E5h D#5q | / | Am6
+22 | G5h F#5q | / | B7
+23 | B4h. | / | Em
+24 | rq G5e F#5e E5e D#5e | / | B7
+25 | F#5h E5q | / | Em/G
+26 | D5h G#4q | / | G#°
+27 | B4h A4q | / | D/A
+28 | rq C#5e B4e A4e F#4e | / | Bm7
+29 | A4h G4q | / | Em
+30 | F#4h E4q | / | A7
+31 | D4h. | / | D
+32 | rq E#4e F#4e A4e F#5e | / | D
+33 | D4h. | / | D
+34 | D5q rq rq | / | D
+35 | E5h. | / | E7
+36 | E5h. | / | E/D
+37 | E5h A5q | / | A/C#
+38 | G#5h F#5q | / | C°
+39 | F#5h. | / | Bm7
+40 | rq E5q D5q | / | E7
+41 | D5h. | / | D°/A
+42 | C#5h. | / | C#7/G#
+43 | C#5h A5q | / | F#m
+44 | B#4h A5q | / | G#7(b9)
+45 | B4h G#5q | / | C#7
+46 | A4h F#5q | / | F#m
+47 | G4h F#5q | / | A#°
+48 | E5h D5q | / | E7/B
+49 | A#4h. | / | A#°
+50 | B4h. | / | E7
+51 | A4h. | / | A
+52 | A#4h. | / | G°
+53 | B4h. | / | D6/F#
+54 | A4h. | / | D6
+55 | B4h. | / | B7
+56 | C5h. | / | A°
+57 | C#5h. | / | E6/G#
+58 | B4h. | / | B7/F#
+59 | E5h. | / | E7
+60 | E5h. | / | E/D
+61 | E5h B5q | / | A/C#
+62 | A5h C#5q | / | F#m
+63 | E5h D5q | / | Bm7
+64 | C#5h B4q | / | E7
+65 | A4h. | / | A
+66 | A4q rq rq | / | A
+67 | A4h. | / | A
+68 | rq E#4e F#4e A4e F#5e | / | A
+69 | D4h. | / | D
+70 | D5q rq rq | / | D

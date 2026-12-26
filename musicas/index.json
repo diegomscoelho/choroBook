@@ -1710,7 +1710,10 @@
     "compositor": "Jacob do Bandolim",
     "genero": "Choro",
     "tom": "F",
-    "bpm": 96
+    "bpm": 96,
+    "tags": [
+      "SongBook Jacob"
+    ]
   },
   {
     "slug": "feitico-valsa",
@@ -1851,6 +1854,17 @@
     "genero": "Choro",
     "tom": "Am",
     "bpm": 112
+  },
+  {
+    "slug": "ha-nos-olhos-teus-paisagem-linda",
+    "titulo": "Há nos olhos teus paisagem linda",
+    "compositor": "Jacob do Bandolim",
+    "genero": "Valsa",
+    "tom": "D",
+    "bpm": 144,
+    "tags": [
+      "SongBook Jacob"
+    ]
   },
   {
     "slug": "harmonia-selvagem",
