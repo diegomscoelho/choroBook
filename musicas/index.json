@@ -3406,6 +3406,17 @@
     "bpm": 66
   },
   {
+    "slug": "sereno",
+    "titulo": "Sereno",
+    "compositor": "Jacob do Bandolim",
+    "genero": "Choro",
+    "tom": "Am",
+    "bpm": 48,
+    "tags": [
+      "SongBook Jacob"
+    ]
+  },
+  {
     "slug": "seresteiro",
     "titulo": "Seresteiro",
     "compositor": "Benedito Lacerda e Oduvaldo Lacerda",
