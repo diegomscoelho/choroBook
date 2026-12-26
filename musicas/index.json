@@ -3186,6 +3186,17 @@
     "bpm": 92
   },
   {
+    "slug": "sai-do-caminho",
+    "titulo": "Sai do caminho",
+    "compositor": "Jacob do Bandolim",
+    "genero": "Frevo",
+    "tom": "F",
+    "bpm": 144,
+    "tags": [
+      "SongBook Jacob"
+    ]
+  },
+  {
     "slug": "saliente",
     "titulo": "Saliente",
     "compositor": "Jacob do Bandolim",
