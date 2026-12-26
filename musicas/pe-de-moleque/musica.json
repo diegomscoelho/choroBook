@@ -7,5 +7,21 @@
   "bpm": 96,
   "notas": [
     "**Leitura:** no compasso 2 o livro escreve dó# no baixo sob a cifra C°; aqui toca dó natural, como no compasso 16."
+  ],
+  "versao": "Songbook Choro, vol. 2",
+  "tags": [
+    "SongBook Jacob"
+  ],
+  "variacoes": [
+    {
+      "id": "caderno-jacob",
+      "nome": "Caderno de Jacob, vol. 1",
+      "pautas": [
+        "melodia",
+        "cifra"
+      ],
+      "fonte": "Caderno de Composições de Jacob do Bandolim, vol. 1, p. 98–99",
+      "bpm": 116
+    }
   ]
 }

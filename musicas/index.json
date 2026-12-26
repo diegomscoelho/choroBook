@@ -2488,7 +2488,10 @@
     "compositor": "Jacob do Bandolim",
     "genero": "Choro",
     "tom": "A",
-    "bpm": 96
+    "bpm": 96,
+    "tags": [
+      "SongBook Jacob"
+    ]
   },
   {
     "slug": "pedacinhos-do-ceu",
@@ -2579,6 +2582,28 @@
     "bpm": 144
   },
   {
+    "slug": "preciosa",
+    "titulo": "Preciosa",
+    "compositor": "Jacob do Bandolim",
+    "genero": "Valsa",
+    "tom": "Em",
+    "bpm": 100,
+    "tags": [
+      "SongBook Jacob"
+    ]
+  },
+  {
+    "slug": "primavera",
+    "titulo": "Primavera",
+    "compositor": "Jacob do Bandolim",
+    "genero": "Choro",
+    "tom": "Dm",
+    "bpm": 92,
+    "tags": [
+      "SongBook Jacob"
+    ]
+  },
+  {
     "slug": "primeiro-amor",
     "titulo": "Primeiro amor",
     "compositor": "Patápio Silva",
@@ -2654,7 +2679,10 @@
     "compositor": "Jacob do Bandolim",
     "genero": "Samba-choro",
     "tom": "G",
-    "bpm": 112
+    "bpm": 112,
+    "tags": [
+      "SongBook Jacob"
+    ]
   },
   {
     "slug": "remeleixo",
@@ -2695,6 +2723,17 @@
     "genero": "Valsa",
     "tom": "F",
     "bpm": 96
+  },
+  {
+    "slug": "rua-da-imperatriz",
+    "titulo": "Rua da Imperatriz",
+    "compositor": "Jacob do Bandolim",
+    "genero": "Frevo",
+    "tom": "Am",
+    "bpm": 132,
+    "tags": [
+      "SongBook Jacob"
+    ]
   },
   {
     "slug": "ruth",

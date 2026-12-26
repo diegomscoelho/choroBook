@@ -1,0 +1,103 @@
+# Variação: Caderno de Composições de Jacob do Bandolim, vol. 1. Forma própria, compassos do caderno + 100; o formato está explicado em js/gravura.js
+desdobra: sim
+armadura: 101=1
+abre: 109 143
+fecha: 138 172
+casa1: 139-140 173-174
+casa2: 141-142 175-176
+letras: 109=A 143=B
+segno: 109
+paracoda: 136
+coda: 177
+fim: 101
+textos: 176=D.S._al_Coda
+ordem: Intro 101-108 | A 109-140 | A 109-138 141-142 | B 143-174 | B 143-172 175-176 | A 109-136 | Coda 177-188
+
+101=1 | E5+G5+C6h | | C
+102=1 | C#5+E5+A#5h | | C#°
+103=1 | D5+G5+B5q C5+F5+A5q | | G F7
+104=1 | B4+E5+G#5h | | E7
+105=1 | A4+C#5+G5h | | A7
+106=1 | A4+C5+F#5h | | D7
+107=1 | B4+D5+G5e re rq | | G
+108=1 | R | | D7(#5)
+109=1 | rs D5s B4s A4s G4s A4s B4s D5s~ | | G
+110=1 | D5s B4e A4s G4s A4s B4s Eb4s~ | | G
+111=1 | Eb4q rs B4e A4s~ | | Cm6/Eb
+112=1 | A4h | | Cm6
+113=1 | rs D5s B4s A4s G4s A4s B4s D5s~ | | G
+114=1 | D5s B4e A4s G4s A4s B4s Eb4s~ | | G
+115=1 | Eb4q rs B4e A4s~ | | Cm6
+116=1 | A4h | | Cm6
+117=1 | rs G4s A4s A#4s B4s D5s B4s A4s~ | | G/F
+118=1 | A4e. G4s~ G4q | | G7/B
+119=1 | rs G4s A4s A#4s B4s E5s B4s A4s~ | | C
+120=1 | A4e. G4s~ G4q | | C
+121=1 | rs A4s B4s C5s C#5s E5s C#5s B4s~ | | A7/C#
+122=1 | B4s A4e B4s C#5s B4s A4s C5s~ | | A/G
+123=1 | C5q rs D5s C5s B4s | | D7/F#
+124=1 | A#4s D5e D4s~ D4q | | D7(#5)
+125=1 | rs D5s B4s A4s G4s A4s B4s D5s~ | | G
+126=1 | D5s B4e A4s G4s A4s B4s Eb4s~ | | G
+127=1 | Eb4q rs B4e A4s~ | | Cm6
+128=1 | A4h | | Cm6
+129=1 | rs D5s B4s A4s G4s A4s B4s D5s~ | | G
+130=1 | D5s A4s G4s D#5s~ D#5s A4s G4s E5s~ | | G G7(#5)
+131=1 | E5h~ | | C
+132=1 | E5h | | E7/G#
+133=1 | rs E5e E5s E5s D#5s E5s F#5s~ | | Am
+134=1 | F#5e. E5s~ E5q | | Bb°
+135=1 | rs D5e D5s D5s C#5s D5s E5s~ | | G/B
+136=1 | E5e. D5s~ D5q | | E7 E/D
+137=1 | rs C5e C5s C5s D#4s E4s B4s~ | | Am/C Am
+138=1 | B4e. D5s~ D5s B4e G4s~ | | D7/F# D7
+139=1 | G4h | | G
+140=1 | R | | D7
+141=1 | G4h | | G
+142=1 | rs B4e B4s B4s A#4s B4s C5s~ | | G
+143=1 | C5s D#4e D#4s D#4s C##4s D#4s C5s~ | | B7/D#
+144=1 | C5s D#4e D#4s D#4s C##4s D#4s C5s~ | | B7/F#
+145=1 | C5e. B4s~ B4q | | Em/G
+146=1 | rs E5e E5s E5s D#5s E5s F5s~ | | Em/B
+147=1 | F5s G#4e G#4s G#4s F##4s G#4s F5s~ | | E7/G#
+148=1 | F5s G#4e G#4s G#4s F##4s G#4s F5s~ | | E7/B
+149=1 | F5e. E5s~ E5q | | Am/C
+150=1 | rs A4e B4s C5s B4s A4s F#5s~ | | Am/E
+151=1 | F#5s E5e C5s A4s G#4s A4s F#5s~ | | Am6/C
+152=1 | F#5s E5e C5s A4s G#4s A4s F#5s~ | | Am6 F#m7(b5)
+153=1 | F#5s E5e B4s G4s F#4s G4s F#5s~ | | Em/G
+154=1 | F#5s E5e B4s G4s F#4s E#4s F#4s~ | | Em/G
+155=1 | F#4q A#4s B4s C5s C#5s | | F#7
+156=1 | G5e. F#5s~ F#5s C5s C#5s E5s~ | | F#7
+157=1 | E5s D#5e D#5s D#5s E5s F#5s C5s | | B7/D#
+158=1 | rs B4e B4s B4s A#4s B4s C5s~ | | B7
+159=1 | C5s D#4e D#4s D#4s C##4s D#4s C5s~ | | B7/D#
+160=1 | C5s D#4e D#4s D#4s C##4s D#4s C5s~ | | B7/F#
+161=1 | C5s E4s G4s C5s B4q | | Em/G
+162=1 | rs E5e E5s E5s D#5s E5s F5s~ | | Em/B
+163=1 | F5s G#4e G#4s G#4s F##4s G#4s F5s~ | | E7/G#
+164=1 | F5s G#4e G#4s G#4s F##4s G#4s F5s~ | | E7/B
+165=1 | F5s A4s C5s F5s E5q | | Am/C
+166=1 | rs A4e B4s C5s B4s A4s F#5s~ | | Am/E
+167=1 | F#5s E5e C5s A4s G#4s A4s F#5s~ | | Am6/C
+168=1 | F#5s E5e C5s A4s G#4s A4s F#5s~ | | Am6 F#m7(b5)
+169=1 | F#5s E5e B4s G4s F#4s G4s F#5s~ | | Em/G
+170=1 | F#5s E5e B4s G4s F#4s E#4s G4s~ | | Em Em/D
+171=1 | G4s C#4e C#4s C#4s B#3s C#4s G4s~ | | F#7/C#
+172=1 | G4s C4e C4s C4s B3s C4s F#4s~ | | Am6/C B7
+173=1 | F#4e. E4s~ E4q | | Em
+174=1 | rs B4e B4s B4s A#4s B4s C5s~ | | Em
+175=1 | F#4e. E4s~ E4q | | Em
+176=1 | R | | D7
+177=1 | rs C5e C5s C5s B4s C5s D5s~ | | Am/C
+178=1 | D5e. C5s~ C5q | | D7/F#
+179=1 | rs B4e B4s B4s A#4s B4s C5s~ | | Dm6/F
+180=1 | C5s D4s F4s C5s B4q | | E7 E/D
+181=1 | rs A4e A4s A4s G#4s A4s F#5s~ | | Am/C
+182=1 | F#5s E5e E5s E5s D#5s E5s A5s~ | | C#°
+183=1 | A5s G5e G5s G5s F#5s G5s C6s~ | | G/D
+184=1 | C6q~ C6s B5e E5s~ | | E7 E7/G#
+185=1 | E5q rs F#5s G5s G#5s | | Am
+186=1 | A5q rs C#5s D5s G5s~ | | D7/F# D7
+187=1 | G5s A#4s B4s D5s~ D5s F#4s G4s B4s~ | | G
+188=1 | B4s C#4s D4s G4s G3q | | G

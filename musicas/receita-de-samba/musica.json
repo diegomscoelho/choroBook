@@ -4,5 +4,24 @@
   "genero": "Samba-choro",
   "fonte": "Songbook Choro, vol. 1, p. 202–203",
   "tom": "G",
-  "bpm": 112
+  "bpm": 112,
+  "versao": "Songbook Choro, vol. 1",
+  "tags": [
+    "SongBook Jacob"
+  ],
+  "variacoes": [
+    {
+      "id": "caderno-jacob",
+      "nome": "Caderno de Jacob, vol. 1",
+      "pautas": [
+        "melodia",
+        "cifra"
+      ],
+      "fonte": "Caderno de Composições de Jacob do Bandolim, vol. 1, p. 104–105",
+      "bpm": 106,
+      "notas": [
+        "Esta versão tem forma própria: escolha melodia e cifra juntas."
+      ]
+    }
+  ]
 }
