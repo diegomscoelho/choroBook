@@ -1,0 +1,28 @@
+# Variação: Caderno de Composições de Jacob do Bandolim, vol. 1. Só o que muda em relação à base; o formato está explicado em js/gravura.js
+
+1 | re C5s E5s A4e C5s E5s
+2 | G4e C5s E5s A4e C5s E5s
+3 | G4e B4s F5s A4e B4s F5s
+4 | G4e B4s F5s A4e B4s F5s
+9 | re C5s E5s A4e C5s E5s
+10 | G4e C5s E5s A4e C5s E5s
+11 | G4e B4s F5s A4e B4s F5s
+12 | G4e B4s F5s A4e B4s F5s
+18 |  | | G
+19 |  | | G7 G/F
+20 |  | | C/E Am
+21 |  | | D7 D/C
+22 |  | | G7/B
+23 |  | | G7 G/F
+24 |  | | C/E Am
+26 |  | | G7
+36 |  | | G7 G/F
+37 |  | | C/E Am
+38 |  | | D7 D/C
+39 |  | | G7/B
+40 |  | | G7 G/F
+41 |  | | C/E Am
+52 | G4e C5s E5s A4e C5s E5s
+53 | G4e C5s E5s A4e C5s E5s
+54 | G4e B4s F5s A4e B4s F5s
+55 | G4e B4s F5s A4e B4s F5s

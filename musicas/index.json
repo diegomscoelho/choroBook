@@ -1614,6 +1614,17 @@
     "bpm": 132
   },
   {
+    "slug": "foi-numa-festa",
+    "titulo": "Foi numa festa",
+    "compositor": "Jacob do Bandolim",
+    "genero": "Samba-canção",
+    "tom": "D",
+    "bpm": 54,
+    "tags": [
+      "SongBook Jacob"
+    ]
+  },
+  {
     "slug": "forro-de-gala",
     "titulo": "Forró de gala",
     "compositor": "Jacob do Bandolim",
@@ -1675,7 +1686,10 @@
     "compositor": "Jacob do Bandolim",
     "genero": "Choro",
     "tom": "F",
-    "bpm": 92
+    "bpm": 92,
+    "tags": [
+      "SongBook Jacob"
+    ]
   },
   {
     "slug": "grauna",
@@ -1702,12 +1716,34 @@
     "bpm": 96
   },
   {
+    "slug": "helena",
+    "titulo": "Helena",
+    "compositor": "Jacob do Bandolim",
+    "genero": "Valsa",
+    "tom": "G",
+    "bpm": 92,
+    "tags": [
+      "SongBook Jacob"
+    ]
+  },
+  {
     "slug": "homenagem-a-velha-guarda",
     "titulo": "Homenagem à Velha Guarda",
     "compositor": "Sivuca e Paulo César Pinheiro",
     "genero": "Choro",
     "tom": "F",
     "bpm": 84
+  },
+  {
+    "slug": "horas-vagas",
+    "titulo": "Horas vagas",
+    "compositor": "Jacob do Bandolim",
+    "genero": "Choro",
+    "tom": "Dm",
+    "bpm": 68,
+    "tags": [
+      "SongBook Jacob"
+    ]
   },
   {
     "slug": "iara",
