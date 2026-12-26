@@ -3051,6 +3051,17 @@
     "bpm": 96
   },
   {
+    "slug": "quebrando-galho",
+    "titulo": "Quebrando galho",
+    "compositor": "Jacob do Bandolim",
+    "genero": "Choro",
+    "tom": "Cm",
+    "bpm": 108,
+    "tags": [
+      "SongBook Jacob"
+    ]
+  },
+  {
     "slug": "queixumes",
     "titulo": "Queixumes",
     "compositor": "Avena de Castro",
