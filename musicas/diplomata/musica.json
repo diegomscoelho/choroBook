@@ -4,5 +4,19 @@
   "genero": "Choro",
   "fonte": "Partitura publicada no MuseScore (musescore.com)",
   "tom": "Gm",
-  "bpm": 80
+  "bpm": 80,
+  "variacoes": [
+    {
+      "id": "penezzi",
+      "nome": "Alessandro Penezzi",
+      "pautas": [
+        "baixo"
+      ],
+      "fonte": "Arranjo de Alessandro Penezzi para violão de 7 cordas",
+      "notas": [
+        "**Só 7 cordas:** melodia e cifra continuam as da versão base; as cifras do arranjo diferem em alguns compassos.",
+        "**Introdução:** o arranjo não a traz; os compassos 1 e 2 ficam sem baixaria."
+      ]
+    }
+  ]
 }

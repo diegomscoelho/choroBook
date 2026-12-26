@@ -1,0 +1,37 @@
+# 7 cordas do arranjo de Alessandro Penezzi: compasso | melodia | baixo | cifra, na numeração da base
+0 | | rs D2s E2s F#2s
+3 | | G2q G2q
+4 | | F#2q rs Bb2s A2s G2s
+5 | | F#2q A2q
+6 | | G2q rs D2s G2s F#2s
+7 | | F2q F2q
+8 | | E2q C2s E2s G2s Bb2s
+9 | | A2q F2q
+10 | | Bb2s rs re rs D2s E2s F#2s
+11 | | G2q G2q
+12 | | F#2q rs D2s E2s F2s
+13 | | F#2q F#2q
+14 | | G2s Bb2s D3s G3s F3s D3s B2s G2s
+15 | | C2q F2s G2s A2s F2s
+16 | | Bb2q Eb2s F2s G2s Eb2s
+17 | | Ab2e. G2s F#2e. F#2s
+18 | | G2s A2s Bb2s D3s G3s D2s E2s F#2s
+19 | | rs G2s A2s Bb2s C3s Bb2s A2s G2s
+20 | | F2e. F2s A2e. Bb2s
+21 | | rs D3s Eb3s D3s C3s Bb2s A2s G2s
+22 | | F#2q A2e. G2s
+23 | | G2q Bb2s A2s G2s F2s
+24 | | Eb2q Gb2e. F2s
+25 | | rs F2s G2s A2s Bb2s A2s G2s F2s
+26 | | E2s rs re rs C2s D2s E2s
+27 | | F2s rs re rs F2s G2s G#2s
+28 | | A2q F2e. Bb2s
+29 | | rs D3s Eb3s D3s C3s Bb2s A2s G2s
+30 | | F#2q A2e. G2s~
+31 | | G2q Bb2s A2s G2s F2s
+32 | | Eb2q rs G2s F2s Eb2s
+33 | | D2q G2s F2s Eb2s D2s
+34 | | C2q F2e. F2s
+35 | | Bb2s D3s Eb3s D3s C3s Bb2s A2s G2s
+36 | | rs C#3s D3s Eb3s D3s C3s Bb2s A2s
+37 | | G2s A2s Bb2s D3s G3s rs re
