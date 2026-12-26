@@ -1953,7 +1953,10 @@
     "compositor": "Jacob do Bandolim",
     "genero": "Choro",
     "tom": "D",
-    "bpm": 120
+    "bpm": 120,
+    "tags": [
+      "SongBook Jacob"
+    ]
   },
   {
     "slug": "impressoes-do-choro",
