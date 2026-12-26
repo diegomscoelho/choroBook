@@ -3124,6 +3124,17 @@
     "bpm": 112
   },
   {
+    "slug": "reminiscencias",
+    "titulo": "Reminiscências",
+    "compositor": "Jacob do Bandolim",
+    "genero": "Choro",
+    "tom": "Am",
+    "bpm": 96,
+    "tags": [
+      "SongBook Jacob"
+    ]
+  },
+  {
     "slug": "revendo-o-passado",
     "titulo": "Revendo o passado",
     "compositor": "Freire Júnior",
