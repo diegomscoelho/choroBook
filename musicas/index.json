@@ -2339,6 +2339,17 @@
     ]
   },
   {
+    "slug": "mexidinha",
+    "titulo": "Mexidinha",
+    "compositor": "Jacob do Bandolim",
+    "genero": "Polca",
+    "tom": "F",
+    "bpm": 132,
+    "tags": [
+      "SongBook Jacob"
+    ]
+  },
+  {
     "slug": "migalhas-de-amor",
     "titulo": "Migalhas de amor",
     "compositor": "Jacob do Bandolim",
