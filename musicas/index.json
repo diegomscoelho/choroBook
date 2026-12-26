@@ -999,6 +999,14 @@
     ]
   },
   {
+    "slug": "choro-e-companhia",
+    "titulo": "Choro e companhia",
+    "compositor": "Carlos Zens",
+    "genero": "Choro",
+    "tom": "Gm",
+    "bpm": 66
+  },
+  {
     "slug": "choro-negro",
     "titulo": "Choro negro",
     "compositor": "Paulinho da Viola e Fernando Costa",
