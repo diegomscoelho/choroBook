@@ -3849,6 +3849,17 @@
     ]
   },
   {
+    "slug": "vidinha-boa",
+    "titulo": "Vidinha boa",
+    "compositor": "Jacob do Bandolim",
+    "genero": "Mazurca",
+    "tom": "G",
+    "bpm": 200,
+    "tags": [
+      "SongBook Jacob"
+    ]
+  },
+  {
     "slug": "visitando-recife",
     "titulo": "Visitando Recife",
     "compositor": "Canhoto da Paraíba",

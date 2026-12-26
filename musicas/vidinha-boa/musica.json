@@ -1,0 +1,15 @@
+{
+  "titulo": "Vidinha boa",
+  "compositor": "Jacob do Bandolim",
+  "genero": "Mazurca",
+  "fonte": "Caderno de Composições de Jacob do Bandolim, vol. 2, p. 126–127",
+  "tom": "G",
+  "bpm": 200,
+  "tags": [
+    "SongBook Jacob"
+  ],
+  "notas": [
+    "Os pares de colcheias são tocados com suingue (semínima + colcheia em quiáltera), como pede o livro.",
+    "O livro marca semínima pontuada ≈ 200, o que parece alto demais; aqui ficou 200 na semínima."
+  ]
+}
