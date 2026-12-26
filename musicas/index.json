@@ -2942,6 +2942,17 @@
     "bpm": 84
   },
   {
+    "slug": "por-que-sonhar",
+    "titulo": "Por que sonhar?",
+    "compositor": "Jacob do Bandolim",
+    "genero": "Choro",
+    "tom": "F",
+    "bpm": 56,
+    "tags": [
+      "SongBook Jacob"
+    ]
+  },
+  {
     "slug": "pra-dois-amores",
     "titulo": "Pra dois amores",
     "compositor": "Dininho e Celsinho Silva",
