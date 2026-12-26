@@ -2122,6 +2122,17 @@
     "bpm": 92
   },
   {
+    "slug": "luar-no-arpoador",
+    "titulo": "Luar no Arpoador",
+    "compositor": "Jacob do Bandolim",
+    "genero": "Valsa",
+    "tom": "G",
+    "bpm": 120,
+    "tags": [
+      "SongBook Jacob"
+    ]
+  },
+  {
     "slug": "lydia",
     "titulo": "Lydia",
     "compositor": "Anacleto de Medeiros",
