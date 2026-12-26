@@ -40,9 +40,9 @@ ordem: A 0-16 | B 17-32 | B 17-31 33-34 | C 35-58 | C 35-56 59 | B 17-31 | Coda 
 25 | D5s B4e D5s F5e E5e | / | E7/B
 26 | rq rs A4s C#5s E5s | / | Am/C
 27 | G5s E5e G5s Bb5e A5e | / | A7/C#
-28 | rq re F5e+A5e | / | Dm
-29 | re D5e+F5e re C5e+E5e | / | Bm7(b5)
-30 | re E4e+C5e re B4e~ | / | Am
+28 | rq re F5+A5e | / | Dm
+29 | re D5+F5e re C5+E5e | / | Bm7(b5)
+30 | re E4+C5e re B4e~ | / | Am
 31 | B4s G#4e A4s B4s C5s A4e~ | / | E7
 32 | A4q rs E4s G#4s B4s | / | Am
 33 | A4q rs C5e B4s | / | Am
@@ -52,16 +52,16 @@ ordem: A 0-16 | B 17-32 | B 17-31 33-34 | C 35-58 | C 35-56 59 | B 17-31 | Coda 
 37 | A4q E4e A4e | / | Am
 38 | C5e E5e D5e B4e~ | / | Am
 39 | B4q G#4e B4e | / | E7/B
-40 | D5e F5e E5e E4e+C5e~ | / | E7/B
-41 | E4q+C5q A4e C5e | / | Am
-42 | C5e+E5e A5e G5e D5e+B5e~ | / | Am
-43 | D5h+B5h | / | G7
+40 | D5e F5e E5e E4+C5e~ | / | E7/B
+41 | E4+C5q A4e C5e | / | Am
+42 | C5+E5e A5e G5e D5+B5e~ | / | Am
+43 | D5+B5h | / | G7
 44 | rs A5e G5s F5s E5e D5s | / | G7
 45 | C5e A5e re G5e | / | C
 46 | re E5e rs C5s B4s A4s | / | C
 47 | G4e G5e re F5e | / | G7
 48 | re D5e rs B4s A4s G4s | / | G7
-49 | E4e+C5e re rs E4e E4s | / | C
+49 | E4+C5e re rs E4e E4s | / | C
 50 | G#4s G#4e G#4s B4e C5e~ | / | E7
 51 | C5s G#4s A4s B4s C5q | / | Am
 52 | rs B4s C5s D5s E5e re | / | Am
