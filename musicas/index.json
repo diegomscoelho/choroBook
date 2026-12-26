@@ -1267,7 +1267,10 @@
     "compositor": "Jacob do Bandolim",
     "genero": "Choro",
     "tom": "G",
-    "bpm": 132
+    "bpm": 132,
+    "tags": [
+      "SongBook Jacob"
+    ]
   },
   {
     "slug": "dialogando",
@@ -1630,7 +1633,10 @@
     "compositor": "Jacob do Bandolim",
     "genero": "Baião",
     "tom": "C",
-    "bpm": 112
+    "bpm": 112,
+    "tags": [
+      "SongBook Jacob"
+    ]
   },
   {
     "slug": "gadu-namorando",
@@ -2285,7 +2291,10 @@
     "compositor": "Jacob do Bandolim",
     "genero": "Choro",
     "tom": "G",
-    "bpm": 96
+    "bpm": 96,
+    "tags": [
+      "SongBook Jacob"
+    ]
   },
   {
     "slug": "num-bate-papo",
