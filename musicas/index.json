@@ -3306,6 +3306,17 @@
     "bpm": 88
   },
   {
+    "slug": "saudade",
+    "titulo": "Saudade",
+    "compositor": "Jacob do Bandolim",
+    "genero": "Samba-canção",
+    "tom": "Dm",
+    "bpm": 68,
+    "tags": [
+      "SongBook Jacob"
+    ]
+  },
+  {
     "slug": "saxofone-por-que-choras",
     "titulo": "Saxofone, por que choras?",
     "compositor": "Ratinho",
