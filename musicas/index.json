@@ -2532,6 +2532,17 @@
     "bpm": 116
   },
   {
+    "slug": "meu-sonhar",
+    "titulo": "Meu sonhar",
+    "compositor": "Anacleto de Medeiros",
+    "genero": "Choro",
+    "tags": [
+      "JP2L"
+    ],
+    "tom": "D",
+    "bpm": 84
+  },
+  {
     "slug": "meu-sonho",
     "titulo": "Meu sonho",
     "compositor": "Cristóvão Bastos e Jorginho do Pandeiro",
@@ -2592,6 +2603,17 @@
     ]
   },
   {
+    "slug": "mimosa-carramona",
+    "titulo": "Mimosa",
+    "compositor": "Carramona",
+    "genero": "Choro",
+    "tags": [
+      "JP2L"
+    ],
+    "tom": "Dm",
+    "bpm": 84
+  },
+  {
     "slug": "mimosa-valsa",
     "titulo": "Mimosa (valsa)",
     "compositor": "Jacob do Bandolim",
@@ -2612,6 +2634,17 @@
     "tags": [
       "SongBook Jacob"
     ]
+  },
+  {
+    "slug": "mineira",
+    "titulo": "Mineira",
+    "compositor": "Mário Álvares",
+    "genero": "Choro",
+    "tags": [
+      "JP2L"
+    ],
+    "tom": "F",
+    "bpm": 84
   },
   {
     "slug": "minha-flauta-de-prata",
@@ -2708,6 +2741,17 @@
     "bpm": 88
   },
   {
+    "slug": "nao-chores",
+    "titulo": "Não chores",
+    "compositor": "Pedro Galdino",
+    "genero": "Choro",
+    "tags": [
+      "JP2L"
+    ],
+    "tom": "F",
+    "bpm": 84
+  },
+  {
     "slug": "nao-gostei-de-seus-modos",
     "titulo": "Não gostei de seus modos",
     "compositor": "Moleque Diabo",
@@ -2730,6 +2774,28 @@
     "genero": "Choro",
     "tom": "Dm",
     "bpm": 92
+  },
+  {
+    "slug": "nao-quero-mais-saber-dela",
+    "titulo": "Não quero mais saber dela!",
+    "compositor": "Sinhô",
+    "genero": "Samba",
+    "tags": [
+      "JP2L"
+    ],
+    "tom": "C",
+    "bpm": 92
+  },
+  {
+    "slug": "nao-venhas-assim",
+    "titulo": "Não venhas assim",
+    "compositor": "Mário Álvares",
+    "genero": "Choro",
+    "tags": [
+      "JP2L"
+    ],
+    "tom": "C",
+    "bpm": 84
   },
   {
     "slug": "naquele-tempo",
@@ -2756,6 +2822,39 @@
     "compositor": "Joubert de Carvalho",
     "genero": "Choro",
     "tom": "Cm",
+    "bpm": 84
+  },
+  {
+    "slug": "nene",
+    "titulo": "Nenê",
+    "compositor": "Ernesto Nazareth",
+    "genero": "Tango brasileiro",
+    "tags": [
+      "JP2L"
+    ],
+    "tom": "D",
+    "bpm": 84
+  },
+  {
+    "slug": "nenenzinha-e-catitinha",
+    "titulo": "Nenenzinha e Catitinha",
+    "compositor": "Anacleto de Medeiros",
+    "genero": "Choro",
+    "tags": [
+      "JP2L"
+    ],
+    "tom": "C",
+    "bpm": 84
+  },
+  {
+    "slug": "nhanhan",
+    "titulo": "Nhanhan",
+    "compositor": "Abdon Milanez",
+    "genero": "Choro",
+    "tags": [
+      "JP2L"
+    ],
+    "tom": "G",
     "bpm": 84
   },
   {
@@ -2938,6 +3037,17 @@
     "bpm": 104
   },
   {
+    "slug": "ora-vejam-so",
+    "titulo": "Ora vejam só",
+    "compositor": "Sinhô",
+    "genero": "Samba",
+    "tags": [
+      "JP2L"
+    ],
+    "tom": "C",
+    "bpm": 92
+  },
+  {
     "slug": "orgulhoso",
     "titulo": "Orgulhoso",
     "compositor": "Jacob do Bandolim",
@@ -2966,6 +3076,17 @@
     "antigos": [
       "os-oito-batutas-2"
     ]
+  },
+  {
+    "slug": "os-passinhos-dela",
+    "titulo": "Os passinhos dela",
+    "compositor": "Galdino Barreto",
+    "genero": "Choro",
+    "tags": [
+      "JP2L"
+    ],
+    "tom": "C",
+    "bpm": 84
   },
   {
     "slug": "os-tres-choroes",
@@ -3020,6 +3141,17 @@
     "genero": "Samba-choro",
     "tom": "C",
     "bpm": 120
+  },
+  {
+    "slug": "parasita",
+    "titulo": "Parasita",
+    "compositor": "Pedro Galdino",
+    "genero": "Choro",
+    "tags": [
+      "JP2L"
+    ],
+    "tom": "C",
+    "bpm": 84
   },
   {
     "slug": "paraty-dancante",
@@ -3103,6 +3235,17 @@
     ]
   },
   {
+    "slug": "pequerrucha",
+    "titulo": "Pequerrucha",
+    "compositor": "Mário Álvares",
+    "genero": "Choro",
+    "tags": [
+      "JP2L"
+    ],
+    "tom": "Dm",
+    "bpm": 84
+  },
+  {
     "slug": "perfume-de-radames",
     "titulo": "Perfume de Radamés",
     "compositor": "Guinga",
@@ -3154,11 +3297,55 @@
     "bpm": 88
   },
   {
+    "slug": "pisa-devagar",
+    "titulo": "Pisa devagar",
+    "compositor": "Galdino Barreto",
+    "genero": "Choro",
+    "tags": [
+      "JP2L"
+    ],
+    "tom": "Am",
+    "bpm": 84
+  },
+  {
     "slug": "pitoresco",
     "titulo": "Pitoresco",
     "compositor": "Guio de Morais",
     "genero": "Choro",
     "tom": "F",
+    "bpm": 84
+  },
+  {
+    "slug": "polca-em-do-maior",
+    "titulo": "Polca em Dó maior",
+    "compositor": "Mário Álvares",
+    "genero": "Polca",
+    "tags": [
+      "JP2L"
+    ],
+    "tom": "C",
+    "bpm": 84
+  },
+  {
+    "slug": "polca-em-sol-maior",
+    "titulo": "Polca em Sol maior",
+    "compositor": "Pedro Galdino",
+    "genero": "Polca",
+    "tags": [
+      "JP2L"
+    ],
+    "tom": "G",
+    "bpm": 84
+  },
+  {
+    "slug": "polca-n-2",
+    "titulo": "Polca nº 2",
+    "compositor": "Viriato Figueira da Silva",
+    "genero": "Polca",
+    "tags": [
+      "JP2L"
+    ],
+    "tom": "C",
     "bpm": 84
   },
   {
@@ -3211,6 +3398,17 @@
     ]
   },
   {
+    "slug": "pressurosa",
+    "titulo": "Pressurosa",
+    "compositor": "Pedro Galdino",
+    "genero": "Choro",
+    "tags": [
+      "JP2L"
+    ],
+    "tom": "F",
+    "bpm": 84
+  },
+  {
     "slug": "primas-e-bordoes",
     "titulo": "Primas e bordões",
     "compositor": "Jacob do Bandolim",
@@ -3250,6 +3448,17 @@
     "antigos": [
       "proezas-de-solon-2"
     ]
+  },
+  {
+    "slug": "puladora",
+    "titulo": "Puladora",
+    "compositor": "Joaquim A. Callado",
+    "genero": "Choro",
+    "tags": [
+      "JP2L"
+    ],
+    "tom": "D",
+    "bpm": 84
   },
   {
     "slug": "qualquer-coisa",
@@ -3369,6 +3578,17 @@
     "genero": "Maxixe",
     "tom": "Dm",
     "bpm": 104
+  },
+  {
+    "slug": "risonha",
+    "titulo": "Risonha",
+    "compositor": "Pedro Galdino",
+    "genero": "Choro",
+    "tags": [
+      "JP2L"
+    ],
+    "tom": "G",
+    "bpm": 84
   },
   {
     "slug": "rosa",

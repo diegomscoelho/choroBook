@@ -1,0 +1,17 @@
+{
+  "titulo": "Nenê",
+  "compositor": "Ernesto Nazareth",
+  "genero": "Tango brasileiro",
+  "fonte": "Partitura de JP2L (Jean Pascal Leriche-Lafaurie), Doce de Choro: http://docedechoroa.e-monsite.com/medias/files/nene-en1.jpg",
+  "versao": "JP2L",
+  "tags": [
+    "JP2L"
+  ],
+  "tom": "D",
+  "bpm": 84,
+  "notas": [
+    "**Andamento:** a partitura não traz; este é uma sugestão.",
+    "**D.S.:** a partitura pede D.S. ao Fim sem marcar o sinal; aqui ele fica no compasso 1.",
+    "**Compassos 71 e 79:** a primeira nota está como na partitura (Fá bemol grave, sobre o acorde de Ab)."
+  ]
+}

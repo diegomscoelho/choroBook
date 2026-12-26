@@ -1,0 +1,58 @@
+# Transcrição: o formato está explicado em js/gravura.js
+armadura: 0=0 28=3
+abre: 1 18 28
+fecha: 16 25 43
+dupla: 15 26
+casa1: 16 25
+casa2: 17 26
+letras: 1=A 18=B 28=C
+segno: 1
+paracoda: 15
+coda: 27
+textos: 16=Fim 26=D.S._al_Coda 43=D.S._ao_Fim
+ordem: A 0-16 | A 1-15 17 | B 18-25 | B 18-24 26 | A 1-15 27 | C 28-43 | C 28-43 | A 1-16
+
+0 | rq rs E4s F#4s G#4s | - | -
+1 | A4s G#4s A4s C5s B4s A#4s B4s F5s | / | Am E7/B
+2 | E5s E5s G#4s A4s Bb4s A4s G#4s A4s | / | Am/C A7/C#
+3 | D5s C#5s D5s F5s E5s D#5s E5s A5s | / | Dm A7
+4 | A5q~ A5s A5s G#5s A5s | / | Dm/F
+5 | B5s A5s G5s F5s E5s D5s C5s B4s | / | Dm6 E7
+6 | C5e C5e~ C5s A4s B4s C5s | / | Am
+7 | B4s F#4s B4s F#4s B4s C5s B4s A4s | / | B7 F7
+8 | G#4q~ G#4s E4s F#4s G#4s | / | E7
+9 | =1 | / | Am E7
+10 | =2 | / | Am A7
+11 | =3 | / | Dm A7
+12 | =4 | / | Dm
+13 | =5 | / | Dm6 E7
+14 | F5e F5s E5s D5s C5s B4s A4s | / | Am F7(b5)
+15 | G#4s A#4s B4s D5s C5e B4e | / | E7
+16 | A4q~ A4s E4s F#4s G#4s | / | Am
+17 | A4q~ A4s E5s D#5s E5s | / | Am
+18 | F5e B4e~ B4s E5s D#5s E5s | / | Bm7(b5) E7
+19 | F5e E5e~ E5s E5s D#5s E5s | / | Am
+20 | F5s E5s D#5s E5s F5s E5s D#5s E5s | / | Gm6 A7
+21 | F5s E5e E5s F5s E5s D5s C#5s | / | Dm
+22 | E5s D5s C#5s D5s A5e A5e | / | Bm7(b5)
+23 | A5s G5s F5s E5s D5s C5s B4s A4s | / | Am F7(b5)
+24 | =15 | / | E7
+25 | A4q~ A4s E5s D#5s E5s | / | Am
+26 | A4q~ A4s E4s F#4s G#4s | / | Am E7
+27 | A4q~ A4s E4s F#4s G#4s | / | Am E7
+28 | A4s G#4s A4s C#5s B4s A#4s B4s F#5s | / | A6 E7
+29 | E5e E5e~ E5s E5s D#5s E5s | / | A
+30 | F#5s E5s D5s C#5s B4s A#4s D5s C#5s | / | C#m7(b5) F#7
+31 | F#4q~ F#4s F#4s G#4s A#4s | / | Bm
+32 | B4s A#4s B4s D5s C#5s B#4s C#5s G5s | / | Bm F#7
+33 | F#5e F#5e~ F#5s F#5s E#5s F#5s | / | Bm B7
+34 | G#5s F#5s E5s D5s C#5s B4s A#4s B4s | / | E7
+35 | C5q C#5s E4s F#4s G#4s | / | A° A6@1 E7@1.5
+36 | =28 | / | A6 E7
+37 | =29 | / | A E7
+38 | A5s G#5s F#5s E5s D5s C#5s B4s A#4s | / | A F#7
+39 | B4q~ B4s B4s A#4s B4s | / | Bm
+40 | C5e D#5s F#5s A5s G#5s F#5s G#5s | / | C°
+41 | F#5s E5s D#5s E5s F#5s E5s C#5s A4s | / | A F#m7
+42 | F#4s G#4s A4s A#4s C#5s B4s G#4s E4s | / | B7 E7
+43 | A4e A5e~ A5s E4s F#4s G#4s | / | A E7

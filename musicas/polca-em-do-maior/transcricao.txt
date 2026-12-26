@@ -1,0 +1,82 @@
+# Transcrição: o formato está explicado em js/gravura.js
+armadura: 0=0 52=-1
+abre: 1 18 52
+fecha: 16 49 66
+dupla: 15 17 50
+casa1: 16 49 66
+casa2: 17 50 67
+letras: 1=A 18=B 52=C
+segno: 1
+paracoda: 15
+coda: 51
+textos: 16=Fim 50=D.S._al_Coda 67=D.S._ao_Fim
+ordem: A 0-16 | A 1-15 17 | B 18-49 | B 18-48 50 | A 1-15 51 | C 52-66 | C 52-65 67 | A 1-16
+
+0 | rq G4e A4e | - | -
+1 | B4s B4s B4e A#4e B4e | / | G7/D
+2 | G5q A4e B4e | / | G7
+3 | C5s C5s C5e B4e C5e | / | C
+4 | G5q C5e A4e | / | C/E Cm/Eb
+5 | B4s B4s B4e A4e G4e | / | G7/D
+6 | F4q C5e B4e | / | G7
+7 | A4s A4s A4e G4e F4e | / | C
+8 | E4q G4e A4e | / | C
+9 | =1 | / | G7/D
+10 | =2 | / | G7
+11 | =3 | / | C
+12 | G5q C5e B4e | / | C/E
+13 | C5e B4e C5e D5e | / | F#°
+14 | E5q C#5q | / | C/G A7
+15 | D5q B4q | / | D7 G7
+16 | C5q G4e A4e | / | C
+17 | C5q E5e D5e | / | C
+18 | C5q. B4e | / | Am
+19 | A4q. G4e | / | A7/C#
+20 | F4q. E4e | / | Dm
+21 | D4q D5e C5e | / | Dm/F
+22 | B4q. A4e | / | B7/F#
+23 | G#4q. F4e | / | E7
+24 | E4q. D4e | / | E7/G#
+25 | C4q E5e D5e | / | Am
+26 | =18 | / | Am
+27 | =19 | / | A7/C#
+28 | =20 | / | Dm
+29 | D4e A4s B4s C5s B4s A4s B4s | / | Dm/F
+30 | C5s C5s C5e A4e B4e | / | F7
+31 | C5q B4e A4e | / | B7(b9)/F#
+32 | G#4h~ | / | E7
+33 | G#4q E5e D5e | / | E7/G#
+34 | C#5q. Bb4e | / | A7
+35 | A4q B4e C#5e | / | A7/C#
+36 | D5h~ | / | Dm
+37 | D5q D5e C5e | / | Dm/F
+38 | B4q. A4e | / | G7
+39 | G4q A4e B4e | / | G7/B
+40 | C5h~ | / | C
+41 | C5q C5e B4e | / | C/E
+42 | A4q. B4e | / | Am
+43 | C#5q D5e E5e | / | A/G
+44 | F5h | / | Dm/F
+45 | re F5e E5e D5e | / | Bm7(b5)
+46 | C5e E5e D5e C5e | / | Am/E
+47 | B4e D5e C5e B4e | / | B7/F#
+48 | A5e G5s F5s E5s D5s C5s B4s | / | Am
+49 | A4q E5e D5e | / | Am
+50 | A4q G4e A4e | / | Am
+51 | C5e C5e re C4e | / | C
+52 | Bb4q. F#4e | / | C7/G
+53 | A4e G4e F4e E4e | / | C7
+54 | D4q C4q~ | / | F
+55 | C4q F4e E4e | / | F/A
+56 | D4q G4e A4e | / | Gm/Bb
+57 | Bb4e C5e F5e E5e | / | C7
+58 | D5q C5q | / | Ab° F/A
+59 | rq C5e B4e | / | F F#°
+60 | Bb4q. F#4e | / | C7/G
+61 | =53 | / | C7
+62 | G4q F4e E4e | / | F F/Eb
+63 | F4e E4e F4e G4e | / | Bb/D B°
+64 | A4s A4s A4e F4s F4s F4e | / | F/C D7
+65 | G4s G4s G4e E4s E4s E4e | / | G7 C7
+66 | F4q re C4e | / | F
+67 | F4q G4e A4e | / | F
