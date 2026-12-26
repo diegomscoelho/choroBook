@@ -1894,6 +1894,17 @@
     ]
   },
   {
+    "slug": "heroica",
+    "titulo": "Heróica",
+    "compositor": "Jacob do Bandolim",
+    "genero": "Schottisch",
+    "tom": "Bb",
+    "bpm": 124,
+    "tags": [
+      "SongBook Jacob"
+    ]
+  },
+  {
     "slug": "homenagem-a-velha-guarda",
     "titulo": "Homenagem à Velha Guarda",
     "compositor": "Sivuca e Paulo César Pinheiro",
