@@ -2293,6 +2293,17 @@
     "bpm": 88
   },
   {
+    "slug": "meu-segredo",
+    "titulo": "Meu segredo",
+    "compositor": "Jacob do Bandolim",
+    "genero": "Samba",
+    "tom": "F",
+    "bpm": 66,
+    "tags": [
+      "SongBook Jacob"
+    ]
+  },
+  {
     "slug": "meu-sentimento",
     "titulo": "Meu sentimento",
     "compositor": "Dino e Orlando Silveira",
