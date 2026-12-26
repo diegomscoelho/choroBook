@@ -3686,6 +3686,17 @@
     "bpm": 112
   },
   {
+    "slug": "um-bandolim-na-escola",
+    "titulo": "Um bandolim na escola",
+    "compositor": "Jacob do Bandolim",
+    "genero": "Samba",
+    "tom": "G",
+    "bpm": 126,
+    "tags": [
+      "SongBook Jacob"
+    ]
+  },
+  {
     "slug": "um-chorinho-diferente",
     "titulo": "Um chorinho diferente",
     "compositor": "El Gaúcho e Yvonne Rebello",
