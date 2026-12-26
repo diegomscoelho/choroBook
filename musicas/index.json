@@ -3276,6 +3276,17 @@
     ]
   },
   {
+    "slug": "sapeca-iaia",
+    "titulo": "Sapeca Iaiá",
+    "compositor": "Jacob do Bandolim",
+    "genero": "Choro",
+    "tom": "G",
+    "bpm": 116,
+    "tags": [
+      "SongBook Jacob"
+    ]
+  },
+  {
     "slug": "sarau-para-radames",
     "titulo": "Sarau para Radamés",
     "compositor": "Paulinho da Viola",
