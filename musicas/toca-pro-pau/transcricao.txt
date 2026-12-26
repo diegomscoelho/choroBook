@@ -1,0 +1,59 @@
+# Transcrição: o formato está explicado em js/gravura.js
+armadura: 0=1
+abre: 1 10 27
+fecha: 8 25 42
+casa1: 7-8 25 41-42
+casa2: 9 26 43
+letras: 1=A 10=B 27=C
+segno: 10
+paracoda: 24
+coda: 44
+fim: 44
+textos: 43=D.S._al_Coda
+ordem: A 0-8 | A 1-6 9 | B 10-25 | B 10-24 26 | C 27-42 | C 27-40 43 | B 10-24 | Coda 44
+
+0 | E5s A5s B5s | / | -
+1 | C6s B5e A5s E5e C5e | / | Am
+2 | rs A4s C5s E5s A5s G5s B5e~ | / | Am
+3 | B5q G5e D5e | / | G
+4 | rs G4s B4s D5s G5s F#5s A5e | / | G
+5 | rs G5s F#5s E5s D5e D5e~ | / | Am
+6 | D5s D#5s F#5s E5s B4s D5s C5s A4s | / | D7
+7 | G4e. A4s B4e. C5s | / | G
+8 | D5s E5s F5e rs E5s A5s B5s | / | E7
+9 | G4e G5e rs F#5s G5s A5s | / | G
+10 | B5s A5s G5s F#5s E5s F#5s G5e~ | / | G
+11 | G5s F#5s E5s D5s C5s D5s E5e~ | / | Am7
+12 | E5s D5s C5s B4s A4s G4s F#4s E4s | / | D7
+13 | D4e rs D5s B5s B5e B5s | / | G
+14 | G5s G5e G5s E5e C5e | / | G
+15 | re. D5s A5s A5e A5s | / | Am
+16 | F#5s F#5e F#5s D5e B4e~ | / | D7
+17 | B4e. G5s rs C#5s D5s E5s | / | G
+18 | F5s E5s D5s C5s B4s C5s D5e~ | / | E7
+19 | D5s C5s B4s A4s G#4s A4s B4e~ | / | E7
+20 | B4s A4s G#4s F4s E4s D4s C4e~ | / | E7
+21 | rs E5e E5s A5s A5s A#5e~ | / | Am
+22 | A#5q rs G5s E5s C#5s | / | Bb°
+23 | D5e B5e rs G5s D5s B4s | / | G/B
+24 | C5s D5s E5e rs C5s A4s F#4s | / | Am7 D7
+25 | G4e G5e rs F#5s G5s A5s | / | G
+26 | G4e G5e rs D5s G5s E5s | / | G
+27 | A5h ; rs E4e C5s A4s G4s F#4s E4s | / | D7/A
+28 | rs D5e E5s F#5s G5e A5s | / | D7
+29 | B5s F#5e A5s G5s B4e E5s | / | G
+30 | D5q rs E5s G#5s E5s | / | G
+31 | G#5h ; rs F4e D4s~ D4s B3e A3s | / | E7/B
+32 | rs E5e F#5s G#5s A5s B5s C6s~ | / | E7
+33 | C6s G#5e B5s A5s D#5e F5s | / | Am
+34 | E5q rs E5s A5s B5s | / | Am
+35 | C6s B5e A5s E5e C5e~ | / | Am
+36 | C5s A4s C5s E5s A5s G5s B5e~ | / | Am
+37 | B5q G5e D5e~ | / | G
+38 | D5s G4s B4s D5s G5s F#5s A5e~ | / | G
+39 | A5s G5s F#5s E5s D5q | / | D7/A
+40 | rs D#5s F#5s E5s B4s D5s C5s A4s | / | D7
+41 | G4e. B4s E5s D5s G5e | / | G
+42 | rq rs D5s G5s E5s | / | G
+43 | G4e G5e rs F#5s G5s A5s | / | G
+44 | G4q D5+B5q! | / | G

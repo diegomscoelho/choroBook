@@ -2833,6 +2833,17 @@
     "bpm": 72
   },
   {
+    "slug": "se-alguem-sofreu",
+    "titulo": "Se alguém sofreu",
+    "compositor": "Jacob do Bandolim",
+    "genero": "Samba",
+    "tom": "Eb",
+    "bpm": 120,
+    "tags": [
+      "SongBook Jacob"
+    ]
+  },
+  {
     "slug": "se-ela-perguntar",
     "titulo": "Se ela perguntar",
     "compositor": "Dilermando Reis",
@@ -2994,6 +3005,17 @@
     "bpm": 176
   },
   {
+    "slug": "tatibitate",
+    "titulo": "Tatibitate",
+    "compositor": "Jacob do Bandolim",
+    "genero": "Choro",
+    "tom": "Am",
+    "bpm": 126,
+    "tags": [
+      "SongBook Jacob"
+    ]
+  },
+  {
     "slug": "tempo-de-crianca",
     "titulo": "Tempo de criança",
     "compositor": "Dilermando Reis",
@@ -3026,6 +3048,17 @@
     "bpm": 60
   },
   {
+    "slug": "ternura-jacob",
+    "titulo": "Ternura",
+    "compositor": "Jacob do Bandolim",
+    "genero": "Choro",
+    "tom": "Dm",
+    "bpm": 60,
+    "tags": [
+      "SongBook Jacob"
+    ]
+  },
+  {
     "slug": "teu-beijo",
     "titulo": "Teu beijo",
     "compositor": "Mario Alves",
@@ -3048,6 +3081,17 @@
     "genero": "Choro",
     "tom": "Dm",
     "bpm": 120
+  },
+  {
+    "slug": "toca-pro-pau",
+    "titulo": "Toca pro pau",
+    "compositor": "Jacob do Bandolim",
+    "genero": "Frevo",
+    "tom": "G",
+    "bpm": 128,
+    "tags": [
+      "SongBook Jacob"
+    ]
   },
   {
     "slug": "treme-treme",
