@@ -2453,6 +2453,17 @@
     "bpm": 84
   },
   {
+    "slug": "mulher-vaidosa",
+    "titulo": "Mulher vaidosa",
+    "compositor": "Jacob do Bandolim e Torres Homem",
+    "genero": "Samba",
+    "tom": "D",
+    "bpm": 78,
+    "tags": [
+      "SongBook Jacob"
+    ]
+  },
+  {
     "slug": "murmurando",
     "titulo": "Murmurando",
     "compositor": "Fon-Fon e Mário Rossi",
