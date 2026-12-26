@@ -43,7 +43,7 @@ ordem: A 1-32 | A 1-30 33-34 | B 35-50 | B 35-48 51-52 | A 1-28 | Coda 53-58
 31 | F5h | / | F6
 32 | R | / | C7
 33 | F5h ; re. C4s D4s E4s F4s G4s | / | F6
-34 | A4s F4e E4e Eb4e D4s | / | F7@0.75 E7@0.5 Eb7@0.5 D7@0.25
+34 | A4s F4e E4e Eb4e D4s | / | F7 E7@0.75 Eb7@1.25 D7@1.75
 35 | rs A5e Bb5e C6e D6s~ | / | D7
 36 | D6q~ D6s D5e A5s~ | / | D/C
 37 | A5h | / | G7/B
@@ -59,7 +59,7 @@ ordem: A 1-32 | A 1-30 33-34 | B 35-50 | B 35-48 51-52 | A 1-28 | Coda 53-58
 47 | F5q. D5e | / | Gm/Bb
 48 | A5q. A5e | / | G7/B C7
 49 | A5e F5e~ F5q ; re. C4s D4s E4s F4s G4s | / | F6
-50 | F5q rq ; A4s F4e E4e Eb4e D4s | / | F7@0.75 E7@0.5 Eb7@0.5 D7@0.25
+50 | F5q rq ; A4s F4e E4e Eb4e D4s | / | F7 E7@0.75 Eb7@1.25 D7@1.75
 51 | A5e F5e~ F5q ; F3s A3s C4s F4s E4s A4s E4s Eb4s | / | F6 Am7/E
 52 | D4s Bb4s D4s Db4s C4q | / | Gm7/D C7
 53 | A5q G5q~ | / | Bbm6/Db

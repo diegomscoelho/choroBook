@@ -46,7 +46,7 @@ ordem: Introdução 1-4 | A 5-20 | A 5-19 21 | B 22-37 | B 22-36 38 | A 5-19 | C
 33 | C6s A4s E5s C6s Bb5s G4s C5s Bb5s | / | Am C7
 34 | A5s A4s C5s A5s G5s G4s C#5s G5s | / | F A7/E
 35 | F5s D4s A4s F5s F#5s Eb4s C5s F#5s | / | Dm F#°
-36 | C5+A5s G5s C#5+F5s C#5s F#4+C5+E5e F4+D5e | / | C/G@0.5 A7@0.5 D7@0.5 G7@0.5
+36 | C5+A5s G5s C#5+F5s C#5s F#4+C5+E5e F4+D5e | / | C/G A7@0.5 D7@1 G7@1.5
 37 | E4+C5q D#4+B4+G5q;rq G3s3 F#3s3 F3s3 E3s3 D3s3 Db3s3 | / | C G7(#5)
 38 | G3+E4+C5e G#4s3 A4s3 A#4s3 B4s3 C5s3 C#5s3 D5s3 D#5s3 E5s3 | / | C
 39 | A4t B4t C5t E5t A5e F#5q | / | Am Am6

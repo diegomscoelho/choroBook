@@ -11,7 +11,7 @@ ordem: A 1-40 | B 41-56 | A 9-40
 
 1 | A4q. A4e A4e A4e | / | F
 2 | B4h. | / | B7/F#
-3 | G#4q. G#4e G#4e G#4e | / | E7@1 E/D@2
+3 | G#4q. G#4e G#4e G#4e | / | E7 E/D@1
 4 | A4h A3q | / | A7/C#
 5 | F4e F4e F4q. D4e | / | Dm7
 6 | E4e E4e E4e E4e G4e E4e | / | G7(b9)
@@ -31,7 +31,7 @@ ordem: A 1-40 | B 41-56 | A 9-40
 20 | G4h B3q | / | Em
 21 | F#4q F#4q F#4q | / | F#7/A#
 22 | F#4e E4e D#4e E4e F#4e G4e | / | B7
-23 | F#4e E4e D#4e E4e F#4e G4e | / | Em@2 Eb°@1
+23 | F#4e E4e D#4e E4e F#4e G4e | / | Em Eb°@2
 24 | A4e G4e F4q E4q | / | G7/D
 25 | G4q. E4e D4e C4e | / | C
 26 | B3q. A3e G#3e A3e | / | Eb°
@@ -43,7 +43,7 @@ ordem: A 1-40 | B 41-56 | A 9-40
 32 | G4h G4q | / | C7
 33 | A4q. A4e A4e A4e | / | F
 34 | B4h. | / | B7/F#
-35 | G#4q. G#4e G#4e G#4e | / | E7@1 E/D@2
+35 | G#4q. G#4e G#4e G#4e | / | E7 E/D@1
 36 | A4h A3q | / | A7/C#
 37 | F4e F4e F4q. D4e | / | Dm7
 38 | E4e E4e E4e E4e G4e E4e | / | G7(b9)
@@ -63,5 +63,5 @@ ordem: A 1-40 | B 41-56 | A 9-40
 52 | A4e A4e A4e A4e A3q ; C#4h. | / | A7
 53 | F4e F4e F4e F4e F4e F4e ; D4q C#4q C4q | / | Dm
 54 | G4e G4e G4e G4e E4e G4e ; B3h. | / | G7
-55 | D4e C4e C4e C4e C4e Ab3e | / | C@2 Fm6@1
+55 | D4e C4e C4e C4e C4e Ab3e | / | C Fm6@2
 56 | C4h E4q | / | C

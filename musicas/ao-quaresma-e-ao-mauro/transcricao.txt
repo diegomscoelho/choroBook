@@ -17,10 +17,10 @@ ordem: A 0-32 | A 1-31 33 | B 34-65 | B 34-64 66 | A 1-31 | Coda 67
 1 | D6q. C6e G#5e A5e | / | Am
 2 | B5e A5e E5e C5e B4e A4e | / | Am/G
 3 | C5h. | / | F#°
-4 | B4q. D#5e E5e C6e | / | Dm6/F@1.5 E7@1.5
-5 | B5q. A5e D#5e E5e | / | Am@1.5 A7@1.5
-6 | G5q. F5e E5e F5e | / | Dm@1.5 Dm/C@1.5
-7 | A5q. G#5e F##5e G#5e | / | Bm7(b5)@1.5 E7@1.5
+4 | B4q. D#5e E5e C6e | / | Dm6/F E7@1.5
+5 | B5q. A5e D#5e E5e | / | Am A7@1.5
+6 | G5q. F5e E5e F5e | / | Dm Dm/C@1.5
+7 | A5q. G#5e F##5e G#5e | / | Bm7(b5) E7@1.5
 8 | B5q. A5e G#5e A5e | / | Am
 9 | C#6h. | / | A/G
 10 | re Bb5e A5e G5e F5e E5e | / | Gm6/Bb
@@ -28,7 +28,7 @@ ordem: A 0-32 | A 1-31 33 | B 34-65 | B 34-64 66 | A 1-31 | Coda 67
 12 | F5h. | / | Dm
 13 | D#4e C5e B4e G5e F#5e C6e | / | B7/F#
 14 | B5h. | / | Dm6/F
-15 | G#3e F4e E4e C5e B4e F5e | / | E7@2 E/D@1
+15 | G#3e F4e E4e C5e B4e F5e | / | E7 E/D@2
 16 | E5e E6e re D#5e E5e E6e | / | Am/C
 17 | C#6q. Bb5e A5e G5e | / | A7
 18 | F5q. E5e D5e C#5e | / | A7/C#
@@ -45,10 +45,10 @@ ordem: A 0-32 | A 1-31 33 | B 34-65 | B 34-64 66 | A 1-31 | Coda 67
 29 | A4e G#4e B3e C4e D4e G4e | / | E7
 30 | F4h E4q | / | E7
 31 | A3h E4q | / | Am
-32 | A4q. D#5e E5e E6e | / | Am@1.5 E7@1.5
+32 | A4q. D#5e E5e E6e | / | Am E7@1.5
 33 | A4h. | / | Am
 34 | F4e G4e A4e A#4e B4e F5e | / | Dm
-35 | E5h D5q | / | G7@2 G/F@1
+35 | E5h D5q | / | G7 G/F@2
 36 | G5h. | / | C/E
 37 | B5h. | / | Eb°
 38 | A5h. | / | Dm
@@ -56,21 +56,21 @@ ordem: A 0-32 | A 1-31 33 | B 34-65 | B 34-64 66 | A 1-31 | Coda 67
 40 | D6q. C6e D#5e E5e | / | Am
 41 | B5h A5q | / | Am/C
 42 | F4e G4e A4e A#4e B4e G5e | / | Dm
-43 | F5h E5q | / | G7@2 E7/G#@1
-44 | B5h A5q | / | Am@2 Am/G@1
+43 | F5h E5q | / | G7 E7/G#@2
+44 | B5h A5q | / | Am Am/G@2
 45 | D6h C6q | / | F#°
 46 | B5h B5q | / | E/G#
 47 | B5h B5q | / | B7/F#
 48 | B5h B5q | / | E
 49 | B5q A5q G5q | / | G7
 50 | F4e G4e A4e A#4e B4e F5e | / | Dm
-51 | E5h D5q | / | G7@2 G/F@1
+51 | E5h D5q | / | G7 G/F@2
 52 | G5h. | / | C/E
 53 | B5h. | / | Eb°
 54 | A5h. | / | Dm
 55 | C6h B5q | / | E7
 56 | D6h. | / | Gm6/Bb
-57 | C#6h. | / | A7@2 A/G@1
+57 | C#6h. | / | A7 A/G@2
 58 | E6e D6e C#6e D6e E6e D6e | / | Dm/F
 59 | C6h B5q | / | E7
 60 | B5e A5e G#5e A5e B5e A5e | / | Am
@@ -79,5 +79,5 @@ ordem: A 0-32 | A 1-31 33 | B 34-65 | B 34-64 66 | A 1-31 | Coda 67
 63 | B5h. | / | G7
 64 | C6h G5q | / | C
 65 | C6h. | / | C
-66 | C6q. D#5e E5e E6e | / | C@1.5 E7@1.5
+66 | C6q. D#5e E5e E6e | / | C E7@1.5
 67 | A4h. | / | Am

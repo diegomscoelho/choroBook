@@ -12,7 +12,7 @@ ordem: Introdução 1-7 | A 8-55 | A 8-37 | Coda 56-60
 3 | rs3 E5s3 F5s3 E5s3 F5s3 E5s3 G5s3 F5s3 E5s3 D5s3 C5s3 A4s3 | / | F7M/A
 4 | E5e. D5s~ D5q | / | D7/F#
 5 | re3 C5s3 B4s3 C5s3 B4s3 F5s3 Db5s3 C5s3 Bb4s3 A4s3 G4s3;G3h | / | Gm7 Gm7(b5)
-6 | E4+C5h~;G3q3 G#3q3 A3q3 | / | C7/G@0.67 G#°@0.67 Am7@0.66
+6 | E4+C5h~;G3q3 G#3q3 A3q3 | / | C7/G G#°@0.67 Am7@1.34
 7 | C5q! rs A4e Bb4s;Bb3q rq | / | C/Bb
 8 | A4s G4e Bb4s~ Bb4s A4s G4s Bb4s~ | / | C7/G F#°
 9 | Bb4q~ Bb4s C5e Bb4s~ | / | C7/G Ab(#5)

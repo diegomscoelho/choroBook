@@ -27,7 +27,7 @@ ordem: A 1-33 | A 2-31 34-35 | B 36-67 | B 36-66 68 | A 2-31 | Coda 69-70
 13 | D5e C#5e E5e D5e C#5e B4e | / | G#°
 14 | B4e A4e G#4e A4e D5e G5e | / | D/A
 15 | F#5h C#5q | / | A7(9)
-16 | E5e F#4e D5e F4e C#5e E4e | / | D7@1 Ab°@1 G°@1
+16 | E5e F#4e D5e F4e C#5e E4e | / | D7 Ab°@1 G°@2
 17 | C5e D4e E4e G4e F#4e D4e | / | D7/F#
 18 | E4q. F#4e A4e C5e | / | Am7
 19 | E5h F#5q | / | D7
@@ -42,7 +42,7 @@ ordem: A 1-33 | A 2-31 34-35 | B 36-67 | B 36-66 68 | A 2-31 | Coda 69-70
 28 | A4q. G4e F#4e G4e | / | C/E
 29 | Bb4q. G4e F#4e G4e | / | C#°
 30 | B4q. C5e C#5e D5e | / | G/D
-31 | B5h A5q | / | A7@2 D7@1
+31 | B5h A5q | / | A7 D7@2
 32 | G5h.~ | / | G6
 33 | G5e D4e E4e G4e F#4e D4e | / | G6
 34 | G5h.~ | / | G6

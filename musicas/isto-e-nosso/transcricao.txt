@@ -12,7 +12,7 @@ textos: 43=D.S._al_Coda 54=ad_libitum
 ordem: A 1-21 | A 2-20 22 | B 23-42 | B 23-41 43 | A 2-20 | Coda 44-54 53-54
 
 1 | rs A3e B3s C#4s D4e D#4s | / | -
-2 | E4e C#5+A5e C#5+A5e. D5+Bb5s~ | / | A7/E@1 A7@0.75 Bb7@0.25
+2 | E4e C#5+A5e C#5+A5e. D5+Bb5s~ | / | A7/E A7@1 Bb7@1.75
 3 | D5+Bb5s A5e G5s F5s E5e D5s | / | -
 4 | G4+C#5e C#5+Bb5e C#5+E5e. F5+A5s~ | / | A7
 5 | F5+A5q rq;rs A3e B3s C#4s D4e D#4s | / | Dm
@@ -20,7 +20,7 @@ ordem: A 1-21 | A 2-20 22 | B 23-42 | B 23-41 43 | A 2-20 | Coda 44-54 53-54
 7 | D5+Bb5s A5e G5s F5s E5e D5s | / | Bb7 E7/B
 8 | C5s D#5g E5e E4s D#5g E5e E4s D#5g E5s~ | / | Am/C E7/B
 9 | E5h;rs A3e B3s C#4s D4e D#4s | / | A7
-10 | E4e C#5+A5e C#5+A5e. D5+Bb5s~ | / | A7/E@1 A7@0.75 Bb7@0.25
+10 | E4e C#5+A5e C#5+A5e. D5+Bb5s~ | / | A7/E A7@1 Bb7@1.75
 11 | D5+Bb5s A5e G5s F5s E5e D5s | / | -
 12 | G4+C#5e C#5+Bb5e C#5+E5e. C5+A5s~ | / | A7
 13 | C5+A5q rq;F#3s A3s C4s Eb4s D4s C4s Bb3s A3s | / | D7/F#
@@ -55,11 +55,11 @@ ordem: A 1-21 | A 2-20 22 | B 23-42 | B 23-41 43 | A 2-20 | Coda 44-54 53-54
 42 | F4h;rs C3e D3s E3s F3e G3s | / | F
 43 | F4e re rq;rs A3e B3s C#4s D4e D#4s | / | F
 44 | D5e re C5+F#5s C5+F#5e C5+F#5s | / | Dm D7
-45 | Bb4+G5s Bb4+G5e Bb4+G5s D5+Bb5e D6e~ | / | Gm@1.5 Dm@0.5
+45 | Bb4+G5s Bb4+G5e Bb4+G5s D5+Bb5e D6e~ | / | Gm Dm@1.5
 46 | D6s A5e F5s~ F5s D5e Bb4s | / | -
 47 | A4s C#5e E5s G5s F5e A5s~ | / | A7
 48 | A5e re C5+F#5s C5+F#5e C5+F#5s | / | Dm D7
-49 | Bb4+G5s Bb4+G5e Bb4+G5s D5+Bb5e D6e~ | / | Gm@1.5 Dm@0.5
+49 | Bb4+G5s Bb4+G5e Bb4+G5s D5+Bb5e D6e~ | / | Gm Dm@1.5
 50 | D6s A5e F5s~ F5s D5e Bb4s | / | -
 51 | A4s C#5e E5s G5s F5e D5s~ | / | A7
 52 | D5s A4s D5s F5s A5s F5s D5s Bb4s | / | Dm

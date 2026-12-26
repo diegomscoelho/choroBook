@@ -76,7 +76,7 @@ ordem: A 101-133 | A 102-132 134 | B 135-166 | B 135-165 167 | A 102-132 | Coda 
 161=1 | F#5e D5e B4e D5e F#5e D5e | | Bm7
 162=1 | C5+E5h. | | C
 163=1 | D5e B4e F#4e E#4e F#4e B4e | | Bm7
-164=1 | D5h C#5q | | G#°@2 F#7@1
+164=1 | D5h C#5q | | G#° F#7@2
 165=1 | B4e D4e F#4e B4e D5e F#5e | | Bm
 166=1 | B5h. | | Bm
 167=1 | B5e A4e B4e C#5e D5e E5e | | Bm

@@ -26,7 +26,7 @@ ordem: Introdução 1 | A 2-17 | A 2-16 18 | B 19-34 | B 19-33 35 | A 2-16 | Cod
 13 | B4q rq;rs D#4s C#4s C4s B3s A3s G3s F#3s | / | B7
 14 | rs E5s F#5s E5s A5s Ab5s G5s F#5s~;E3q rq | / | Em Gm6
 15 | F#5s3 D5s3 F#5s3 D5s3 B4s3 C#5s3 D5q | / | D Bm
-16 | rs B4s D5s B4s D5s Bb4s C#5s A4s | / | E7@1 Bb7@0.5 A7@0.5
+16 | rs B4s D5s B4s D5s Bb4s C#5s A4s | / | E7 Bb7@1 A7@1.5
 17 | D5q rq;D3s E3s F#3s A3s D4s A3s G#3s G3s | / | D
 18 | D5s C#5s B4s A#4s~ A#4q | / | D F#7
 19 | rs F#5s D5s E5s F#5q | / | Bm
@@ -44,6 +44,6 @@ ordem: Introdução 1 | A 2-17 | A 2-16 18 | B 19-34 | B 19-33 35 | A 2-16 | Cod
 31 | rs E5s F#5s3 G5s3 A5s3~ A5q | / | Em7 A7
 32 | rs D5s E5s F#5s A5s Ab5s G5e | / | D G7
 33 | rs C#5s D5s E5s F#5s F#4s G#4s A#4s | / | C#m7(b5) F#7
-34 | A#3+E4+A#4e. B3+D4+B4s~ B3+D4+B4q;rq rs F#3s G#3s A#3s | / | A#°@0.75 Bm@1.25
-35 | A#3+E4+A#4e. B3+D4+B4s~ B3+D4+B4q;rq rs A3s G#3s G3s | / | A#°@0.75 Bm@1.25
+34 | A#3+E4+A#4e. B3+D4+B4s~ B3+D4+B4q;rq rs F#3s G#3s A#3s | / | A#° Bm@0.75
+35 | A#3+E4+A#4e. B3+D4+B4s~ B3+D4+B4q;rq rs A3s G#3s G3s | / | A#° Bm@0.75
 36 | D5s B4s A4s F#4s D4q | / | D

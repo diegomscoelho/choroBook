@@ -19,7 +19,7 @@ ordem: A 100-132 | A 101-131 133 | B 134-165 | B 134-164 166 | A 101-131 | Coda 
 102=1 | C5e B4e G4e E4e B3e G3e | | Em/D
 103=1 | A#3h. | | F#7/C#
 104=1 | A3h. | | Cm6
-105=1 | re D#4e E4e F#4e G4e A4e | | Em@1 B7/F#@2
+105=1 | re D#4e E4e F#4e G4e A4e | | Em B7/F#@1
 106=1 | A#4e B4e D#5e E5e F#5e G5e | | Em/G
 107=1 | B5h. | | Am7
 108=1 | A5h re C6e | | Am6

@@ -69,7 +69,7 @@ ordem: Intro 100-104 | A 105-120 | A 105-119 121 | B 122-137 | B 122-136 138 | A
 151=1 | A5s E4s C5s G5s rs E5s D#5s E5s | | C
 152=1 | G5q rs C#5s B#4s C#5s | | C#° Bb°
 153=1 | E5q rs E4s D#4s E4s | | G°
-154=1 | D4s G4s B4s D5s E5s C5s F#5s D5s | | G@0.5 E7@0.5 Am7@0.5 D7@0.5
+154=1 | D4s G4s B4s D5s E5s C5s F#5s D5s | | G E7@0.5 Am7@1 D7@1.5
 155=1 | G5q rs E5s E5s E5s | | G
 156=1 | G5q rs D4s E4s E#4s | | G
 157=1 | rq rs F#4s G4s G#4s;D4q rq | | D

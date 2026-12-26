@@ -69,6 +69,6 @@ ordem: A 1-32 | A 1-32 | B 33-64 | B 33-64 | A 1-32
 59 | C#4e B3e E4e D4e G4e F#4e | / | Bm7
 60 | C5h. | / | D/C
 61 | re C#5e B#4e C#5e B5e A5e | / | F#m/C#
-62 | B#4+A5h B4+G#5q | / | G#7@2 C#7@1
+62 | B#4+A5h B4+G#5q | / | G#7 C#7@2
 63 | A4+F#5e A5e C#5e F#5e A4e C#5e | / | F#m
 64 | F#4h. | / | F#m

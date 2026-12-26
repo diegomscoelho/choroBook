@@ -60,7 +60,7 @@ ordem: Introdução 1-4 | A 5-36 | B 37-68 | B 37-68 | Introdução 1-4 | A 5-34
 49 | G#4+C#5e B4e A#4e B4e C#5e B4e | / | E7/B
 50 | E5e Eb5e D5e B4e F#4e G#4e | / | E7/G#
 51 | B4e A4e D5q~ D5e C#5e | / | A7(4)
-52 | F#5e E5e B5q~ B5e A5e | / | A7@1 A7(#5)@2
+52 | F#5e E5e B5q~ B5e A5e | / | A7 A7(#5)@1
 53 | A4+F#5e A4+F#5e A4+F#5e re A4+F#5e re | / | D
 54 | A#4+F#5e A#4+F#5e A#4+F#5e re A#4+F#5e re | / | D(#5)
 55 | B4+F#5e E5e D#5e E5e F#5e E5e | / | Em/G

@@ -18,7 +18,7 @@ ordem: A 0-32 | A 1-30 33-34 | B 35-66 | B 35-64 67-68 | A 1-30 | Coda 69-70
 3 | B4h A4q | / | A7/C#
 4 | rq E#4e F#4e A4e F#5e | / | A7
 5 | E5h D5q | / | D6
-6 | A4h B4q | / | D/F#@2 F°@1
+6 | A4h B4q | / | D/F# F°@2
 7 | C#5h. | / | A7/E
 8 | rq F#5e E#5e F#5e C#5e | / | F#/E
 9 | E5h D5q | / | Bm/D

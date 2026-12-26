@@ -66,7 +66,7 @@ ordem: Introdução 0-4 | A 5-36 | A 5-35 37 | B 38-53 | B 38-51 54-55 | A 5-34 
 52 | A3+F4h | / | F
 53 | rh | / | Cm/Eb D7
 54 | A3+F4h;F3e E3s Eb3s D3s E3s F3s A3s | / | F
-55 | G3s3 A3s3 Bb3s3 D4s Db4s C4e Gb3e | / | Gm@1 C7@0.5 Gb7(b5)@0.5
+55 | G3s3 A3s3 Bb3s3 D4s Db4s C4e Gb3e | / | Gm C7@1 Gb7(b5)@1.5
 56 | C5h~ | / | F6
 57 | C5q. re | / | Cm/Eb D7
 58 | C5q~ C5s Bb4e A4s | / | Gm

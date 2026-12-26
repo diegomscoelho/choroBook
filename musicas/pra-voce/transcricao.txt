@@ -39,7 +39,7 @@ ordem: A 0-20 | A 1-19 21 | B 22-37 | B 22-36 38 | A 1-19 | Coda 39
 25 | E5s F4s A4s E5s~ E5s E5s D5s Db5s | / | F7M
 26 | G3+E4+C5s G3+E4+C5s G3+E4+C5s G3+E4+C5s G#3+E4+C5s G#3+E4+C5s G#3+E4+C5s G#3+E4+C5s | / | C7 C7(#5)
 27 | A3+F4+D5s C5s D5s E5s G5s F5s E5s D5s | / | F6 Dm6
-28 | C#5s E5s G#5s F#5s D5s E5s C#5s B4s | / | A@0.5 F#7@0.5 Bm@0.5 E7@0.5
+28 | C#5s E5s G#5s F#5s D5s E5s C#5s B4s | / | A F#7@0.5 Bm@1 E7@1.5
 29 | E5q~ E5s E5s D5s Db5s | / | A
 30 | G3+E4+C5s G3+E4+C5s G3+E4+C5s G3+E4+C5s G#3+E4+C5s G#3+E4+C5s G#3+E4+C5s G#3+E4+C5s | / | C7 C7(#5)
 31 | A3+F4+D5s C5s B4s C5s Bb5s A5s F#5s D5s | / | F D7
