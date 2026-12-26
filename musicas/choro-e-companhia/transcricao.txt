@@ -21,11 +21,11 @@ ordem: A 1-16 | A 1-16 | B 17-31 | B 25-30 32-33 | A 1-15 | C 34-49 | C 34-48 50
 6 | F5e. Eb5s~ Eb5s Eb5e D5s | / | Cm7
 7 | C#5e. D5s Eb5s F#5s G5s A5s | / | C#°
 8 | Bb5e. A5s~ A5q | / | D7
-9 | =1 | / | Gm7
-10 | =2 | / | Cm7
-11 | =3 | / | A°
+9 | G4s A4s Bb4s C5s D5s G5s A5s G5s | / | Gm7
+10 | Bb5e. Eb5s~ Eb5s Bb5s A5s G5s | / | Cm7
+11 | F#5e. Eb5s D5s C5s Bb4s A4s | / | A°
 12 | C5q B4q | / | G
-13 | =5 | / | G7
+13 | G4e. A4s B4s G4s B4s D5s | / | G7
 14 | F5e. Eb5s~ Eb5s D5e C5s | / | Cm7
 15 | Eb5s D5s Bb4s G4s Bb4e A4e | / | Gm7 D7
 16 | G4h | / | Gm7
@@ -33,10 +33,10 @@ ordem: A 1-16 | A 1-16 | B 17-31 | B 25-30 32-33 | A 1-15 | C 34-49 | C 34-48 50
 18 | C5s A5s A5s A5s C5q | / | D7
 19 | C5s A5s A5s A5s C5s A5s A5s A5s | / | D7
 20 | Bb4s G5s G5s G5s Bb4q | / | Gm7
-21 | =5 | / | G7
-22 | =6 | / | Cm7
-23 | =7 | / | C#°
-24 | =8 | / | D7
+21 | G4e. A4s B4s G4s B4s D5s | / | G7
+22 | F5e. Eb5s~ Eb5s Eb5e D5s | / | Cm7
+23 | C#5e. D5s Eb5s F#5s G5s A5s | / | C#°
+24 | Bb5e. A5s~ A5q | / | D7
 25 | D5s3 D6s3 C#6s3 D6s3 Bb5s3 G5s3 D5s3 D6s3 C#6s3 D6s3 Bb5s3 G5s3 | / | Gm7
 26 | D5s3 C6s3 B5s3 C6s3 A5s3 F#5s3 D5s3 C6s3 B5s3 C6s3 A5s3 F#5s3 | / | D7
 27 | D5s3 Bb5s3 A5s3 Bb5s3 G5s3 D5s3 Bb4s3 Bb5s3 A5s3 Bb5s3 G5s3 D5s3 | / | Gm7
@@ -52,9 +52,9 @@ ordem: A 1-16 | A 1-16 | B 17-31 | B 25-30 32-33 | A 1-15 | C 34-49 | C 34-48 50
 37 | C#5q D5q | / | C#° D7
 38 | G4e A4s B4s D5s G4s A4s B4s | / | G
 39 | D5e. C5s~ C5s C5e A4s | / | Am7
-40 | =36 | / | D7 D/C
-41 | =37 | / | C#° D7
-42 | =34 | / | G
+40 | F#4e A4s B4s C5s A4s C5s F#5s | / | D7 D/C
+41 | C#5q D5q | / | C#° D7
+42 | G4e. A4s B4e D5e | / | G
 43 | G5e. A4s~ A4s G5s F#5s E5s | / | Am7
 44 | D#5e B4s D#5s F#5e B5e | / | B7
 45 | A5q G5q | / | Em7

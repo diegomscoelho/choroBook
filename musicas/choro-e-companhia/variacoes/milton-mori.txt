@@ -1,0 +1,133 @@
+# Variação: arranjo de Milton Mori (parte de violão de 7 cordas), por extenso, com numeração própria. "22=1" = compasso 22, com a melodia do 1 da base; o formato está explicado em js/gravura.js
+armadura: 1=-2 71=1 103=-2
+ordem: Intro 1-5 | A 6-21 | A 22-37 | B 38-53 | B 54-69 | A 22-36 | Coda 70 | C 71-86 | C 87-102 | A 103-117 | Final 118
+letras: 6=A 22=A 38=B 54=B 71=C 87=C 103=A
+dupla: 5 21 69 70 102
+segno: 22
+paracoda: 36
+coda: 70
+textos: 69=D.S._al_Coda
+abre:
+fecha:
+casa1:
+casa2:
+estrela:
+
+1=- |  | R
+2=- |  | C2q D2q
+3=- |  | G2q Bb2q
+4=- |  | Eb2q D2q
+5=- |  | rs C4s A3s Gb3s D3s C3s Bb2s A2s
+6=1 |  | G2h | Gm7
+7=2 |  | / | Cm7 Cm/Bb
+8=3 |  | / | A° D7/F#
+9=4 |  | / | Gm7
+10=5 |  | / | G7 G7/F
+11=6 |  | / | Cm/Eb
+12=7 |  | / | Db°
+13=8 |  | / | E° D7
+14=9 |  | / | Gm7
+15=10 |  | / | Cm7 Cm/Bb
+16=11 |  | / | D7/A D7/F#
+17=12 |  | / | Fm6 G7
+18=13 |  | / | G7
+19=14 |  | / | Cm7
+20=15 |  | rq xe xe | Gm7 Eb7(9)@1 D7(9)@1.5
+21=16 |  | G2s Bb2s D3s Db3s C3s A2s F#2s D2s | Gm7 D7
+22=1 |  | G2h | Gm7
+23=2 |  | / | Cm7 Cm/Bb
+24=3 |  | / | A° D7/F#
+25=4 |  | xe. xs rs3 Gb3s3 D3s3 C3s3 Bb2s3 Gb2s3 | Gm7(11) Ab7(b5)@0.75
+26=5 |  | G2q F2q | G7 G/F
+27=6 |  | xe. xs~ xs G3t F3t Eb3t D3t C3t Bb2t | D° Cm7@0.75
+28=7 |  | A2e. Ab2s G2q | A7 A/G
+29=8 |  | xe. xs rs Gb3t Eb3t D3t C3t Bb2t A2t | Eb7 D7@0.75
+30=9 |  | G2h | Gm7 Gm7/F
+31=10 |  | / | Cm7/Eb Cm7
+32=11 |  | / | D7/A D7/F#
+33=12 |  | D2s F2s Ab2s C3s B2s Ab2s G2s Gb2s | Fm6 G7
+34=13 |  | F2e. F#2s G2q | G/F G7
+35=14 |  | xe. xs rq | D° Cm7@0.75
+36=15 |  | xe xe xe xe | Gm7 Bb7(13)@0.5 Eb7(9)@1 D7@1.5
+37=16 |  | G2s Eb3s D3s Bb2s G2s rs re | Gm7
+38=17 |  | rs D3s Bb2s G2s rs D3s Bb2s G2s
+39=18 |  | rs A2s F#2s D2s rs A2s F#2s D2s
+40=19 |  | rs F#2s D2s C2s rs F#2s D2s C2s
+41=20 |  | rs D3s Bb2s G2s rs D2s G#2s D3s
+42=21 |  | B2s Ab2s G2s Gb2s F2s Eb2s D2s Db2s
+43=22 |  | C2q Bb2q | Cm(7M) Cm7/Bb
+44=23 |  | / | A7 A/G
+45=24 |  | xe. xs rs Gb3t Eb3t D3t C3t Bb2t A2t | Eb7 D7@0.75
+46=25 |  | G2h
+47=26 |  | F#2h
+48=27 |  | F2h
+49=28 |  | F#2q rs F#2s G2s G#2s
+50=29 |  | A2q rq | Am7(b5) D7(b9)
+51=30 |  | / | Gm7 Bbm6
+52=32 |  | rq xe xe | Gm7 Eb7(9)@1 D7(9)@1.5
+53=33 |  | G2s Bb2s D3s Db3s C3s A2s F#2s D2s | Gm7 D7
+54=17 |  | rs D3s Bb2s G2s rs D3s Bb2s G2s
+55=18 |  | rs A2s F#2s D2s rs A2s F#2s D2s
+56=19 |  | rs F#2s D2s C2s rs F#2s D2s C2s
+57=20 |  | rs D3s Bb2s G2s D2s D3s Db3s C3s
+58=21 |  | B2s Ab2s G2s Gb2s F2s Eb2s D2s Db2s
+59=22 |  | C2q Bb2q | Cm(7M) Cm7/Bb
+60=23 |  | / | A7 A/G
+61=24 |  | xe. xs rs Gb3t Eb3t D3t C3t Bb2t A2t | Eb7 D7@0.75
+62=25 |  | rs Bb3s D4s G4s~ G4s Bb3s D4s G4s~ ; G3q G3q
+63=26 |  | G4s A3s D4s F#4s~ F#4s A3s D4s F#4s~ ; F#3q F#3q
+64=27 |  | F#4s Bb3s D4s G4s~ G4s Bb3s D4s G4s~ ; F3q F3q
+65=28 |  | G4s A3s D4s F#4s~ F#4q ; F#3q rs F#2s G2s G#2s
+66=29 |  | A2q rq | Am7(b5) D7(b9)
+67=30 |  | / | Gm7 Bbm6
+68=32 |  | rq xe xe | Gm7 Eb7(9)@1 D7(9)@1.5
+69=33 |  | G2s Eb3s D3s Bb2s G2s rs re | Gm7
+70=16 |  | G2s A2s Bb2s D3s G3s B2s Bb2s A2s | Gm7
+71=34 |  | G2e D3s B2s G2s F#2s E2s D2s | G
+72=35 |  | C#2h | A7/C#
+73=36 |  | / | D/C
+74=37 |  | xe. xs rs B2s Bb2s A2s | C#m7(b5) D7@0.75
+75=38 |  | G2q rq | G Em
+76=39 |  | / | Am7 Am7/G
+77=40 |  | F#2s A2s D3s Db3s C3q | D7/F# D/C
+78=41 |  | xe. xs rs D2s E2s F#2s | C#m7(b5) D7@0.75
+79=42 |  | G2e F#2e E2e D2e
+80=43 |  | C#2s D2s D#2s E2s rq
+81=44 |  | / | B7 B/A
+82=45 |  | xe. xs rs G2s A2s B2s | Em7 G7(#5)@0.75
+83=46 |  | C3s E3s G3s A3s Bb3s G3s E3s C#3s | C7M C#°
+84=47 |  | D3q rq | G/D Em7
+85=48 |  | / | Am7 D7
+86=49 |  | G2s A2s B2s D3s G3s E3s D3s B2s
+87=34 |  | G2e D3s B2s G2s F#2s E2s D2s
+88=35 |  | C#2h | A7/C#
+89=36 |  | / | D/C
+90=37 |  | xe. xs rs B2s Bb2s A2s | C#m7(b5) D7@0.75
+91=38 |  | G2q rq | G Em
+92=39 |  | / | Am7 Am7/G
+93=40 |  | F#2s A2s D3s Db3s C3q | D7/F# D/C
+94=41 |  | xe. xs rs D2s E2s F#2s | C#m7(b5) D7@0.75
+95=42 |  | G2e F#2e E2e D2e
+96=43 |  | C#2s D2s D#2s E2s rq
+97=44 |  | / | B7 B/A
+98=45 |  | xe xe xe xe | Em7(9) Ebm7(9)@0.5 Dm7(9)@1 Db7(9,#11)@1.5
+99=46 |  | C3s E3s G3s A3s Bb3s G3s E3s C#3s | C7M C#°
+100=47 |  | D3q rq | G/D Em7
+101=48 |  | / | Am7 D7
+102=50 |  | G2s A2s B2s D3s G3s Eb3s D3s Bb2s
+103=1 |  | G2h | Gm7
+104=2 |  | / | Cm7 Cm/Bb
+105=3 |  | / | A° D7/F#
+106=4 |  | xe. xs rs3 Gb3s3 D3s3 C3s3 Bb2s3 Gb2s3 | Gm7(11) Ab7(b5)@0.75
+107=5 |  | G2q F2q | G7 G/F
+108=6 |  | xe. xs~ xs G3t F3t Eb3t D3t C3t Bb2t | D° Cm7@0.75
+109=7 |  | A2e. Ab2s G2q | A7 A/G
+110=8 |  | xe. xs rs Gb3t Eb3t D3t C3t Bb2t A2t | Eb7 D7@0.75
+111=9 |  | G2h | Gm7 Gm7/F
+112=10 |  | / | Cm7/Eb Cm7
+113=11 |  | / | D7/A D7/F#
+114=12 |  | D2s F2s Ab2s C3s B2s Ab2s G2s Gb2s | Fm6 G7
+115=13 |  | F2e. F#2s G2q | G/F G7
+116=14 |  | xe. xs rq | D° Cm7@0.75
+117=15 |  | xe xe xe xe | Gm7 Bb7(13)@0.5 Eb7(9)@1 D7@1.5
+118=51 |  | xs re. G2+Bb3+D4+A4q! | Gm7

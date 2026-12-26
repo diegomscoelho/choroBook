@@ -5,9 +5,22 @@
   "fonte": "Manuscrito do autor, digitado por Alex Mendes (SP), 2004",
   "tom": "Gm",
   "bpm": 66,
+  "variacoes": [
+    {
+      "id": "milton-mori",
+      "nome": "Milton Mori",
+      "pautas": [
+        "baixo",
+        "cifra"
+      ],
+      "fonte": "Arranjo de Milton Mori, parte de violão de 7 cordas",
+      "bpm": 65
+    }
+  ],
   "notas": [
     "**Compasso 25:** a partitura traz só 5 notas na primeira sextina; foi completada com um Sol, como na segunda.",
     "**Compassos 28 e 29:** o Fá está natural, como escrito, apesar do D7 e do D#°; talvez seja Fá#.",
-    "**Parte B:** o ritornelo volta ao compasso 25, onde a partitura tem o sinal; se a parte toda repete, volta ao 17."
+    "**Parte B:** na base, o ritornelo volta ao compasso 25, onde a partitura tem o sinal; no arranjo de Milton Mori, a parte repete inteira.",
+    "**Milton Mori:** por extenso, com 5 compassos de introdução. Onde a parte traz só a cifra, o app toca um baixo simples; onde não traz cifra, vale a da base. Na volta final do A, a armadura foi trocada para dois bemóis (a parte segue com um sustenido e acidentes). Nos compassos 62 a 65, a nota aguda ligada foi escrita mais curta do que na parte, para a pauta ficar legível."
   ]
 }
