@@ -1,0 +1,17 @@
+{
+  "titulo": "Velhos gaiteiros",
+  "compositor": "Juca Storoni",
+  "genero": "Choro",
+  "fonte": "Partitura de JP2L (Jean Pascal Leriche-Lafaurie), Doce de Choro: http://doce-de-choro.e-monsite.com/medias/files/velhos-gaiteiros.jpg",
+  "versao": "JP2L",
+  "tags": [
+    "JP2L"
+  ],
+  "tom": "G",
+  "bpm": 84,
+  "notas": [
+    "**Andamento:** a partitura não traz; este é uma sugestão.",
+    "**Compassos 1 e 13:** a partitura traz D/F; aqui está D/F#, como o D7/F# do compasso 11.",
+    "**Forma:** a partitura pede D.S. ao Fim sem marcar o Fim; aqui ele fica no primeiro tempo do compasso 20."
+  ]
+}

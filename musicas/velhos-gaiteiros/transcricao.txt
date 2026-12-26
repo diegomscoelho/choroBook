@@ -1,0 +1,46 @@
+# Transcrição: o formato está explicado em js/gravura.js
+armadura: 0=1
+dupla: 0 20
+letras: 1=A 21=B
+segno: 1
+textos: 20=Fim 36=D.S._ao_Fim
+fim: 1
+ordem: A 0-20 | B 21-36 | A 1-20
+
+0 | rq D4e. E4s | - | -
+1 | F#4s E4e D4s A4e A4e | / | D7 D/F#
+2 | A4e. G4s~ G4s D4e E4s | / | G/B
+3 | =1 | / | D7/A
+4 | A4e. G4s~ G4s G4e A4s | / | G
+5 | B4s A4e G4s D5e D5e | / | G/F
+6 | D5e. C5s~ C5s G4e G4s~ | / | C/E
+7 | G4s G4e G4s A4e G4e | / | Eb
+8 | B4q D5s B4e G4s | / | G/D
+9 | rs E4e E#4s F#4e D4e | / | A/C# D/C
+10 | G4q~ G4s D4e E4s | / | G/B
+11 | =1 | / | D7 D7/F#
+12 | =2 | / | G
+13 | =1 | / | D7 D/F#
+14 | =2 | / | G/B
+15 | =5 | / | G7 G7/F
+16 | =6 | / | C/E
+17 | =7 | / | Eb
+18 | =8 | / | G/D
+19 | =9 | / | A7/C# D7
+20 | G4q~ G4s D5e G5s~ | / | G
+21 | G5s G5e G5s B5e B5e | / | G/B
+22 | A5q~ A5s D5e A5s~ | / | D7/A
+23 | A5s A5e A5s C6e C6e | / | D7
+24 | B5q~ B5s A5e G#5s~ | / | G
+25 | G#5s G#5e G#5s B5e B5e | / | E7 E7/D
+26 | B5e A5e~ A5s A5e E5s~ | / | A7/C#
+27 | E5s E5e E5s F#5e F#5e | / | D7
+28 | D5q~ D5s D5e G5s~ | / | G
+29 | =21 | / | G/B
+30 | =22 | / | D7/A
+31 | =23 | / | D7
+32 | =24 | / | G
+33 | =25 | / | E7 E/D
+34 | =26 | / | A7/C#
+35 | =27 | / | D7/A
+36 | G5q~ G5s D4e E4s | / | G

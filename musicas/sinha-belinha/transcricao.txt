@@ -1,0 +1,56 @@
+# Transcrição: o formato está explicado em js/gravura.js
+armadura: 1=1 18=2 27=1 28=0
+abre: 1 18 28
+fecha: 16 25 43
+dupla: 15 17 26
+casa1: 16 25
+casa2: 17 26
+letras: 1=A 18=B 28=C
+paracoda: 15
+coda: 27
+textos: 16=Fim 26=D.C._al_Coda 43=D.C._ao_Fim
+ordem: A 1-16 | A 1-15 17 | B 18-25 | B 18-24 26 | A 1-15 27 | C 28-43 | C 28-43 | A 1-16
+
+1 | rs A#4s B4s F#4s G4s B4s D5s E5s | / | G6
+2 | D5s Db5s C5s B4s A4q | / | D7/F# B7
+3 | rs F#4s G4s D#4s E4s F#4s G4s A4s | / | Em
+4 | B4s Bb4s A4s G4s F#4q | / | B7
+5 | rs B4s E4s G#4s B4s D5s C5s G#4s | / | E7
+6 | B4s A4s G#4s A4s E4e. G4s~ | / | Am
+7 | G4s F#4s E#4s F#4s E5e Eb5e | / | D7
+8 | D5s E5s D5s B4s G4s F#4s E4s D4s | / | G D7
+9 | rs A#4s B4s A4s~ A4s G#4s E5s D5s~ | / | G6
+10 | D5s C#5s A4s Ab4s G4q | / | A7
+11 | rs G#4s A4s G4s~ G4s F#4s D5s C5s~ | / | D7
+12 | C5s B4s A#4s B4s G4s C5s B4s C5s | / | G7
+13 | Eb5s Eb4s G4s A4s C5s D5s Eb5s E5s~ | / | Cm6
+14 | E5s D5s G4e~ G4s F#4s G4s G#4s | / | G/B
+15 | B4s A4s A4s E5s E4e. F#4s | / | A7/C# D7
+16 | G4e B4e G4q | / | G
+17 | G4q rq | / | G
+18 | A4s E4s A4s B4s A4e. B4s~ | / | A7
+19 | B4s A4s F#4s D5s A4q | / | D6
+20 | C#5s B4s A#4s C#5s B4e. B4s~ | / | E7 A7
+21 | B4s A4s B4s C#5s E5s D5s C#5s B4s | / | D6
+22 | =18 | / | A7
+23 | =19 | / | D6
+24 | rs D4s E4s F#4s G4s A4s B4s C#5s | / | E7 A7
+25 | D5e D5e D5q | / | D
+26 | D5e D5e D5q | / | D
+27 | G4q rq | / | G
+28 | E5s B4s B4s D5s D5s A4s A4s C5s | / | C
+29 | C5s B4s A#4s C5s B4e. F5s | / | Dm7
+30 | F5s C#5s C#5s E5s E5s D5s E5s B4s | / | G7
+31 | D5s C5s E4s A4s G4e. E5s | / | C
+32 | =28 | / | C6
+33 | C5s B4s A#4s B4s E5e. G4s | / | Em Em/G
+34 | F#4s G4s A4s A#4s B4e B4e | / | F#7 B7
+35 | B4e Bb4e A4e G4s E5s | / | Em G7
+36 | =28 | / | C
+37 | C5s B4s A#4s C5s B4e. D5s | / | Dm7
+38 | D5s B4s A#4s B4s E5s D#5s E5s B4s | / | E7
+39 | D5q C5e C5e | / | Am C7
+40 | D5e C5s Ab4s F4s C5s Bb4s Ab4s | / | Fm6
+41 | G4e E4s G4s F#4s G4s A4s E4s | / | C/G
+42 | G4s F#4s D5s A4s C5s B4s A4s B4s | / | D7/F# G7
+43 | C5q rq | / | C

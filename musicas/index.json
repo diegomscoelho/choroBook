@@ -3591,12 +3591,34 @@
     "bpm": 84
   },
   {
+    "slug": "roceira",
+    "titulo": "Roceira",
+    "compositor": "Mário Álvares",
+    "genero": "Choro",
+    "tags": [
+      "JP2L"
+    ],
+    "tom": "Dm",
+    "bpm": 84
+  },
+  {
     "slug": "rosa",
     "titulo": "Rosa",
     "compositor": "Pixinguinha",
     "genero": "Valsa",
     "tom": "F",
     "bpm": 96
+  },
+  {
+    "slug": "rosinha",
+    "titulo": "Rosinha",
+    "compositor": "Abdon Milanez",
+    "genero": "Choro",
+    "tags": [
+      "JP2L"
+    ],
+    "tom": "G",
+    "bpm": 84
   },
   {
     "slug": "rua-da-imperatriz",
@@ -3705,6 +3727,17 @@
     "bpm": 132
   },
   {
+    "slug": "sao-joao-debaixo-d-agua",
+    "titulo": "São João debaixo d'água",
+    "compositor": "Irineu de Almeida",
+    "genero": "Choro",
+    "tags": [
+      "JP2L"
+    ],
+    "tom": "Bb",
+    "bpm": 84
+  },
+  {
     "slug": "sapeca",
     "titulo": "Sapeca",
     "compositor": "Jacob do Bandolim",
@@ -3757,6 +3790,50 @@
     ]
   },
   {
+    "slug": "saudade-de-sao-joao-do-principe",
+    "titulo": "Saudade de São João do Príncipe",
+    "compositor": "Viriato Figueira da Silva",
+    "genero": "Choro",
+    "tags": [
+      "JP2L"
+    ],
+    "tom": "C",
+    "bpm": 84
+  },
+  {
+    "slug": "saudades-anacleto-de-medeiros",
+    "titulo": "Saudades",
+    "compositor": "Anacleto de Medeiros",
+    "genero": "Choro",
+    "tags": [
+      "JP2L"
+    ],
+    "tom": "D",
+    "bpm": 84
+  },
+  {
+    "slug": "saudades-de-1-de-agosto-de-1886",
+    "titulo": "Saudades de 1º de Agosto de 1886",
+    "compositor": "Capitão Rangel",
+    "genero": "Choro",
+    "tags": [
+      "JP2L"
+    ],
+    "tom": "Am",
+    "bpm": 84
+  },
+  {
+    "slug": "saudades-galdino-barreto",
+    "titulo": "Saudades",
+    "compositor": "Galdino Barreto",
+    "genero": "Choro",
+    "tags": [
+      "JP2L"
+    ],
+    "tom": "G",
+    "bpm": 84
+  },
+  {
     "slug": "saxofone-por-que-choras",
     "titulo": "Saxofone, por que choras?",
     "compositor": "Ratinho",
@@ -3790,6 +3867,17 @@
     "genero": "Choro",
     "tom": "Dm",
     "bpm": 68
+  },
+  {
+    "slug": "segura-a-palheta",
+    "titulo": "Segura a palheta",
+    "compositor": "Mário Álvares",
+    "genero": "Choro",
+    "tags": [
+      "JP2L"
+    ],
+    "tom": "C",
+    "bpm": 84
   },
   {
     "slug": "segura-ele",
@@ -3873,6 +3961,28 @@
     "bpm": 120
   },
   {
+    "slug": "sete-de-agosto-de-1910",
+    "titulo": "Sete de agosto de 1910",
+    "compositor": "Pedro Galdino",
+    "genero": "Choro",
+    "tags": [
+      "JP2L"
+    ],
+    "tom": "G",
+    "bpm": 84
+  },
+  {
+    "slug": "seu-cachorro-morde",
+    "titulo": "Seu cachorro morde?",
+    "compositor": "Irineu de Almeida",
+    "genero": "Choro",
+    "tags": [
+      "JP2L"
+    ],
+    "tom": "Bb",
+    "bpm": 84
+  },
+  {
     "slug": "seu-lourenco-no-vinho",
     "titulo": "Seu Lourenço no vinho",
     "compositor": "Pixinguinha e Benedito Lacerda",
@@ -3890,6 +4000,17 @@
     "tags": [
       "SongBook Jacob"
     ]
+  },
+  {
+    "slug": "sinha-belinha",
+    "titulo": "Sinhá Belinha",
+    "compositor": "Irineu de Almeida",
+    "genero": "Choro",
+    "tags": [
+      "JP2L"
+    ],
+    "tom": "G",
+    "bpm": 84
   },
   {
     "slug": "so-para-moer",
@@ -3954,6 +4075,17 @@
     "bpm": 84
   },
   {
+    "slug": "sou-mimosa",
+    "titulo": "Sou mimosa",
+    "compositor": "Anacleto de Medeiros",
+    "genero": "Choro",
+    "tags": [
+      "JP2L"
+    ],
+    "tom": "Dm",
+    "bpm": 84
+  },
+  {
     "slug": "subindo-ao-ceu",
     "titulo": "Subindo ao céu",
     "compositor": "Aristides Borges",
@@ -3973,6 +4105,17 @@
     ]
   },
   {
+    "slug": "tatu-subiu-no-pau",
+    "titulo": "Tatu subiu no pau",
+    "compositor": "Eduardo Souto",
+    "genero": "Choro",
+    "tags": [
+      "JP2L"
+    ],
+    "tom": "C",
+    "bpm": 84
+  },
+  {
     "slug": "tempo-de-crianca",
     "titulo": "Tempo de criança",
     "compositor": "Dilermando Reis",
@@ -3987,6 +4130,17 @@
     "genero": "Tango brasileiro",
     "tom": "F",
     "bpm": 80
+  },
+  {
+    "slug": "tentacao-carramona",
+    "titulo": "Tentação",
+    "compositor": "Carramona",
+    "genero": "Choro",
+    "tags": [
+      "JP2L"
+    ],
+    "tom": "F",
+    "bpm": 84
   },
   {
     "slug": "terna-saudade",
@@ -4092,6 +4246,17 @@
     "genero": "Choro",
     "tom": "Am",
     "bpm": 152
+  },
+  {
+    "slug": "tude",
+    "titulo": "Tude",
+    "compositor": "Irineu de Almeida",
+    "genero": "Choro",
+    "tags": [
+      "JP2L"
+    ],
+    "tom": "G",
+    "bpm": 84
   },
   {
     "slug": "tudo-danca",
@@ -4267,6 +4432,17 @@
     "bpm": 66
   },
   {
+    "slug": "velhos-gaiteiros",
+    "titulo": "Velhos gaiteiros",
+    "compositor": "Juca Storoni",
+    "genero": "Choro",
+    "tags": [
+      "JP2L"
+    ],
+    "tom": "G",
+    "bpm": 84
+  },
+  {
     "slug": "velhos-tempos",
     "titulo": "Velhos tempos",
     "compositor": "Jacob do Bandolim",
@@ -4276,6 +4452,17 @@
     "tags": [
       "SongBook Jacob"
     ]
+  },
+  {
+    "slug": "venturosa",
+    "titulo": "Venturosa",
+    "compositor": "Pedro Galdino",
+    "genero": "Choro",
+    "tags": [
+      "JP2L"
+    ],
+    "tom": "C",
+    "bpm": 84
   },
   {
     "slug": "vibracoes",
@@ -4309,6 +4496,28 @@
     "tags": [
       "SongBook Jacob"
     ]
+  },
+  {
+    "slug": "vinte-e-um-de-agosto",
+    "titulo": "Vinte e um de agosto",
+    "compositor": "Joaquim A. Callado",
+    "genero": "Choro",
+    "tags": [
+      "JP2L"
+    ],
+    "tom": "C",
+    "bpm": 84
+  },
+  {
+    "slug": "vinte-e-um-de-junho",
+    "titulo": "Vinte e um de junho",
+    "compositor": "Joaquim A. Callado",
+    "genero": "Choro",
+    "tags": [
+      "JP2L"
+    ],
+    "tom": "C",
+    "bpm": 84
   },
   {
     "slug": "visitando-recife",
