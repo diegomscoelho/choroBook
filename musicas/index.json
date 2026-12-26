@@ -2366,7 +2366,10 @@
     "compositor": "Jacob do Bandolim",
     "genero": "Polca",
     "tom": "Am",
-    "bpm": 96
+    "bpm": 96,
+    "tags": [
+      "SongBook Jacob"
+    ]
   },
   {
     "slug": "mimosa-valsa",
