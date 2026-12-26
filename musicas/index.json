@@ -3789,6 +3789,17 @@
     "bpm": 72
   },
   {
+    "slug": "vascaino",
+    "titulo": "Vascaíno",
+    "compositor": "Jacob do Bandolim",
+    "genero": "Choro",
+    "tom": "A",
+    "bpm": 84,
+    "tags": [
+      "SongBook Jacob"
+    ]
+  },
+  {
     "slug": "ve-se-gostas",
     "titulo": "Vê se gostas",
     "compositor": "Waldyr Azevedo",
