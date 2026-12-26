@@ -2372,7 +2372,10 @@
     "compositor": "Jacob do Bandolim",
     "genero": "Valsa",
     "tom": "G",
-    "bpm": 240
+    "bpm": 240,
+    "tags": [
+      "SongBook Jacob"
+    ]
   },
   {
     "slug": "odeon",
@@ -2426,6 +2429,17 @@
     "bpm": 92
   },
   {
+    "slug": "para-eu-ser-feliz",
+    "titulo": "Para eu ser feliz",
+    "compositor": "Jacob do Bandolim",
+    "genero": "Valsa",
+    "tom": "Gm",
+    "bpm": 90,
+    "tags": [
+      "SongBook Jacob"
+    ]
+  },
+  {
     "slug": "paraquedista",
     "titulo": "Paraquedista",
     "compositor": "José Leocadio da Silveira",
@@ -2448,6 +2462,17 @@
     "genero": "Choro",
     "tom": "C",
     "bpm": 92
+  },
+  {
+    "slug": "pateck-cebola",
+    "titulo": "Pateck cebola",
+    "compositor": "Jacob do Bandolim",
+    "genero": "Polca",
+    "tom": "G",
+    "bpm": 110,
+    "tags": [
+      "SongBook Jacob"
+    ]
   },
   {
     "slug": "paulista",

@@ -1,0 +1,86 @@
+# Transcrição: o formato está explicado em js/gravura.js
+compasso: 3/4
+armadura: 1=-2
+abre: 2 36
+fecha: 33 67
+casa1: 32-33 66-67
+casa2: 34-35 68-69
+letras: 1=Intro 2=A 36=B
+segno: 2
+paracoda: 31
+coda: 70
+fim: 71
+textos: 69=D.S._al_Coda
+ordem: Intro 1 | A 2-33 | A 2-31 34-35 | B 36-67 | B 36-65 68-69 | A 2-31 | Coda 70-71
+
+1 | D5q C6q Bb5q | / | -
+2 | Bb5h A5q | / | A7(b9)
+3 | C5q Bb5q A5q | / | D7(b9)
+4 | A5h G5q | / | Gm
+5 | B4q G5q F5q | / | G7/B
+6 | F5q Eb5q D5q | / | Cm
+7 | C#5q A5q G5q | / | A7
+8 | G5h F#5q | / | D7(4) D7@2
+9 | D5q C6q Bb5q | / | Gm/Bb
+10 | Bb5h A5q | / | A7(b9)
+11 | C5q Bb5q A5q | / | D7(b9)
+12 | A5h G5q | / | Gm
+13 | G5q F5q E5q | / | Em7(b5)
+14 | D5q G#4q A4q | / | Dm/F
+15 | F5h E5q | / | A7(b9)
+16 | A5h. | / | D7/F#
+17 | D5q C6q Bb5q | / | Gm
+18 | Bb5h A5q | / | A7(b9)
+19 | C5q Bb5q A5q | / | D7(b9)
+20 | A5h G5q | / | Gm
+21 | B4q G5q F5q | / | G7/B
+22 | F5q Eb5q D5q | / | Cm
+23 | C#5q A5q G5q | / | A7
+24 | G5h F#5q | / | D7(4) D7@2
+25 | D5q E5q F#5q | / | D/C
+26 | A5h G5q | / | Gm/Bb
+27 | G4q A4q B4q | / | G/F
+28 | D5h C5q | / | Cm/Eb
+29 | Eb5q C5q Ab4q | / | Ab
+30 | G4q C#4q D4q | / | Gm
+31 | Bb4h A4q | / | A7 D7@2
+32 | G4h. | / | Gm
+33 | D5q C6q Bb5q | / | Gm
+34 | G4e Bb3e D4e G4e Bb4e D5e | / | Gm
+35 | G5h rq | / | Gm
+36 | G5h G4q~ | / | Cm/Eb
+37 | G4q A4q B4q | / | G7/D
+38 | C5q D5q Eb5q | / | Cm
+39 | F5h Eb5q | / | F7/A
+40 | D5h D4q~ | / | Bb
+41 | D4q E4q F#4q | / | D7/A
+42 | G4q A4q Bb4q | / | Gm
+43 | C5h Bb4q | / | Gm
+44 | Ab4q G4q Ab4q | / | Ab7
+45 | Eb5q C5q Ab4q | / | Ab7
+46 | G4q A4q Bb4q | / | Gm
+47 | C#5q D5q G5q | / | Gm/F
+48 | Bb5h A5q~ | / | A7/E
+49 | A5q D#5q E5q | / | A7
+50 | G5q F#5q A5q~ | / | D7
+51 | A5q F5q G5q | / | G7/B
+52 | F5q E5q G5q~ | / | C7
+53 | G5q Eb5q F5q | / | F7
+54 | Eb5q D5q F5q~ | / | Bb6
+55 | F5q D5q Eb5q | / | Eb7M
+56 | D5q C5q Eb5q~ | / | Am7(b5)
+57 | Eb5q C5q D5q | / | D7
+58 | C5q B4q D5q~ | / | G7
+59 | D5q C#5q D5q | / | G/F
+60 | F5q Eb5q F#5q | / | Cm/Eb
+61 | G5q Bb5q A5q | / | Am7(b5)
+62 | A5g Bb5g A5q G5q rq | / | Gm/Bb
+63 | F5g G5g F5q Eb5q rq | / | Cm6
+64 | Eb5g F5g Eb5q D5q rq | / | Gm/Bb
+65 | Bb4g C5g Bb4q A4q rq | / | A7(b9) D7(b9)@1.5
+66 | G4h.~ | / | Gm
+67 | G4q rq rq | / | Gm
+68 | G4h. | / | Gm
+69 | D5q C6q Bb5q | / | Gm
+70 | G4e Bb3e D4e G4e Bb4e D5e | / | Gm
+71 | G5h. | / | Gm
