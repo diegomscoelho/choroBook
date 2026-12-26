@@ -2566,6 +2566,17 @@
     "bpm": 66
   },
   {
+    "slug": "no-retiro-do-joao",
+    "titulo": "No retiro do João",
+    "compositor": "Jacob do Bandolim",
+    "genero": "Choro",
+    "tom": "D",
+    "bpm": 92,
+    "tags": [
+      "SongBook Jacob"
+    ]
+  },
+  {
     "slug": "no-teatro-dalma",
     "titulo": "No teatro d'alma",
     "compositor": "Jacob do Bandolim / Pedro Caetano",
