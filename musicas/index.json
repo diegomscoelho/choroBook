@@ -1478,6 +1478,17 @@
     ]
   },
   {
+    "slug": "elena",
+    "titulo": "Elena",
+    "compositor": "Jacob do Bandolim",
+    "genero": "Valsa",
+    "tom": "Am",
+    "bpm": 144,
+    "tags": [
+      "SongBook Jacob"
+    ]
+  },
+  {
     "slug": "em-ti-pensando",
     "titulo": "Em ti pensando",
     "compositor": "Anacleto de Medeiros",
@@ -1541,6 +1552,17 @@
     "genero": "Choro",
     "tom": "Am",
     "bpm": 80
+  },
+  {
+    "slug": "entre-mil-voce",
+    "titulo": "Entre mil... você!",
+    "compositor": "Jacob do Bandolim",
+    "genero": "Choro",
+    "tom": "F",
+    "bpm": 68,
+    "tags": [
+      "SongBook Jacob"
+    ]
   },
   {
     "slug": "escorregando",
