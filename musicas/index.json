@@ -2062,6 +2062,17 @@
     "bpm": 96
   },
   {
+    "slug": "la-duchesse",
+    "titulo": "La duchesse",
+    "compositor": "Jacob do Bandolim",
+    "genero": "Valsa",
+    "tom": "G",
+    "bpm": 210,
+    "tags": [
+      "SongBook Jacob"
+    ]
+  },
+  {
     "slug": "lamentos",
     "titulo": "Lamentos",
     "compositor": "Pixinguinha e Vinicius de Moraes",
