@@ -3843,7 +3843,10 @@
     "compositor": "Jacob do Bandolim",
     "genero": "Choro",
     "tom": "Dm",
-    "bpm": 60
+    "bpm": 60,
+    "tags": [
+      "SongBook Jacob"
+    ]
   },
   {
     "slug": "visitando-recife",

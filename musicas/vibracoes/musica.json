@@ -7,5 +7,24 @@
   "bpm": 60,
   "notas": [
     "**Leitura:** no compasso 55 o livro escreve uma semicolcheia a mais no primeiro tempo; aqui o mi e o fá viraram fusas para o compasso fechar."
+  ],
+  "versao": "Songbook Choro, vol. 1",
+  "tags": [
+    "SongBook Jacob"
+  ],
+  "variacoes": [
+    {
+      "id": "caderno-jacob-2",
+      "nome": "Caderno de Jacob, vol. 2",
+      "pautas": [
+        "melodia",
+        "cifra"
+      ],
+      "fonte": "Caderno de Composições de Jacob do Bandolim, vol. 2, p. 124–125",
+      "bpm": 60,
+      "notas": [
+        "Esta versão tem forma própria: escolha melodia e cifra juntas."
+      ]
+    }
   ]
 }
