@@ -16,13 +16,13 @@ try{
   const ler=async u=>{const r=await fetch(u);if(!r.ok)throw Error(r.status);return r.json()};
   const [com,sem]=await Promise.all([ler('musicas/index.json'),ler('musicas/catalogo.json')]);
   const M=[...com,...sem].sort((a,b)=>a.titulo.localeCompare(b.titulo,'pt-BR',{ignorePunctuation:true}));
-  for(const m of M){m.tom??='';m.autores=m.compositor.split(/, | e /);m.palavras=norm([m.titulo,m.compositor,m.tom,nomeTom(m.tom)].join(' ')).split(/[^a-z0-9#]+/)}
+  for(const m of M){m.tom??='';m.autores=m.compositor.split(/, | e /);m.palavras=norm([m.titulo,m.compositor,m.tom,nomeTom(m.tom),...(m.tags||[])].join(' ')).split(/[^a-z0-9#]+/)}
   const acha=q=>{const t=lerTom(q);if(t)return M.filter(m=>m.tom===t);
     const autor=M.filter(m=>m.autores.some(a=>norm(a)===norm(q)));if(autor.length)return autor;
     const p=norm(q).split(/[^a-z0-9#]+/).filter(Boolean);return p.length?M.filter(m=>p.every(x=>m.palavras.some(y=>y.startsWith(x)))):[]};
   const linhaMusica=m=>{const li=el('li'),c=el(m.slug?'a':'div'),t=el('b',m.titulo),tom=el('em',cifra(m.tom));
     if(m.slug)c.href='musica.html?m='+encodeURIComponent(m.slug);tom.title=nomeTom(m.tom);
-    c.append(tom,t,el('span',[m.compositor,m.genero].filter(Boolean).join(' · ')));li.append(c);return li};
+    c.append(tom,t,el('span',[m.compositor,m.genero,...(m.tags||[])].filter(Boolean).join(' · ')));li.append(c);return li};
   const linhaGrupo=(nome,n,busca)=>{const li=el('li'),b=el('button');b.type='button';b.append(el('b',nome),el('span',n+(n===1?' música':' músicas')));b.onclick=()=>{ver='';$('busca').value=busca;mostra();$('busca').focus()};li.append(b);return li};
   const conta=(xs,q,f)=>{const c=new Map();for(const x of xs)c.set(x,(c.get(x)||0)+1);const p=norm(q);return[...c].filter(([x])=>norm(f(x)).includes(p))};
   const partes=lista=>[[ 'Com partitura para tocar',lista.filter(m=>m.slug)],['Ainda sem partitura',lista.filter(m=>!m.slug)]].flatMap(([n,l])=>l.length?[el('li',n+' ('+l.length+')','sep'),...l.map(linhaMusica)]:[]);

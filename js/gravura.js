@@ -360,11 +360,11 @@ class Desenho{
       const a=mx+1,b=ym-1;
       this.curva(`M${a+.7} ${b-.75}C${a+.3} ${b-1.4} ${a-.9} ${b-1.2} ${a-.65} ${b-.45}C${a-.4} ${b+.1} ${a+.5} ${b-.1} ${a+.65} ${b+.5}C${a+.8} ${b+1.2} ${a-.4} ${b+1.4} ${a-.7} ${b+.75}`,.3);
       this.curva(`M${a+.9} ${b-1.2}L${a-.9} ${b+1.2}`,.14);this.g('ponto',a-1.15,b+.1);this.g('ponto',a+.75,b-.1);mx+=2.9}
+    if(this.tem('coda',n)){this.g('coda',mx+1.4,ym-.9);if(this.mapa('letras').has(n))mx+=3.6}
     if(this.mapa('letras').has(n)){
       const q=this.mapa('letras').get(n),l='s'+q,z=this.L,w=(l in GL?LARG[l][1]:2)*z;
       if(l in GL)this.g(l,mx+.4,ym,z);else this.letra(q,mx+.4,ym,2.7*z,'font-family="serif" font-weight="700"');
       const a=mx,b=ym-2*z-.4,e=w+.8,h=2*z+.8;this.curva(`M${a} ${b}L${a+e} ${b}L${a+e} ${b+h}L${a} ${b+h}L${a} ${b}`)}
-    if(this.tem('coda',n))this.g('coda',mx+1.4,ym-.9);
     if(this.tem('estrela',n))this.g('estrela',mx,ym);
     const ve=this.tem('paraestrela',n);if(this.tem('paracoda',n))this.g('coda',x1-(ve?4.6:1.9),ym-.9);if(ve)this.g('estrela',x1-2.4,ym);
     if(this.mapa('textos').has(n))this.texto(this.mapa('textos').get(n).replace(/_/g,' '),x1-.4,yt);

@@ -25,7 +25,7 @@ catch(e){
   // endereço antigo, de quando a mesma música tinha mais de uma entrada
   if(!e.transcricao){const m=(await ler('musicas/index.json').catch(()=>[])).find(m=>m.antigos?.includes(slug));if(m){location.replace('musica.html?m='+m.slug);await new Promise(()=>{})}}
   $('titulo').textContent=e.transcricao?'Erro na transcrição':navigator.onLine?'Música não encontrada':'Música não baixada';if(!e.transcricao&&!navigator.onLine)$('erro').textContent='Você está sem internet, e esta música não está neste aparelho. Com internet, baixe-a pelo botão Offline.';if(e.transcricao)$('erro').textContent=e.message;$('erro').hidden=false;throw e}
-document.title=D.titulo+' · Choro Book';$('titulo').textContent=D.titulo;$('sub').textContent=[D.compositor,D.genero].filter(Boolean).join(' · ');
+document.title=D.titulo+' · Choro Book';$('titulo').textContent=D.titulo;$('sub').textContent=[D.compositor,D.genero,...(META.tags||[])].filter(Boolean).join(' · ');
 const arquivo=(x,type)=>URL.createObjectURL(new Blob([x],{type}));
 const PARTES=[['m','melodia'],['c','cifra'],['b','baixaria']];
 let folha={};

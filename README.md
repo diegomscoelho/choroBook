@@ -21,7 +21,7 @@ No GitHub: Settings → Pages → Deploy from a branch → `main`, pasta `/ (roo
 - Leitura (Ajustes → Partitura): partes que aparecem (melodia, cifra e baixaria, em qualquer combinação), tamanho das letras, compassos por linha, melodia para instrumento em si bemol (com ou sem as cifras) e baixaria em clave de fá; muda só o desenho e o PDF, nunca o som (`VISTA`, em `js/gravura.js`)
 - Braço e tablatura (Ajustes → Instrumentos): opcionais; a digitação é sugerida por `finger()`, em `js/player.js`
 - Mudança de tom: `transpor()`, em `js/gravura.js`, muda notas, cifras e armadura antes de desenhar; não há arquivo por tom
-- `musicas/<slug>/musica.json`: título, autor, gênero, fonte, tom e andamento
+- `musicas/<slug>/musica.json`: título, autor, gênero, fonte, tom e andamento; `tags` (opcional) são etiquetas que aparecem na lista e no player e entram na busca, como `["JP2L"]`, das partituras do site Doce de Choro
 - `musicas/<slug>/transcricao.txt`: notas, cifras e forma da música
 - `musicas/<slug>/variacoes/<id>.txt` (opcional): outras versões da melodia, do 7 cordas ou da cifra, só com o que muda na versão base
 - `musicas/index.json`: lista das músicas com partitura, gerada por `tools/indice.py`

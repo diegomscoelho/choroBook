@@ -8,6 +8,17 @@
     "bpm": 96
   },
   {
+    "slug": "a-dengosa",
+    "titulo": "A dengosa",
+    "compositor": "Joaquim A. Callado",
+    "genero": "Choro",
+    "tags": [
+      "JP2L"
+    ],
+    "tom": "C",
+    "bpm": 84
+  },
+  {
     "slug": "a-ginga-do-mane",
     "titulo": "A ginga do mané",
     "compositor": "Jacob do Bandolim",
@@ -362,6 +373,17 @@
     "bpm": 80
   },
   {
+    "slug": "cabeca-de-porco",
+    "titulo": "Cabeça de porco",
+    "compositor": "Anacleto de Medeiros",
+    "genero": "Choro",
+    "tags": [
+      "JP2L"
+    ],
+    "tom": "Dm",
+    "bpm": 84
+  },
+  {
     "slug": "cabo-pitanga",
     "titulo": "Cabo Pitanga",
     "compositor": "Laércio de Freitas",
@@ -440,6 +462,17 @@
     "genero": "Choro",
     "tom": "A",
     "bpm": 80
+  },
+  {
+    "slug": "caprichosa",
+    "titulo": "Caprichosa",
+    "compositor": "Anacleto de Medeiros",
+    "genero": "Choro",
+    "tags": [
+      "JP2L"
+    ],
+    "tom": "Dm",
+    "bpm": 84
   },
   {
     "slug": "carinhoso",
@@ -715,6 +748,17 @@
     "bpm": 92
   },
   {
+    "slug": "conceicao",
+    "titulo": "Conceição",
+    "compositor": "Joaquim A. Callado",
+    "genero": "Choro",
+    "tags": [
+      "JP2L"
+    ],
+    "tom": "C",
+    "bpm": 84
+  },
+  {
     "slug": "confidencias",
     "titulo": "Confidências",
     "compositor": "Ernesto Nazareth",
@@ -975,6 +1019,17 @@
     ]
   },
   {
+    "slug": "em-ti-pensando",
+    "titulo": "Em ti pensando",
+    "compositor": "Anacleto de Medeiros",
+    "genero": "Choro",
+    "tags": [
+      "JP2L"
+    ],
+    "tom": "F",
+    "bpm": 84
+  },
+  {
     "slug": "enclausurado",
     "titulo": "Enclausurado",
     "compositor": "Raphael Almeida",
@@ -989,6 +1044,17 @@
     "genero": "Choro",
     "tom": "Am",
     "bpm": 72
+  },
+  {
+    "slug": "enigmatica",
+    "titulo": "Enigmática",
+    "compositor": "Anacleto de Medeiros",
+    "genero": "Choro",
+    "tags": [
+      "JP2L"
+    ],
+    "tom": "F",
+    "bpm": 84
   },
   {
     "slug": "enigmatico",
@@ -1362,6 +1428,28 @@
     "bpm": 92
   },
   {
+    "slug": "lydia",
+    "titulo": "Lydia",
+    "compositor": "Anacleto de Medeiros",
+    "genero": "Choro",
+    "tags": [
+      "JP2L"
+    ],
+    "tom": "G",
+    "bpm": 84
+  },
+  {
+    "slug": "machuca",
+    "titulo": "Machuca",
+    "compositor": "Chiquinha Gonzaga e Patrocínio Filho",
+    "genero": "Choro",
+    "tags": [
+      "JP2L"
+    ],
+    "tom": "C",
+    "bpm": 84
+  },
+  {
     "slug": "magoado",
     "titulo": "Magoado",
     "compositor": "Dilermando Reis",
@@ -1411,6 +1499,17 @@
     "genero": "Choro",
     "tom": "A",
     "bpm": 72
+  },
+  {
+    "slug": "melancolica",
+    "titulo": "Melancólica",
+    "compositor": "Joaquim A. Callado",
+    "genero": "Choro",
+    "tags": [
+      "JP2L"
+    ],
+    "tom": "G",
+    "bpm": 84
   },
   {
     "slug": "meu-avo",
@@ -1884,6 +1983,17 @@
     "antigos": [
       "proezas-de-solon-2"
     ]
+  },
+  {
+    "slug": "qualquer-coisa",
+    "titulo": "Qualquer coisa",
+    "compositor": "Irineu de Almeida",
+    "genero": "Choro",
+    "tags": [
+      "JP2L"
+    ],
+    "tom": "F",
+    "bpm": 84
   },
   {
     "slug": "quando-me-lembro",
