@@ -2410,6 +2410,17 @@
     "bpm": 84
   },
   {
+    "slug": "minha-saudade",
+    "titulo": "Minha saudade",
+    "compositor": "Jacob do Bandolim",
+    "genero": "Valsa",
+    "tom": "F",
+    "bpm": 120,
+    "tags": [
+      "SongBook Jacob"
+    ]
+  },
+  {
     "slug": "mistura-e-manda",
     "titulo": "Mistura e manda",
     "compositor": "Nelson Alves",
