@@ -1,0 +1,84 @@
+# Variação: Caderno de Composições de Jacob do Bandolim, vol. 2. Forma própria, compassos do caderno + 100; o formato está explicado em js/gravura.js
+desdobra: sim
+compasso: 3/4
+armadura: 100=1
+abre: 101 134
+fecha: 132 165
+casa1: 132 165
+casa2: 133 166
+letras: 101=A 134=B
+segno: 101
+paracoda: 131
+coda: 167
+fim: 167
+textos: 166=D.S._al_Coda
+ordem: A 100-132 | A 101-131 133 | B 134-165 | B 134-164 166 | A 101-131 | Coda 167
+
+100=1 | re B3e F#3e A3e G3e F#3e | | -
+101=1 | re A#4e B4e B5e G5e E5e ; E3h. | | Em
+102=1 | C5e B4e G4e E4e B3e G3e | | Em/D
+103=1 | A#3h. | | F#7/C#
+104=1 | A3h. | | Cm6
+105=1 | re D#4e E4e F#4e G4e A4e | | Em@1 B7/F#@2
+106=1 | A#4e B4e D#5e E5e F#5e G5e | | Em/G
+107=1 | B5h. | | Am7
+108=1 | A5h re C6e | | Am6
+109=1 | C6q. B5e C#5e D5e | | F#m7(b5)
+110=1 | D#5e E5e E#5e F#5e G#4e A4e | | B7
+111=1 | A#4e C5e B4e D#4e E4e F#4e | | Em
+112=1 | G4q. A4e A#4e B4e | | Em
+113=1 | D5q. C5e B4e C5e | | C7/G
+114=1 | Eb5q. Db5e C5e Db5e | | C#7/G#
+115=1 | E5q. D5e C#5e D5e | | D7/A
+116=1 | F5q. Eb5e D5e Eb5e | | Eb7/Bb
+117=1 | F#5q. E5e D5e B4e | | G7M
+118=1 | F#5e E5e D5e B4e F#5e E5e | | G7M
+119=1 | D5e Bb4e F#5e E5e D5e Bb4e | | C7(9)
+120=1 | F#5q. E5e D5e Bb4e | | C7(9)
+121=1 | F#5q. E5e D5e B4e | | G7M
+122=1 | A5q. G5e D5e C#5e | | Em
+123=1 | C5h. | | F7
+124=1 | B4h. | | E7
+125=1 | A4q. B4e D5e C5e | | Am
+126=1 | B4h A4q | | B7
+127=1 | G4q. A4e C5e B4e | | Em
+128=1 | A4h G4q | | Em/D
+129=1 | F#4q. G4e A4e A#4e | | F#7/C#
+130=1 | B4q. C5e C#5e D#5e | | B7/D#
+131=1 | E5h B4q | | Em
+132=1 | E4h. ; re B3e F#3e A3e G3e F#3e | | Em
+133=1 | E4h. | | Em
+134=1 | E5q. D5e C5e E4e | | Am7
+135=1 | E#4q. F#4e B4e F#4e | | D7(9)
+136=1 | F#4q. G4e B4e D5e | | G6
+137=1 | F4q. E4e F#4e G#4e | | G#°
+138=1 | B4e A4e D5e C5e F#5e E5e | | Am7
+139=1 | B5h A5q | | D7(9)
+140=1 | A4e G4e C5e B4e E5e D5e | | G6
+141=1 | A5h G5q | | C7(9)
+142=1 | G5q. F#5e D#5e B4e | | F#7(b9)
+143=1 | A#4q. A4e G4e F#4e | | B7
+144=1 | F#4e E4e A4e G4e C#5e B4e | | Em
+145=1 | F#5h E5q | | F#7
+146=1 | D5q. E#4e F#4e D5e | | Bm
+147=1 | C#5q. D#4e E4e C#5e | | Em6/B
+148=1 | B4q. C#4e D4e B4e | | Bm
+149=1 | A4e B3e C4e F#4e E4e D4e | | D7
+150=1 | E5q. D5e C5e E4e | | Am7
+151=1 | E#4q. F#4e B4e F#4e | | D7(9)
+152=1 | F#4q. G4e B4e D5e | | G6
+153=1 | F4q. E4e F#4e G#4e | | G#°
+154=1 | B4q. A4e G#4e A4e | | Am7
+155=1 | C5e B4e A#4e B4e C5e B4e | | B7/F#
+156=1 | F#5h. | | Em
+157=1 | E5h. | | Em
+158=1 | A5q. G5e Eb5e C5e | | Cm6/Eb
+159=1 | A4e G4e Eb4e C4e G3e A3e | | Cm6/Eb
+160=1 | B3e C4e C#4e D4e A4e Ab4e | | G6/D
+161=1 | G4e A4e A#4e B4e F#5e F5e | | Em7
+162=1 | E5q. D#5e E5e E#5e | | Am7
+163=1 | F#5q. E#5e F#5e B5e | | D7(b9)
+164=1 | G5h D5q | | G6
+165=1 | G5h. | | G6
+166=1 | G5h. ; re B3e F#3e A3e G3e F#3e | | G6
+167=1 | E5h B4q | | Em

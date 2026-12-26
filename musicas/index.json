@@ -902,6 +902,17 @@
     "bpm": 104
   },
   {
+    "slug": "chorinho-na-praia",
+    "titulo": "Chorinho na praia",
+    "compositor": "Jacob do Bandolim",
+    "genero": "Choro",
+    "tom": "Dm",
+    "bpm": 100,
+    "tags": [
+      "SongBook Jacob"
+    ]
+  },
+  {
     "slug": "chorinho-pra-ele",
     "titulo": "Chorinho pra ele",
     "compositor": "Hermeto Pascoal",
@@ -1039,6 +1050,17 @@
     ]
   },
   {
+    "slug": "chuva-de-estrelas",
+    "titulo": "Chuva de estrelas",
+    "compositor": "Amador Pinho e Jacob do Bandolim",
+    "genero": "Valsa",
+    "tom": "A",
+    "bpm": 184,
+    "tags": [
+      "SongBook Jacob"
+    ]
+  },
+  {
     "slug": "circumscis-flautica",
     "titulo": "Circumscis flautica",
     "compositor": "Abdon Milanez",
@@ -1048,6 +1070,17 @@
     ],
     "tom": "G",
     "bpm": 84
+  },
+  {
+    "slug": "ciumento",
+    "titulo": "Ciumento",
+    "compositor": "Jacob do Bandolim",
+    "genero": "Choro",
+    "tom": "G",
+    "bpm": 110,
+    "tags": [
+      "SongBook Jacob"
+    ]
   },
   {
     "slug": "cochichando",
@@ -1247,7 +1280,10 @@
     "compositor": "Jacob do Bandolim e Luiz Bittencourt",
     "genero": "Valsa",
     "tom": "Em",
-    "bpm": 88
+    "bpm": 88,
+    "tags": [
+      "SongBook Jacob"
+    ]
   },
   {
     "slug": "de-limoeiro-a-mossoro",
