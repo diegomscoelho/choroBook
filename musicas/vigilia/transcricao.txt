@@ -6,7 +6,6 @@ fecha: 32 64 96
 letras: 1=A 33=B 65=C
 paracoda: 32
 coda: 65
-fim: 32
 textos: 64=D.C._al_Coda 96=D.C._e_Fim
 ordem: A 1-32 | A 1-32 | B 33-64 | B 33-64 | A 1-32 | Coda 65-96 65-96 | A 1-32
 
