@@ -2899,6 +2899,17 @@
     "bpm": 72
   },
   {
+    "slug": "perolas",
+    "titulo": "Pérolas",
+    "compositor": "Jacob do Bandolim",
+    "genero": "Choro",
+    "tom": "Am",
+    "bpm": 64,
+    "tags": [
+      "SongBook Jacob"
+    ]
+  },
+  {
     "slug": "perspectivo",
     "titulo": "Perspectivo",
     "compositor": "Cristóvão Bastos",
