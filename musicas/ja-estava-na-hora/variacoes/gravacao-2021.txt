@@ -1,0 +1,83 @@
+# Variação da melodia, do 7 cordas e da cifra: gravação do Regional Choro da Terra (Choros da Quarentena, vol. 1, 2021), tirada do áudio por análise de computador, ainda sem conferência de ouvido.
+
+1 | R | D3e D3s E2s F2s E2s F2s G2s | Dm
+2 | R | A2s Bb2s A2s G2s A2e. A2s~ | Dm Dm/A
+3 | rs C5s A4s F#4s D4s Eb4s D4s C4s | A2e. F#2s F#2e. G3s | D7 D7/F#
+4 | Bb3h | G2s F#2s G2s A2s Bb2s A2s G2s F2s | Gm
+5 | A3s G#3s A3s C#4s E4s Eb4s E4s G4s | E2q C#3s G3s G3s G3s | A7/E
+6 | F4s A4s F4s D4s~ D4e. E4s~ | D2q F2s A2e C3s | Dm
+7 | E4s C4e E4s D4e. D4s | C3e. C3s B2s G#3s G#3s A2s | C E7
+8 | C#4s D4s Eb4s E4s~ E4q~ | C#3e. G3s C#3e. G3s | A7/C#
+9 | E4h~ | D3s C#3s D2s E2s F2s E2s F2s G2s | Dm
+10 | E4q~ E4s C5s C#5s D5s~ | A2s Bb2s A2s G2s A2q~ | Dm Dm/A
+11 | D5s C5s A4s F#4s D4s Eb4s D4s C4s | A2q F#2q | D7 D7/F#
+12 | Bb3s G4e.~ G4q~ | G2q G2s A2s Bb2s D3s | Gm
+13 | G4e. C#4s E4s Eb4s E4s G4s | C#3e. G3s C#3s G3e. | A7/C#
+14 | F4s A4s F4s D4s A3e. Bb3s~ | D2e. D3s G2s F#2s F2s E2s | Dm
+15 | Bb3s Eb4s G4s Bb4s A4s G4s F4s E4s | Eb2q A2s G3s G3s A2s~ | Eb A7
+16 | D4q~ D4e. G4s~ | A2s A2e. D3e. G3s | Dm
+17 | G4h~ | D3e D3s E2s F2e F2s G2s | Dm Dm/F
+18 | G4q~ G4s C5e D5s~ | A2s Bb2s A2s G2s A2s A2e A2s~ | Dm
+19 | D5s C5s A4s F#4s D4s Eb4s D4s C4s | A2s A2e. F#2q | D7 D7/F#
+20 | Bb3s Bb3s Bb3s Bb3s Bb3s Bb3e A3s~ | G2s F#3s G2s A2s Bb2s D3s G3s F3s | Gm
+21 | A3e C#4s C#4s E4s Eb4s E4s G4s | E3s G#3s E3e C#3s G3e. | A7
+22 | F4s A4s F4s D4s A4e. E4s~ | D2e. D3s F2s A2s A2s C#3s | Dm
+23 | E4s C4e E4s D4s B3s G#3s D4s | C3e. C3s B2e G#3s G3s | C E7/B
+24 | C#4s D4s Eb4s E4s A4q~ | C#3s G3e G3s C#3e. G3s | A7 A7/C#
+25 | A4h~ | D3e D2s E2s F2s E2s F2s G2s | Dm
+26 | A4q D5s Eb5s C5s D5s~ | A2s Bb2s A2s G2s A2q~ | Dm Dm/A
+27 | D5s C5s A4s F#4s D4s Eb4s D4e | A2s A2e. F#2e. G2s | D7 D7/F#
+28 | Bb3e Bb3e~ Bb3s Bb3s C4s Bb3s | G2e. G3s Bb2s3 A2s3 G2s3 F2s3 E2e3 | Gm
+29 | A3s G#3s A3s C#4s E4s Eb4s E4s G4s | C#2e G3e A2q~ | A7/C#
+30 | F4s A4s F4s D4s A3s A3s A3s Bb3s~ | A2s F3s F3s D3s F2s G3s G3s D3s | Dm
+31 | Bb3s Eb4s G4e A4s G4s F4s E4s | Eb2q A2s A2e.~ | Eb A7
+32 | D4h~ | A2e. F3s F2e. F2s | Dm Dm/F
+33 | D4h~ | C#2s E2s A2s C#3s C#2s E2s A2s C#3s | A7
+34 | D4h~ | D2s F2s A2e D3s F2s A2s D3s | Dm
+35 | D4h~ | D3s F#3s A2s D3s A2s F#3s A2e | D
+36 | D4q~ D4s Bb4e A4s~ | G2s Bb2s D3s G3s G3s Bb2s A2s A2s~ | Gm
+37 | A4s C#5s E5s F5s G5s F5s E5s G5s | A2e. G3s~ G3s G3e G3s | A7
+38 | F5s E5s D5s E5s F5q | D2q F2s A2s Bb2s B2s | Dm
+39 | C5s3 D5s3 E5s3 G5s3 E5s3 C5s3 Bb4s D5s F5s D5s | C3q Bb2s Bb2e. | C Bb
+40 | A4s E5e C#5s A4q~ | A2s A2e. C#2s G3e. | A7
+41 | A4h~ | C#2s E2s A2s C#3s~ C#3s E2s A2s C#3s | A7
+42 | A4h~ | D2s F2s A2e~ A2s F2s A2s D3s~ | Dm
+43 | A4h~ | D3s F#2s A2e~ A2s F#2s A2s A2s | D
+44 | A4q~ A4e. A4s~ | G2s Bb2s D3s G3s G3s Bb2s A2s A2s~ | Gm
+45 | A4s C#5s E5s F5s G5s F5s E5s G5s | A2q C#2s G3e. | A7
+46 | F5s E5s D5s E5s F5e. G5s~ | D2q~ D2s G3e D3s | Dm
+47 | G5s F5s Eb5s D5s C#5s D5s E5s F5s | Eb2e. G3s A2s A2s G3e | Eb A7
+48 | D5e A4s D4s D4q~ | A2s A2e A2s D3e. A2s | Dm
+49 | D4h~ | C#2s E2e C#3s~ C#3s E2s A2s C#3s | A7
+50 | D4e. A4s~ A4q~ | D2s F2s A2s D3s~ D3s F2s A2s D3s | Dm
+51 | A4h~ | D3s F#2s A2s D3s~ D3s F#3s A2s D3s | D
+52 | A4q~ A4s Bb4e A4s~ | G2s Bb2s D3s G3s~ G3s Bb2e A2s~ | Gm
+53 | A4s C#5s E5s F5s G5s F5s E5s G5s | A2e. G3s~ G3s G3e C#3s | A7
+54 | F5s E5s D5s E5s F5q | D2e. F3s F2e. G3s | Dm Dm/F
+55 | C5t B4s E5t G5t E5s.~ E5s D5e. | C3e G3s C3s Bb2q | C Bb
+56 | A4s E5e C#5s A4q~ | A2s A2e.~ A2s G3e G3s | A7
+57 | A4q~ A4e. A4s~ | C#3s E2s A2s C#3s~ C#3s E2s A2s C#3s | A7
+58 | A4h~ | D2s F2s A2e~ A2s F2s A2s D3s~ | Dm
+59 | A4h~ | D3s F#2s A2s D3s A2s F#2s A2s D3s | D
+60 | A4q~ A4s Bb4e A4s~ | G2s Bb2s D3s G3s~ G3s Bb2e A2s~ | Gm
+61 | A4s C#5s E5s F5s G5s F5s E5s G5s | A2s G3e G3s~ G3s G3s G3s C#2s | A7
+62 | F5s E5s D5s E5s F5e. G5s~ | D2e. D3s~ D3s F#3s F2s E2s | Dm
+63 | G5s F5s Eb5s D5s C#5s D5s E5s F5s | Eb2e. G3s A2s A2s A2s G3s | Eb A7
+64 | D5e F5s A5s D6s D5e.~ | A2s A2e. F2q | Dm Dm/F
+65 | D5h~ | D2s C#2s D2s E2s F2s E2s F2s G2s | Dm
+66 | D5q~ D5s C5s C#5s D5s~ | A2s Bb2s A2s G2s A2q~ | Dm Dm/A
+67 | D5s C5s A4s F#4s D4s Eb4s D4s C4s | A2q F#2e. G3s | D7 D7/F#
+68 | Bb3e. D4s~ D4q | G2q G2s A2s Bb2s D3s | Gm
+69 | A3s G#3s A3s C#4s E4s Eb4s E4s G4s | C#3e. G3s A2s G3s C#3s G3s | A7/C#
+70 | F4s A4s F4s D4s~ D4e. E4s~ | D3s F3e F3s F2s A2s A2s C#3s | Dm
+71 | E4s C4e E4s D4s B3s G#3s D4s | C3e. C3s B2s G#3s G#3s G3s | C E7
+72 | C#4s D4s Eb4s E4s~ E4q~ | C#3e. G3s C#3s C#3e G3s~ | A7/C#
+73 | E4e. D5s~ D5q~ | G3s C#3s D3s E2s F2s E2s F2s G2s | Dm
+74 | D5q~ D5s D6e D6s~ | A2s Bb2s A2s G2s A2e. A2s~ | Dm Dm/A
+75 | D6s C6s A5s F#5s D5s Eb5s D5s C5s | A2s A2e. F#2e. G3s | D7 D7/F#
+76 | Bb4q~ Bb4s Bb4e A4s~ | G2e. G3s Bb2s A2s G2s F2s | Gm
+77 | A4e. C#5s E5e. G5s | A2e G3s G3s C#3s G3e A2s~ | A7
+78 | F5s A5s F5s D5s A4e. Bb4s~ | A2s F3e. G2s F#2s F2s E2s | Dm
+79 | Bb4s Eb5s G5s Bb5s A5s G5s F5s E5s | Eb2q A2s A2e G3s | Eb A7
+80 | D4s E4s F4s A4s D5q~ | D3e. A2s F2q~ | Dm Dm/F
+81 | D5h~ | F2h~ | Dm

@@ -1,0 +1,26 @@
+{
+  "titulo": "Desolado",
+  "compositor": "Anchieta Menezes e Raphael Almeida",
+  "genero": "Choro",
+  "fonte": "Gravação do Regional Choro da Terra (Choros da Quarentena, vol. 1, 2021)",
+  "tom": "Dm",
+  "bpm": 75,
+  "semBase": true,
+  "variacoes": [
+    {
+      "id": "gravacao-2021",
+      "nome": "Gravação (2021)",
+      "pautas": [
+        "melodia",
+        "baixo",
+        "cifra"
+      ]
+    }
+  ],
+  "notas": [
+    "**Sem partitura original ainda:** a base (transcricao.txt) só tem os compassos vazios. Quando ela chegar, substitua a base, tire semBase do musica.json e acerte a numeração da variação.",
+    "**Gravação (2021):** melodia, 7 cordas e cifra tiradas do áudio por análise de computador, ainda sem conferência de ouvido, por extenso, na ordem em que foi tocada. Vídeo: https://youtu.be/F6E5_Wm0kTY",
+    "**Músicos:** formação do grupo: Anchieta Menezes (7 cordas), Raphael Almeida (cavaquinho), Fernando Régis (bandolim), Jonathas Marques (clarinete) e David Silva (pandeiro). Não há ficha técnica por faixa. Solo, estimado pelo timbre: clarinete e corda (bandolim ou cavaquinho), revezando a cada parte, começando pelo clarinete.",
+    "**Autoria:** conforme as etiquetas do arquivo de áudio; conferir no caderno de partituras do grupo."
+  ]
+}

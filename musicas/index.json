@@ -870,12 +870,28 @@
     "bpm": 96
   },
   {
+    "slug": "chorando-sozinho",
+    "titulo": "Chorando sozinho",
+    "compositor": "Raphael Almeida",
+    "genero": "Choro",
+    "tom": "F",
+    "bpm": 64
+  },
+  {
     "slug": "chorei",
     "titulo": "Chorei",
     "compositor": "Pixinguinha e Benedito Lacerda",
     "genero": "Choro",
     "tom": "F",
     "bpm": 88
+  },
+  {
+    "slug": "chorinho-da-saudade",
+    "titulo": "Chorinho da saudade",
+    "compositor": "Anchieta Menezes e Raphael Almeida",
+    "genero": "Choro",
+    "tom": "Gm",
+    "bpm": 67
   },
   {
     "slug": "chorinho-da-vovo",
@@ -1371,6 +1387,14 @@
     "antigos": [
       "descendo-a-serra-2"
     ]
+  },
+  {
+    "slug": "desolado",
+    "titulo": "Desolado",
+    "compositor": "Anchieta Menezes e Raphael Almeida",
+    "genero": "Choro",
+    "tom": "Dm",
+    "bpm": 75
   },
   {
     "slug": "destrocando-a-macaxeira",
@@ -1929,6 +1953,14 @@
     ]
   },
   {
+    "slug": "forro-da-quarentena",
+    "titulo": "Forró da quarentena",
+    "compositor": "Raphael Almeida",
+    "genero": "Forró",
+    "tom": "Gm",
+    "bpm": 105
+  },
+  {
     "slug": "forro-de-gala",
     "titulo": "Forró de gala",
     "compositor": "Jacob do Bandolim",
@@ -1938,6 +1970,14 @@
     "tags": [
       "SongBook Jacob"
     ]
+  },
+  {
+    "slug": "frevo-da-terra",
+    "titulo": "Frevo da terra",
+    "compositor": "Anchieta Menezes",
+    "genero": "Frevo",
+    "tom": "Dm",
+    "bpm": 140
   },
   {
     "slug": "gadu-namorando",
@@ -2140,6 +2180,14 @@
     "bpm": 84
   },
   {
+    "slug": "indignado",
+    "titulo": "Indignado",
+    "compositor": "Anchieta Menezes e Raphael Almeida",
+    "genero": "Choro",
+    "tom": "Gm",
+    "bpm": 75
+  },
+  {
     "slug": "inesquecivel",
     "titulo": "Inesquecível",
     "compositor": "Paulinho da Viola",
@@ -2195,6 +2243,14 @@
     "tags": [
       "SongBook Jacob"
     ]
+  },
+  {
+    "slug": "ja-estava-na-hora",
+    "titulo": "Já estava na hora",
+    "compositor": "Anchieta Menezes e Raphael Almeida",
+    "genero": "Choro",
+    "tom": "Dm",
+    "bpm": 78
   },
   {
     "slug": "ja-que-nao-toco-violao",
@@ -2405,6 +2461,14 @@
     "genero": "Choro",
     "tom": "Dm",
     "bpm": 72
+  },
+  {
+    "slug": "marcia-no-choro",
+    "titulo": "Márcia no choro",
+    "compositor": "Anchieta Menezes, Jonathas Marques e Raphael Almeida",
+    "genero": "Choro",
+    "tom": "Am",
+    "bpm": 80
   },
   {
     "slug": "mariana",
@@ -2747,6 +2811,22 @@
     "genero": "Choro",
     "tom": "F",
     "bpm": 88
+  },
+  {
+    "slug": "na-solidao",
+    "titulo": "Na solidão",
+    "compositor": "Raphael Almeida",
+    "genero": "Choro",
+    "tom": "F",
+    "bpm": 78
+  },
+  {
+    "slug": "nada-sera-como-antes",
+    "titulo": "Nada será como antes",
+    "compositor": "Anchieta Menezes",
+    "genero": "Valsa",
+    "tom": "Am",
+    "bpm": 82
   },
   {
     "slug": "nao-chores",
@@ -3187,6 +3267,14 @@
     "tags": [
       "SongBook Jacob"
     ]
+  },
+  {
+    "slug": "paterno",
+    "titulo": "Paterno",
+    "compositor": "Anchieta Menezes e Raphael Almeida",
+    "genero": "Choro",
+    "tom": "Dm",
+    "bpm": 66
   },
   {
     "slug": "paulista",
@@ -3869,6 +3957,14 @@
     "bpm": 88
   },
   {
+    "slug": "se-eu-pudesse",
+    "titulo": "Se eu pudesse",
+    "compositor": "Anchieta Menezes",
+    "genero": "Choro",
+    "tom": "Dm",
+    "bpm": 60
+  },
+  {
     "slug": "sedutor",
     "titulo": "Sedutor",
     "compositor": "Pixinguinha e Benedito Lacerda",
@@ -3924,6 +4020,14 @@
     "genero": "Valsa",
     "tom": "Gm",
     "bpm": 96
+  },
+  {
+    "slug": "separacao",
+    "titulo": "Separação",
+    "compositor": "Anchieta Menezes e Raphael Almeida",
+    "genero": "Choro",
+    "tom": "Am",
+    "bpm": 69
   },
   {
     "slug": "sera-que-e-isso",
@@ -4534,6 +4638,14 @@
     "genero": "Choro",
     "tom": "F",
     "bpm": 92
+  },
+  {
+    "slug": "voltando-aos-poucos",
+    "titulo": "Voltando aos poucos",
+    "compositor": "Raphael Almeida",
+    "genero": "Choro",
+    "tom": "Em",
+    "bpm": 67
   },
   {
     "slug": "voltei-ao-meu-lugar",

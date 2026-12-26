@@ -20,6 +20,8 @@ try{if(!/^[a-z0-9-]+$/.test(slug))throw Error('slug');const[meta,txt,glifos,inst
   // base sem nenhuma cifra: a cifra é a da primeira variação que a traz, e a base não entra no seletor de cifra
   semCifra=VAR.some(v=>v.pautas.includes('cifra'))&&txt.split(/\r?\n/).filter(l=>/^\d+\s*\|/.test(l)).every(l=>['','-'].includes((l.split('|')[3]||'').trim()));
   if(semCifra)usa.cifra??=VAR.find(v=>v.pautas.includes('cifra')).id;
+  // semBase: a partitura original ainda não chegou; abre com a primeira variação de cada pauta, e a base vazia não entra nos seletores
+  if(meta.semBase)for(const p of PAUTAS)usa[p]??=VAR.find(v=>v.pautas.includes(p))?.id;
   refaz=s=>montar(meta,juntar(txt,PAUTAS.filter(p=>usa[p]).map(p=>({pauta:p,txt:VAR.find(v=>v.id===usa[p]).txt}))),glifos,s,vista);try{D=refaz(0)}catch(e){if(!PAUTAS.some(p=>usa[p]))throw e;usa={};D=refaz(0)}}
 catch(e){
   // endereço antigo, de quando a mesma música tinha mais de uma entrada
@@ -220,7 +222,7 @@ function mudaVersao(pauta,id){
   q=Math.min(q,D.len-.01);partes();draw(true);if(toca)start(true)}
 for(const[pauta,rotulo]of[['melodia','Melodia'],['baixo','Baixaria'],['cifra','Cifra']]){
   const vs=VAR.filter(v=>v.pautas.includes(pauta));if(!vs.length&&!(semCifra&&pauta==='melodia'))continue;
-  const l=document.createElement('label'),s=document.createElement('select');l.append(rotulo,s);if(!(semCifra&&pauta==='cifra'))s.add(new Option(META.versao||'Original',''));for(const v of vs)s.add(new Option(v.nome,v.id));
+  const l=document.createElement('label'),s=document.createElement('select');l.append(rotulo,s);if(!(META.semBase||semCifra&&pauta==='cifra'))s.add(new Option(META.versao||'Original',''));for(const v of vs)s.add(new Option(v.nome,v.id));
   s.id='var-'+pauta;s.value=usa[pauta]||'';s.onchange=()=>mudaVersao(pauta,s.value);$('versoes').append(l);$('versoes').hidden=false}
 
 $('play').onclick=()=>playing?stop():start();

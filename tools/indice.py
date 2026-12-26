@@ -27,6 +27,6 @@ for p in sorted(MUSICAS.glob("*/musica.json")):
     # uma entrada por música: outra versão da mesma obra entra como variação
     if vistas.setdefault((chave(d["titulo"]), chave(d["compositor"])), p.parent.name) != p.parent.name:
         sys.exit(f"{p.parent.name}: já existe música com este título e autor ({vistas[chave(d['titulo']), chave(d['compositor'])]}); junte como variação")
-    itens.append({"slug": p.parent.name, **{k: v for k, v in d.items() if k not in ("notas", "fonte", "versao", "variacoes")}})
+    itens.append({"slug": p.parent.name, **{k: v for k, v in d.items() if k not in ("notas", "fonte", "versao", "variacoes", "semBase")}})
 (MUSICAS / "index.json").write_text(json.dumps(itens, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
 print(f"musicas/index.json: {len(itens)} música(s)")

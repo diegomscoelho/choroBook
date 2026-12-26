@@ -47,6 +47,8 @@ Crie `musicas/<slug>/variacoes/<id>.txt` só com os compassos que mudam, na nume
     "versao": "Songbook, vol. 2",
     "variacoes": [{"id": "duetos-2", "nome": "Duetos, vol. 2", "pautas": ["melodia", "baixo", "cifra"]}]
 
+`"semBase": true` marca a música que só tem gravação transcrita, enquanto a partitura original não chega: a `transcricao.txt` fica só com os compassos vazios (`R`), a música abre com a primeira variação de cada pauta, e a base não aparece nos seletores (exemplo: `musicas/desolado/`). Ao receber a partitura, troque a base e tire essa linha.
+
 `versao` é o nome da base nos seletores, e `pautas` diz o que a variação oferece. Se a base não tem nenhuma cifra, a música já abre com a da primeira variação que traz uma (exemplo: `musicas/choro-da-manga/`). `antigos` (opcional) lista endereços que devem abrir esta música. `tools/indice.py` recusa duas músicas com o mesmo título e autor; obras diferentes com o mesmo nome, como os dois “Dengoso”, são aceitas. Exemplos: `musicas/cheguei/` e `musicas/enclausurado/`. Quando cada repetição da gravação é tocada de um jeito, `desdobra: sim` no cabeçalho da variação mostra a música por extenso, na ordem em que foi tocada (exemplo: `musicas/choro-da-manga/`).
 
 ## Importar
