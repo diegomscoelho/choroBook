@@ -3371,6 +3371,17 @@
     "bpm": 92
   },
   {
+    "slug": "sempre-teu",
+    "titulo": "Sempre teu",
+    "compositor": "Jacob do Bandolim",
+    "genero": "Choro",
+    "tom": "Dm",
+    "bpm": 64,
+    "tags": [
+      "SongBook Jacob"
+    ]
+  },
+  {
     "slug": "sensivel",
     "titulo": "Sensível",
     "compositor": "Pixinguinha",
