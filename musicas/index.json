@@ -2297,6 +2297,17 @@
     ]
   },
   {
+    "slug": "nostalgia",
+    "titulo": "Nostalgia",
+    "compositor": "Jacob do Bandolim",
+    "genero": "Choro",
+    "tom": "F",
+    "bpm": 72,
+    "tags": [
+      "SongBook Jacob"
+    ]
+  },
+  {
     "slug": "num-bate-papo",
     "titulo": "Num bate-papo",
     "compositor": "Índio do Cavaquinho",
