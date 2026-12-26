@@ -3287,6 +3287,17 @@
     ]
   },
   {
+    "slug": "saracoteando",
+    "titulo": "Saracoteando",
+    "compositor": "Jacob do Bandolim",
+    "genero": "Polca",
+    "tom": "G",
+    "bpm": 122,
+    "tags": [
+      "SongBook Jacob"
+    ]
+  },
+  {
     "slug": "sarau-para-radames",
     "titulo": "Sarau para Radamés",
     "compositor": "Paulinho da Viola",
