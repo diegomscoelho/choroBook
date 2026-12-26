@@ -2220,6 +2220,17 @@
     ]
   },
   {
+    "slug": "maxixe-na-tuba",
+    "titulo": "Maxixe na tuba",
+    "compositor": "Jacob do Bandolim",
+    "genero": "Maxixe",
+    "tom": "G",
+    "bpm": 106,
+    "tags": [
+      "SongBook Jacob"
+    ]
+  },
+  {
     "slug": "melancolia",
     "titulo": "Melancolia",
     "compositor": "Luiz Eça",
