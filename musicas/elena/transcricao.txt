@@ -1,5 +1,5 @@
 # Transcrição: o formato está explicado em js/gravura.js
-compasso: 3/4
+compasso: 3
 armadura: 1=0
 abre: 1 34
 fecha: 32 65

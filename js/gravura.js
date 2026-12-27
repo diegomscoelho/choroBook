@@ -17,7 +17,8 @@ Cabeçalho: compasso (2, 3 ou 4 tempos; 4 = 2/2; 1.5 = 3/8; sem ele, 2; "2 37=3 
            fim (tempo em que o último compasso para).
 Variações: musicas/<slug>/variacoes/<id>.txt, listadas em "variacoes" no musica.json. Trazem só o que muda na versão base:
            "22 | melodia | baixo | cifra" troca os campos preenchidos (campo vazio = como na base); "39=3 | melodia" cria o compasso 39
-           a partir do 3 da base, já com as trocas; linha de cabeçalho substitui a da base, e vazia ("coda:") a retira.
+           a partir do 3 da base, já com as trocas; "39=/ | melodia | | cifra" cria sem copiar nada (melodia em pausa, baixo simples da
+           cifra), para a versão de forma própria; linha de cabeçalho substitui a da base, e vazia ("coda:") a retira.
            "0 | | baixo" cria uma anacruse que a base não tem (com ela, ponha também armadura e ordem a partir do 0).
            O player pega de cada variação só a coluna escolhida (melodia, baixo ou cifra) e o cabeçalho.
            Variações que mudam a forma só combinam entre si se usarem a mesma forma e a mesma numeração.
@@ -81,6 +82,7 @@ function ler(txt){
   if(!nums.length||ini>1||nums.some((n,i)=>n!==ini+i))erro('a numeração dos compassos tem falhas');
   for(const k of['armadura','ordem'])if(!cab[k])erro('falta "'+k+':" no cabeçalho');
   const[base,...mudas]=(cab.compasso||'2').split(/\s+/),TC=+base,muda=mudas.map(x=>x.split('=').map(Number)); // compasso inicial e mudanças
+  if(![TC,...muda.flat()].every(x=>x>=0))erro('compasso inválido: '+cab.compasso+' (use o número de tempos: 3, não 3/4)');
   const campo=(n,i)=>{for(let q=0;bruto.get(n)?.[i].startsWith('=');q++){if(q>50)erro('compasso '+n+': cópia em círculo');n=+bruto.get(n)[i].slice(1)}return bruto.get(n)?.[i]??erro('cópia de um compasso que não existe: '+n)};
   for(const n of nums){
     const c={n},onde='compasso '+n;
@@ -101,15 +103,15 @@ export function juntar(base,vars){
   const cab=new Map(),comp=new Map(),novos=new Map(),forma=new Map();
   const le=(txt,col)=>{const ehBase=col===undefined;for(const l of txt.split(/\r?\n/)){
     if(!l.trim()||l.startsWith('#'))continue;
-    const m=l.match(/^(\d+)(?:=(\d+))?\s*(?:\||$)(.*)$/);
+    const m=l.match(/^(\d+)(?:=(\d+|\/))?\s*(?:\||$)(.*)$/);
     if(!m){const i=l.indexOf(':');if(i<0)erro('linha não entendida: '+l);const k=l.slice(0,i),v=l.slice(i+1).trim();if(!ehBase){if((forma.get(k)??v)!==v)erro('as variações escolhidas não têm a mesma forma');forma.set(k,v)}v?cab.set(k,v):cab.delete(k);continue}
     const n=+m[1],p=m[3].split('|').map(x=>x.trim()),campos=[0,1,2].map(i=>ehBase||i===col?p[i]||'':'');
     if(ehBase)comp.set(n,campos);
-    else if(m[2]){const v=novos.get(n)||{de:+m[2],campos:['','','']};if(v.de!==+m[2])erro('compasso '+n+': as variações escolhidas não têm a mesma forma');v.campos=v.campos.map((x,i)=>campos[i]||x);novos.set(n,v)}
+    else if(m[2]){const de=m[2]==='/'?'/':+m[2],v=novos.get(n)||{de,vazio:de==='/'&&(n===0?anacruseVazia(p):['R','/','-']),campos:['','','']};if(v.de!==de)erro('compasso '+n+': as variações escolhidas não têm a mesma forma');v.campos=v.campos.map((x,i)=>campos[i]||x);novos.set(n,v)}
     else{if(n===0&&!comp.has(0)){if(campos.some(Boolean))comp.set(0,anacruseVazia(campos).map((x,i)=>campos[i]||x));else if(/^ordem:.*\s0(-|\s|$)/m.test(txt)&&(p[0]||p[1]))comp.set(0,anacruseVazia(p));continue}
       if(!comp.has(n))erro('variação do compasso '+n+', que não existe na base');comp.set(n,comp.get(n).map((x,i)=>campos[i]||x))}}};
   le(base);for(const v of vars)le(v.txt,PAUTAS.indexOf(v.pauta));
-  const fim=new Map(comp);for(const[n,v]of novos){if(!comp.has(v.de))erro('cópia de um compasso que não existe: '+v.de);fim.set(n,comp.get(v.de).map((x,i)=>v.campos[i]||x))}
+  const fim=new Map(comp);for(const[n,v]of novos){const c=v.vazio||comp.get(v.de);if(!c)erro('cópia de um compasso que não existe: '+v.de);fim.set(n,c.map((x,i)=>v.campos[i]||x))}
   if(cab.has('desdobra'))desdobrar(cab,fim);
   return[...[...cab].map(([k,v])=>k+': '+v),...[...fim].sort((a,b)=>a[0]-b[0]).map(([n,c])=>n+' | '+c.join(' | '))].join('\n')}
 
@@ -244,7 +246,7 @@ class Desenho{
     if(this.cols.has(n))return this.cols.get(n);
     const c=this.comp.get(n),vozes=this.vozes.map(v=>c[v]).filter(lista),cifras=this.comCifra?c.c:[],s=new Set([0]);
     for(const v of vozes)for(const x of v)s.add(x.t);for(const[t]of cifras)s.add(t);
-    if(this.barras||this.vozes.includes('b')&&(c.b==='/'||c.b==='-'))for(let i=0;i<(this.barras?Math.min(c.tc,c.len):c.tc);i++)s.add(i);
+    if(this.barras||this.vozes.includes('b')&&(c.b==='/'||c.b==='-'))for(let i=0;i<Math.min(c.tc,c.len);i++)s.add(i);
     let sobra=0;const ts=[...s].sort((a,b)=>a-b),cols=ts.map((t,i)=>{
       const aqui=vozes.flat().filter(x=>x.t===t&&!x.graca);
       const larga=sobra;sobra=aqui.some(x=>segundas(x.ps))?CAB*.7:0;
