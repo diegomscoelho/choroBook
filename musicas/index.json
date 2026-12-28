@@ -1864,6 +1864,14 @@
     "bpm": 60
   },
   {
+    "slug": "evocativo",
+    "titulo": "Evocativo",
+    "compositor": "Izaías Bueno de Almeida",
+    "genero": "Choro",
+    "tom": "G",
+    "bpm": 70
+  },
+  {
     "slug": "expansiva",
     "titulo": "Expansiva",
     "compositor": "Ernesto Nazareth",
