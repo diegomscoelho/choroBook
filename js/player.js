@@ -50,8 +50,8 @@ for(const i of['corpo','dock','mid','pdf',...pode?['off']:[]])$(i).hidden=false;
 const TC=D.tempos||2;let MAX=Math.max(...D.bars); // tempos por compasso, último compasso
 const NN=['Dó','Dó♯','Ré','Mi♭','Mi','Fá','Fá♯','Sol','Sol♯','Lá','Si♭','Si'];
 const ICON={play:'<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3l15 9-15 9z"/></svg>',pause:'<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3h5v18H5zM14 3h5v18h-5z"/></svg>'};
-/* canais: melodia, baixaria (violão de 7 cordas), cifra */
-const CH={m:{n:'Melodia',c:'#c8371f',t:'#fff',pan:.18,g:.9},b:{n:'Baixaria',c:'#0b8280',t:'#fff',pan:-.25,g:1.3},c:{n:'Cifra',c:'#f3bd5b',t:'#32101b',pan:.35,g:.72}};
+/* canais: melodia, baixaria (violão de 7 cordas), cifra, pandeiro */
+const CH={m:{n:'Melodia',c:'#c8371f',t:'#fff',pan:.18,g:.9},b:{n:'Baixaria',c:'#0b8280',t:'#fff',pan:-.25,g:1.3},c:{n:'Cifra',c:'#f3bd5b',t:'#32101b',pan:.35,g:.72},p:{n:'Pandeiro',c:'#8a5a9e',t:'#fff',pan:0,g:.68}};
 for(const k in CH){const v=+ls.get('w'+k,80);CH[k].vol=v>=0&&v<=100?v:80;CH[k].on=ls.get('o'+k,'1')!=='0'}
 let beats;const contaTempos=()=>{beats=[];D.bt.forEach((t,i)=>{if(i||!D.off)for(let k=0;k<D.tb[i];k++)beats.push([t+k,k?0:1])})};contaTempos();
 
@@ -62,7 +62,7 @@ const load=n=>bank[n]??=(async()=>{
   const a=await new Promise((ok,no)=>{const p=c.decodeAudioData(raw,ok,no);p?.catch?.(no)}),x=a.getChannelData(0),sr=a.sampleRate;
   return INST[n].map(([m,t,d])=>{const i0=Math.floor((t+.03)*sr),i1=Math.min(x.length,Math.floor((t+d)*sr));let i=i0;while(i<i0+.2*sr&&Math.abs(x[i])<.012)i++;return{m,buf:a,at:Math.max(0,i/sr-.002),end:i1/sr-.02}})})().catch(e=>{delete bank[n];throw e});
 let set={};
-const ready=async()=>{const[g,m]=await Promise.all([load('violao'),load(mel)]);set={m,b:g,c:g}};
+const ready=async()=>{const[g,m,p]=await Promise.all([load('violao'),load(mel),load('pandeiro')]);set={m,b:g,c:g,p}};
 const level=k=>{const x=CH[k];return x.on?x.g*(k==='m'?MG[mel]:1)*(x.vol/80)**2:0},MG={clarinete:1.8,flauta:1.7,violao:.95};
 function rack(c){
   const o={end:c.createGain()},cp=c.createDynamicsCompressor();cp.threshold.value=-12;cp.ratio.value=3;o.end.connect(cp);cp.connect(c.destination);
@@ -72,7 +72,14 @@ function rack(c){
   for(const k in CH){const g=c.createGain(),p=c.createStereoPanner(),e=c.createBiquadFilter();g.gain.value=level(k);p.pan.value=CH[k].pan;e.type='highpass';e.frequency.value=k==='m'?120:35;g.connect(e);e.connect(p);p.connect(o.end);o[k]=g}
   o.end.gain.value=1.05;return o}
 let seed=5;const rnd=()=>(seed=(seed*16807)%2147483647)/2147483647-.5;
+/* pandeiro: quatro gravações de cada toque, sem repetir a anterior; tempo, força e timbre variam um pouco, como na mão */
+const jaFoi={};
+function golpe(c,o,m,at,v,S){
+  const vs=S.filter(x=>x.m===m);let i=Math.floor((rnd()+.5)*(vs.length-1));if(i>=(jaFoi[m]??9))i++;i=Math.min(i,vs.length-1);jaFoi[m]=i;
+  const z=vs[i],s=c.createBufferSource(),g=c.createGain();s.buffer=z.buf;s.playbackRate.value=1+rnd()*.012;g.gain.value=v*(1+rnd()*.26);
+  at=Math.max(c.currentTime,at+rnd()*.012);s.connect(g);g.connect(o);s.start(at,z.at,z.end-z.at);return s}
 function hit(c,o,m,at,dur,v,k,S=set[k]){
+  if(k==='p')return golpe(c,o,m,at,v,S);
   const wind=k==='m'&&mel!=='violao',n=m+(k==='m'&&mel==='flauta'?12:0);let z=S[0];for(const x of S)if(Math.abs(x.m-n)<Math.abs(z.m-n))z=x;
   const s=c.createBufferSource(),g=c.createGain(),f=c.createBiquadFilter(),rate=2**((n-z.m)/12),max=(z.end-z.at)/rate;
   at+=Math.max(0,rnd()*.008);v*=1+rnd()*.12;s.buffer=z.buf;s.playbackRate.value=rate;f.type='lowpass';f.frequency.value=wind?3500+v*7000:2200+v*v*11000;
@@ -80,7 +87,7 @@ function hit(c,o,m,at,dur,v,k,S=set[k]){
   g.gain.setValueAtTime(v,at);if(wind&&len>.35){g.gain.linearRampToValueAtTime(v*.86,at+len)}else g.gain.setValueAtTime(v,at+len);g.gain.setTargetAtTime(0,at+len,rel);
   s.connect(f);f.connect(g);g.connect(o);s.start(at,z.at);s.stop(at+Math.min(max,len+rel*7));return s}
 function tick(at,v){const o=AC.createOscillator(),g=AC.createGain();o.frequency.value=v?1760:1175;g.gain.setValueAtTime(v?.16:.09,at);g.gain.exponentialRampToValueAtTime(.0008,at+.05);o.connect(g);g.connect(out.end);o.start(at);o.stop(at+.06);return o}
-function levels(){for(const k in CH){const x=CH[k];if(out)out[k].gain.setTargetAtTime(level(k),AC.currentTime,.015);$('o'+k).setAttribute('aria-pressed',x.on);$('d'+k).classList.toggle('off',level(k)===0);ls.set('w'+k,x.vol);ls.set('o'+k,x.on?1:0)}}
+function levels(){for(const k in CH){const x=CH[k];if(out)out[k].gain.setTargetAtTime(level(k),AC.currentTime,.015);$('o'+k).setAttribute('aria-pressed',x.on);$('d'+k)?.classList.toggle('off',level(k)===0);ls.set('w'+k,x.vol);ls.set('o'+k,x.on?1:0)}}
 $('mix').innerHTML=Object.entries(CH).map(([k,x])=>'<div style="--c:'+x.c+';--t:'+x.t+'"><button class="on" id="o'+k+'">'+x.n+'</button><input type="range" id="v'+k+'" min="0" max="100" value="'+x.vol+'" aria-label="Volume: '+x.n+'"></div>').join('');
 for(const k in CH){$('o'+k).onclick=()=>{CH[k].on=!CH[k].on;levels()};$('v'+k).oninput=e=>{CH[k].vol=+e.target.value;levels()}}
 

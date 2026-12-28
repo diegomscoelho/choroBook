@@ -509,13 +509,27 @@ function secosDe(c){
   c.b.forEach((x,i)=>{if(!x.x)return;const a=c.b[i-1];if(a?.x&&a.liga&&!x.ps.length)out.at(-1).d+=x.d;else out.push({t:x.t,d:x.d,ps:x.ps})});
   return out}
 
+/* ---------- pandeiro ----------
+   Levada medida golpe a golpe numa gravação de pandeiro de choro a 90 bpm (medianas de cerca de 120 compassos): força de cada toque e
+   quanto cada semicolcheia adianta ou atrasa, em tempos. As letras são os toques; o número identifica o toque em sons/instrumentos.json. */
+const TOQUE={p:62,o:70,j:54,l:42,G:64}; // p polegar preso, o ponta dos dedos, j platinela, l golpe leve, G grave solto
+const BALANCO=[0,.031,-.057,-.061,0,.037,-.052,-.059],FORCA=[.94,.92,1,.96,1,1,.98,.96];
+const LEVADA='pojlGojG',VIRADA=['pojlGGpG','poGppoGG']; // variações do fim da frase e do fim da parte
+/* golpes de um compasso: [tempo, toque, força] */
+function pandeiro(TC,fim){
+  if(TC===3)return[[0,'G',.9],[.5,'o',.8],[1,'j',.9],[1.5,'o',.8],[2,'j',.8],[2.5,'o',.9]];
+  if(TC===1.5)return[[0,'G',.9],[.5,'j',.85],[1,'j',.75]];
+  const e=TC/2; // no 2/2 a levada ocupa o compasso inteiro
+  return[...(fim?VIRADA[fim-1]:LEVADA)].map((g,i)=>[(i*.25+BALANCO[i])*e,g,FORCA[i]])}
+
 /* ---------- som: a sequência tocada, em tempos ---------- */
 function tocar({cab,comp},num){
-  const D={m:[],b:[],c:[],hm:[],hb:[],ch:[],bars:[],bt:[],tb:[],sec:[]};let acorde=null,T=0,ja=-1;const pend=Object.fromEntries(VOZES.map(v=>[v,new Map()]));let presas=[]; // presas: acorde seco ligado ao compasso seguinte
+  const D={m:[],b:[],c:[],p:[],hm:[],hb:[],ch:[],bars:[],bt:[],tb:[],sec:[]};let acorde=null,T=0,ja=-1;const pend=Object.fromEntries(VOZES.map(v=>[v,new Map()]));let presas=[]; // presas: acorde seco ligado ao compasso seguinte
   const partes=cab.ordem.split('|').map(p=>p.trim().split(/\s+/)),ordem=partes.flatMap((p,i)=>p.slice(1).flatMap(tr=>[...faixa(tr)].map(n=>[i,n])));
+  const temCifra=[...comp.values()].some(c=>c.c.length);let frase=0; // frase: compassos desde o começo da parte
   ordem.forEach(([i,n],j)=>{
     const c=comp.get(n)||erro('ordem: o compasso '+n+' não existe'),ultimo=j===ordem.length-1,lim=ultimo&&cab.fim?+cab.fim:99;
-    if(i!==ja){ja=i;D.sec.push([T,partes[i][0]])}
+    if(i!==ja){ja=i;frase=0;D.sec.push([T,partes[i][0]])}
     const TC=c.tc;D.bars.push(n);D.bt.push(T);D.tb.push(TC);
     for(const v of VOZES){const k0=v[0],guia=v==='m'||v==='b2'||v==='b'&&!c.b2; // guia: a voz que a marca na partitura segue
       if(!lista(c[v])){pend[v]=new Map();continue}
@@ -552,10 +566,18 @@ function tocar({cab,comp},num){
       let r=baixoDe(em(t));if(t===TC/2&&!c.c.some(([u])=>u===t))r=r+7<=47?r+7:r-5;
       D.c.push([T+t,dur,r>=GRAVE?r:r+12,.6,0])}
     if(!(cont&&!golpes.length&&fimSeco<9))presas=D.c.slice(antes).filter(e=>e[0]+e[1]>=T+fimSeco);
+    // pandeiro: cala nas pausas do acompanhamento, acentua os acordes secos e faz virada no fim da frase e da parte
+    if(n>0){
+      frase++;const secos=secosDe(c).map(x=>x.t),corta=secos.length?Math.min(...secos):99,resto=ordem.length-1-j;
+      if(ultimo&&!cab.fim)D.p.push([T,.5,TOQUE.G,1]);
+      else if(c.b!=='S'&&!(c.muda&&temCifra)){
+        const fim=resto&&ordem[j+1][0]!==i?2:frase%8===0?1:0;
+        for(const[t,g,v]of[...pandeiro(TC,fim).filter(([t])=>t<corta-.1),...secos.map(t=>[t,'G',1])])if(t<lim)D.p.push([arr(T+t,4),.25,TOQUE[g],v])}}
     if(c.c.length)acorde=em(99);T=arr(T+c.len,4)});
-  for(const v of['m','b','c'])D[v].sort((a,b)=>a[0]-b[0]);
+  for(const v of['m','b','c','p'])D[v].sort((a,b)=>a[0]-b[0]);
   return{...D,len:T}}
 
+// sem o pandeiro: o MIDI padrão não tem esse som, e os aparelhos tocam conga e meia-lua no lugar
 export function midi(D){
   const B=s=>[...s].map(c=>c.charCodeAt(0)),be=(n,q)=>seq(0,q).map(i=>n>>>8*(q-1-i)&255);
   const vlq=n=>{const b=[n&127];while(n>>=7)b.unshift(n&127|128);return b};

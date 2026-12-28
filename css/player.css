@@ -16,7 +16,7 @@ h1{margin:0;font-size:clamp(27px,5vw,44px);line-height:1.05;font-weight:700}.top
 #msg{margin:10px 0 0;font-weight:500}#msg:empty{display:none}
 #dock{position:sticky;bottom:0;background:var(--wood);color:var(--on);border-top:4px solid var(--sp);padding:8px 12px 10px;z-index:3}
 #dock>*{max-width:1016px;margin-inline:auto}
-#mix{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+#mix{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}
 #mix>div{display:grid;gap:4px}
 #mix button{min-height:40px;border-radius:7px;border:2px solid var(--c);background:transparent;font-size:14px;padding:0 6px;white-space:nowrap}
 #mix .on[aria-pressed=true]{background:var(--c);color:var(--t);font-weight:500}

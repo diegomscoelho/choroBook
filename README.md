@@ -30,7 +30,8 @@ No GitHub: Settings → Pages → Deploy from a branch → `main`, pasta `/ (roo
 - `sw.js`, `js/offline.js`: uso sem internet. O primeiro responde com a cópia guardada quando não há rede; o segundo guarda as músicas escolhidas (uma a uma ou todas, a partir de `musicas/index.json`) e cuida do botão de instalar. Ao criar um arquivo novo de código, imagem ou som, ponha-o em `FIXOS`, em `js/offline.js`
 - `sobre.html`: quem faz o app
 - `icones/`, `favicon.ico`, `manifest.webmanifest`: logo (`logo.webp`; `logo-escuro.webp` no modo escuro), ícones do app instalado, da aba do navegador (só a clave, para ler em tamanho pequeno) e imagem de prévia de links (`previa.jpg`, com o endereço do GitHub Pages escrito em `index.html` e `musica.html`)
-- `sons/`: gravações dos instrumentos, compartilhadas
+- `sons/`: gravações dos instrumentos, compartilhadas. `pandeiro.mp3` tem quatro gravações de cada toque, montadas com amostras CC0 (Versilian Community Sample Library)
+- Pandeiro: a levada, o balanço e as viradas estão em `pandeiro()`, em `js/gravura.js`; valsas e 3/8 têm um padrão simples próprio
 
 ## Adicionar uma música
 
