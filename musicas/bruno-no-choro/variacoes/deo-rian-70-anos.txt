@@ -1,0 +1,60 @@
+# Variação: versão do caderno Déo Rian 70 anos (Casa do Choro), com forma própria. "n=/" cria o compasso sem copiar nada da base; o formato está explicado em js/gravura.js
+armadura: 0=0
+abre: 5 24
+fecha: 22 43
+dupla: 0 23 44
+casa1: 22 43
+casa2: 23 44
+letras: 5=A 24=B
+segno: 5
+paracoda: 21
+coda: 45
+textos: 44=D.S._al_Coda
+ordem: Intro 0-4 | A 5-22 | A 5-21 23 | B 24-43 | B 24-42 44 | A 5-21 | Coda 45
+
+0=/ | re rs D#5s E5s B5e A5s |  | -
+1=/ | Eb5e. C#5s D5s G5e E5s |  | Abm6 G7
+2=/ | G5e. E5s D5s Bb4s G4s E4s |  | Em7(b5)
+3=/ | D4s F4s A4s C5s E5e E5e |  | Dm7 Am6@1 Ab°(b13)@1.5
+4=/ | C5s rs rs D#5s E5s B5e A5s |  | C
+5=/ | E5e. C#5s D5s G5s E5s B4s~ |  | Am6 G7(9)
+6=/ | B4s A4e G#4s~ G#4s A4s B4s A4s |  | C A7
+7=/ | C5s D4s F4s C5s B4s A4s G4s B4s~ |  | Dm7 G7(9)
+8=/ | B4s A4e D#5s E5s B5e A5s |  | C A7
+9=/ | E5e. C#5s D5s G5s E5s B4s~ |  | Am6 G7(9)
+10=/ | B4e. A4s~ A4s B4s C5s A4s |  | C F#m7(b5)
+11=/ | B4s E5s F#5s G5s B5s3 A5s3 G5s3 F#5s3 E5s3 D#5s3 |  | Em B7
+12=/ | E5e D#5s E5s A5s E5s A5s E5s~ |  | Em A7
+13=/ | E5s D5e C5s B4s A4s G4s G5s~ |  | D7/F# G/F
+14=/ | G5s G5s F#5s G5s Bb5e A5s G5s |  | Em7(b5) A7(b9)
+15=/ | F5e E5s F5s Ab5s G5s F5s E5s~ |  | Dm7 Fm6/Ab
+16=/ | E5s D#5s E5s G5s~ G5s Gb5s F5s E5s |  | Gm6 A7
+17=/ | D5e C#5s D5s F5s E5s D5s C#5s~ |  | Dm7 G7
+18=/ | C#5s E5e A4s~ A4s C#5s E5s A5s |  | A7
+19=/ | D5s F#4s A4s D5s G4s B4s D5s G5s~ |  | D7 G7
+20=/ | G5s E5e Ab4s~ Ab4s C5s Eb5s Ab5s |  | C Ab7
+21=/ | Db4s F4s Ab4s Db5s G4s B4s D5s G5s |  | Db G7
+22=/ | C5s re D#5s E5s B5e A5s |  | C
+23=/ | rs C5s re rs D#5s E5s B5s~ |  | C
+24=/ | B5e. A5s~ A5s D#5s E5s G5s~ |  | Am Am/G
+25=/ | G5s F5e E5s D5s C5s B4s A4s |  | Dm/F F/Eb
+26=/ | G#4s B4s D5s F5s E5s B4e D5s~ |  | E7
+27=/ | D5s Db5e C5s~ C5s D#5s E5s B5s~ |  | Am E7
+28=/ | B5s A5e G#5s~ G#5s F#5e G#5s~ |  | Am B7
+29=/ | G#5s B4s C#5s E#5s~ E#5s A5s E#5s G#5s~ |  | E C#7
+30=/ | G#5s F#5e E#5s F#5s B5s G#5s F#5s~ |  | F#7 B7
+31=/ | F#5s B5s F5s B5s E5s D#5s E5s B5s~ |  | E7 E7(b9)
+32=/ | B5s A5s B5s A5s~ A5s D#5s E5s G5s~ |  | Am Am/G
+33=/ | G5s F5e E5s D5s C5s B4s A4s |  | Dm/F F/Eb
+34=/ | G#4s B4s D5s F5s~ F5s E5s D5s C#5s~ |  | E7
+35=/ | C#5e. E5s~ E5s A5s E5s F#5s~ |  | A7
+36=/ | F#5e. D5s~ D5s G5s D5s E5s~ |  | D7 G7
+37=/ | E5e. C5s~ C5s F5s E5s D#5s~ |  | C7 F7
+38=/ | D#5e. B4s~ B4s E5s D5s C#5s~ |  | B7 E7
+39=/ | C#5s E5e D#5s E5s A5s E5s G5s~ |  | A7
+40=/ | G5e F5s E5s D5s C5s B4s E4s~ |  | Dm Bm7(b5)
+41=/ | E4s E4s A4s B4s C5s B4s A4s D#4s~ |  | Am Am/G
+42=/ | D#4s F#4s B4s G#4s~ G#4s B4s E5s A4s~ |  | B7 E7
+43=/ | A4q rs D#5s E5s B5s~ |  | Am E7
+44=/ | A4s re D#5s E5s B5e A5s |  | Am
+45=/ | C5e re C4+G4+E5+C6q |  | C C6(9)

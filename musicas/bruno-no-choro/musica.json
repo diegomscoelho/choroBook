@@ -1,8 +1,24 @@
 {
   "titulo": "Bruno no choro",
-  "compositor": "Deo Rian",
+  "compositor": "Déo Rian",
   "genero": "Choro",
   "fonte": "Songbook Choro, vol. 3, p. 34–35",
   "tom": "C",
-  "bpm": 80
+  "bpm": 80,
+  "versao": "Songbook Choro, vol. 3",
+  "variacoes": [
+    {
+      "id": "deo-rian-70-anos",
+      "nome": "Déo Rian 70 anos",
+      "pautas": [
+        "melodia",
+        "cifra"
+      ],
+      "fonte": "Déo Rian 70 anos (Déo Rian & Regional Imperial), Casa do Choro, p. 12–13",
+      "bpm": 79
+    }
+  ],
+  "notas": [
+    "**Déo Rian 70 anos:** tem introdução e forma próprias; escolha melodia e cifra juntas."
+  ]
 }
