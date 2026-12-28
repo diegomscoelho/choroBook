@@ -188,6 +188,17 @@
     "bpm": 84
   },
   {
+    "slug": "alegria-do-choro",
+    "titulo": "Alegria do choro",
+    "compositor": "Izaías Bueno de Almeida",
+    "genero": "Choro",
+    "tom": "G",
+    "bpm": 84,
+    "tags": [
+      "Mestres do Bandolim"
+    ]
+  },
+  {
     "slug": "alma-brasileira",
     "titulo": "Alma brasileira",
     "compositor": "Fernando Magalhães e Judas Isgorogota",
@@ -326,6 +337,17 @@
     "bpm": 120
   },
   {
+    "slug": "aprendendo-com-titio",
+    "titulo": "Aprendendo com titio",
+    "compositor": "Ronaldo do Bandolim",
+    "genero": "Choro",
+    "tom": "D",
+    "bpm": 76,
+    "tags": [
+      "Mestres do Bandolim"
+    ]
+  },
+  {
     "slug": "araponga",
     "titulo": "Araponga",
     "compositor": "Luiz Gonzaga",
@@ -419,6 +441,17 @@
     ],
     "tom": "F",
     "bpm": 80
+  },
+  {
+    "slug": "banca-velha",
+    "titulo": "Banca velha",
+    "compositor": "Déo Rian e Bruno Rian",
+    "genero": "Choro",
+    "tom": "C",
+    "bpm": 84,
+    "tags": [
+      "Mestres do Bandolim"
+    ]
   },
   {
     "slug": "bate-boca",
@@ -1522,6 +1555,17 @@
     ]
   },
   {
+    "slug": "doce-ilusao",
+    "titulo": "Doce ilusão",
+    "compositor": "Izaías Bueno de Almeida",
+    "genero": "Choro",
+    "tom": "G",
+    "bpm": 80,
+    "tags": [
+      "Mestres do Bandolim"
+    ]
+  },
+  {
     "slug": "doce-melodia",
     "titulo": "Doce melodia",
     "compositor": "Abel Ferreira",
@@ -1763,6 +1807,17 @@
     ]
   },
   {
+    "slug": "estude-menino",
+    "titulo": "Estude, menino",
+    "compositor": "Ronaldo do Bandolim",
+    "genero": "Choro",
+    "tom": "Bm",
+    "bpm": 72,
+    "tags": [
+      "Mestres do Bandolim"
+    ]
+  },
+  {
     "slug": "eu-e-voce",
     "titulo": "Eu e você",
     "compositor": "Jacob do Bandolim",
@@ -1831,6 +1886,17 @@
     "genero": "Choro-canção",
     "tom": "Bb",
     "bpm": 66
+  },
+  {
+    "slug": "fala-severino",
+    "titulo": "Fala, Severino!",
+    "compositor": "Déo Rian",
+    "genero": "Choro",
+    "tom": "D",
+    "bpm": 84,
+    "tags": [
+      "Mestres do Bandolim"
+    ]
   },
   {
     "slug": "falta-me-voce",
@@ -2055,6 +2121,17 @@
     "bpm": 92,
     "tags": [
       "SongBook Jacob"
+    ]
+  },
+  {
+    "slug": "gratidao",
+    "titulo": "Gratidão",
+    "compositor": "Vitor Casagrande",
+    "genero": "Choro",
+    "tom": "Em",
+    "bpm": 72,
+    "tags": [
+      "Mestres do Bandolim"
     ]
   },
   {
@@ -2837,6 +2914,17 @@
     "bpm": 82
   },
   {
+    "slug": "nao-chora-januario",
+    "titulo": "Não chora, Januário!",
+    "compositor": "Pedro Amorim",
+    "genero": "Choro",
+    "tom": "G",
+    "bpm": 84,
+    "tags": [
+      "Mestres do Bandolim"
+    ]
+  },
+  {
     "slug": "nao-chores",
     "titulo": "Não chores",
     "compositor": "Pedro Galdino",
@@ -2892,6 +2980,17 @@
     ],
     "tom": "C",
     "bpm": 84
+  },
+  {
+    "slug": "nao-vou-deixar",
+    "titulo": "Não vou deixar",
+    "compositor": "Pedro Amorim",
+    "genero": "Choro",
+    "tom": "F",
+    "bpm": 80,
+    "tags": [
+      "Mestres do Bandolim"
+    ]
   },
   {
     "slug": "naquele-tempo",
@@ -3676,6 +3775,17 @@
     "bpm": 88
   },
   {
+    "slug": "revoada",
+    "titulo": "Revoada",
+    "compositor": "Pedro Amorim",
+    "genero": "Valsa",
+    "tom": "Dm",
+    "bpm": 150,
+    "tags": [
+      "Mestres do Bandolim"
+    ]
+  },
+  {
     "slug": "rio-antigo",
     "titulo": "Rio antigo",
     "compositor": "Altamiro Carrilho",
@@ -3914,6 +4024,17 @@
     ],
     "tom": "D",
     "bpm": 84
+  },
+  {
+    "slug": "saudades-da-bossa",
+    "titulo": "Saudades da bossa",
+    "compositor": "Ronaldo do Bandolim",
+    "genero": "Choro",
+    "tom": "C",
+    "bpm": 76,
+    "tags": [
+      "Mestres do Bandolim"
+    ]
   },
   {
     "slug": "saudades-de-1-de-agosto-de-1886",
@@ -4314,6 +4435,17 @@
     "bpm": 120
   },
   {
+    "slug": "tirando-da-gaveta",
+    "titulo": "Tirando da gaveta",
+    "compositor": "Déo Rian e Bruno Rian",
+    "genero": "Choro",
+    "tom": "Gm",
+    "bpm": 80,
+    "tags": [
+      "Mestres do Bandolim"
+    ]
+  },
+  {
     "slug": "toca-pro-pau",
     "titulo": "Toca pro pau",
     "compositor": "Jacob do Bandolim",
@@ -4447,6 +4579,17 @@
     "genero": "Choro",
     "tom": "G",
     "bpm": 60
+  },
+  {
+    "slug": "um-sorriso-para-o-sorriso",
+    "titulo": "Um sorriso para o Sorriso",
+    "compositor": "Izaías Bueno de Almeida",
+    "genero": "Choro",
+    "tom": "C",
+    "bpm": 84,
+    "tags": [
+      "Mestres do Bandolim"
+    ]
   },
   {
     "slug": "urubatan",
