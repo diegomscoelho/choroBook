@@ -12,7 +12,7 @@ coda: 35
 textos: 34=D.S._al_Coda
 ordem: A 0-16 | A 1-15 17 | B 18-33 | B 18-32 34 | A 1-15 | Coda 35-37
 
-0 | D4s E4s G4s B4s D5s | - | -
+0 | re rs D4s E4s G4s B4s D5s | - | -
 1 | F#4e. G4s D#4s E4s G4s B4s | / | G7M
 2 | D5e. D4s E4s G4s B4s D5s | / | G7M
 3 | F#4e. G4s D#4s E4s F#4s G4s | / | G7M Bb°
