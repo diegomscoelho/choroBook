@@ -7,6 +7,19 @@
   "bpm": 90,
   "notas": [
     "**Ordem:** introdução, A com repetição, B com repetição, A, C com repetição, A e final.",
-    "**Não vêm do livro:** o andamento (semínima = 90), a levada e a abertura dos acordes, as casas 1 e 2 indicadas sobre a pauta e a posição no braço."
+    "**Não vêm do livro:** o andamento (semínima = 90), a levada e a abertura dos acordes, as casas 1 e 2 indicadas sobre a pauta e a posição no braço.",
+    "**Anna Paes:** o final é o FIM marcado no compasso 20 da partitura, sem a anacruse que volta ao A."
+  ],
+  "versao": "Songbook Choro, vol. 3",
+  "variacoes": [
+    {
+      "id": "anna-paes",
+      "nome": "Anna Paes (Casa do Choro)",
+      "pautas": [
+        "melodia",
+        "cifra"
+      ],
+      "fonte": "Adaptação de Anna Paes, Instituto Casa do Choro, 2014"
+    }
   ]
 }
