@@ -7,5 +7,17 @@
   "bpm": 68,
   "tags": [
     "SongBook Jacob"
+  ],
+  "versao": "Caderno de Jacob, vol. 2",
+  "variacoes": [
+    {
+      "id": "luizinho-7-cordas",
+      "nome": "Luizinho 7 Cordas",
+      "pautas": [
+        "baixo",
+        "cifra"
+      ],
+      "fonte": "Transcrição de Rodolfo Coutinho"
+    }
   ]
 }
