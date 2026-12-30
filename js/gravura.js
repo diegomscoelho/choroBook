@@ -522,14 +522,46 @@ function pandeiro(TC,fim){
   const e=TC/2; // no 2/2 a levada ocupa o compasso inteiro
   return[...(fim?VIRADA[fim-1]:LEVADA)].map((g,i)=>[(i*.25+BALANCO[i])*e,g,FORCA[i]])}
 
+/* ---------- batida do violão que faz a cifra ----------
+   Mão direita: o polegar (p) toca os bordões; indicador, médio e anelar (d) tocam juntos as três cordas de cima.
+   p: [tempo, 0 = baixo da cifra ou 5 = baixo alternado, duração, força]; d: [tempo, duração, força, espalha (arpejado de leve), dedo (só ele: 1 i, 2 m, 3 a)].
+   Tempos de um compasso 2/4 (no 2/2 tudo dobra) ou 3/4; vários compassos se alternam. No choro, polegar na cabeça do tempo e dedos na 2ª e na 4ª
+   semicolcheias, e no baião o 3-3-2, como medido nas gravações do Regional Choro da Terra; as outras seguem o desenho usual do gênero, de ouvido a conferir. */
+const BATIDAS={
+  choro:[{p:[[0,0,.95,.74],[1,5,.95,.66]],d:[[.25,.3,.5],[.75,.22,.62],[1.25,.3,.5],[1.75,.22,.6]]},
+         {p:[[0,0,.95,.74],[1,5,.7,.66],[1.75,0,.25,.42]],d:[[.25,.3,.5],[.75,.22,.62],[1.25,.42,.58]]}],
+  cancao:[{p:[[0,0,1,.68],[1,5,1,.58]],d:[[.25,.75,.58,0,1],[.5,.5,.6,0,2],[.75,.25,.66,0,3],[1.5,.5,.54,1]]}],
+  samba:[{p:[[0,0,.95,.56],[1,5,.95,.76]],d:[[0,.3,.5],[.5,.4,.52],[1.25,.3,.6],[1.75,.4,.56]]},
+         {p:[[0,0,.95,.56],[1,5,.95,.76]],d:[[.25,.3,.54],[.75,.45,.6],[1.5,.4,.54]]}],
+  maxixe:[{p:[[0,0,.95,.74],[1,5,.95,.68]],d:[[.25,.4,.58],[.75,.22,.5],[1,.35,.46],[1.5,.35,.54]]}],
+  polca:[{p:[[0,0,.6,.72],[1,5,.6,.66]],d:[[.5,.2,.56],[.75,.18,.44],[1.5,.3,.56]]}],
+  schottisch:[{p:[[0,0,.8,.72],[1,5,.8,.66]],d:[[.5,.35,.54],[1.5,.35,.54]]}],
+  baiao:[{p:[[0,0,.7,.76],[.75,0,.7,.68]],d:[[.25,.2,.4],[.75,.25,.56],[1,.25,.42],[1.5,.4,.62]]}],
+  frevo:[{p:[[0,0,.6,.72],[1,5,.6,.68]],d:[[.5,.25,.54],[1,.25,.44],[1.5,.25,.58]]}],
+  valsa:[{p:[[0,0,2.9,.76]],d:[[1,.75,.5,1],[2,.7,.44,1]]},{p:[[0,5,2.9,.68]],d:[[1,.75,.5,1],[2,.7,.44,1]]}],
+  valsinha:[{p:[[0,0,2.9,.74]],d:[[.5,2.4,.56,0,1],[1,1.9,.6,0,2],[1.5,1.4,.66,0,3],[2,.9,.58,0,2],[2.5,.45,.52,0,1]]},
+            {p:[[0,5,2.9,.68]],d:[[1,.85,.48,1],[2,.85,.42,1]]}], // valsa lenta: dedilhado num compasso, batido no outro
+  mazurca:[{p:[[0,0,.95,.7]],d:[[1,.7,.62],[2,.6,.46]]}],
+  tres:[{p:[[0,0,1.4,.74]],d:[[.5,.35,.48],[1,.35,.44]]}]}; // 3/8
+function batida(genero,TC,bpm){
+  const g=(genero||'').toLowerCase();
+  if(TC===1.5)return BATIDAS.tres;
+  if(TC===3)return/mazurca/.test(g)?BATIDAS.mazurca:bpm<=100?BATIDAS.valsinha:BATIDAS.valsa;
+  return BATIDAS[/bai[ãa]o|forr[óo]/.test(g)?'baiao':/can[çc][ãa]o/.test(g)?'cancao':/samba|partido/.test(g)?'samba':/maxixe|tango|lundu/.test(g)?'maxixe':/polca/.test(g)?'polca':/schott|x[óo]tis/.test(g)?'schottisch':/frevo|marcha/.test(g)?'frevo':'choro']}
+/* baixo alternado: a quinta do acorde; na cifra com baixo trocado, a fundamental */
+function alternado(a){
+  const r=baixoDe(a),f=baixoDe(a.split('/')[0]);if(f!==r)return f;
+  const q=/°|b5/.test(a)?6:/#5/.test(a)?8:7;return r+q<=47?r+q:r+q-12}
+
 /* ---------- som: a sequência tocada, em tempos ---------- */
-function tocar({cab,comp},num){
+function tocar({cab,comp},num,meta){
   const D={m:[],b:[],c:[],p:[],hm:[],hb:[],ch:[],bars:[],bt:[],tb:[],sec:[]};let acorde=null,T=0,ja=-1;const pend=Object.fromEntries(VOZES.map(v=>[v,new Map()]));let presas=[]; // presas: acorde seco ligado ao compasso seguinte
   const partes=cab.ordem.split('|').map(p=>p.trim().split(/\s+/)),ordem=partes.flatMap((p,i)=>p.slice(1).flatMap(tr=>[...faixa(tr)].map(n=>[i,n])));
   const temCifra=[...comp.values()].some(c=>c.c.length);let frase=0; // frase: compassos desde o começo da parte
   ordem.forEach(([i,n],j)=>{
     const c=comp.get(n)||erro('ordem: o compasso '+n+' não existe'),ultimo=j===ordem.length-1,lim=ultimo&&cab.fim?+cab.fim:99;
     if(i!==ja){ja=i;frase=0;D.sec.push([T,partes[i][0]])}
+    if(n>0)frase++;
     const TC=c.tc;D.bars.push(n);D.bt.push(T);D.tb.push(TC);
     for(const v of VOZES){const k0=v[0],guia=v==='m'||v==='b2'||v==='b'&&!c.b2; // guia: a voz que a marca na partitura segue
       if(!lista(c[v])){pend[v]=new Map();continue}
@@ -547,28 +579,36 @@ function tocar({cab,comp},num){
         pend[v]=novo;if(guia)D['h'+k0].push([arr(T+x.t,4),k])}}
     for(const[t,a]of c.c)D.ch.push([T+t,a,num.get('c,'+n+','+t)]);
     const em=t=>c.c.filter(([u])=>u<=t+1e-6).at(-1)?.[1]??acorde;
+    // golpes: [tempo, duração, força, espalha, dedo]; baixos: [tempo, duração, força, alterna]
     let golpes=[],baixos=[];
     if(n>0&&c.b!=='S'&&!c.muda){
       const secos=secosDe(c),corta=secos[0]?.t<1&&c.b.every(x=>!x.ps.length)?0:Math.min(99,...secos.map(x=>x.t)); // ritmo que começa com pausa curta: ela cala o acompanhamento
-      if(TC===2){golpes=[0,1].flatMap(t=>(ultimo&&!cab.fim?[0]:[0,.25,.75]).map(g=>[t+g,.25]));baixos=[[0,.875],[1,.875]]}
-      else if(TC===3){golpes=ultimo?[[0,.8]]:[[1,.6],[2,.6]];baixos=[[0,1]]}
-      else if(TC===1.5){golpes=ultimo?[[0,.4]]:[[.5,.3],[1,.3]];baixos=[[0,.5]]}
-      else{golpes=[[1,.7],[3,.7]];baixos=[[0,.9],[2,.9]]}
-      const base=baixos.map(b=>b[0]);baixos.push(...c.c.filter(([t])=>!base.includes(t)).map(([t])=>[t,.5]));
-      golpes=[...golpes.filter(g=>g[0]<corta),...secos.map(x=>[x.t,x.d])];
-      if(lista(c.b)||c.b==='R')baixos=(c.b2?[]:secos).filter(x=>!x.ps.length).map(x=>[x.t,x.d])}
+      if(ultimo&&!cab.fim){golpes=[[0,TC*.9,.56,1]];baixos=[[0,TC*.95,.76]]}
+      else{
+        const bs=batida(meta.genero,TC,meta.bpm),x=bs[(frase-1)%bs.length],e=TC===4?2:1;
+        golpes=x.d.map(([t,d,...r])=>[t*e,d*e,...r]);baixos=x.p.map(([t,alt,d,v])=>[t*e,d*e,v,alt])}
+      baixos=baixos.filter(b=>b[0]<corta-1e-6);golpes=golpes.filter(g=>g[0]<corta-1e-6);
+      for(const[t]of c.c)if(t<corta&&!baixos.some(b=>Math.abs(b[0]-t)<.01))baixos.push([t,.5,.6]); // acorde novo: o polegar marca
+      golpes.push(...secos.map(x=>[x.t,x.d,x.t%1===0?.62:.54]));
+      const so=(c.b2?[]:secos).filter(x=>!x.ps.length).map(x=>[x.t,x.d,.68]);
+      if(c.b==='R')baixos=[];
+      else if(lista(c.b))baixos=[...(c.b.some(x=>x.ps.length)?baixos.map(([t,d,v,alt])=>[t,d,v*.62,alt,1]):[]),...so]; // com baixaria, o polegar fica leve e sai do grave
+      else baixos.push(...so)}
     // acorde ligado ao do compasso anterior: não toca de novo, só dura mais
     const cont=presas.length&&golpes[0]?.[0]===0&&lista(c.b)&&c.b[0].x&&!c.b[0].ps.length;
-    if(cont){for(const e of presas)e[1]=arr(e[1]+golpes[0][1],4);golpes.shift();if(baixos[0]?.[0]===0)baixos.shift()}
+    if(cont){for(const e of presas)e[1]=arr(e[1]+golpes[0][1],4);golpes.shift();baixos=baixos.filter(b=>b[0]>0)}
     const antes=D.c.length,fimSeco=lista(c.b)&&c.b.at(-1).x&&c.b.at(-1).liga?c.len-1e-6:Infinity;
-    for(const[t,dur]of golpes)if(t<lim&&em(t))abertura(em(t)).forEach((m,i)=>D.c.push([arr(T+t,4),arr(dur,4),m,t%1===0?.46:.38,i]));
-    for(const[t,dur]of baixos)if(t<lim&&em(t)){
-      let r=baixoDe(em(t));if(t===TC/2&&!c.c.some(([u])=>u===t))r=r+7<=47?r+7:r-5;
-      D.c.push([T+t,dur,r>=GRAVE?r:r+12,.6,0])}
+    const troca=t=>c.c.find(([u])=>u>t+1e-6)?.[0]??99; // nada soa por cima do acorde seguinte
+    for(const[t,dur,v,espalha,dedo]of golpes)if(t<lim&&em(t)){
+      const ab=abertura(em(t)),d=Math.min(dur,Math.max(.12,troca(t)-t));
+      (dedo?[ab[Math.min(dedo,ab.length)-1]]:ab).forEach((m,i)=>D.c.push([arr(T+t,4),arr(d,4),m,v,dedo||Math.min(3,i+1),espalha?1:0]))}
+    for(const[t,dur,v,alt,sobe]of baixos)if(t<lim&&em(t)){
+      const novo=c.c.some(([u])=>Math.abs(u-t)<.01);let r=alt&&!(novo&&t>0)?alternado(em(t)):baixoDe(em(t));if(r<GRAVE)r+=12;if(sobe&&r<40)r+=12;
+      D.c.push([arr(T+t,4),arr(Math.min(dur,Math.max(.2,troca(t)-t)),4),r,v,0,0])}
     if(!(cont&&!golpes.length&&fimSeco<9))presas=D.c.slice(antes).filter(e=>e[0]+e[1]>=T+fimSeco);
     // pandeiro: cala nas pausas do acompanhamento, acentua os acordes secos e faz virada no fim da frase e da parte
     if(n>0){
-      frase++;const secos=secosDe(c).map(x=>x.t),corta=secos.length?Math.min(...secos):99,resto=ordem.length-1-j;
+      const secos=secosDe(c).map(x=>x.t),corta=secos.length?Math.min(...secos):99,resto=ordem.length-1-j;
       if(ultimo&&!cab.fim)D.p.push([T,.5,TOQUE.G,1]);
       else if(c.b!=='S'&&!(c.muda&&temCifra)){
         const fim=resto&&ordem[j+1][0]!==i?2:frase%8===0?1:0;
@@ -606,6 +646,6 @@ export function montar(meta,txt,g,s=0,vista){
   const chaves=['m','b','c'].flatMap(o=>vista.ver.includes(o)?[...A.pos.keys()].filter(k=>k[0]===o):o==='c'?[...V.comp].flatMap(([n,c])=>c.c.map(([t])=>'c,'+n+','+t)):[]);
   const lugar=k=>!A.pos.has(k)?null:[A,E].flatMap((D,i)=>{const p=D.pos.get(k);return[p[0]/D.W,p[1]/D.H,k[0]==='c'?p[2]/D.W:i?.0164:.0102]}); // nas notas, meia largura
   const pos=chaves.map(lugar),lugares=new Map([...V.comp.keys()].map(n=>[n,lugar('k,'+n)])); // pos: null na cifra que não aparece; lugares: onde começa cada compasso
-  const som=tocar(M,new Map(chaves.map((k,i)=>[k,i])));
+  const som=tocar(M,new Map(chaves.map((k,i)=>[k,i])),meta);
   if(V!==M)for(const x of som.ch){const[,n,t]=chaves[x[2]].split(',');x[1]=V.comp.get(+n).c.find(z=>z[0]===+t)[1]} // o nome mostrado no player é o da partitura
   return{...meta,...som,tempos:M.TC,off:M.comp.get(0)?.len||0,pos,lugares,pbar:chaves.map(k=>+k.split(',')[1]-1),rw:A.W/A.H,rn:E.W/E.H,larga:A.svg(),estreita:E.svg(),folhas:largura=>paraFolhas(V,vista,largura),porLinha,altoCifra:[A,E].map(X=>1.7*vista.letra/X.H)}}

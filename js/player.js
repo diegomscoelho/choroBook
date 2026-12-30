@@ -51,7 +51,7 @@ const TC=D.tempos||2;let MAX=Math.max(...D.bars); // tempos por compasso, últim
 const NN=['Dó','Dó♯','Ré','Mi♭','Mi','Fá','Fá♯','Sol','Sol♯','Lá','Si♭','Si'];
 const ICON={play:'<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3l15 9-15 9z"/></svg>',pause:'<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3h5v18H5zM14 3h5v18h-5z"/></svg>'};
 /* canais: melodia, baixaria (violão de 7 cordas), cifra, pandeiro */
-const CH={m:{n:'Melodia',c:'#c8371f',t:'#fff',pan:.18,g:.9},b:{n:'Baixaria',c:'#0b8280',t:'#fff',pan:-.25,g:1.3},c:{n:'Cifra',c:'#f3bd5b',t:'#32101b',pan:.35,g:.72},p:{n:'Pandeiro',c:'#8a5a9e',t:'#fff',pan:0,g:.68}};
+const CH={m:{n:'Melodia',c:'#c8371f',t:'#fff',pan:.18,g:.9},b:{n:'Baixaria',c:'#0b8280',t:'#fff',pan:-.25,g:1.3},c:{n:'Cifra',c:'#f3bd5b',t:'#32101b',pan:.3,g:.64},p:{n:'Pandeiro',c:'#8a5a9e',t:'#fff',pan:0,g:.68}};
 for(const k in CH){const v=+ls.get('w'+k,80);CH[k].vol=v>=0&&v<=100?v:80;CH[k].on=ls.get('o'+k,'1')!=='0'}
 let beats;const contaTempos=()=>{beats=[];D.bt.forEach((t,i)=>{if(i||!D.off)for(let k=0;k<D.tb[i];k++)beats.push([t+k,k?0:1])})};contaTempos();
 
@@ -65,12 +65,16 @@ let set={};
 const ready=async()=>{const[g,m,p]=await Promise.all([load('violao'),load(mel),load('pandeiro')]);set={m,b:g,c:g,p}};
 const level=k=>{const x=CH[k];return x.on?x.g*(k==='m'?MG[mel]:1)*(x.vol/80)**2:0},MG={clarinete:1.8,flauta:1.7,violao:.95};
 function rack(c){
-  const o={end:c.createGain()},cp=c.createDynamicsCompressor();cp.threshold.value=-12;cp.ratio.value=3;o.end.connect(cp);cp.connect(c.destination);
+  const o={end:c.createGain()},cp=c.createDynamicsCompressor();cp.threshold.value=-12;cp.ratio.value=3;o.end.connect(cp);const lim=c.createDynamicsCompressor();lim.threshold.value=-4;lim.knee.value=2;lim.ratio.value=20;lim.attack.value=.002;lim.release.value=.12;cp.connect(lim);lim.connect(c.destination);
   const L=Math.floor(c.sampleRate*1.3),ir=c.createBuffer(2,L,c.sampleRate);let r=7;
   for(let k=0;k<2;k++){const a=ir.getChannelData(k);let z=0;for(let j=0;j<L;j++){r=(r*16807)%2147483647;z+=.35*((r/2147483647-.5)-z);a[j]=z*Math.exp(-j/(c.sampleRate*.24))}}
   const cv=c.createConvolver(),w=c.createGain();cv.buffer=ir;w.gain.value=.2;o.end.connect(cv);cv.connect(w);w.connect(cp);
-  for(const k in CH){const g=c.createGain(),p=c.createStereoPanner(),e=c.createBiquadFilter();g.gain.value=level(k);p.pan.value=CH[k].pan;e.type='highpass';e.frequency.value=k==='m'?120:35;g.connect(e);e.connect(p);p.connect(o.end);o[k]=g}
+  for(const k in CH){const g=c.createGain(),p=c.createStereoPanner(),e=c.createBiquadFilter();g.gain.value=level(k);p.pan.value=CH[k].pan;e.type='highpass';e.frequency.value=k==='m'?120:35;(k==='c'?caixa(c,g,o.end):g).connect(e);e.connect(p);p.connect(o.end);o[k]=g}
   o.end.gain.value=1.05;return o}
+/* violão da cifra: ressonâncias do ar e do tampo, um pouco de brilho e um eco curtíssimo do outro lado, que dá largura */
+function caixa(c,entra,fim){
+  let s=entra;for(const[f,q,db]of[[108,1.4,4],[215,1.1,2],[480,1,-2],[2700,.8,3]]){const x=c.createBiquadFilter();x.type='peaking';x.frequency.value=f;x.Q.value=q;x.gain.value=db;s.connect(x);s=x}
+  const at=c.createDelay(.05),v=c.createGain(),pn=c.createStereoPanner();at.delayTime.value=.013;v.gain.value=.3;pn.pan.value=-.5;s.connect(at);at.connect(v);v.connect(pn);pn.connect(fim);return s}
 let seed=5;const rnd=()=>(seed=(seed*16807)%2147483647)/2147483647-.5;
 /* pandeiro: quatro gravações de cada toque, sem repetir a anterior; tempo, força e timbre variam um pouco, como na mão */
 const jaFoi={};
@@ -78,8 +82,23 @@ function golpe(c,o,m,at,v,S){
   const vs=S.filter(x=>x.m===m);let i=Math.floor((rnd()+.5)*(vs.length-1));if(i>=(jaFoi[m]??9))i++;i=Math.min(i,vs.length-1);jaFoi[m]=i;
   const z=vs[i],s=c.createBufferSource(),g=c.createGain();s.buffer=z.buf;s.playbackRate.value=1+rnd()*.012;g.gain.value=v*(1+rnd()*.26);
   at=Math.max(c.currentTime,at+rnd()*.012);s.connect(g);g.connect(o);s.start(at,z.at,z.end-z.at);return s}
-function hit(c,o,m,at,dur,v,k,S=set[k]){
+/* mão direita na cifra: o polegar é cheio e escuro; indicador, médio e anelar entram um logo depois do outro, mais claros, com o estalo da unha.
+   A mesma nota sai ora de uma gravação, ora da vizinha, para a batida não soar repetida */
+let unha=null;
+function dedilha(c,o,m,at,dur,v,dedo,espalha,S){
+  const perto=S.filter(x=>Math.abs(x.m-m)<1.6),z=perto.length?perto[Math.floor((rnd()+.5)*.999*perto.length)]:S.reduce((a,x)=>Math.abs(x.m-m)<Math.abs(a.m-m)?x:a);
+  const s=c.createBufferSource(),g=c.createGain(),f=c.createBiquadFilter(),taxa=2**((m-z.m)/12),max=(z.end-z.at)/taxa,len=Math.min(max-.05,dur),solta=dedo?.045:.07;
+  at+=(dedo?(dedo-1)*(espalha?.022:.005):0)+Math.max(0,rnd()*.008);v*=1+rnd()*.16;v*=dedo===3?1.12:dedo?1.04:.68;
+  s.buffer=z.buf;s.playbackRate.value=taxa*(1+rnd()*.002);f.type='lowpass';f.frequency.value=dedo?3200+v*7500:1500+v*3200;
+  g.gain.setValueAtTime(v,at);g.gain.setValueAtTime(v,at+len);g.gain.setTargetAtTime(0,at+len,solta);
+  s.connect(f);f.connect(g);g.connect(o);s.start(at,z.at);s.stop(at+Math.min(max,len+solta*7));
+  if(dedo){ // estalo da unha na corda
+    if(!unha||unha.sampleRate!==c.sampleRate){unha=c.createBuffer(1,Math.floor(c.sampleRate*.02),c.sampleRate);const a=unha.getChannelData(0);let r=11;for(let i=0;i<a.length;i++){r=(r*16807)%2147483647;a[i]=(r/2147483647-.5)*Math.exp(-i/(c.sampleRate*.0035))}}
+    const u=c.createBufferSource(),b=c.createBiquadFilter(),w=c.createGain();u.buffer=unha;b.type='bandpass';b.frequency.value=2300+dedo*350;b.Q.value=.9;w.gain.value=v*.09;u.connect(b);b.connect(w);w.connect(o);u.start(at)}
+  return s}
+function hit(c,o,m,at,dur,v,k,S=set[k],n4,n5){
   if(k==='p')return golpe(c,o,m,at,v,S);
+  if(k==='c')return dedilha(c,o,m,at,dur,v,n4,n5,S);
   const wind=k==='m'&&mel!=='violao',n=m+(k==='m'&&mel==='flauta'?12:0);let z=S[0];for(const x of S)if(Math.abs(x.m-n)<Math.abs(z.m-n))z=x;
   const s=c.createBufferSource(),g=c.createGain(),f=c.createBiquadFilter(),rate=2**((n-z.m)/12),max=(z.end-z.at)/rate;
   at+=Math.max(0,rnd()*.008);v*=1+rnd()*.12;s.buffer=z.buf;s.playbackRate.value=rate;f.type='lowpass';f.frequency.value=wind?3500+v*7000:2200+v*v*11000;
@@ -155,7 +174,7 @@ function cut(){const n=AC.currentTime,o=out,a=live;o.end.gain.setTargetAtTime(0,
 function pump(){
   if(!playing)return;const sp=spd(),now=AC.currentTime,hz=now+(document.hidden?1.6:.22),lp=!!rg,end=lp?rg.e:D.len,T=x=>t0+(x-q0)/sp;
   for(let g=0;g<3;g++){
-    for(const k in CH){const A=D[k];while(ix[k]<A.length&&A[ix[k]][0]<end-1e-6&&T(A[ix[k]][0])<hz){const n=A[ix[k]++];live.push(hit(AC,out[k],n[2],Math.max(now,T(n[0]))+(k==='c'?n[4]*.007:0),Math.max(.05,Math.min(n[1],lp?end-n[0]:99)/sp-.012),n[3],k))}}
+    for(const k in CH){const A=D[k];while(ix[k]<A.length&&A[ix[k]][0]<end-1e-6&&T(A[ix[k]][0])<hz){const n=A[ix[k]++];live.push(hit(AC,out[k],n[2],Math.max(now,T(n[0])),Math.max(.05,Math.min(n[1],lp?end-n[0]:99)/sp-.012),n[3],k,set[k],n[4],n[5]))}}
     while(bi<beats.length&&beats[bi][0]<end-1e-6&&T(beats[bi][0])<hz){const b=beats[bi++];if(on('click'))live.push(tick(Math.max(now,T(b[0])),b[1]))}
     if(lp&&T(end)<hz){const te=T(end),s=rg.s;wrap={te,s,end};t0=te;q0=s;seekIx(s)}else break}
   if(live.length>900)live=live.slice(-450);

@@ -31,6 +31,7 @@ No GitHub: Settings → Pages → Deploy from a branch → `main`, pasta `/ (roo
 - `sobre.html`: quem faz o app
 - `icones/`, `favicon.ico`, `manifest.webmanifest`: logo (`logo.webp`; `logo-escuro.webp` no modo escuro), ícones do app instalado, da aba do navegador (só a clave, para ler em tamanho pequeno) e imagem de prévia de links (`previa.jpg`, com o endereço do GitHub Pages escrito em `index.html` e `musica.html`)
 - `sons/`: gravações dos instrumentos, compartilhadas. `pandeiro.mp3` tem quatro gravações de cada toque, montadas com amostras CC0 (Versilian Community Sample Library)
+- Violão da cifra: a batida muda com o gênero da música (choro, valsa, choro-canção, samba, maxixe e tango, polca, schottisch, baião, frevo, mazurca). Os desenhos estão em `BATIDAS`, em `js/gravura.js`: polegar (`p`) nos bordões, indicador, médio e anelar (`d`) nas cordas de cima; o toque e a caixa do violão estão em `dedilha()` e `caixa()`, em `js/player.js`
 - Pandeiro: a levada, o balanço e as viradas estão em `pandeiro()`, em `js/gravura.js`; valsas e 3/8 têm um padrão simples próprio
 
 ## Adicionar uma música
