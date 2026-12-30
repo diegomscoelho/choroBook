@@ -1,0 +1,83 @@
+# Já te digo (Pixinguinha e China). Transcrição de Maurício Pazz, disco Só Pixinguinha, de Zé da Velha e Silvério Pontes.
+# Nos compassos 8-10 e 59-61, a voz de cima é o cavaquinho e o baixo é o violão. O D.S. volta ao A e segue até o último A, escrito por extenso (52-69).
+armadura: 0=0
+abre: 1 20
+fecha: 18 35
+dupla: 7 51
+casa1: 18
+casa2: 19
+letras: 1=A 20=B 36=C 52=A
+segno: 1
+textos: 6=(Breque) 8=Cavaquinho_e_violão 45=(Breque) 46=(Breque) 49=(Breque) 50=(Breque) 51=D.S._al_Fine 57=(Breque) 59=Cavaquinho_e_violão
+ordem: A 0-18 | A 1-17 19 | B 20-35 | B 20-35 | C 36-51 | A 1-17 19 | B 20-35 | C 36-51 | A 52-69
+
+0 | rq re. G5s | - | -
+1 | F5e. G5s F5e. G5s | / | G7
+2 | F5s E5s C5s G4s E4s G4s C5s E5s | / | C
+3 | D5e. E5s D5e. E5s | / | E7
+4 | D5s C5s A4s E4s C4s E4s A4s C5s~ | / | Am
+5 | C5s A4s G#4s A4s D5s C5s B4s A4s | / | F F#°
+6 | G4s G5s Gb5s F5s E5s Eb5s D5s Db5s | xe re rq | C/G
+7 | C5s B4s Bb4s A4s Ab4s G4s Gb4s F4s | S | -
+8 | E4s G5s Gb5s F5s E5s Eb5s D5s Db5s | rs G2s G#2s A2s A#2s B2s C3s C#3s | -
+9 | C5s B4s Bb4s A4s Ab4s G4s Gb4s F4s | D3s D#3s E3s F3s F#3s G3s Gb3s F3s | -
+10 | E4s G4s C5s A4s G4e. G5s | E3e re rq | -
+11 | F5e. G5s F5e. G5s | / | G7
+12 | F5s E5s C5s G4s E4s G4s C5s E5s | / | C
+13 | D5e. E5s D5e. E5s | / | E7
+14 | D5s C5s A4s E4s C4s E4s A4s C5s~ | / | Am
+15 | C5s A4s G#4s A4s D5s C5s B4s A4s | / | F F#°
+16 | G4s G5e G5s~ G5s E5e C5s | / | C/G Am
+17 | F5s G4s A4s B4s E5s D5s B4s G4s | / | Dm G7
+18 | C5s G4s A4s G4s C5e. G5s | / | C
+19 | C5q rq | / | C
+20 | C5q C5e. D5s~ | / | C
+21 | D5q~ D5e. C5s | / | D7
+22 | B4s G4e B4s A4e F4s E4s~ | / | G7
+23 | E4h | / | C
+24 | C5q C5e. D5s~ | / | C
+25 | D5q~ D5e. C5s | / | D7
+26 | B4s G4e B4s A4e F4s E4s~ | / | G7
+27 | E4h | / | C
+28 | A4e A4e E4e. G4s~ | / | A7
+29 | G4s F4e E4s D4s E4e F4s | / | Dm7
+30 | E4e E4e D4e. C4s~ | / | G7
+31 | C4h | / | C
+32 | A4e A4e E4e. G4s~ | / | A7
+33 | G4s F4e E4s D4s E4e F4s | / | Dm7
+34 | E4e E4e D4e. C4s~ | / | G7
+35 | C4h | / | C
+36 | rs G4s G4s G4s G4s G4s F4s E4s | / | C
+37 | G4e. D4s~ D4q~ | / | G7
+38 | D4s G4e B4s~ B4s G4e E4s~ | / | G7
+39 | E4e. C4s~ C4q | / | C/G
+40 | rs G4s G4s G4s G4s G4s F4s E4s | / | C/G
+41 | G4e. D4s~ D4q~ | / | G7
+42 | D4s G4e B4s~ B4s G4e E4s~ | / | G7
+43 | E4e. C4s~ C4q | / | C/G
+44 | rs E5e D5s C5s B4e A4s | / | C/G
+45 | G4e. D4s F4s F4s F4s D4s | xe re rq | G7
+46 | E4s E4s E4s C4s D4s D4s D4s B3s | xe re rq | G7
+47 | C4h | / | C
+48 | rs E5e D5s C5s B4e A4s | / | C
+49 | G4e. D4s F4s F4s F4s D4s | xe re rq | G7
+50 | E4s E4s E4s C4s D4s D4s D4s B3s | xe re rq | G7
+51 | C4q~ C4e. G5s | / | C
+52 | F5e. G5s F5e. G5s | / | G7
+53 | F5s E5s C5s G4s E4s G4s C5s E5s | / | C
+54 | D5e. E5s D5e. E5s | / | E7
+55 | D5s C5s A4s E4s C4s E4s A4s C5s~ | / | Am
+56 | C5s A4s G#4s A4s D5s C5s B4s A4s | / | F F#°
+57 | G4s G5s Gb5s F5s E5s Eb5s D5s Db5s | xe re rq | C/G
+58 | C5s B4s Bb4s A4s Ab4s G4s Gb4s F4s | S | -
+59 | E4s G5s Gb5s F5s E5s Eb5s D5s Db5s | rs G2s G#2s A2s A#2s B2s C3s C#3s | -
+60 | C5s B4s Bb4s A4s Ab4s G4s Gb4s F4s | D3s D#3s E3s F3s F#3s G3s Gb3s F3s | -
+61 | E4s G4s C5s A4s G4e. G5s | E3e re rq | -
+62 | F5e. G5s F5e. G5s | / | G7
+63 | F5s E5s C5s G4s E4s G4s C5s E5s | / | C
+64 | D5e. E5s D5e. E5s | / | E7
+65 | D5s C5s A4s E4s C4s E4s A4s C5s~ | / | Am
+66 | C5s A4s G#4s A4s D5s C5s B4s A4s | / | F F#°
+67 | G4s G5e G5s~ G5s E5e C5s | / | C/G Am
+68 | F5s G4s A4s B4s E5s D5s B4s G4s | / | Dm G7
+69 | C5s G4s A4s G4s C5q | / | C
