@@ -58,7 +58,7 @@ function abertura(a){
   const sons=[terca,...(xs.includes('4')&&!resto.length?[0]:resto.length?resto:[quinta]),setima];
   if(setima===null&&resto.length===1)sons.push(quinta);
   return[...new Set(sons.filter(i=>i!==null))].map(i=>55+(r+i-55+120)%12).sort((p,q)=>p-q)}
-function baixoDe(a){const m=a.match(/\/([A-G])([#b]?)$/)||a.match(/^([A-G])([#b]?)/),r=36+SEMI[m[1]]+ALT[m[2]];return r<40?r+12:r}
+function baixoDe(a){const m=a.match(/\/([A-G])([#b]?)$/)||a.match(/^([A-G])([#b]?)/),r=36+SEMI[m[1]]+ALT[m[2]];return r<38?r+12:r}
 
 /* ---------- leitura ---------- */
 function notas(txt,onde){
@@ -525,12 +525,13 @@ function pandeiro(TC,fim){
 /* ---------- batida do violão que faz a cifra ----------
    Mão direita: o polegar (p) toca os bordões; indicador, médio e anelar (d) tocam juntos as três cordas de cima.
    p: [tempo, 0 = baixo da cifra ou 5 = baixo alternado, duração, força]; d: [tempo, duração, força, espalha (arpejado de leve), dedo (só ele: 1 i, 2 m, 3 a)].
-   Tempos de um compasso 2/4 (no 2/2 tudo dobra) ou 3/4; vários compassos se alternam. No choro, polegar na cabeça do tempo e dedos na 2ª e na 4ª
-   semicolcheias, e no baião o 3-3-2, como medido nas gravações do Regional Choro da Terra; as outras seguem o desenho usual do gênero, de ouvido a conferir. */
+   Tempos de um compasso 2/4 (no 2/2 tudo dobra) ou 3/4; vários compassos se alternam. A do choro foi medida num violão de 7 cordas sozinho, a 60 bpm
+   (playalong de Acariciando): polegar forte, que soa quase três semicolcheias; dedos nas outras três, a do meio mais fraca (às vezes falta) e a última curta,
+   abafada e um fio adiantada. O 3-3-2 do baião vem de gravações do Regional Choro da Terra; as outras seguem o desenho usual do gênero, de ouvido a conferir. */
 const BATIDAS={
-  choro:[{p:[[0,0,.95,.74],[1,5,.95,.66]],d:[[.25,.3,.5],[.75,.22,.62],[1.25,.3,.5],[1.75,.22,.6]]},
-         {p:[[0,0,.95,.74],[1,5,.7,.66],[1.75,0,.25,.42]],d:[[.25,.3,.5],[.75,.22,.62],[1.25,.42,.58]]}],
-  cancao:[{p:[[0,0,1,.68],[1,5,1,.58]],d:[[.25,.75,.58,0,1],[.5,.5,.6,0,2],[.75,.25,.66,0,3],[1.5,.5,.54,1]]}],
+  choro:[{p:[[0,0,.72,.84],[1,5,.72,.78]],d:[[.25,.3,.5],[.5,.18,.34],[.74,.16,.53],[1.25,.36,.5],[1.74,.16,.53]]},
+         {p:[[0,0,.72,.84],[1,5,.72,.78]],d:[[.25,.3,.5],[.5,.18,.34],[.74,.16,.53],[1.25,.3,.48],[1.5,.18,.34],[1.74,.16,.53]]}],
+  cancao:[{p:[[0,0,1,.68],[1,5,1,.58]],d:[[.25,.75,.88,0,1],[.5,.5,.92,0,2],[.75,.25,1,0,3],[1.5,.5,.62,1]]}],
   samba:[{p:[[0,0,.95,.56],[1,5,.95,.76]],d:[[0,.3,.5],[.5,.4,.52],[1.25,.3,.6],[1.75,.4,.56]]},
          {p:[[0,0,.95,.56],[1,5,.95,.76]],d:[[.25,.3,.54],[.75,.45,.6],[1.5,.4,.54]]}],
   maxixe:[{p:[[0,0,.95,.74],[1,5,.95,.68]],d:[[.25,.4,.58],[.75,.22,.5],[1,.35,.46],[1.5,.35,.54]]}],
@@ -538,16 +539,16 @@ const BATIDAS={
   schottisch:[{p:[[0,0,.8,.72],[1,5,.8,.66]],d:[[.5,.35,.54],[1.5,.35,.54]]}],
   baiao:[{p:[[0,0,.7,.76],[.75,0,.7,.68]],d:[[.25,.2,.4],[.75,.25,.56],[1,.25,.42],[1.5,.4,.62]]}],
   frevo:[{p:[[0,0,.6,.72],[1,5,.6,.68]],d:[[.5,.25,.54],[1,.25,.44],[1.5,.25,.58]]}],
-  valsa:[{p:[[0,0,2.9,.76]],d:[[1,.75,.5,1],[2,.7,.44,1]]},{p:[[0,5,2.9,.68]],d:[[1,.75,.5,1],[2,.7,.44,1]]}],
-  valsinha:[{p:[[0,0,2.9,.74]],d:[[.5,2.4,.56,0,1],[1,1.9,.6,0,2],[1.5,1.4,.66,0,3],[2,.9,.58,0,2],[2.5,.45,.52,0,1]]},
-            {p:[[0,5,2.9,.68]],d:[[1,.85,.48,1],[2,.85,.42,1]]}], // valsa lenta: dedilhado num compasso, batido no outro
+  valsa:[{p:[[0,0,2.9,.76]],d:[[1,.75,.62,1],[2,.7,.54,1]]},{p:[[0,5,2.9,.68]],d:[[1,.75,.62,1],[2,.7,.54,1]]}],
+  valsinha:[{p:[[0,0,2.9,.74]],d:[[.5,2.4,.88,0,1],[1,1.9,.92,0,2],[1.5,1.4,1,0,3],[2,.9,.9,0,2],[2.5,.45,.82,0,1]]},
+            {p:[[0,5,2.9,.68]],d:[[1,.85,.62,1],[2,.85,.54,1]]}], // valsa lenta: dedilhado num compasso, batido no outro
   mazurca:[{p:[[0,0,.95,.7]],d:[[1,.7,.62],[2,.6,.46]]}],
   tres:[{p:[[0,0,1.4,.74]],d:[[.5,.35,.48],[1,.35,.44]]}]}; // 3/8
 function batida(genero,TC,bpm){
   const g=(genero||'').toLowerCase();
   if(TC===1.5)return BATIDAS.tres;
   if(TC===3)return/mazurca/.test(g)?BATIDAS.mazurca:bpm<=100?BATIDAS.valsinha:BATIDAS.valsa;
-  return BATIDAS[/bai[ãa]o|forr[óo]/.test(g)?'baiao':/can[çc][ãa]o/.test(g)?'cancao':/samba|partido/.test(g)?'samba':/maxixe|tango|lundu/.test(g)?'maxixe':/polca/.test(g)?'polca':/schott|x[óo]tis/.test(g)?'schottisch':/frevo|marcha/.test(g)?'frevo':'choro']}
+  return BATIDAS[/^choro/.test(g)?'choro':/bai[ãa]o|forr[óo]/.test(g)?'baiao':/can[çc][ãa]o/.test(g)?'cancao':/samba|partido/.test(g)?'samba':/maxixe|tango|lundu/.test(g)?'maxixe':/polca/.test(g)?'polca':/schott|x[óo]tis/.test(g)?'schottisch':/frevo|marcha/.test(g)?'frevo':'choro']}
 /* baixo alternado: a quinta do acorde; na cifra com baixo trocado, a fundamental */
 function alternado(a){
   const r=baixoDe(a),f=baixoDe(a.split('/')[0]);if(f!==r)return f;

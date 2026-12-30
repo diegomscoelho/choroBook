@@ -51,7 +51,7 @@ const TC=D.tempos||2;let MAX=Math.max(...D.bars); // tempos por compasso, últim
 const NN=['Dó','Dó♯','Ré','Mi♭','Mi','Fá','Fá♯','Sol','Sol♯','Lá','Si♭','Si'];
 const ICON={play:'<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3l15 9-15 9z"/></svg>',pause:'<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3h5v18H5zM14 3h5v18h-5z"/></svg>'};
 /* canais: melodia, baixaria (violão de 7 cordas), cifra, pandeiro */
-const CH={m:{n:'Melodia',c:'#c8371f',t:'#fff',pan:.18,g:.9},b:{n:'Baixaria',c:'#0b8280',t:'#fff',pan:-.25,g:1.3},c:{n:'Cifra',c:'#f3bd5b',t:'#32101b',pan:.3,g:.64},p:{n:'Pandeiro',c:'#8a5a9e',t:'#fff',pan:0,g:.68}};
+const CH={m:{n:'Melodia',c:'#c8371f',t:'#fff',pan:.18,g:.9},b:{n:'Baixaria',c:'#0b8280',t:'#fff',pan:-.25,g:1.3},c:{n:'Cifra',c:'#f3bd5b',t:'#32101b',pan:.3,g:1},p:{n:'Pandeiro',c:'#8a5a9e',t:'#fff',pan:0,g:.68}};
 for(const k in CH){const v=+ls.get('w'+k,80);CH[k].vol=v>=0&&v<=100?v:80;CH[k].on=ls.get('o'+k,'1')!=='0'}
 let beats;const contaTempos=()=>{beats=[];D.bt.forEach((t,i)=>{if(i||!D.off)for(let k=0;k<D.tb[i];k++)beats.push([t+k,k?0:1])})};contaTempos();
 
@@ -73,7 +73,7 @@ function rack(c){
   o.end.gain.value=1.05;return o}
 /* violão da cifra: ressonâncias do ar e do tampo, um pouco de brilho e um eco curtíssimo do outro lado, que dá largura */
 function caixa(c,entra,fim){
-  let s=entra;for(const[f,q,db]of[[108,1.4,4],[215,1.1,2],[480,1,-2],[2700,.8,3]]){const x=c.createBiquadFilter();x.type='peaking';x.frequency.value=f;x.Q.value=q;x.gain.value=db;s.connect(x);s=x}
+  let s=entra;for(const[f,q,db]of[[105,1.1,5],[215,1.1,1.5],[480,1,-3.5],[2700,.8,1]]){const x=c.createBiquadFilter();x.type='peaking';x.frequency.value=f;x.Q.value=q;x.gain.value=db;s.connect(x);s=x}
   const at=c.createDelay(.05),v=c.createGain(),pn=c.createStereoPanner();at.delayTime.value=.013;v.gain.value=.3;pn.pan.value=-.5;s.connect(at);at.connect(v);v.connect(pn);pn.connect(fim);return s}
 let seed=5;const rnd=()=>(seed=(seed*16807)%2147483647)/2147483647-.5;
 /* pandeiro: quatro gravações de cada toque, sem repetir a anterior; tempo, força e timbre variam um pouco, como na mão */
@@ -87,9 +87,9 @@ function golpe(c,o,m,at,v,S){
 let unha=null;
 function dedilha(c,o,m,at,dur,v,dedo,espalha,S){
   const perto=S.filter(x=>Math.abs(x.m-m)<1.6),z=perto.length?perto[Math.floor((rnd()+.5)*.999*perto.length)]:S.reduce((a,x)=>Math.abs(x.m-m)<Math.abs(a.m-m)?x:a);
-  const s=c.createBufferSource(),g=c.createGain(),f=c.createBiquadFilter(),taxa=2**((m-z.m)/12),max=(z.end-z.at)/taxa,len=Math.min(max-.05,dur),solta=dedo?.045:.07;
-  at+=(dedo?(dedo-1)*(espalha?.022:.005):0)+Math.max(0,rnd()*.008);v*=1+rnd()*.16;v*=dedo===3?1.12:dedo?1.04:.68;
-  s.buffer=z.buf;s.playbackRate.value=taxa*(1+rnd()*.002);f.type='lowpass';f.frequency.value=dedo?3200+v*7500:1500+v*3200;
+  const s=c.createBufferSource(),g=c.createGain(),f=c.createBiquadFilter(),taxa=2**((m-z.m)/12),max=(z.end-z.at)/taxa,len=Math.min(max-.05,dur),solta=dedo?.035:.07;
+  at+=(dedo?(dedo-1)*(espalha?.022:.005):0)+Math.max(0,rnd()*.008);v*=1+rnd()*.16;v*=dedo===3?.42:dedo?.38:1;
+  s.buffer=z.buf;s.playbackRate.value=taxa*(1+rnd()*.002);f.type='lowpass';f.frequency.value=dedo?1500+v*4200:1100+v*2600;
   g.gain.setValueAtTime(v,at);g.gain.setValueAtTime(v,at+len);g.gain.setTargetAtTime(0,at+len,solta);
   s.connect(f);f.connect(g);g.connect(o);s.start(at,z.at);s.stop(at+Math.min(max,len+solta*7));
   if(dedo){ // estalo da unha na corda
