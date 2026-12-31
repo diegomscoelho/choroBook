@@ -1,0 +1,65 @@
+# Variação do 7 cordas: "Opus 5.6 Dino", baixaria criada pelo Claude (Opus 5.6), não é transcrição. Só a pauta do baixo; o formato está explicado em js/gravura.js
+# Composta por um programa que o Claude escreveu: junta frases das baixarias que ele fez à mão (naquele-tempo, espelho e outras nove) e células dos métodos
+# (Dino 7 Cordas, na dissertação de Remo Pellegrini; "Sete cordas, técnica e estilo", de Rogério Caetano e Marco Pereira). Sem revisão de ouvido.
+# Ideia: terças quebradas, por escala ou de meio em meio tom, nos compassos 2 e 3, 5, 7–9, 11 e 12 e outros. Em segundo plano, cromatismo: aproximações de meio em meio tom até a nota do acorde seguinte, nos compassos 26, 28 e 29, 32 e 33, 35 e outros.
+
+1 | | G#2q. B2e |
+2 | | A2e F2e G2e E2e |
+3 | | B2e D3e Bb2e C#3e |
+4 | | C#3q. E3e |
+5 | | D3e B2e A2e F2e |
+6 | | E2q. C3e |
+7 | | B2e D3e A2e C3e |
+8 | | C3e E3e B2e D3e |
+9 | | E3e C3e D3e B2e |
+10 | | A2q C3q |
+11 | | B2e D3e A2e C#3e |
+12 | | C#3e E3e Bb2e D3e |
+13 | | D3q. F3e |
+14 | | E3e C3e A2q |
+15 | | G#2e E3e B2e G#2e |
+16 | | A2q. E2e |
+17 | | B2q. G#2e |
+18 | | A2e C3e B2e D3e |
+19 | | C#3e E3e D3e F3e |
+20 | | F3q D3e C3e |
+21 | | B2e D3e C3e E3e |
+22 | | C3e E3e D3e F3e |
+23 | | D#3q. C3e |
+24 | | B2e D3e Bb2e C#3e |
+25 | | B2q. A#2e |
+26 | | C3e B2e A2e G2e |
+27 | | C#2q. E2e |
+28 | | A2e B2e C3e Db3e |
+29 | | B2e Bb2e A2e G2e |
+30 | | A2e C3e E3q |
+31 | | D3q. B2e |
+32 | | A2e C3e B2e A#2e |
+33 | | C3e B2e A2e G2e |
+34 | | A2q. G2e |
+35 | | E2e G#2e B2e D3e |
+36 | | E3e C3e D3e B2e |
+37 | | A2e C3e Ab2e B2e |
+38 | | C3q. A2e |
+39 | | B2e B2e Bb2e A2e |
+40 | | B2q. G#2e |
+41 | | re A2e C3e E3e |
+42 | | A3q A2q |
+43 | | B2e D3e F3e Ab3e |
+44 | | re G3e D3e B2e |
+45 | | C3e E3e C3e D3e |
+46 | | C3q. A2e |
+47 | | B2e D3e F3e Ab3e |
+48 | | G3q. D3e |
+49 | | C3e D3e E3e Gb3e |
+50 | | E3q. G#2e |
+51 | | A2e B2e C3e D3e |
+52 | | E3q. F3e |
+53 | | E3q A2q |
+54 | | B2q. E3e |
+55 | | C3e B2e A2e F2e |
+56 | | E2q. B2e |
+57 | | A2e B2e C3e D#3e |
+58 | | E3e C3e A2e F#2e |
+59 | | C3e E3e G3e A#2e |
+60 | | C3h |

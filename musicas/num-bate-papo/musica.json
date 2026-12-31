@@ -4,5 +4,22 @@
   "genero": "Choro",
   "fonte": "Songbook Choro, vol. 3, p. 148–149",
   "tom": "G",
-  "bpm": 88
+  "bpm": 88,
+  "tags": [
+    "Opus 5.6 Dino"
+  ],
+  "variacoes": [
+    {
+      "id": "opus-5-6-dino",
+      "nome": "Opus 5.6 Dino",
+      "pautas": [
+        "baixo"
+      ],
+      "fonte": "Baixaria criada pelo Claude (Opus 5.6), com o vocabulário de Dino 7 Cordas, na dissertação de Remo Pellegrini, e de “Sete cordas, técnica e estilo”, de Rogério Caetano e Marco Pereira",
+      "notas": [
+        "**Sugestão, não transcrição:** composta por programa, sem revisão de ouvido.",
+        "**Ideia:** imitação: o baixo devolve, no original e invertido, um motivo da própria melodia (compasso 5 e 6), nos compassos 5–9, 15, 22, 24 e outros. Em segundo plano, pedal: o grave insiste numa nota enquanto a outra voz caminha, nos compassos 1, 12–15, 21, 23 e outros."
+      ]
+    }
+  ]
 }

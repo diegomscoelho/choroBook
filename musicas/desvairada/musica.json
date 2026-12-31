@@ -7,5 +7,22 @@
   "bpm": 240,
   "notas": [
     "**Leitura:** no compasso 10 o baixo escrito (si, abaixo do dó grave) foi subido uma oitava para caber no violão de 7 cordas."
+  ],
+  "tags": [
+    "Opus 5.6 Dino"
+  ],
+  "variacoes": [
+    {
+      "id": "opus-5-6-dino",
+      "nome": "Opus 5.6 Dino",
+      "pautas": [
+        "baixo"
+      ],
+      "fonte": "Baixaria criada pelo Claude (Opus 5.6), com o vocabulário de Dino 7 Cordas, na dissertação de Remo Pellegrini, e de “Sete cordas, técnica e estilo”, de Rogério Caetano e Marco Pereira",
+      "notas": [
+        "**Sugestão, não transcrição:** composta por programa, sem revisão de ouvido.",
+        "**Ideia:** quiálteras: sextinas (tercinas, nas valsas) nas respostas à melodia, nos compassos 7 e 8, 11, 13, 19 e outros. Em segundo plano, escala octatônica sobre os diminutos e algumas dominantes, nos compassos 37, 72."
+      ]
+    }
   ]
 }

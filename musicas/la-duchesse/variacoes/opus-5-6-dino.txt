@@ -1,0 +1,75 @@
+# Variação do 7 cordas: "Opus 5.6 Dino", baixaria criada pelo Claude (Opus 5.6), não é transcrição. Só a pauta do baixo; o formato está explicado em js/gravura.js
+# Composta por um programa que o Claude escreveu: junta frases das baixarias que ele fez à mão (naquele-tempo, espelho e outras nove) e células dos métodos
+# (Dino 7 Cordas, na dissertação de Remo Pellegrini; "Sete cordas, técnica e estilo", de Rogério Caetano e Marco Pereira). Sem revisão de ouvido.
+# Ideia: escala octatônica sobre os diminutos e algumas dominantes, nos compassos 2, 4, 6, 10 e outros. Em segundo plano, linha por graus conjuntos nas cabeças de compasso.
+
+1 | | A2q. G2e F#2q |
+2 | | G#2q B2e Bb2e G#2e G2e |
+3 | | A2h F#2q |
+4 | | G#2q B2e Bb2e G#2e G2e |
+5 | | A2q. G2e F#2q |
+6 | | G#2q B2e Bb2e G#2e G2e |
+7 | | A2h F#2q |
+8 | | D2q. A2e F#2q |
+9 | | G2q. D3q. |
+10 | | G3q Bb3e A3e G3e F#3e |
+11 | | G3q. D3q. |
+12 | | E3h. |
+13 | | A2q E3q C3e B2e |
+14 | | C3q. E3q. |
+15 | | D3q A3q D3q |
+16 | | F#3q. E3e D3q |
+17 | | G3q F#3q E3q |
+18 | | D3q. G2q. |
+19 | | B2q. A2e G2q |
+20 | | G#2e B2e A#2e Db3e B2e D3e |
+21 | | A2q D2q D3q |
+22 | | B2q. G#2q. |
+23 | | A2h F#2q |
+24 | | D2q. D3q. |
+25 | | G2q E3q D3q |
+26 | | Db3e C3e Bb2e A2e G2e F#2e |
+27 | | G2q D3h |
+28 | | B2h G2q |
+29 | | C3q. B2e A2q |
+30 | | C3q G3q Eb3q |
+31 | | D3q B2e G2e D2q |
+32 | | E2q B2h |
+33 | | C3q B2e C3e E3q |
+34 | | D3e B2e C3e A2e F#2q |
+35 | | G2e A2e B2q D3q |
+36 | | B2h G2q |
+37 | | D2q A2q B2e C#3e |
+38 | | D3q. A#2q. |
+39 | | rq B2e G2e E2e D2e |
+40 | | E2q. B2e G2q |
+41 | | A2q. A3q. |
+42 | | E3h C#3q |
+43 | | D3h. |
+44 | | rq A2e F#2e D2e C#2e |
+45 | | D2q. A2q. |
+46 | | B2q. A2e G#2q |
+47 | | A2h. |
+48 | | C#3q E3q A3q |
+49 | | E3q. B2q. |
+50 | | G#2q. B2q. |
+51 | | A2q E3q A3q |
+52 | | E3q. D3e C#3q |
+53 | | D3q. A2q. |
+54 | | D2q. A#2e F#2q |
+55 | | E2q B2q E2q |
+56 | | G2q F#2e G2e B2q |
+57 | | A2q E3q A3q |
+58 | | E3q. D3e C#3q |
+59 | | D3h. |
+60 | | A2e B2e A2e F#2e D2q |
+61 | | Bb2q F3q Bb2q |
+62 | | A2q. C3q. |
+63 | | Bb2q D3q C3e Bb2e |
+64 | | G#2e G2e F2e E2e D2e C#2e |
+65 | | D2q A2q D3q |
+66 | | C#3q. A2q. |
+67 | | B2q. E2q. |
+68 | | D2e D3e A2q F#2q |
+69 | | G2q D3e C#3e D3q |
+70 | | G3q D3q G2q |

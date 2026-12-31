@@ -23,9 +23,24 @@
       "notas": [
         "**Pauta de baixo:** o contraponto do duo, na altura do livro, para violão de 7 cordas."
       ]
+    },
+    {
+      "id": "opus-5-6-dino",
+      "nome": "Opus 5.6 Dino",
+      "pautas": [
+        "baixo"
+      ],
+      "fonte": "Baixaria criada pelo Claude (Opus 5.6), com o vocabulário de Dino 7 Cordas, na dissertação de Remo Pellegrini, e de “Sete cordas, técnica e estilo”, de Rogério Caetano e Marco Pereira",
+      "notas": [
+        "**Sugestão, não transcrição:** composta por programa, sem revisão de ouvido.",
+        "**Ideia:** três contra dois: grupos de três notas atravessando os tempos, nos compassos 3, 7, 9, 11–13 e outros. Em segundo plano, imitação: o baixo devolve, no original e invertido, um motivo da própria melodia (compasso 14), nos compassos 4–6, 8, 24 e 25."
+      ]
     }
   ],
   "notas": [
     "**Leitura:** No compasso 48 o livro traz a cifra Em6/Gb; aqui está Ebm6/Gb, que é o acorde da melodia e do baixo escritos."
+  ],
+  "tags": [
+    "Opus 5.6 Dino"
   ]
 }

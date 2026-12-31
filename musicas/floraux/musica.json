@@ -5,12 +5,27 @@
   "fonte": "Partitura de JP2L (Jean Pascal Leriche-Lafaurie), Doce de Choro: http://docedechoroa.e-monsite.com/medias/files/floraux-1.jpg",
   "versao": "JP2L",
   "tags": [
-    "JP2L"
+    "JP2L",
+    "Opus 5.6 Dino"
   ],
   "tom": "Bm",
   "bpm": 84,
   "notas": [
     "**Andamento:** a partitura não traz; este é uma sugestão.",
     "**Leitura:** nos compassos 60 e 61 a partitura não traz a primeira pausa, e eles não fechariam; aqui ela está, como nos vizinhos."
+  ],
+  "variacoes": [
+    {
+      "id": "opus-5-6-dino",
+      "nome": "Opus 5.6 Dino",
+      "pautas": [
+        "baixo"
+      ],
+      "fonte": "Baixaria criada pelo Claude (Opus 5.6), com o vocabulário de Dino 7 Cordas, na dissertação de Remo Pellegrini, e de “Sete cordas, técnica e estilo”, de Rogério Caetano e Marco Pereira",
+      "notas": [
+        "**Sugestão, não transcrição:** composta por programa, sem revisão de ouvido.",
+        "**Ideia:** escalas em sentido único, à maneira de Dino, apontadas para a nota-alvo, nos compassos 2, 4, 6–8, 10–12 e outros. Em segundo plano, síncope de maxixe, semicolcheia-colcheia-semicolcheia, no polegar, nos compassos 1–3, 5, 7–13, 19 e 20 e outros."
+      ]
+    }
   ]
 }

@@ -8,5 +8,22 @@
   "notas": [
     "**Forma:** o livro manda voltar ao segno sem escrever um final; aqui a última volta toca A e B uma vez e para no compasso 25.",
     "**Improviso:** nos compassos 26 a 30 o livro só dá a harmonia; a melodia fica em pausa para quem quiser improvisar."
+  ],
+  "tags": [
+    "Opus 5.6 Dino"
+  ],
+  "variacoes": [
+    {
+      "id": "opus-5-6-dino",
+      "nome": "Opus 5.6 Dino",
+      "pautas": [
+        "baixo"
+      ],
+      "fonte": "Baixaria criada pelo Claude (Opus 5.6), com o vocabulário de Dino 7 Cordas, na dissertação de Remo Pellegrini, e de “Sete cordas, técnica e estilo”, de Rogério Caetano e Marco Pereira",
+      "notas": [
+        "**Sugestão, não transcrição:** composta por programa, sem revisão de ouvido.",
+        "**Ideia:** pedal: o grave insiste numa nota enquanto a outra voz caminha, nos compassos 3 e 4, 10, 24 e 25, 27. Em segundo plano, terças quebradas, por escala ou de meio em meio tom, nos compassos 7 e 8, 12."
+      ]
+    }
   ]
 }

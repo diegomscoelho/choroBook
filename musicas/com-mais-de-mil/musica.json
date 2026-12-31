@@ -7,5 +7,22 @@
   "bpm": 88,
   "notas": [
     "**Leitura:** no compasso 19 a primeira nota do segundo tempo está como Dó natural, a nota do acorde Eb°; o livro não traz o bequadro."
+  ],
+  "tags": [
+    "Opus 5.6 Dino"
+  ],
+  "variacoes": [
+    {
+      "id": "opus-5-6-dino",
+      "nome": "Opus 5.6 Dino",
+      "pautas": [
+        "baixo"
+      ],
+      "fonte": "Baixaria criada pelo Claude (Opus 5.6), com o vocabulário de Dino 7 Cordas, na dissertação de Remo Pellegrini, e de “Sete cordas, técnica e estilo”, de Rogério Caetano e Marco Pereira",
+      "notas": [
+        "**Sugestão, não transcrição:** composta por programa, sem revisão de ouvido.",
+        "**Ideia:** cromatismo: aproximações de meio em meio tom até a nota do acorde seguinte, nos compassos 2 e 3, 8, 10, 15 e 16 e outros. Em segundo plano, terças quebradas, por escala ou de meio em meio tom, nos compassos 1, 4–6, 12–14, 24 e 25."
+      ]
+    }
   ]
 }

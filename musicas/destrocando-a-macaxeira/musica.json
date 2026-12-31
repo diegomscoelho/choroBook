@@ -7,5 +7,22 @@
   "bpm": 92,
   "notas": [
     "**Leitura:** no compasso 9 o livro traz só a cifra G7/D; aqui está C G7/D, como no compasso 1 e de acordo com o baixo em Dó."
+  ],
+  "tags": [
+    "Opus 5.6 Dino"
+  ],
+  "variacoes": [
+    {
+      "id": "opus-5-6-dino",
+      "nome": "Opus 5.6 Dino",
+      "pautas": [
+        "baixo"
+      ],
+      "fonte": "Baixaria criada pelo Claude (Opus 5.6), com o vocabulário de Dino 7 Cordas, na dissertação de Remo Pellegrini, e de “Sete cordas, técnica e estilo”, de Rogério Caetano e Marco Pereira",
+      "notas": [
+        "**Sugestão, não transcrição:** composta por programa, sem revisão de ouvido.",
+        "**Ideia:** cromatismo: aproximações de meio em meio tom até a nota do acorde seguinte, nos compassos 3 e 4, 7 e 8, 12, 14–19 e outros. Em segundo plano, espelho: quando a melodia sobe, o baixo tende a descer, e vice-versa."
+      ]
+    }
   ]
 }

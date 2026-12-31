@@ -5,7 +5,8 @@
   "fonte": "Partitura de JP2L (Jean Pascal Leriche-Lafaurie), Doce de Choro: http://doce-de-choro.e-monsite.com/medias/files/velhos-gaiteiros.jpg",
   "versao": "JP2L",
   "tags": [
-    "JP2L"
+    "JP2L",
+    "Opus 5.6 Dino"
   ],
   "tom": "G",
   "bpm": 84,
@@ -13,5 +14,19 @@
     "**Andamento:** a partitura não traz; este é uma sugestão.",
     "**Compassos 1 e 13:** a partitura traz D/F; aqui está D/F#, como o D7/F# do compasso 11.",
     "**Forma:** a partitura pede D.S. ao Fim sem marcar o Fim; aqui ele fica no primeiro tempo do compasso 20."
+  ],
+  "variacoes": [
+    {
+      "id": "opus-5-6-dino",
+      "nome": "Opus 5.6 Dino",
+      "pautas": [
+        "baixo"
+      ],
+      "fonte": "Baixaria criada pelo Claude (Opus 5.6), com o vocabulário de Dino 7 Cordas, na dissertação de Remo Pellegrini, e de “Sete cordas, técnica e estilo”, de Rogério Caetano e Marco Pereira",
+      "notas": [
+        "**Sugestão, não transcrição:** composta por programa, sem revisão de ouvido.",
+        "**Ideia:** espelho: quando a melodia sobe, o baixo tende a descer, e vice-versa. Em segundo plano, bordaduras: a nota, a vizinha e a nota de novo, embaixo das notas longas, nos compassos 1 e 2, 5, 7, 10 e 11 e outros."
+      ]
+    }
   ]
 }

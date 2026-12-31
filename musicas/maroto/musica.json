@@ -6,6 +6,21 @@
   "tom": "Dm",
   "bpm": 92,
   "tags": [
-    "SongBook Jacob"
+    "SongBook Jacob",
+    "Opus 5.6 Dino"
+  ],
+  "variacoes": [
+    {
+      "id": "opus-5-6-dino",
+      "nome": "Opus 5.6 Dino",
+      "pautas": [
+        "baixo"
+      ],
+      "fonte": "Baixaria criada pelo Claude (Opus 5.6), com o vocabulário de Dino 7 Cordas, na dissertação de Remo Pellegrini, e de “Sete cordas, técnica e estilo”, de Rogério Caetano e Marco Pereira",
+      "notas": [
+        "**Sugestão, não transcrição:** composta por programa, sem revisão de ouvido.",
+        "**Ideia:** escalas em sentido único, à maneira de Dino, apontadas para a nota-alvo, nos compassos 4–6, 8, 10–18, 21 e outros. Em segundo plano, espelho: quando a melodia sobe, o baixo tende a descer, e vice-versa."
+      ]
+    }
   ]
 }

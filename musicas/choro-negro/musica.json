@@ -7,5 +7,22 @@
   "bpm": 52,
   "notas": [
     "**Forma:** no compasso 33 a corrida do baixo é livre no livro (sobre uma fermata); aqui ela está medida, em um compasso mais longo."
+  ],
+  "tags": [
+    "Opus 5.6 Dino"
+  ],
+  "variacoes": [
+    {
+      "id": "opus-5-6-dino",
+      "nome": "Opus 5.6 Dino",
+      "pautas": [
+        "baixo"
+      ],
+      "fonte": "Baixaria criada pelo Claude (Opus 5.6), com o vocabulário de Dino 7 Cordas, na dissertação de Remo Pellegrini, e de “Sete cordas, técnica e estilo”, de Rogério Caetano e Marco Pereira",
+      "notas": [
+        "**Sugestão, não transcrição:** composta por programa, sem revisão de ouvido.",
+        "**Ideia:** imitação: o baixo devolve, no original e invertido, um motivo da própria melodia (compasso 1 e 3), nos compassos 1–6, 10 e 11, 13, 18 e outros. Em segundo plano, quiálteras: sextinas (tercinas, nas valsas) nas respostas à melodia, nos compassos 2, 10, 16, 19 e outros."
+      ]
+    }
   ]
 }

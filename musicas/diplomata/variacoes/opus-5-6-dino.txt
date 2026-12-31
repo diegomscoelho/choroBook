@@ -1,0 +1,42 @@
+# Variação do 7 cordas: "Opus 5.6 Dino", baixaria criada pelo Claude (Opus 5.6), não é transcrição. Só a pauta do baixo; o formato está explicado em js/gravura.js
+# Composta por um programa que o Claude escreveu: junta frases das baixarias que ele fez à mão (naquele-tempo, espelho e outras nove) e células dos métodos
+# (Dino 7 Cordas, na dissertação de Remo Pellegrini; "Sete cordas, técnica e estilo", de Rogério Caetano e Marco Pereira). Sem revisão de ouvido.
+# Ideia: arpejos largos, que abrem o acorde do grave ao médio, nos compassos 1, 3–8, 10–12, 14 e 15 e outros. Em segundo plano, três contra dois: grupos de três notas atravessando os tempos, nos compassos 19–23.
+
+1 | | G3s D3s Bb2s F2s G2s Bb2s D3s G3s |
+2 | | A3e C3e D3e. F#3s |
+3 | | G3s D3s Bb2s G#2s Bb2s D3s Bb2s G2s |
+4 | | A2e. C3s D3s A2s F#2s A2s |
+5 | | F#2e. G2s F#2s A2s D3s F#2s |
+6 | | G2e. Ab2s G2s D3s Bb2s G2s |
+7 | | B2e. Ab2s G2s B2s D3s B2s |
+8 | | C3e G3s C3s Bb2s G2s E2s Bb2s |
+9 | | A2e C3e A2e. C3s |
+10 | | Bb2s F3s G3e F3s D3s Bb2s Ab2s |
+11 | | G2s Bb2s D3s F3s rs G3s D3s Bb2s |
+12 | | A2s F#2s D2s F#2s D2s F#2s A2s D3s |
+13 | | rs A2s B2s C3s D3e C3e |
+14 | | Bb2s G2s D2s Bb2s B2s D3s F3s Ab2s |
+15 | | rs G2s A2s Bb2s A2s C3s F2s A2s |
+16 | | Bb2e D3s F3s Eb3s Db3s C3s Bb2s |
+17 | | Ab2e Eb3e D3s C3s B2s C3s |
+18 | | D3s Bb2s G3s D3s Bb2s C#3s D3s Gb3s |
+19 | | G2s Bb2s D3s G2s Bb2s D3s G3e |
+20 | | F3s C3s A2s F3s C3s A2s F2s C3s |
+21 | | D3e Bb2s A2s Bb2s D3s F3s Bb2s |
+22 | | F#2s A2s D3e A2s F#2s D2s A2s |
+23 | | Bb2s G2s D2e G2s Bb2s D3s F3s |
+24 | | Eb3s Bb2s G2s Eb2s rs E2s G2s Bb2s |
+25 | | F2s Bb2s D3s Bb2s F2s Bb2s D3s F3s |
+26 | | E3e. D3s C3s G2s A#2s F#3s |
+27 | | F3e. D3s Eb3s C3s A2s Gb2s |
+28 | | F2s A2s C3s F3s Eb3s C3s A2s Eb2s |
+29 | | D2s Bb2e A2s Bb2s C3s Bb2s F2s |
+30 | | F#2s A2s D3s B2s C3s A2s F#2s A2s |
+31 | | Bb2s D3s G3e D3s Bb2s G2s D2s |
+32 | | Eb2e Eb3e E3e. Eb3s |
+33 | | F3s D3s Bb2s Ab2s G2e. F2s |
+34 | | E2s C3s G2s E2s F2s C3s A2s F2s |
+35 | | D2s F2s Bb2s D3s F3s D3s Bb2s D3s |
+36 | | rs F3s D3s Bb2s F3s D3s Bb2s F3s |
+37 | | G3e D3e G2q |

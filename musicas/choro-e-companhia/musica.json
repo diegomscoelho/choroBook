@@ -15,6 +15,18 @@
       ],
       "fonte": "Arranjo de Milton Mori, parte de violão de 7 cordas (condensada)",
       "bpm": 65
+    },
+    {
+      "id": "opus-5-6-dino",
+      "nome": "Opus 5.6 Dino",
+      "pautas": [
+        "baixo"
+      ],
+      "fonte": "Baixaria criada pelo Claude (Opus 5.6), com o vocabulário de Dino 7 Cordas, na dissertação de Remo Pellegrini, e de “Sete cordas, técnica e estilo”, de Rogério Caetano e Marco Pereira",
+      "notas": [
+        "**Sugestão, não transcrição:** composta por programa, sem revisão de ouvido.",
+        "**Ideia:** cromatismo: aproximações de meio em meio tom até a nota do acorde seguinte, nos compassos 8, 10–12, 14–16, 18 e outros. Em segundo plano, imitação: o baixo devolve, no original e invertido, um motivo da própria melodia (compasso 5), nos compassos 1–6."
+      ]
     }
   ],
   "notas": [
@@ -22,5 +34,8 @@
     "**Compassos 28 e 29:** o Fá está natural, como escrito, apesar do D7 e do D#°; talvez seja Fá#.",
     "**Parte B:** o ritornelo volta ao compasso 25, onde a partitura tem o sinal; na parte de Milton Mori, a parte repete inteira.",
     "**Milton Mori:** a parte original tem 118 compassos por extenso; aqui foi condensada na forma da partitura, com a passagem mais cheia de cada trecho. Da introdução ficou só o último compasso, como anacruse. O compasso 31 usa uma frase de D7 de outro ponto da parte. Onde a parte traz só a cifra, o app toca um baixo simples; onde não traz cifra, vale a da base."
+  ],
+  "tags": [
+    "Opus 5.6 Dino"
   ]
 }

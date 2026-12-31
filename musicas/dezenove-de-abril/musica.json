@@ -5,12 +5,27 @@
   "fonte": "Partitura de JP2L (Jean Pascal Leriche-Lafaurie), Doce de Choro: http://doce-de-choro.e-monsite.com/medias/files/dezenove-19-de-abril.jpg",
   "versao": "JP2L",
   "tags": [
-    "JP2L"
+    "JP2L",
+    "Opus 5.6 Dino"
   ],
   "tom": "G",
   "bpm": 168,
   "notas": [
     "**Andamento:** a partitura não traz; este é uma sugestão.",
     "**Compasso:** a partitura está em 4/4; o app mostra 2/2, com as mesmas notas."
+  ],
+  "variacoes": [
+    {
+      "id": "opus-5-6-dino",
+      "nome": "Opus 5.6 Dino",
+      "pautas": [
+        "baixo"
+      ],
+      "fonte": "Baixaria criada pelo Claude (Opus 5.6), com o vocabulário de Dino 7 Cordas, na dissertação de Remo Pellegrini, e de “Sete cordas, técnica e estilo”, de Rogério Caetano e Marco Pereira",
+      "notas": [
+        "**Sugestão, não transcrição:** composta por programa, sem revisão de ouvido.",
+        "**Ideia:** espelho: quando a melodia sobe, o baixo tende a descer, e vice-versa. Em segundo plano, escala de tons inteiros sobre as dominantes, nos compassos 4, 6."
+      ]
+    }
   ]
 }

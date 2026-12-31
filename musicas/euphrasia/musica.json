@@ -5,12 +5,27 @@
   "fonte": "Partitura de JP2L (Jean Pascal Leriche-Lafaurie), Doce de Choro: http://docedechoroa.e-monsite.com/medias/images/euphrasia.jpg",
   "versao": "JP2L",
   "tags": [
-    "JP2L"
+    "JP2L",
+    "Opus 5.6 Dino"
   ],
   "tom": "C",
   "bpm": 84,
   "notas": [
     "**Andamento:** a partitura não traz; este é uma sugestão.",
     "**Cifra:** no compasso 19 a partitura traz C7/A; pela melodia (Ré, Fá#, Lá), aqui está D7/A."
+  ],
+  "variacoes": [
+    {
+      "id": "opus-5-6-dino",
+      "nome": "Opus 5.6 Dino",
+      "pautas": [
+        "baixo"
+      ],
+      "fonte": "Baixaria criada pelo Claude (Opus 5.6), com o vocabulário de Dino 7 Cordas, na dissertação de Remo Pellegrini, e de “Sete cordas, técnica e estilo”, de Rogério Caetano e Marco Pereira",
+      "notas": [
+        "**Sugestão, não transcrição:** composta por programa, sem revisão de ouvido.",
+        "**Ideia:** a célula 1-2-3-5 de Dino, transposta de acorde em acorde, nos compassos 2–5, 7, 9–12. Em segundo plano, terças quebradas, por escala ou de meio em meio tom, nos compassos 1, 6, 8, 13 e 14 e outros."
+      ]
+    }
   ]
 }

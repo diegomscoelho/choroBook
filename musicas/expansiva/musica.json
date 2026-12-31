@@ -8,5 +8,22 @@
   "notas": [
     "**Forma:** o livro não numera as casas; aqui elas foram definidas pelo tamanho das frases (16 compassos cada vez).",
     "**Leitura:** na coda o livro traz a cifra G; aqui está D, o tom da primeira parte e a nota final da melodia."
+  ],
+  "tags": [
+    "Opus 5.6 Dino"
+  ],
+  "variacoes": [
+    {
+      "id": "opus-5-6-dino",
+      "nome": "Opus 5.6 Dino",
+      "pautas": [
+        "baixo"
+      ],
+      "fonte": "Baixaria criada pelo Claude (Opus 5.6), com o vocabulário de Dino 7 Cordas, na dissertação de Remo Pellegrini, e de “Sete cordas, técnica e estilo”, de Rogério Caetano e Marco Pereira",
+      "notas": [
+        "**Sugestão, não transcrição:** composta por programa, sem revisão de ouvido.",
+        "**Ideia:** espelho: quando a melodia sobe, o baixo tende a descer, e vice-versa. Em segundo plano, terças quebradas, por escala ou de meio em meio tom, nos compassos 29 e 30, 51, 60, 72."
+      ]
+    }
   ]
 }

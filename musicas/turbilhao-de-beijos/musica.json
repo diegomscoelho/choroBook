@@ -4,5 +4,22 @@
   "genero": "Valsa",
   "fonte": "Songbook Choro, vol. 1, p. 232–233",
   "tom": "F",
-  "bpm": 104
+  "bpm": 104,
+  "tags": [
+    "Opus 5.6 Dino"
+  ],
+  "variacoes": [
+    {
+      "id": "opus-5-6-dino",
+      "nome": "Opus 5.6 Dino",
+      "pautas": [
+        "baixo"
+      ],
+      "fonte": "Baixaria criada pelo Claude (Opus 5.6), com o vocabulário de Dino 7 Cordas, na dissertação de Remo Pellegrini, e de “Sete cordas, técnica e estilo”, de Rogério Caetano e Marco Pereira",
+      "notas": [
+        "**Sugestão, não transcrição:** composta por programa, sem revisão de ouvido.",
+        "**Ideia:** escala de tons inteiros sobre as dominantes, nos compassos 7, 35, 40, 55 e outros. Em segundo plano, a célula 1-2-3-5 de Dino, transposta de acorde em acorde, nos compassos 2, 4, 6, 10 e outros."
+      ]
+    }
+  ]
 }

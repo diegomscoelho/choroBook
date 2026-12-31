@@ -5,7 +5,8 @@
   "fonte": "Partitura de JP2L (Jean Pascal Leriche-Lafaurie), Doce de Choro: http://docedechoroa.e-monsite.com/medias/files/nene-en1.jpg",
   "versao": "JP2L",
   "tags": [
-    "JP2L"
+    "JP2L",
+    "Opus 5.6 Dino"
   ],
   "tom": "D",
   "bpm": 84,
@@ -13,5 +14,19 @@
     "**Andamento:** a partitura não traz; este é uma sugestão.",
     "**D.S.:** a partitura pede D.S. ao Fim sem marcar o sinal; aqui ele fica no compasso 1.",
     "**Compassos 71 e 79:** a primeira nota está como na partitura (Fá bemol grave, sobre o acorde de Ab)."
+  ],
+  "variacoes": [
+    {
+      "id": "opus-5-6-dino",
+      "nome": "Opus 5.6 Dino",
+      "pautas": [
+        "baixo"
+      ],
+      "fonte": "Baixaria criada pelo Claude (Opus 5.6), com o vocabulário de Dino 7 Cordas, na dissertação de Remo Pellegrini, e de “Sete cordas, técnica e estilo”, de Rogério Caetano e Marco Pereira",
+      "notas": [
+        "**Sugestão, não transcrição:** composta por programa, sem revisão de ouvido.",
+        "**Ideia:** escalas em sentido único, à maneira de Dino, apontadas para a nota-alvo, nos compassos 1, 3–5, 7 e 8, 10–15 e outros. Em segundo plano, pentatônica com nota blues, nos compassos 2 e 3, 6, 17, 25 e outros."
+      ]
+    }
   ]
 }

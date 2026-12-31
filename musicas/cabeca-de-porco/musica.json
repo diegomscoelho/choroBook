@@ -5,11 +5,26 @@
   "fonte": "Partitura de JP2L (Jean Pascal Leriche-Lafaurie), Doce de Choro: http://docedechoroa.e-monsite.com/medias/files/cabeca-de-porco.jpg",
   "versao": "JP2L",
   "tags": [
-    "JP2L"
+    "JP2L",
+    "Opus 5.6 Dino"
   ],
   "tom": "Dm",
   "bpm": 84,
   "notas": [
     "**Andamento:** a partitura não traz; este é uma sugestão."
+  ],
+  "variacoes": [
+    {
+      "id": "opus-5-6-dino",
+      "nome": "Opus 5.6 Dino",
+      "pautas": [
+        "baixo"
+      ],
+      "fonte": "Baixaria criada pelo Claude (Opus 5.6), com o vocabulário de Dino 7 Cordas, na dissertação de Remo Pellegrini, e de “Sete cordas, técnica e estilo”, de Rogério Caetano e Marco Pereira",
+      "notas": [
+        "**Sugestão, não transcrição:** composta por programa, sem revisão de ouvido.",
+        "**Ideia:** pedal: o grave insiste numa nota enquanto a outra voz caminha, nos compassos 1, 4 e 5, 8 e 9, 11 e 12 e outros. Em segundo plano, quiálteras: sextinas (tercinas, nas valsas) nas respostas à melodia, nos compassos 8, 14 e 15, 18 e 19, 24 e 25 e outros."
+      ]
+    }
   ]
 }

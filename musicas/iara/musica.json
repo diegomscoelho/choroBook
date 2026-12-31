@@ -4,5 +4,22 @@
   "genero": "Schottisch",
   "fonte": "Songbook Choro, vol. 2, p. 112–113",
   "tom": "Am",
-  "bpm": 132
+  "bpm": 132,
+  "tags": [
+    "Opus 5.6 Dino"
+  ],
+  "variacoes": [
+    {
+      "id": "opus-5-6-dino",
+      "nome": "Opus 5.6 Dino",
+      "pautas": [
+        "baixo"
+      ],
+      "fonte": "Baixaria criada pelo Claude (Opus 5.6), com o vocabulário de Dino 7 Cordas, na dissertação de Remo Pellegrini, e de “Sete cordas, técnica e estilo”, de Rogério Caetano e Marco Pereira",
+      "notas": [
+        "**Sugestão, não transcrição:** composta por programa, sem revisão de ouvido.",
+        "**Ideia:** cromatismo: aproximações de meio em meio tom até a nota do acorde seguinte, nos compassos 2–5, 8–10, 12, 14 e outros. Em segundo plano, a célula 1-2-3-5 de Dino, transposta de acorde em acorde, nos compassos 4, 6, 13, 19."
+      ]
+    }
+  ]
 }

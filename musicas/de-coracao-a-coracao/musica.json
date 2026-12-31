@@ -7,7 +7,8 @@
   "bpm": 88,
   "versao": "Songbook Choro, vol. 1",
   "tags": [
-    "SongBook Jacob"
+    "SongBook Jacob",
+    "Opus 5.6 Dino"
   ],
   "variacoes": [
     {
@@ -21,6 +22,18 @@
       "bpm": 104,
       "notas": [
         "Esta versão tem forma própria: escolha melodia e cifra juntas."
+      ]
+    },
+    {
+      "id": "opus-5-6-dino",
+      "nome": "Opus 5.6 Dino",
+      "pautas": [
+        "baixo"
+      ],
+      "fonte": "Baixaria criada pelo Claude (Opus 5.6), com o vocabulário de Dino 7 Cordas, na dissertação de Remo Pellegrini, e de “Sete cordas, técnica e estilo”, de Rogério Caetano e Marco Pereira",
+      "notas": [
+        "**Sugestão, não transcrição:** composta por programa, sem revisão de ouvido.",
+        "**Ideia:** linha por graus conjuntos nas cabeças de compasso. Em segundo plano, terças quebradas, por escala ou de meio em meio tom, nos compassos 19, 25, 33, 41 e outros."
       ]
     }
   ]

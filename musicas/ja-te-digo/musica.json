@@ -4,5 +4,22 @@
   "genero": "Samba",
   "fonte": "Transcrição de Maurício Pazz, da gravação de Zé da Velha e Silvério Pontes (disco Só Pixinguinha)",
   "tom": "C",
-  "bpm": 80
+  "bpm": 80,
+  "tags": [
+    "Opus 5.6 Dino"
+  ],
+  "variacoes": [
+    {
+      "id": "opus-5-6-dino",
+      "nome": "Opus 5.6 Dino",
+      "pautas": [
+        "baixo"
+      ],
+      "fonte": "Baixaria criada pelo Claude (Opus 5.6), com o vocabulário de Dino 7 Cordas, na dissertação de Remo Pellegrini, e de “Sete cordas, técnica e estilo”, de Rogério Caetano e Marco Pereira",
+      "notas": [
+        "**Sugestão, não transcrição:** composta por programa, sem revisão de ouvido.",
+        "**Ideia:** quiálteras: sextinas (tercinas, nas valsas) nas respostas à melodia, nos compassos 1, 3, 11, 13 e outros. Em segundo plano, pedal: o grave insiste numa nota enquanto a outra voz caminha, nos compassos 1, 3, 11, 19 e 20 e outros."
+      ]
+    }
+  ]
 }

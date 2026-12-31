@@ -5,7 +5,10 @@
     "compositor": "Francisco Mignone",
     "genero": "Valsa",
     "tom": "Em",
-    "bpm": 96
+    "bpm": 96,
+    "tags": [
+      "Opus 5.6 Dino"
+    ]
   },
   {
     "slug": "a-boro-boracica",
@@ -13,7 +16,8 @@
     "compositor": "Aurélio Cavalcanti",
     "genero": "Choro",
     "tags": [
-      "JP2L"
+      "JP2L",
+      "Opus 5.6 Dino"
     ],
     "tom": "F",
     "bpm": 84
@@ -24,7 +28,8 @@
     "compositor": "Joaquim A. Callado",
     "genero": "Choro",
     "tags": [
-      "JP2L"
+      "JP2L",
+      "Opus 5.6 Dino"
     ],
     "tom": "C",
     "bpm": 84
@@ -35,7 +40,8 @@
     "compositor": "Sinhô",
     "genero": "Samba",
     "tags": [
-      "JP2L"
+      "JP2L",
+      "Opus 5.6 Dino"
     ],
     "tom": "G",
     "bpm": 92
@@ -46,7 +52,8 @@
     "compositor": "Ernesto Nazareth",
     "genero": "Polca",
     "tags": [
-      "JP2L"
+      "JP2L",
+      "Opus 5.6 Dino"
     ],
     "tom": "G",
     "bpm": 84
@@ -57,7 +64,8 @@
     "compositor": "Henrique Alves de Mesquita",
     "genero": "Choro",
     "tags": [
-      "JP2L"
+      "JP2L",
+      "Opus 5.6 Dino"
     ],
     "tom": "F",
     "bpm": 84
@@ -70,7 +78,8 @@
     "tom": "Dm",
     "bpm": 120,
     "tags": [
-      "SongBook Jacob"
+      "SongBook Jacob",
+      "Opus 5.6 Dino"
     ]
   },
   {
@@ -79,7 +88,10 @@
     "compositor": "Zequinha Reis",
     "genero": "Choro",
     "tom": "F",
-    "bpm": 84
+    "bpm": 84,
+    "tags": [
+      "Opus 5.6 Dino"
+    ]
   },
   {
     "slug": "a-mocada-no-samba",
@@ -87,7 +99,10 @@
     "compositor": "Tico-Tico",
     "genero": "Choro",
     "tom": "G",
-    "bpm": 92
+    "bpm": 92,
+    "tags": [
+      "Opus 5.6 Dino"
+    ]
   },
   {
     "slug": "a-vida-e-um-buraco",
@@ -95,7 +110,10 @@
     "compositor": "Pixinguinha",
     "genero": "Polca",
     "tom": "C",
-    "bpm": 132
+    "bpm": 132,
+    "tags": [
+      "Opus 5.6 Dino"
+    ]
   },
   {
     "slug": "abismo-de-rosas",
@@ -103,7 +121,10 @@
     "compositor": "Canhoto",
     "genero": "Valsa",
     "tom": "A",
-    "bpm": 132
+    "bpm": 132,
+    "tags": [
+      "Opus 5.6 Dino"
+    ]
   },
   {
     "slug": "acariciando",
@@ -111,7 +132,10 @@
     "compositor": "Abel Ferreira",
     "genero": "Choro",
     "tom": "F",
-    "bpm": 72
+    "bpm": 72,
+    "tags": [
+      "Opus 5.6 Dino"
+    ]
   },
   {
     "slug": "acerta-o-passo",
@@ -122,6 +146,9 @@
     "bpm": 92,
     "antigos": [
       "acerta-o-passo-2"
+    ],
+    "tags": [
+      "Opus 5.6 Dino"
     ]
   },
   {
@@ -132,7 +159,8 @@
     "tom": "G",
     "bpm": 80,
     "tags": [
-      "SongBook Jacob"
+      "SongBook Jacob",
+      "Opus 5.6 Dino"
     ]
   },
   {
@@ -141,7 +169,10 @@
     "compositor": "Altamiro Carrilho",
     "genero": "Choro",
     "tom": "F",
-    "bpm": 96
+    "bpm": 96,
+    "tags": [
+      "Opus 5.6 Dino"
+    ]
   },
   {
     "slug": "aguenta-seu-fulgencio",
@@ -152,6 +183,9 @@
     "bpm": 132,
     "antigos": [
       "aguenta-seu-fulgencio-2"
+    ],
+    "tags": [
+      "Opus 5.6 Dino"
     ]
   },
   {
@@ -160,7 +194,8 @@
     "compositor": "Irineu de Almeida",
     "genero": "Choro",
     "tags": [
-      "JP2L"
+      "JP2L",
+      "Opus 5.6 Dino"
     ],
     "tom": "C",
     "bpm": 84
@@ -174,6 +209,9 @@
     "bpm": 92,
     "antigos": [
       "ainda-me-recordo-dueto"
+    ],
+    "tags": [
+      "Opus 5.6 Dino"
     ]
   },
   {
@@ -182,7 +220,8 @@
     "compositor": "Pedro Galdino",
     "genero": "Choro",
     "tags": [
-      "JP2L"
+      "JP2L",
+      "Opus 5.6 Dino"
     ],
     "tom": "F",
     "bpm": 84
@@ -195,7 +234,8 @@
     "tom": "G",
     "bpm": 84,
     "tags": [
-      "Mestres do Bandolim"
+      "Mestres do Bandolim",
+      "Opus 5.6 Dino"
     ]
   },
   {
@@ -204,7 +244,10 @@
     "compositor": "Fernando Magalhães e Judas Isgorogota",
     "genero": "Valsa",
     "tom": "Dm",
-    "bpm": 132
+    "bpm": 132,
+    "tags": [
+      "Opus 5.6 Dino"
+    ]
   },
   {
     "slug": "alvorada",
@@ -214,7 +257,8 @@
     "tom": "Dm",
     "bpm": 112,
     "tags": [
-      "SongBook Jacob"
+      "SongBook Jacob",
+      "Opus 5.6 Dino"
     ]
   },
   {
@@ -223,7 +267,8 @@
     "compositor": "Juca Storoni",
     "genero": "Choro",
     "tags": [
-      "JP2L"
+      "JP2L",
+      "Opus 5.6 Dino"
     ],
     "tom": "Am",
     "bpm": 84
@@ -234,7 +279,10 @@
     "compositor": "Téo de Oliveira e Elton Medeiros",
     "genero": "Choro",
     "tom": "Am",
-    "bpm": 84
+    "bpm": 84,
+    "tags": [
+      "Opus 5.6 Dino"
+    ]
   },
   {
     "slug": "ameno-reseda",
@@ -245,6 +293,9 @@
     "bpm": 92,
     "antigos": [
       "ameno-reseda-2"
+    ],
+    "tags": [
+      "Opus 5.6 Dino"
     ]
   },
   {
@@ -253,7 +304,10 @@
     "compositor": "Cristóvão Bastos",
     "genero": "Choro",
     "tom": "Bm",
-    "bpm": 48
+    "bpm": 48,
+    "tags": [
+      "Opus 5.6 Dino"
+    ]
   },
   {
     "slug": "amor-nao-se-compra",
@@ -261,7 +315,10 @@
     "compositor": "Bonfiglio de Oliveira",
     "genero": "Choro",
     "tom": "G",
-    "bpm": 96
+    "bpm": 96,
+    "tags": [
+      "Opus 5.6 Dino"
+    ]
   },
   {
     "slug": "amphibious",
@@ -269,7 +326,10 @@
     "compositor": "Moacir Santos",
     "genero": "Choro",
     "tom": "Cm",
-    "bpm": 88
+    "bpm": 88,
+    "tags": [
+      "Opus 5.6 Dino"
+    ]
   },
   {
     "slug": "andre-de-sapato-novo",
@@ -280,6 +340,9 @@
     "bpm": 92,
     "antigos": [
       "andre-de-sapato-novo-dueto"
+    ],
+    "tags": [
+      "Opus 5.6 Dino"
     ]
   },
   {
@@ -288,7 +351,10 @@
     "compositor": "Rildo Hora",
     "genero": "Choro",
     "tom": "Bb",
-    "bpm": 80
+    "bpm": 80,
+    "tags": [
+      "Opus 5.6 Dino"
+    ]
   },
   {
     "slug": "ansiedade",
@@ -296,7 +362,10 @@
     "compositor": "Rossini Ferreira",
     "genero": "Choro",
     "tom": "G",
-    "bpm": 88
+    "bpm": 88,
+    "tags": [
+      "Opus 5.6 Dino"
+    ]
   },
   {
     "slug": "ao-nosso-amigo-esme",
@@ -304,7 +373,10 @@
     "compositor": "Laércio de Freitas",
     "genero": "Choro",
     "tom": "Gm",
-    "bpm": 76
+    "bpm": 76,
+    "tags": [
+      "Opus 5.6 Dino"
+    ]
   },
   {
     "slug": "ao-quaresma-e-ao-mauro",
@@ -314,7 +386,8 @@
     "tom": "Am",
     "bpm": 96,
     "tags": [
-      "SongBook Jacob"
+      "SongBook Jacob",
+      "Opus 5.6 Dino"
     ]
   },
   {
@@ -325,7 +398,8 @@
     "tom": "C",
     "bpm": 80,
     "tags": [
-      "SongBook Jacob"
+      "SongBook Jacob",
+      "Opus 5.6 Dino"
     ]
   },
   {
@@ -334,7 +408,10 @@
     "compositor": "Ernesto Nazareth e Hubaldo",
     "genero": "Choro",
     "tom": "G",
-    "bpm": 120
+    "bpm": 120,
+    "tags": [
+      "Opus 5.6 Dino"
+    ]
   },
   {
     "slug": "aprendendo-com-titio",
@@ -344,7 +421,8 @@
     "tom": "D",
     "bpm": 76,
     "tags": [
-      "Mestres do Bandolim"
+      "Mestres do Bandolim",
+      "Opus 5.6 Dino"
     ]
   },
   {
@@ -353,7 +431,10 @@
     "compositor": "Luiz Gonzaga",
     "genero": "Choro-baião",
     "tom": "Am",
-    "bpm": 120
+    "bpm": 120,
+    "tags": [
+      "Opus 5.6 Dino"
+    ]
   },
   {
     "slug": "arranca-toco",
@@ -361,7 +442,10 @@
     "compositor": "Jayme Florence",
     "genero": "Choro",
     "tom": "G",
-    "bpm": 92
+    "bpm": 92,
+    "tags": [
+      "Opus 5.6 Dino"
+    ]
   },
   {
     "slug": "assanhado",
@@ -371,7 +455,8 @@
     "tom": "A",
     "bpm": 112,
     "tags": [
-      "SongBook Jacob"
+      "SongBook Jacob",
+      "Opus 5.6 Dino"
     ]
   },
   {
@@ -380,7 +465,10 @@
     "compositor": "Luiz Americano",
     "genero": "Choro",
     "tom": "D",
-    "bpm": 80
+    "bpm": 80,
+    "tags": [
+      "Opus 5.6 Dino"
+    ]
   },
   {
     "slug": "atirada",
@@ -388,7 +476,8 @@
     "compositor": "Aurélio Cavalcanti",
     "genero": "Choro",
     "tags": [
-      "JP2L"
+      "JP2L",
+      "Opus 5.6 Dino"
     ],
     "tom": "C",
     "bpm": 84
@@ -399,7 +488,10 @@
     "compositor": "Ernesto Nazareth",
     "genero": "Choro",
     "tom": "G",
-    "bpm": 96
+    "bpm": 96,
+    "tags": [
+      "Opus 5.6 Dino"
+    ]
   },
   {
     "slug": "atraente",
@@ -410,6 +502,9 @@
     "bpm": 96,
     "antigos": [
       "atraente-2"
+    ],
+    "tags": [
+      "Opus 5.6 Dino"
     ]
   },
   {
@@ -418,7 +513,10 @@
     "compositor": "João Ricardo, Paulo Henrique e Fumaça",
     "genero": "Choro",
     "tom": "C",
-    "bpm": 76
+    "bpm": 76,
+    "tags": [
+      "Opus 5.6 Dino"
+    ]
   },
   {
     "slug": "baboseira",
@@ -428,7 +526,8 @@
     "tom": "C",
     "bpm": 100,
     "tags": [
-      "SongBook Jacob"
+      "SongBook Jacob",
+      "Opus 5.6 Dino"
     ]
   },
   {
@@ -437,7 +536,8 @@
     "compositor": "Ernesto Nazareth",
     "genero": "Tango brasileiro",
     "tags": [
-      "JP2L"
+      "JP2L",
+      "Opus 5.6 Dino"
     ],
     "tom": "F",
     "bpm": 80
@@ -450,7 +550,8 @@
     "tom": "C",
     "bpm": 84,
     "tags": [
-      "Mestres do Bandolim"
+      "Mestres do Bandolim",
+      "Opus 5.6 Dino"
     ]
   },
   {
@@ -459,7 +560,10 @@
     "compositor": "Tom Jobim",
     "genero": "Choro",
     "tom": "Am",
-    "bpm": 84
+    "bpm": 84,
+    "tags": [
+      "Opus 5.6 Dino"
+    ]
   },
   {
     "slug": "batuque",
@@ -467,7 +571,10 @@
     "compositor": "Henrique Alves de Mesquita",
     "genero": "Choro",
     "tom": "C",
-    "bpm": 84
+    "bpm": 84,
+    "tags": [
+      "Opus 5.6 Dino"
+    ]
   },
   {
     "slug": "beliscando",
@@ -475,7 +582,10 @@
     "compositor": "Paulinho da Viola",
     "genero": "Choro",
     "tom": "Dm",
-    "bpm": 96
+    "bpm": 96,
+    "tags": [
+      "Opus 5.6 Dino"
+    ]
   },
   {
     "slug": "bem-te-vi-atrevido",
@@ -483,7 +593,10 @@
     "compositor": "Lina Pesce",
     "genero": "Choro",
     "tom": "D",
-    "bpm": 104
+    "bpm": 104,
+    "tags": [
+      "Opus 5.6 Dino"
+    ]
   },
   {
     "slug": "benzinho",
@@ -505,7 +618,8 @@
     "tom": "C",
     "bpm": 108,
     "tags": [
-      "SongBook Jacob"
+      "SongBook Jacob",
+      "Opus 5.6 Dino"
     ]
   },
   {
@@ -516,7 +630,8 @@
     "tom": "G",
     "bpm": 80,
     "tags": [
-      "SongBook Jacob"
+      "SongBook Jacob",
+      "Opus 5.6 Dino"
     ]
   },
   {
@@ -525,7 +640,8 @@
     "compositor": "Mário Álvares",
     "genero": "Choro",
     "tags": [
-      "JP2L"
+      "JP2L",
+      "Opus 5.6 Dino"
     ],
     "tom": "C",
     "bpm": 84
@@ -538,7 +654,8 @@
     "tom": "C",
     "bpm": 88,
     "tags": [
-      "SongBook Jacob"
+      "SongBook Jacob",
+      "Opus 5.6 Dino"
     ]
   },
   {
@@ -547,7 +664,8 @@
     "compositor": "Irineu de Almeida",
     "genero": "Choro",
     "tags": [
-      "JP2L"
+      "JP2L",
+      "Opus 5.6 Dino"
     ],
     "tom": "C",
     "bpm": 84
@@ -560,7 +678,8 @@
     "tom": "Dm",
     "bpm": 126,
     "tags": [
-      "SongBook Jacob"
+      "SongBook Jacob",
+      "Opus 5.6 Dino"
     ]
   },
   {
@@ -571,7 +690,8 @@
     "tom": "G",
     "bpm": 112,
     "tags": [
-      "SongBook Jacob"
+      "SongBook Jacob",
+      "Opus 5.6 Dino"
     ]
   },
   {
@@ -580,7 +700,10 @@
     "compositor": "Benedito Lacerda e Aldo Cabral",
     "genero": "Valsa",
     "tom": "Cm",
-    "bpm": 104
+    "bpm": 104,
+    "tags": [
+      "Opus 5.6 Dino"
+    ]
   },
   {
     "slug": "bonicrates-de-muletas",
@@ -588,7 +711,10 @@
     "compositor": "Jacob do Bandolim",
     "genero": "Choro",
     "tom": "F",
-    "bpm": 144
+    "bpm": 144,
+    "tags": [
+      "Opus 5.6 Dino"
+    ]
   },
   {
     "slug": "bordoes-ao-luar",
@@ -596,7 +722,10 @@
     "compositor": "Tia Amélia",
     "genero": "Choro",
     "tom": "Am",
-    "bpm": 80
+    "bpm": 80,
+    "tags": [
+      "Opus 5.6 Dino"
+    ]
   },
   {
     "slug": "branca",
@@ -604,7 +733,10 @@
     "compositor": "Zequinha de Abreu",
     "genero": "Valsa",
     "tom": "Fm",
-    "bpm": 132
+    "bpm": 132,
+    "tags": [
+      "Opus 5.6 Dino"
+    ]
   },
   {
     "slug": "brasileirinho",
@@ -612,7 +744,10 @@
     "compositor": "Waldyr Azevedo",
     "genero": "Choro",
     "tom": "G",
-    "bpm": 112
+    "bpm": 112,
+    "tags": [
+      "Opus 5.6 Dino"
+    ]
   },
   {
     "slug": "brejeiro",
@@ -620,7 +755,10 @@
     "compositor": "Ernesto Nazareth",
     "genero": "Tango brasileiro",
     "tom": "G",
-    "bpm": 76
+    "bpm": 76,
+    "tags": [
+      "Opus 5.6 Dino"
+    ]
   },
   {
     "slug": "bruno-no-choro",
@@ -628,7 +766,10 @@
     "compositor": "Déo Rian",
     "genero": "Choro",
     "tom": "C",
-    "bpm": 80
+    "bpm": 80,
+    "tags": [
+      "Opus 5.6 Dino"
+    ]
   },
   {
     "slug": "buscape",
@@ -638,7 +779,8 @@
     "tom": "C",
     "bpm": 132,
     "tags": [
-      "SongBook Jacob"
+      "SongBook Jacob",
+      "Opus 5.6 Dino"
     ]
   },
   {
@@ -647,7 +789,8 @@
     "compositor": "Anacleto de Medeiros",
     "genero": "Choro",
     "tags": [
-      "JP2L"
+      "JP2L",
+      "Opus 5.6 Dino"
     ],
     "tom": "Dm",
     "bpm": 84
@@ -658,7 +801,10 @@
     "compositor": "Laércio de Freitas",
     "genero": "Choro",
     "tom": "C",
-    "bpm": 80
+    "bpm": 80,
+    "tags": [
+      "Opus 5.6 Dino"
+    ]
   },
   {
     "slug": "cabocla",
@@ -666,7 +812,8 @@
     "compositor": "Mário Álvares",
     "genero": "Choro",
     "tags": [
-      "JP2L"
+      "JP2L",
+      "Opus 5.6 Dino"
     ],
     "tom": "G",
     "bpm": 84
@@ -677,7 +824,10 @@
     "compositor": "Francisco Soares",
     "genero": "Choro",
     "tom": "A",
-    "bpm": 88
+    "bpm": 88,
+    "tags": [
+      "Opus 5.6 Dino"
+    ]
   },
   {
     "slug": "cabuloso",
@@ -687,7 +837,8 @@
     "tom": "Dm",
     "bpm": 84,
     "tags": [
-      "SongBook Jacob"
+      "SongBook Jacob",
+      "Opus 5.6 Dino"
     ]
   },
   {
@@ -696,7 +847,10 @@
     "compositor": "Juventino Maciel",
     "genero": "Choro",
     "tom": "G",
-    "bpm": 88
+    "bpm": 88,
+    "tags": [
+      "Opus 5.6 Dino"
+    ]
   },
   {
     "slug": "caminhando",
@@ -704,7 +858,10 @@
     "compositor": "Nelson Cavaquinho e Norival Bahia",
     "genero": "Choro",
     "tom": "F",
-    "bpm": 132
+    "bpm": 132,
+    "tags": [
+      "Opus 5.6 Dino"
+    ]
   },
   {
     "slug": "camundongo",
@@ -712,7 +869,10 @@
     "compositor": "Waldyr Azevedo",
     "genero": "Choro",
     "tom": "G",
-    "bpm": 96
+    "bpm": 96,
+    "tags": [
+      "Opus 5.6 Dino"
+    ]
   },
   {
     "slug": "camunguelando",
@@ -720,7 +880,10 @@
     "compositor": "Claudio Camunguelo e Julio Costa",
     "genero": "Choro",
     "tom": "C",
-    "bpm": 84
+    "bpm": 84,
+    "tags": [
+      "Opus 5.6 Dino"
+    ]
   },
   {
     "slug": "canarinho-teimoso",
@@ -728,7 +891,10 @@
     "compositor": "Altamiro Carrilho e Ary Duarte",
     "genero": "Choro",
     "tom": "G",
-    "bpm": 104
+    "bpm": 104,
+    "tags": [
+      "Opus 5.6 Dino"
+    ]
   },
   {
     "slug": "canhotinho",
@@ -736,7 +902,10 @@
     "compositor": "Canhoto",
     "genero": "Choro",
     "tom": "Dm",
-    "bpm": 84
+    "bpm": 84,
+    "tags": [
+      "Opus 5.6 Dino"
+    ]
   },
   {
     "slug": "canhoto-da-paraiba",
@@ -744,7 +913,10 @@
     "compositor": "Dininho",
     "genero": "Choro",
     "tom": "A",
-    "bpm": 80
+    "bpm": 80,
+    "tags": [
+      "Opus 5.6 Dino"
+    ]
   },
   {
     "slug": "caprichosa",
@@ -752,7 +924,8 @@
     "compositor": "Anacleto de Medeiros",
     "genero": "Choro",
     "tags": [
-      "JP2L"
+      "JP2L",
+      "Opus 5.6 Dino"
     ],
     "tom": "Dm",
     "bpm": 84
@@ -765,7 +938,8 @@
     "tom": "Gm",
     "bpm": 62,
     "tags": [
-      "SongBook Jacob"
+      "SongBook Jacob",
+      "Opus 5.6 Dino"
     ]
   },
   {
@@ -774,7 +948,10 @@
     "compositor": "Pixinguinha e João de Barro",
     "genero": "Choro",
     "tom": "F",
-    "bpm": 60
+    "bpm": 60,
+    "tags": [
+      "Opus 5.6 Dino"
+    ]
   },
   {
     "slug": "carioca-1",
@@ -782,7 +959,10 @@
     "compositor": "Nicanor Teixeira",
     "genero": "Choro",
     "tom": "D",
-    "bpm": 88
+    "bpm": 88,
+    "tags": [
+      "Opus 5.6 Dino"
+    ]
   },
   {
     "slug": "carioquinha",
@@ -790,7 +970,10 @@
     "compositor": "Waldyr Azevedo",
     "genero": "Choro",
     "tom": "Dm",
-    "bpm": 108
+    "bpm": 108,
+    "tags": [
+      "Opus 5.6 Dino"
+    ]
   },
   {
     "slug": "carioquinhas-no-choro",
@@ -798,7 +981,10 @@
     "compositor": "Altamiro Carrilho",
     "genero": "Choro",
     "tom": "Am",
-    "bpm": 88
+    "bpm": 88,
+    "tags": [
+      "Opus 5.6 Dino"
+    ]
   },
   {
     "slug": "carlotinha",
@@ -806,7 +992,8 @@
     "compositor": "Abdon Milanez",
     "genero": "Choro",
     "tags": [
-      "JP2L"
+      "JP2L",
+      "Opus 5.6 Dino"
     ],
     "tom": "F",
     "bpm": 84
@@ -817,7 +1004,8 @@
     "compositor": "Ernesto Nazareth",
     "genero": "Tango brasileiro",
     "tags": [
-      "JP2L"
+      "JP2L",
+      "Opus 5.6 Dino"
     ],
     "tom": "A",
     "bpm": 84
@@ -828,7 +1016,10 @@
     "compositor": "Capiba",
     "genero": "Choro",
     "tom": "Cm",
-    "bpm": 80
+    "bpm": 80,
+    "tags": [
+      "Opus 5.6 Dino"
+    ]
   },
   {
     "slug": "chapeu-palheta",
@@ -836,7 +1027,10 @@
     "compositor": "Toninho Ferragutti",
     "genero": "Choro",
     "tom": "G",
-    "bpm": 84
+    "bpm": 84,
+    "tags": [
+      "Opus 5.6 Dino"
+    ]
   },
   {
     "slug": "cheguei",
@@ -847,6 +1041,9 @@
     "bpm": 92,
     "antigos": [
       "cheguei-2"
+    ],
+    "tags": [
+      "Opus 5.6 Dino"
     ]
   },
   {
@@ -855,7 +1052,10 @@
     "compositor": "Guinga e Aldir Blanc",
     "genero": "Choro",
     "tom": "Cm",
-    "bpm": 76
+    "bpm": 76,
+    "tags": [
+      "Opus 5.6 Dino"
+    ]
   },
   {
     "slug": "chinelo-velho",
@@ -865,7 +1065,8 @@
     "tom": "Dm",
     "bpm": 90,
     "tags": [
-      "SongBook Jacob"
+      "SongBook Jacob",
+      "Opus 5.6 Dino"
     ]
   },
   {
@@ -874,7 +1075,8 @@
     "compositor": "Pedro Galdino",
     "genero": "Choro",
     "tags": [
-      "JP2L"
+      "JP2L",
+      "Opus 5.6 Dino"
     ],
     "tom": "C",
     "bpm": 84
@@ -885,7 +1087,10 @@
     "compositor": "Ary Barroso",
     "genero": "Choro",
     "tom": "Am",
-    "bpm": 160
+    "bpm": 160,
+    "tags": [
+      "Opus 5.6 Dino"
+    ]
   },
   {
     "slug": "chorando-baixinho",
@@ -893,7 +1098,10 @@
     "compositor": "Abel Ferreira",
     "genero": "Choro",
     "tom": "Dm",
-    "bpm": 66
+    "bpm": 66,
+    "tags": [
+      "Opus 5.6 Dino"
+    ]
   },
   {
     "slug": "chorando-pra-pixinguinha",
@@ -901,7 +1109,10 @@
     "compositor": "Toquinho e Vinícius de Moraes",
     "genero": "Choro",
     "tom": "Am",
-    "bpm": 96
+    "bpm": 96,
+    "tags": [
+      "Opus 5.6 Dino"
+    ]
   },
   {
     "slug": "chorando-sozinho",
@@ -909,7 +1120,10 @@
     "compositor": "Raphael Almeida",
     "genero": "Choro",
     "tom": "F",
-    "bpm": 64
+    "bpm": 64,
+    "tags": [
+      "Opus 5.6 Dino"
+    ]
   },
   {
     "slug": "chorei",
@@ -917,7 +1131,10 @@
     "compositor": "Pixinguinha e Benedito Lacerda",
     "genero": "Choro",
     "tom": "F",
-    "bpm": 88
+    "bpm": 88,
+    "tags": [
+      "Opus 5.6 Dino"
+    ]
   },
   {
     "slug": "chorinho-da-saudade",
@@ -925,7 +1142,10 @@
     "compositor": "Anchieta Menezes e Raphael Almeida",
     "genero": "Choro",
     "tom": "Gm",
-    "bpm": 67
+    "bpm": 67,
+    "tags": [
+      "Opus 5.6 Dino"
+    ]
   },
   {
     "slug": "chorinho-da-vovo",
@@ -933,7 +1153,10 @@
     "compositor": "Gilson Peranzzetta",
     "genero": "Choro",
     "tom": "F",
-    "bpm": 84
+    "bpm": 84,
+    "tags": [
+      "Opus 5.6 Dino"
+    ]
   },
   {
     "slug": "chorinho-de-gafieira",
@@ -941,7 +1164,10 @@
     "compositor": "Astor da Silva",
     "genero": "Choro",
     "tom": "C",
-    "bpm": 104
+    "bpm": 104,
+    "tags": [
+      "Opus 5.6 Dino"
+    ]
   },
   {
     "slug": "chorinho-do-sovaco-de-cobra",
@@ -949,7 +1175,10 @@
     "compositor": "Abel Ferreira",
     "genero": "Choro",
     "tom": "F",
-    "bpm": 104
+    "bpm": 104,
+    "tags": [
+      "Opus 5.6 Dino"
+    ]
   },
   {
     "slug": "chorinho-na-praia",
@@ -959,7 +1188,8 @@
     "tom": "Dm",
     "bpm": 100,
     "tags": [
-      "SongBook Jacob"
+      "SongBook Jacob",
+      "Opus 5.6 Dino"
     ]
   },
   {
@@ -968,7 +1198,10 @@
     "compositor": "Hermeto Pascoal",
     "genero": "Choro",
     "tom": "G",
-    "bpm": 100
+    "bpm": 100,
+    "tags": [
+      "Opus 5.6 Dino"
+    ]
   },
   {
     "slug": "chorinho-pra-voce",
@@ -979,6 +1212,9 @@
     "bpm": 88,
     "antigos": [
       "um-chorinho-pra-voce"
+    ],
+    "tags": [
+      "Opus 5.6 Dino"
     ]
   },
   {
@@ -987,7 +1223,10 @@
     "compositor": "Nonato Luiz",
     "genero": "Choro",
     "tom": "D",
-    "bpm": 88
+    "bpm": 88,
+    "tags": [
+      "Opus 5.6 Dino"
+    ]
   },
   {
     "slug": "choro-bandido",
@@ -995,7 +1234,10 @@
     "compositor": "Edu Lobo e Chico Buarque",
     "genero": "Choro-canção",
     "tom": "D",
-    "bpm": 112
+    "bpm": 112,
+    "tags": [
+      "Opus 5.6 Dino"
+    ]
   },
   {
     "slug": "choro-cubano",
@@ -1003,7 +1245,10 @@
     "compositor": "Maurício Carrilho",
     "genero": "Choro",
     "tom": "C",
-    "bpm": 84
+    "bpm": 84,
+    "tags": [
+      "Opus 5.6 Dino"
+    ]
   },
   {
     "slug": "choro-da-manga",
@@ -1011,7 +1256,10 @@
     "compositor": "Fernandinho Régis",
     "genero": "Choro",
     "tom": "Am",
-    "bpm": 80
+    "bpm": 80,
+    "tags": [
+      "Opus 5.6 Dino"
+    ]
   },
   {
     "slug": "choro-da-saudade",
@@ -1019,7 +1267,10 @@
     "compositor": "Agustín Barrios",
     "genero": "Choro",
     "tom": "Gm",
-    "bpm": 76
+    "bpm": 76,
+    "tags": [
+      "Opus 5.6 Dino"
+    ]
   },
   {
     "slug": "choro-de-mae",
@@ -1027,7 +1278,10 @@
     "compositor": "Wagner Tiso",
     "genero": "Choro-canção",
     "tom": "D",
-    "bpm": 120
+    "bpm": 120,
+    "tags": [
+      "Opus 5.6 Dino"
+    ]
   },
   {
     "slug": "choro-de-memorias",
@@ -1035,7 +1289,10 @@
     "compositor": "Paulinho da Viola",
     "genero": "Choro",
     "tom": "Gm",
-    "bpm": 80
+    "bpm": 80,
+    "tags": [
+      "Opus 5.6 Dino"
+    ]
   },
   {
     "slug": "choro-de-varanda",
@@ -1045,7 +1302,8 @@
     "tom": "G",
     "bpm": 106,
     "tags": [
-      "SongBook Jacob"
+      "SongBook Jacob",
+      "Opus 5.6 Dino"
     ]
   },
   {
@@ -1054,7 +1312,10 @@
     "compositor": "Carlos Zens",
     "genero": "Choro",
     "tom": "Gm",
-    "bpm": 66
+    "bpm": 66,
+    "tags": [
+      "Opus 5.6 Dino"
+    ]
   },
   {
     "slug": "choro-negro",
@@ -1062,7 +1323,10 @@
     "compositor": "Paulinho da Viola e Fernando Costa",
     "genero": "Choro",
     "tom": "Gm",
-    "bpm": 52
+    "bpm": 52,
+    "tags": [
+      "Opus 5.6 Dino"
+    ]
   },
   {
     "slug": "choro-novo-em-do",
@@ -1070,7 +1334,10 @@
     "compositor": "Waldyr Azevedo",
     "genero": "Choro",
     "tom": "C",
-    "bpm": 92
+    "bpm": 92,
+    "tags": [
+      "Opus 5.6 Dino"
+    ]
   },
   {
     "slug": "choro-pro-ze",
@@ -1078,7 +1345,10 @@
     "compositor": "Guinga e Aldir Blanc",
     "genero": "Choro",
     "tom": "Cm",
-    "bpm": 72
+    "bpm": 72,
+    "tags": [
+      "Opus 5.6 Dino"
+    ]
   },
   {
     "slug": "choro-triste",
@@ -1086,7 +1356,10 @@
     "compositor": "Rogério Souza",
     "genero": "Choro",
     "tom": "Dm",
-    "bpm": 76
+    "bpm": 76,
+    "tags": [
+      "Opus 5.6 Dino"
+    ]
   },
   {
     "slug": "choros-n-1",
@@ -1094,7 +1367,10 @@
     "compositor": "Heitor Villa-Lobos",
     "genero": "Choro",
     "tom": "Em",
-    "bpm": 84
+    "bpm": 84,
+    "tags": [
+      "Opus 5.6 Dino"
+    ]
   },
   {
     "slug": "chuva",
@@ -1104,7 +1380,8 @@
     "tom": "C",
     "bpm": 50,
     "tags": [
-      "SongBook Jacob"
+      "SongBook Jacob",
+      "Opus 5.6 Dino"
     ]
   },
   {
@@ -1115,7 +1392,8 @@
     "tom": "A",
     "bpm": 184,
     "tags": [
-      "SongBook Jacob"
+      "SongBook Jacob",
+      "Opus 5.6 Dino"
     ]
   },
   {
@@ -1124,7 +1402,8 @@
     "compositor": "Abdon Milanez",
     "genero": "Choro",
     "tags": [
-      "JP2L"
+      "JP2L",
+      "Opus 5.6 Dino"
     ],
     "tom": "G",
     "bpm": 84
@@ -1137,7 +1416,8 @@
     "tom": "G",
     "bpm": 110,
     "tags": [
-      "SongBook Jacob"
+      "SongBook Jacob",
+      "Opus 5.6 Dino"
     ]
   },
   {
@@ -1160,7 +1440,10 @@
     "compositor": "Canhoto da Paraíba",
     "genero": "Choro",
     "tom": "D",
-    "bpm": 88
+    "bpm": 88,
+    "tags": [
+      "Opus 5.6 Dino"
+    ]
   },
   {
     "slug": "comigo-e-assim",
@@ -1168,7 +1451,10 @@
     "compositor": "Zé Menezes",
     "genero": "Choro",
     "tom": "D",
-    "bpm": 96
+    "bpm": 96,
+    "tags": [
+      "Opus 5.6 Dino"
+    ]
   },
   {
     "slug": "compadre",
@@ -1176,7 +1462,10 @@
     "compositor": "Luiz Marcelo Fortuna",
     "genero": "Choro",
     "tom": "Gm",
-    "bpm": 92
+    "bpm": 92,
+    "tags": [
+      "Opus 5.6 Dino"
+    ]
   },
   {
     "slug": "conceicao",
@@ -1184,7 +1473,8 @@
     "compositor": "Joaquim A. Callado",
     "genero": "Choro",
     "tags": [
-      "JP2L"
+      "JP2L",
+      "Opus 5.6 Dino"
     ],
     "tom": "C",
     "bpm": 84
@@ -1195,7 +1485,8 @@
     "compositor": "Mário Álvares",
     "genero": "Choro",
     "tags": [
-      "JP2L"
+      "JP2L",
+      "Opus 5.6 Dino"
     ],
     "tom": "G",
     "bpm": 84
@@ -1206,7 +1497,8 @@
     "compositor": "Sinhô",
     "genero": "Samba",
     "tags": [
-      "JP2L"
+      "JP2L",
+      "Opus 5.6 Dino"
     ],
     "tom": "D",
     "bpm": 92
@@ -1217,7 +1509,10 @@
     "compositor": "Ernesto Nazareth",
     "genero": "Valsa",
     "tom": "Gm",
-    "bpm": 160
+    "bpm": 160,
+    "tags": [
+      "Opus 5.6 Dino"
+    ]
   },
   {
     "slug": "consciencia",
@@ -1227,7 +1522,8 @@
     "tom": "Am",
     "bpm": 78,
     "tags": [
-      "SongBook Jacob"
+      "SongBook Jacob",
+      "Opus 5.6 Dino"
     ]
   },
   {
@@ -1236,7 +1532,10 @@
     "compositor": "Noel Rosa e Vadico",
     "genero": "Choro-samba",
     "tom": "D",
-    "bpm": 104
+    "bpm": 104,
+    "tags": [
+      "Opus 5.6 Dino"
+    ]
   },
   {
     "slug": "conversa-fiada",
@@ -1244,7 +1543,10 @@
     "compositor": "Rogério Souza",
     "genero": "Choro",
     "tom": "D",
-    "bpm": 92
+    "bpm": 92,
+    "tags": [
+      "Opus 5.6 Dino"
+    ]
   },
   {
     "slug": "conversa-mole",
@@ -1252,7 +1554,10 @@
     "compositor": "Radamés Gnattali",
     "genero": "Choro",
     "tom": "D",
-    "bpm": 92
+    "bpm": 92,
+    "tags": [
+      "Opus 5.6 Dino"
+    ]
   },
   {
     "slug": "coracao-que-sente",
@@ -1260,7 +1565,10 @@
     "compositor": "Ernesto Nazareth",
     "genero": "Valsa",
     "tom": "C",
-    "bpm": 126
+    "bpm": 126,
+    "tags": [
+      "Opus 5.6 Dino"
+    ]
   },
   {
     "slug": "coralina",
@@ -1268,7 +1576,10 @@
     "compositor": "Carramona",
     "genero": "Choro",
     "tom": "Dm",
-    "bpm": 84
+    "bpm": 84,
+    "tags": [
+      "Opus 5.6 Dino"
+    ]
   },
   {
     "slug": "cosmopolita",
@@ -1276,7 +1587,8 @@
     "compositor": "Abdon Milanez",
     "genero": "Choro",
     "tags": [
-      "JP2L"
+      "JP2L",
+      "Opus 5.6 Dino"
     ],
     "tom": "G",
     "bpm": 84
@@ -1289,7 +1601,8 @@
     "tom": "Gm",
     "bpm": 66,
     "tags": [
-      "SongBook Jacob"
+      "SongBook Jacob",
+      "Opus 5.6 Dino"
     ]
   },
   {
@@ -1298,7 +1611,10 @@
     "compositor": "Pixinguinha e Benedito Lacerda",
     "genero": "Choro",
     "tom": "C",
-    "bpm": 92
+    "bpm": 92,
+    "tags": [
+      "Opus 5.6 Dino"
+    ]
   },
   {
     "slug": "cuidado-violao",
@@ -1306,7 +1622,10 @@
     "compositor": "José Toledo",
     "genero": "Choro",
     "tom": "Gm",
-    "bpm": 92
+    "bpm": 92,
+    "tags": [
+      "Opus 5.6 Dino"
+    ]
   },
   {
     "slug": "da-me-um-beijo",
@@ -1314,7 +1633,8 @@
     "compositor": "Aurélio Cavalcanti",
     "genero": "Choro",
     "tags": [
-      "JP2L"
+      "JP2L",
+      "Opus 5.6 Dino"
     ],
     "tom": "G",
     "bpm": 84
@@ -1325,7 +1645,8 @@
     "compositor": "Irineu de Almeida",
     "genero": "Choro",
     "tags": [
-      "JP2L"
+      "JP2L",
+      "Opus 5.6 Dino"
     ],
     "tom": "C",
     "bpm": 84
@@ -1336,7 +1657,10 @@
     "compositor": "Candinho",
     "genero": "Choro",
     "tom": "C",
-    "bpm": 92
+    "bpm": 92,
+    "tags": [
+      "Opus 5.6 Dino"
+    ]
   },
   {
     "slug": "davilicenca",
@@ -1344,7 +1668,10 @@
     "compositor": "Moraes Moreira e Armandinho",
     "genero": "Choro",
     "tom": "C",
-    "bpm": 96
+    "bpm": 96,
+    "tags": [
+      "Opus 5.6 Dino"
+    ]
   },
   {
     "slug": "de-coracao-a-coracao",
@@ -1354,7 +1681,8 @@
     "tom": "Em",
     "bpm": 88,
     "tags": [
-      "SongBook Jacob"
+      "SongBook Jacob",
+      "Opus 5.6 Dino"
     ]
   },
   {
@@ -1365,7 +1693,8 @@
     "tom": "C",
     "bpm": 96,
     "tags": [
-      "SongBook Jacob"
+      "SongBook Jacob",
+      "Opus 5.6 Dino"
     ]
   },
   {
@@ -1374,7 +1703,10 @@
     "compositor": "Waldyr Azevedo",
     "genero": "Baião",
     "tom": "A",
-    "bpm": 104
+    "bpm": 104,
+    "tags": [
+      "Opus 5.6 Dino"
+    ]
   },
   {
     "slug": "dengosa-abdon-milanez",
@@ -1382,7 +1714,8 @@
     "compositor": "Abdon Milanez",
     "genero": "Choro",
     "tags": [
-      "JP2L"
+      "JP2L",
+      "Opus 5.6 Dino"
     ],
     "tom": "C",
     "bpm": 84
@@ -1393,7 +1726,10 @@
     "compositor": "Jonas Silva",
     "genero": "Choro",
     "tom": "C",
-    "bpm": 92
+    "bpm": 92,
+    "tags": [
+      "Opus 5.6 Dino"
+    ]
   },
   {
     "slug": "dengoso-joao-pernambuco",
@@ -1404,6 +1740,9 @@
     "bpm": 104,
     "antigos": [
       "dengoso-2"
+    ],
+    "tags": [
+      "Opus 5.6 Dino"
     ]
   },
   {
@@ -1412,7 +1751,10 @@
     "compositor": "Afonso Machado, Luiz Moura e Paulinho Pinheiro",
     "genero": "Choro",
     "tom": "F",
-    "bpm": 58
+    "bpm": 58,
+    "tags": [
+      "Opus 5.6 Dino"
+    ]
   },
   {
     "slug": "descendo-a-serra",
@@ -1423,6 +1765,9 @@
     "bpm": 92,
     "antigos": [
       "descendo-a-serra-2"
+    ],
+    "tags": [
+      "Opus 5.6 Dino"
     ]
   },
   {
@@ -1431,7 +1776,10 @@
     "compositor": "Anchieta Menezes e Raphael Almeida",
     "genero": "Choro",
     "tom": "Dm",
-    "bpm": 75
+    "bpm": 75,
+    "tags": [
+      "Opus 5.6 Dino"
+    ]
   },
   {
     "slug": "destrocando-a-macaxeira",
@@ -1439,7 +1787,10 @@
     "compositor": "Hamilton de Holanda",
     "genero": "Choro",
     "tom": "C",
-    "bpm": 92
+    "bpm": 92,
+    "tags": [
+      "Opus 5.6 Dino"
+    ]
   },
   {
     "slug": "desvairada",
@@ -1447,7 +1798,10 @@
     "compositor": "Garoto",
     "genero": "Valsa",
     "tom": "Dm",
-    "bpm": 240
+    "bpm": 240,
+    "tags": [
+      "Opus 5.6 Dino"
+    ]
   },
   {
     "slug": "dezenove-de-abril",
@@ -1455,7 +1809,8 @@
     "compositor": "Carramona",
     "genero": "Choro",
     "tags": [
-      "JP2L"
+      "JP2L",
+      "Opus 5.6 Dino"
     ],
     "tom": "G",
     "bpm": 168
@@ -1468,7 +1823,8 @@
     "tom": "G",
     "bpm": 132,
     "tags": [
-      "SongBook Jacob"
+      "SongBook Jacob",
+      "Opus 5.6 Dino"
     ]
   },
   {
@@ -1477,7 +1833,10 @@
     "compositor": "Ricardo Calafate",
     "genero": "Choro",
     "tom": "G",
-    "bpm": 88
+    "bpm": 88,
+    "tags": [
+      "Opus 5.6 Dino"
+    ]
   },
   {
     "slug": "dinorah",
@@ -1485,7 +1844,10 @@
     "compositor": "Benedito Lacerda e José Ferreira Ramos",
     "genero": "Choro",
     "tom": "Dm",
-    "bpm": 120
+    "bpm": 120,
+    "tags": [
+      "Opus 5.6 Dino"
+    ]
   },
   {
     "slug": "diplomata",
@@ -1493,7 +1855,10 @@
     "compositor": "Pixinguinha",
     "genero": "Choro",
     "tom": "Gm",
-    "bpm": 80
+    "bpm": 80,
+    "tags": [
+      "Opus 5.6 Dino"
+    ]
   },
   {
     "slug": "discreta",
@@ -1501,7 +1866,8 @@
     "compositor": "Aurélio Cavalcanti",
     "genero": "Choro",
     "tags": [
-      "JP2L"
+      "JP2L",
+      "Opus 5.6 Dino"
     ],
     "tom": "G",
     "bpm": 84
@@ -1515,6 +1881,9 @@
     "bpm": 112,
     "antigos": [
       "displicente-2"
+    ],
+    "tags": [
+      "Opus 5.6 Dino"
     ]
   },
   {
@@ -1523,7 +1892,8 @@
     "compositor": "Carramona",
     "genero": "Choro",
     "tags": [
-      "JP2L"
+      "JP2L",
+      "Opus 5.6 Dino"
     ],
     "tom": "F",
     "bpm": 84
@@ -1534,7 +1904,8 @@
     "compositor": "Mário Álvares",
     "genero": "Choro",
     "tags": [
-      "JP2L"
+      "JP2L",
+      "Opus 5.6 Dino"
     ],
     "tom": "C",
     "bpm": 84
@@ -1545,7 +1916,10 @@
     "compositor": "Eduardo Souto e Lélio de Aragão",
     "genero": "Polca",
     "tom": "C",
-    "bpm": 60
+    "bpm": 60,
+    "tags": [
+      "Opus 5.6 Dino"
+    ]
   },
   {
     "slug": "doce-de-coco",
@@ -1567,7 +1941,8 @@
     "tom": "G",
     "bpm": 80,
     "tags": [
-      "Mestres do Bandolim"
+      "Mestres do Bandolim",
+      "Opus 5.6 Dino"
     ]
   },
   {
@@ -1576,7 +1951,10 @@
     "compositor": "Abel Ferreira",
     "genero": "Choro",
     "tom": "Eb",
-    "bpm": 72
+    "bpm": 72,
+    "tags": [
+      "Opus 5.6 Dino"
+    ]
   },
   {
     "slug": "dolente",
@@ -1586,7 +1964,8 @@
     "tom": "F",
     "bpm": 68,
     "tags": [
-      "SongBook Jacob"
+      "SongBook Jacob",
+      "Opus 5.6 Dino"
     ]
   },
   {
@@ -1595,7 +1974,8 @@
     "compositor": "Abdon Milanez",
     "genero": "Lundu",
     "tags": [
-      "JP2L"
+      "JP2L",
+      "Opus 5.6 Dino"
     ],
     "tom": "C",
     "bpm": 84
@@ -1606,7 +1986,10 @@
     "compositor": "Dilermando Reis",
     "genero": "Choro",
     "tom": "E",
-    "bpm": 88
+    "bpm": 88,
+    "tags": [
+      "Opus 5.6 Dino"
+    ]
   },
   {
     "slug": "e-agora",
@@ -1614,7 +1997,8 @@
     "compositor": "Aurélio Cavalcanti",
     "genero": "Choro",
     "tags": [
-      "JP2L"
+      "JP2L",
+      "Opus 5.6 Dino"
     ],
     "tom": "C",
     "bpm": 84
@@ -1625,7 +2009,10 @@
     "compositor": "Luiz Americano",
     "genero": "Choro",
     "tom": "Am",
-    "bpm": 84
+    "bpm": 84,
+    "tags": [
+      "Opus 5.6 Dino"
+    ]
   },
   {
     "slug": "e-segredo",
@@ -1633,7 +2020,10 @@
     "compositor": "Viriato Figueira",
     "genero": "Choro",
     "tom": "C",
-    "bpm": 84
+    "bpm": 84,
+    "tags": [
+      "Opus 5.6 Dino"
+    ]
   },
   {
     "slug": "ecos",
@@ -1641,7 +2031,10 @@
     "compositor": "Joel Nascimento",
     "genero": "Choro",
     "tom": "Dm",
-    "bpm": 66
+    "bpm": 66,
+    "tags": [
+      "Opus 5.6 Dino"
+    ]
   },
   {
     "slug": "ele-e-eu",
@@ -1652,6 +2045,9 @@
     "bpm": 92,
     "antigos": [
       "ele-e-eu-2"
+    ],
+    "tags": [
+      "Opus 5.6 Dino"
     ]
   },
   {
@@ -1662,7 +2058,8 @@
     "tom": "Am",
     "bpm": 144,
     "tags": [
-      "SongBook Jacob"
+      "SongBook Jacob",
+      "Opus 5.6 Dino"
     ]
   },
   {
@@ -1671,7 +2068,8 @@
     "compositor": "Anacleto de Medeiros",
     "genero": "Choro",
     "tags": [
-      "JP2L"
+      "JP2L",
+      "Opus 5.6 Dino"
     ],
     "tom": "F",
     "bpm": 84
@@ -1684,7 +2082,8 @@
     "tom": "G",
     "bpm": 144,
     "tags": [
-      "SongBook Jacob"
+      "SongBook Jacob",
+      "Opus 5.6 Dino"
     ]
   },
   {
@@ -1693,7 +2092,10 @@
     "compositor": "Raphael Almeida",
     "genero": "Choro",
     "tom": "Am",
-    "bpm": 67
+    "bpm": 67,
+    "tags": [
+      "Opus 5.6 Dino"
+    ]
   },
   {
     "slug": "enigma",
@@ -1701,7 +2103,10 @@
     "compositor": "Garoto",
     "genero": "Choro",
     "tom": "Am",
-    "bpm": 72
+    "bpm": 72,
+    "tags": [
+      "Opus 5.6 Dino"
+    ]
   },
   {
     "slug": "enigmatica",
@@ -1709,7 +2114,8 @@
     "compositor": "Anacleto de Medeiros",
     "genero": "Choro",
     "tags": [
-      "JP2L"
+      "JP2L",
+      "Opus 5.6 Dino"
     ],
     "tom": "F",
     "bpm": 84
@@ -1720,7 +2126,10 @@
     "compositor": "Altamiro Carrilho",
     "genero": "Choro",
     "tom": "Gm",
-    "bpm": 96
+    "bpm": 96,
+    "tags": [
+      "Opus 5.6 Dino"
+    ]
   },
   {
     "slug": "entao-chora-bandolim",
@@ -1728,7 +2137,10 @@
     "compositor": "Luiz Otávio Braga",
     "genero": "Choro",
     "tom": "Am",
-    "bpm": 80
+    "bpm": 80,
+    "tags": [
+      "Opus 5.6 Dino"
+    ]
   },
   {
     "slug": "entre-mil-voce",
@@ -1738,7 +2150,8 @@
     "tom": "F",
     "bpm": 68,
     "tags": [
-      "SongBook Jacob"
+      "SongBook Jacob",
+      "Opus 5.6 Dino"
     ]
   },
   {
@@ -1747,7 +2160,10 @@
     "compositor": "Ernesto Nazareth",
     "genero": "Tango brasileiro",
     "tom": "C",
-    "bpm": 100
+    "bpm": 100,
+    "tags": [
+      "Opus 5.6 Dino"
+    ]
   },
   {
     "slug": "escovado",
@@ -1755,7 +2171,10 @@
     "compositor": "Ernesto Nazareth",
     "genero": "Tango brasileiro",
     "tom": "A",
-    "bpm": 80
+    "bpm": 80,
+    "tags": [
+      "Opus 5.6 Dino"
+    ]
   },
   {
     "slug": "espelho",
@@ -1774,7 +2193,10 @@
     "compositor": "Severino Araújo",
     "genero": "Choro",
     "tom": "C",
-    "bpm": 88
+    "bpm": 88,
+    "tags": [
+      "Opus 5.6 Dino"
+    ]
   },
   {
     "slug": "espirito-infantil",
@@ -1782,7 +2204,10 @@
     "compositor": "Mú Carvalho",
     "genero": "Choro",
     "tom": "E",
-    "bpm": 84
+    "bpm": 84,
+    "tags": [
+      "Opus 5.6 Dino"
+    ]
   },
   {
     "slug": "esta-se-coando",
@@ -1790,7 +2215,8 @@
     "compositor": "Anacleto de Medeiros",
     "genero": "Choro",
     "tags": [
-      "JP2L"
+      "JP2L",
+      "Opus 5.6 Dino"
     ],
     "tom": "F",
     "bpm": 84
@@ -1801,7 +2227,10 @@
     "compositor": "Claudionor Cruz e Pedro Caetano",
     "genero": "Choro-canção",
     "tom": "G",
-    "bpm": 66
+    "bpm": 66,
+    "tags": [
+      "Opus 5.6 Dino"
+    ]
   },
   {
     "slug": "estimulo-n-1",
@@ -1822,7 +2251,8 @@
     "tom": "Bm",
     "bpm": 72,
     "tags": [
-      "Mestres do Bandolim"
+      "Mestres do Bandolim",
+      "Opus 5.6 Dino"
     ]
   },
   {
@@ -1833,7 +2263,8 @@
     "tom": "D",
     "bpm": 96,
     "tags": [
-      "SongBook Jacob"
+      "SongBook Jacob",
+      "Opus 5.6 Dino"
     ]
   },
   {
@@ -1842,7 +2273,10 @@
     "compositor": "K-Ximbinho e Hianto de Almeida",
     "genero": "Choro",
     "tom": "Dm",
-    "bpm": 66
+    "bpm": 66,
+    "tags": [
+      "Opus 5.6 Dino"
+    ]
   },
   {
     "slug": "eu-sou-do-barulho",
@@ -1850,7 +2284,10 @@
     "compositor": "Carolina Cardoso de Menezes",
     "genero": "Choro",
     "tom": "C",
-    "bpm": 92
+    "bpm": 92,
+    "tags": [
+      "Opus 5.6 Dino"
+    ]
   },
   {
     "slug": "euphrasia",
@@ -1858,7 +2295,8 @@
     "compositor": "Viriato Figueira da Silva",
     "genero": "Choro",
     "tags": [
-      "JP2L"
+      "JP2L",
+      "Opus 5.6 Dino"
     ],
     "tom": "C",
     "bpm": 84
@@ -1869,7 +2307,10 @@
     "compositor": "Avena de Castro",
     "genero": "Choro",
     "tom": "Dm",
-    "bpm": 60
+    "bpm": 60,
+    "tags": [
+      "Opus 5.6 Dino"
+    ]
   },
   {
     "slug": "evocativo",
@@ -1877,7 +2318,10 @@
     "compositor": "Izaías Bueno de Almeida",
     "genero": "Choro",
     "tom": "G",
-    "bpm": 70
+    "bpm": 70,
+    "tags": [
+      "Opus 5.6 Dino"
+    ]
   },
   {
     "slug": "expansiva",
@@ -1885,7 +2329,10 @@
     "compositor": "Ernesto Nazareth",
     "genero": "Valsa",
     "tom": "D",
-    "bpm": 150
+    "bpm": 150,
+    "tags": [
+      "Opus 5.6 Dino"
+    ]
   },
   {
     "slug": "faceira",
@@ -1893,7 +2340,10 @@
     "compositor": "Ernesto Nazareth",
     "genero": "Valsa",
     "tom": "G",
-    "bpm": 150
+    "bpm": 150,
+    "tags": [
+      "Opus 5.6 Dino"
+    ]
   },
   {
     "slug": "fala-baixinho",
@@ -1901,7 +2351,10 @@
     "compositor": "Pixinguinha e Hermínio Bello de Carvalho",
     "genero": "Choro-canção",
     "tom": "Bb",
-    "bpm": 66
+    "bpm": 66,
+    "tags": [
+      "Opus 5.6 Dino"
+    ]
   },
   {
     "slug": "fala-severino",
@@ -1911,7 +2364,8 @@
     "tom": "D",
     "bpm": 84,
     "tags": [
-      "Mestres do Bandolim"
+      "Mestres do Bandolim",
+      "Opus 5.6 Dino"
     ]
   },
   {
@@ -1922,7 +2376,8 @@
     "tom": "F",
     "bpm": 54,
     "tags": [
-      "SongBook Jacob"
+      "SongBook Jacob",
+      "Opus 5.6 Dino"
     ]
   },
   {
@@ -1931,7 +2386,8 @@
     "compositor": "Carramona",
     "genero": "Choro",
     "tags": [
-      "JP2L"
+      "JP2L",
+      "Opus 5.6 Dino"
     ],
     "tom": "C",
     "bpm": 84
@@ -1944,7 +2400,8 @@
     "tom": "D",
     "bpm": 140,
     "tags": [
-      "SongBook Jacob"
+      "SongBook Jacob",
+      "Opus 5.6 Dino"
     ]
   },
   {
@@ -1955,7 +2412,8 @@
     "tom": "F",
     "bpm": 96,
     "tags": [
-      "SongBook Jacob"
+      "SongBook Jacob",
+      "Opus 5.6 Dino"
     ]
   },
   {
@@ -1966,7 +2424,8 @@
     "tom": "C",
     "bpm": 96,
     "tags": [
-      "SongBook Jacob"
+      "SongBook Jacob",
+      "Opus 5.6 Dino"
     ]
   },
   {
@@ -1975,7 +2434,10 @@
     "compositor": "Bonfiglio de Oliveira",
     "genero": "Choro",
     "tom": "G",
-    "bpm": 88
+    "bpm": 88,
+    "tags": [
+      "Opus 5.6 Dino"
+    ]
   },
   {
     "slug": "flausina",
@@ -1983,7 +2445,10 @@
     "compositor": "Pedro Galdino",
     "genero": "Choro",
     "tom": "F",
-    "bpm": 84
+    "bpm": 84,
+    "tags": [
+      "Opus 5.6 Dino"
+    ]
   },
   {
     "slug": "flor-amorosa",
@@ -2002,7 +2467,10 @@
     "compositor": "Álvaro Sandim",
     "genero": "Polca",
     "tom": "C",
-    "bpm": 92
+    "bpm": 92,
+    "tags": [
+      "Opus 5.6 Dino"
+    ]
   },
   {
     "slug": "floraux",
@@ -2010,7 +2478,8 @@
     "compositor": "Ernesto Nazareth",
     "genero": "Tango brasileiro",
     "tags": [
-      "JP2L"
+      "JP2L",
+      "Opus 5.6 Dino"
     ],
     "tom": "Bm",
     "bpm": 84
@@ -2021,7 +2490,8 @@
     "compositor": "Patápio Silva",
     "genero": "Choro",
     "tags": [
-      "JP2L"
+      "JP2L",
+      "Opus 5.6 Dino"
     ],
     "tom": "G",
     "bpm": 84
@@ -2032,7 +2502,10 @@
     "compositor": "Altamiro Carrilho e Ary Duarte",
     "genero": "Choro",
     "tom": "G",
-    "bpm": 132
+    "bpm": 132,
+    "tags": [
+      "Opus 5.6 Dino"
+    ]
   },
   {
     "slug": "foi-numa-festa",
@@ -2042,7 +2515,8 @@
     "tom": "D",
     "bpm": 54,
     "tags": [
-      "SongBook Jacob"
+      "SongBook Jacob",
+      "Opus 5.6 Dino"
     ]
   },
   {
@@ -2051,7 +2525,10 @@
     "compositor": "Raphael Almeida",
     "genero": "Forró",
     "tom": "Gm",
-    "bpm": 105
+    "bpm": 105,
+    "tags": [
+      "Opus 5.6 Dino"
+    ]
   },
   {
     "slug": "forro-de-gala",
@@ -2061,7 +2538,8 @@
     "tom": "C",
     "bpm": 112,
     "tags": [
-      "SongBook Jacob"
+      "SongBook Jacob",
+      "Opus 5.6 Dino"
     ]
   },
   {
@@ -2070,7 +2548,10 @@
     "compositor": "Anchieta Menezes",
     "genero": "Frevo",
     "tom": "Dm",
-    "bpm": 140
+    "bpm": 140,
+    "tags": [
+      "Opus 5.6 Dino"
+    ]
   },
   {
     "slug": "gadu-namorando",
@@ -2078,7 +2559,10 @@
     "compositor": "Lalau e Alcyr Pires Vermelho",
     "genero": "Choro",
     "tom": "C",
-    "bpm": 112
+    "bpm": 112,
+    "tags": [
+      "Opus 5.6 Dino"
+    ]
   },
   {
     "slug": "gargalhada",
@@ -2086,7 +2570,10 @@
     "compositor": "Pixinguinha",
     "genero": "Choro",
     "tom": "C",
-    "bpm": 104
+    "bpm": 104,
+    "tags": [
+      "Opus 5.6 Dino"
+    ]
   },
   {
     "slug": "garoto",
@@ -2094,7 +2581,10 @@
     "compositor": "Antonio Carlos Jobim",
     "genero": "Choro",
     "tom": "Fm",
-    "bpm": 72
+    "bpm": 72,
+    "tags": [
+      "Opus 5.6 Dino"
+    ]
   },
   {
     "slug": "garoto-ernesto-nazareth",
@@ -2102,7 +2592,8 @@
     "compositor": "Ernesto Nazareth",
     "genero": "Tango brasileiro",
     "tags": [
-      "JP2L"
+      "JP2L",
+      "Opus 5.6 Dino"
     ],
     "tom": "Dm",
     "bpm": 84
@@ -2124,7 +2615,10 @@
     "compositor": "Jorge Cardoso",
     "genero": "Choro",
     "tom": "G",
-    "bpm": 92
+    "bpm": 92,
+    "tags": [
+      "Opus 5.6 Dino"
+    ]
   },
   {
     "slug": "gloria",
@@ -2132,7 +2626,10 @@
     "compositor": "Pixinguinha",
     "genero": "Valsa",
     "tom": "F",
-    "bpm": 132
+    "bpm": 132,
+    "tags": [
+      "Opus 5.6 Dino"
+    ]
   },
   {
     "slug": "gostosinho",
@@ -2142,7 +2639,8 @@
     "tom": "F",
     "bpm": 92,
     "tags": [
-      "SongBook Jacob"
+      "SongBook Jacob",
+      "Opus 5.6 Dino"
     ]
   },
   {
@@ -2153,7 +2651,8 @@
     "tom": "Em",
     "bpm": 72,
     "tags": [
-      "Mestres do Bandolim"
+      "Mestres do Bandolim",
+      "Opus 5.6 Dino"
     ]
   },
   {
@@ -2162,7 +2661,10 @@
     "compositor": "João Pernambuco e Turibio Santos",
     "genero": "Choro",
     "tom": "Am",
-    "bpm": 112
+    "bpm": 112,
+    "tags": [
+      "Opus 5.6 Dino"
+    ]
   },
   {
     "slug": "ha-nos-olhos-teus-paisagem-linda",
@@ -2172,7 +2674,8 @@
     "tom": "D",
     "bpm": 144,
     "tags": [
-      "SongBook Jacob"
+      "SongBook Jacob",
+      "Opus 5.6 Dino"
     ]
   },
   {
@@ -2181,7 +2684,10 @@
     "compositor": "Dante Santoro",
     "genero": "Choro",
     "tom": "G",
-    "bpm": 96
+    "bpm": 96,
+    "tags": [
+      "Opus 5.6 Dino"
+    ]
   },
   {
     "slug": "haroldo-no-choro",
@@ -2189,7 +2695,10 @@
     "compositor": "Abel Ferreira",
     "genero": "Choro",
     "tom": "F",
-    "bpm": 96
+    "bpm": 96,
+    "tags": [
+      "Opus 5.6 Dino"
+    ]
   },
   {
     "slug": "helena",
@@ -2199,7 +2708,8 @@
     "tom": "G",
     "bpm": 92,
     "tags": [
-      "SongBook Jacob"
+      "SongBook Jacob",
+      "Opus 5.6 Dino"
     ]
   },
   {
@@ -2210,7 +2720,8 @@
     "tom": "Bb",
     "bpm": 124,
     "tags": [
-      "SongBook Jacob"
+      "SongBook Jacob",
+      "Opus 5.6 Dino"
     ]
   },
   {
@@ -2219,7 +2730,10 @@
     "compositor": "Sivuca e Paulo César Pinheiro",
     "genero": "Choro",
     "tom": "F",
-    "bpm": 84
+    "bpm": 84,
+    "tags": [
+      "Opus 5.6 Dino"
+    ]
   },
   {
     "slug": "horas-vagas",
@@ -2229,7 +2743,8 @@
     "tom": "Dm",
     "bpm": 68,
     "tags": [
-      "SongBook Jacob"
+      "SongBook Jacob",
+      "Opus 5.6 Dino"
     ]
   },
   {
@@ -2238,7 +2753,10 @@
     "compositor": "Anacleto de Medeiros e Catulo da Paixão Cearense",
     "genero": "Schottisch",
     "tom": "Am",
-    "bpm": 132
+    "bpm": 132,
+    "tags": [
+      "Opus 5.6 Dino"
+    ]
   },
   {
     "slug": "igreja-da-penha",
@@ -2246,7 +2764,10 @@
     "compositor": "Guinga",
     "genero": "Valsa",
     "tom": "F",
-    "bpm": 92
+    "bpm": 92,
+    "tags": [
+      "Opus 5.6 Dino"
+    ]
   },
   {
     "slug": "imaginaria",
@@ -2254,7 +2775,10 @@
     "compositor": "Mário Sève e Suely Mesquita",
     "genero": "Choro",
     "tom": "Gm",
-    "bpm": 176
+    "bpm": 176,
+    "tags": [
+      "Opus 5.6 Dino"
+    ]
   },
   {
     "slug": "implicante",
@@ -2264,7 +2788,8 @@
     "tom": "D",
     "bpm": 120,
     "tags": [
-      "SongBook Jacob"
+      "SongBook Jacob",
+      "Opus 5.6 Dino"
     ]
   },
   {
@@ -2273,7 +2798,10 @@
     "compositor": "Leandro Braga",
     "genero": "Choro",
     "tom": "Cm",
-    "bpm": 72
+    "bpm": 72,
+    "tags": [
+      "Opus 5.6 Dino"
+    ]
   },
   {
     "slug": "improviso",
@@ -2281,7 +2809,8 @@
     "compositor": "Joaquim A. Callado",
     "genero": "Choro",
     "tags": [
-      "JP2L"
+      "JP2L",
+      "Opus 5.6 Dino"
     ],
     "tom": "Bb",
     "bpm": 84
@@ -2292,7 +2821,10 @@
     "compositor": "Anchieta Menezes e Raphael Almeida",
     "genero": "Choro",
     "tom": "Gm",
-    "bpm": 75
+    "bpm": 75,
+    "tags": [
+      "Opus 5.6 Dino"
+    ]
   },
   {
     "slug": "inesquecivel",
@@ -2300,7 +2832,10 @@
     "compositor": "Paulinho da Viola",
     "genero": "Choro",
     "tom": "Bm",
-    "bpm": 104
+    "bpm": 104,
+    "tags": [
+      "Opus 5.6 Dino"
+    ]
   },
   {
     "slug": "ingenuo",
@@ -2308,7 +2843,10 @@
     "compositor": "Pixinguinha e Benedito Lacerda",
     "genero": "Choro",
     "tom": "F",
-    "bpm": 66
+    "bpm": 66,
+    "tags": [
+      "Opus 5.6 Dino"
+    ]
   },
   {
     "slug": "inocencia",
@@ -2318,7 +2856,8 @@
     "tom": "E",
     "bpm": 54,
     "tags": [
-      "SongBook Jacob"
+      "SongBook Jacob",
+      "Opus 5.6 Dino"
     ]
   },
   {
@@ -2327,7 +2866,10 @@
     "compositor": "Luiz Americano",
     "genero": "Choro",
     "tom": "Bb",
-    "bpm": 96
+    "bpm": 96,
+    "tags": [
+      "Opus 5.6 Dino"
+    ]
   },
   {
     "slug": "isaltina",
@@ -2335,7 +2877,8 @@
     "compositor": "Galdino Barreto",
     "genero": "Choro",
     "tags": [
-      "JP2L"
+      "JP2L",
+      "Opus 5.6 Dino"
     ],
     "tom": "G",
     "bpm": 84
@@ -2348,7 +2891,8 @@
     "tom": "Dm",
     "bpm": 102,
     "tags": [
-      "SongBook Jacob"
+      "SongBook Jacob",
+      "Opus 5.6 Dino"
     ]
   },
   {
@@ -2357,7 +2901,10 @@
     "compositor": "Anchieta Menezes e Raphael Almeida",
     "genero": "Choro",
     "tom": "Dm",
-    "bpm": 78
+    "bpm": 78,
+    "tags": [
+      "Opus 5.6 Dino"
+    ]
   },
   {
     "slug": "ja-que-nao-toco-violao",
@@ -2367,7 +2914,8 @@
     "tom": "Am",
     "bpm": 86,
     "tags": [
-      "SongBook Jacob"
+      "SongBook Jacob",
+      "Opus 5.6 Dino"
     ]
   },
   {
@@ -2376,7 +2924,10 @@
     "compositor": "Pixinguinha e China",
     "genero": "Samba",
     "tom": "C",
-    "bpm": 80
+    "bpm": 80,
+    "tags": [
+      "Opus 5.6 Dino"
+    ]
   },
   {
     "slug": "jamais",
@@ -2386,7 +2937,8 @@
     "tom": "C",
     "bpm": 50,
     "tags": [
-      "SongBook Jacob"
+      "SongBook Jacob",
+      "Opus 5.6 Dino"
     ]
   },
   {
@@ -2397,7 +2949,8 @@
     "tom": "Em",
     "bpm": 80,
     "tags": [
-      "SongBook Jacob"
+      "SongBook Jacob",
+      "Opus 5.6 Dino"
     ]
   },
   {
@@ -2406,7 +2959,8 @@
     "compositor": "Pedro Galdino",
     "genero": "Choro",
     "tags": [
-      "JP2L"
+      "JP2L",
+      "Opus 5.6 Dino"
     ],
     "tom": "F",
     "bpm": 84
@@ -2417,7 +2971,10 @@
     "compositor": "Dante Santoro",
     "genero": "Choro",
     "tom": "C",
-    "bpm": 100
+    "bpm": 100,
+    "tags": [
+      "Opus 5.6 Dino"
+    ]
   },
   {
     "slug": "jurity",
@@ -2425,7 +2982,10 @@
     "compositor": "Raul Silva",
     "genero": "Choro",
     "tom": "Dm",
-    "bpm": 96
+    "bpm": 96,
+    "tags": [
+      "Opus 5.6 Dino"
+    ]
   },
   {
     "slug": "kananga-do-japao",
@@ -2433,7 +2993,8 @@
     "compositor": "Sinhô",
     "genero": "Samba",
     "tags": [
-      "JP2L"
+      "JP2L",
+      "Opus 5.6 Dino"
     ],
     "tom": "C",
     "bpm": 92
@@ -2446,7 +3007,8 @@
     "tom": "G",
     "bpm": 210,
     "tags": [
-      "SongBook Jacob"
+      "SongBook Jacob",
+      "Opus 5.6 Dino"
     ]
   },
   {
@@ -2455,7 +3017,10 @@
     "compositor": "Pixinguinha e Vinicius de Moraes",
     "genero": "Choro",
     "tom": "D",
-    "bpm": 72
+    "bpm": 72,
+    "tags": [
+      "Opus 5.6 Dino"
+    ]
   },
   {
     "slug": "lembrancas",
@@ -2465,7 +3030,8 @@
     "tom": "Am",
     "bpm": 64,
     "tags": [
-      "SongBook Jacob"
+      "SongBook Jacob",
+      "Opus 5.6 Dino"
     ]
   },
   {
@@ -2477,6 +3043,9 @@
     "bpm": 104,
     "antigos": [
       "lingua-de-preto-2"
+    ],
+    "tags": [
+      "Opus 5.6 Dino"
     ]
   },
   {
@@ -2485,7 +3054,8 @@
     "compositor": "Joaquim A. Callado",
     "genero": "Choro",
     "tags": [
-      "JP2L"
+      "JP2L",
+      "Opus 5.6 Dino"
     ],
     "tom": "G",
     "bpm": 84
@@ -2498,7 +3068,8 @@
     "tom": "C",
     "bpm": 78,
     "tags": [
-      "SongBook Jacob"
+      "SongBook Jacob",
+      "Opus 5.6 Dino"
     ]
   },
   {
@@ -2507,7 +3078,10 @@
     "compositor": "Sebastião Tapajós",
     "genero": "Choro",
     "tom": "D",
-    "bpm": 92
+    "bpm": 92,
+    "tags": [
+      "Opus 5.6 Dino"
+    ]
   },
   {
     "slug": "luar-no-arpoador",
@@ -2517,7 +3091,8 @@
     "tom": "G",
     "bpm": 120,
     "tags": [
-      "SongBook Jacob"
+      "SongBook Jacob",
+      "Opus 5.6 Dino"
     ]
   },
   {
@@ -2526,7 +3101,8 @@
     "compositor": "Anacleto de Medeiros",
     "genero": "Choro",
     "tags": [
-      "JP2L"
+      "JP2L",
+      "Opus 5.6 Dino"
     ],
     "tom": "G",
     "bpm": 84
@@ -2537,7 +3113,8 @@
     "compositor": "Chiquinha Gonzaga e Patrocínio Filho",
     "genero": "Choro",
     "tags": [
-      "JP2L"
+      "JP2L",
+      "Opus 5.6 Dino"
     ],
     "tom": "C",
     "bpm": 84
@@ -2548,7 +3125,10 @@
     "compositor": "Dilermando Reis",
     "genero": "Choro",
     "tom": "Am",
-    "bpm": 88
+    "bpm": 88,
+    "tags": [
+      "Opus 5.6 Dino"
+    ]
   },
   {
     "slug": "magoas",
@@ -2558,7 +3138,8 @@
     "tom": "G",
     "bpm": 56,
     "tags": [
-      "SongBook Jacob"
+      "SongBook Jacob",
+      "Opus 5.6 Dino"
     ]
   },
   {
@@ -2567,7 +3148,10 @@
     "compositor": "Waldyr Azevedo",
     "genero": "Choro",
     "tom": "Gm",
-    "bpm": 66
+    "bpm": 66,
+    "tags": [
+      "Opus 5.6 Dino"
+    ]
   },
   {
     "slug": "marceneiro-paulo",
@@ -2575,7 +3159,10 @@
     "compositor": "Hélio Delmiro",
     "genero": "Choro",
     "tom": "Dm",
-    "bpm": 72
+    "bpm": 72,
+    "tags": [
+      "Opus 5.6 Dino"
+    ]
   },
   {
     "slug": "marcia-no-choro",
@@ -2583,7 +3170,10 @@
     "compositor": "Anchieta Menezes, Jonathas Marques e Raphael Almeida",
     "genero": "Choro",
     "tom": "Am",
-    "bpm": 80
+    "bpm": 80,
+    "tags": [
+      "Opus 5.6 Dino"
+    ]
   },
   {
     "slug": "mariana",
@@ -2591,7 +3181,10 @@
     "compositor": "Irineu de Almeida",
     "genero": "Choro",
     "tom": "Am",
-    "bpm": 84
+    "bpm": 84,
+    "tags": [
+      "Opus 5.6 Dino"
+    ]
   },
   {
     "slug": "maroto",
@@ -2601,7 +3194,8 @@
     "tom": "Dm",
     "bpm": 92,
     "tags": [
-      "SongBook Jacob"
+      "SongBook Jacob",
+      "Opus 5.6 Dino"
     ]
   },
   {
@@ -2613,6 +3207,9 @@
     "bpm": 88,
     "antigos": [
       "matuto-2"
+    ],
+    "tags": [
+      "Opus 5.6 Dino"
     ]
   },
   {
@@ -2623,7 +3220,8 @@
     "tom": "G",
     "bpm": 106,
     "tags": [
-      "SongBook Jacob"
+      "SongBook Jacob",
+      "Opus 5.6 Dino"
     ]
   },
   {
@@ -2632,7 +3230,8 @@
     "compositor": "Anacleto de Medeiros",
     "genero": "Choro",
     "tags": [
-      "JP2L"
+      "JP2L",
+      "Opus 5.6 Dino"
     ],
     "tom": "Dm",
     "bpm": 84
@@ -2643,7 +3242,10 @@
     "compositor": "Luiz Eça",
     "genero": "Choro",
     "tom": "A",
-    "bpm": 72
+    "bpm": 72,
+    "tags": [
+      "Opus 5.6 Dino"
+    ]
   },
   {
     "slug": "melancolica",
@@ -2651,7 +3253,8 @@
     "compositor": "Joaquim A. Callado",
     "genero": "Choro",
     "tags": [
-      "JP2L"
+      "JP2L",
+      "Opus 5.6 Dino"
     ],
     "tom": "G",
     "bpm": 84
@@ -2662,7 +3265,10 @@
     "compositor": "Rafael Rabello",
     "genero": "Choro",
     "tom": "Am",
-    "bpm": 88
+    "bpm": 88,
+    "tags": [
+      "Opus 5.6 Dino"
+    ]
   },
   {
     "slug": "meu-caro-amigo",
@@ -2670,7 +3276,10 @@
     "compositor": "Francis Hime e Chico Buarque",
     "genero": "Choro",
     "tom": "C",
-    "bpm": 96
+    "bpm": 96,
+    "tags": [
+      "Opus 5.6 Dino"
+    ]
   },
   {
     "slug": "meu-chorinho",
@@ -2678,7 +3287,10 @@
     "compositor": "Jonas Silva",
     "genero": "Choro",
     "tom": "Dm",
-    "bpm": 84
+    "bpm": 84,
+    "tags": [
+      "Opus 5.6 Dino"
+    ]
   },
   {
     "slug": "meu-lamento",
@@ -2688,7 +3300,8 @@
     "tom": "Dm",
     "bpm": 86,
     "tags": [
-      "SongBook Jacob"
+      "SongBook Jacob",
+      "Opus 5.6 Dino"
     ]
   },
   {
@@ -2697,7 +3310,10 @@
     "compositor": "Raul Silva",
     "genero": "Choro",
     "tom": "Dm",
-    "bpm": 88
+    "bpm": 88,
+    "tags": [
+      "Opus 5.6 Dino"
+    ]
   },
   {
     "slug": "meu-segredo",
@@ -2707,7 +3323,8 @@
     "tom": "F",
     "bpm": 66,
     "tags": [
-      "SongBook Jacob"
+      "SongBook Jacob",
+      "Opus 5.6 Dino"
     ]
   },
   {
@@ -2716,7 +3333,10 @@
     "compositor": "Dino e Orlando Silveira",
     "genero": "Choro-canção",
     "tom": "Am",
-    "bpm": 116
+    "bpm": 116,
+    "tags": [
+      "Opus 5.6 Dino"
+    ]
   },
   {
     "slug": "meu-sonhar",
@@ -2724,7 +3344,8 @@
     "compositor": "Anacleto de Medeiros",
     "genero": "Choro",
     "tags": [
-      "JP2L"
+      "JP2L",
+      "Opus 5.6 Dino"
     ],
     "tom": "D",
     "bpm": 84
@@ -2735,7 +3356,10 @@
     "compositor": "Cristóvão Bastos e Jorginho do Pandeiro",
     "genero": "Choro",
     "tom": "D",
-    "bpm": 84
+    "bpm": 84,
+    "tags": [
+      "Opus 5.6 Dino"
+    ]
   },
   {
     "slug": "meu-tempo-de-garoto",
@@ -2743,7 +3367,10 @@
     "compositor": "Cristovão Bastos e Paulinho da Viola",
     "genero": "Choro",
     "tom": "G",
-    "bpm": 88
+    "bpm": 88,
+    "tags": [
+      "Opus 5.6 Dino"
+    ]
   },
   {
     "slug": "meu-viveiro",
@@ -2753,7 +3380,8 @@
     "tom": "Dm",
     "bpm": 88,
     "tags": [
-      "SongBook Jacob"
+      "SongBook Jacob",
+      "Opus 5.6 Dino"
     ]
   },
   {
@@ -2764,7 +3392,8 @@
     "tom": "F",
     "bpm": 132,
     "tags": [
-      "SongBook Jacob"
+      "SongBook Jacob",
+      "Opus 5.6 Dino"
     ]
   },
   {
@@ -2775,7 +3404,8 @@
     "tom": "Gm",
     "bpm": 65,
     "tags": [
-      "SongBook Jacob"
+      "SongBook Jacob",
+      "Opus 5.6 Dino"
     ]
   },
   {
@@ -2786,7 +3416,8 @@
     "tom": "Am",
     "bpm": 96,
     "tags": [
-      "SongBook Jacob"
+      "SongBook Jacob",
+      "Opus 5.6 Dino"
     ]
   },
   {
@@ -2795,7 +3426,8 @@
     "compositor": "Carramona",
     "genero": "Choro",
     "tags": [
-      "JP2L"
+      "JP2L",
+      "Opus 5.6 Dino"
     ],
     "tom": "Dm",
     "bpm": 84
@@ -2808,7 +3440,8 @@
     "tom": "C",
     "bpm": 132,
     "tags": [
-      "SongBook Jacob"
+      "SongBook Jacob",
+      "Opus 5.6 Dino"
     ]
   },
   {
@@ -2819,7 +3452,8 @@
     "tom": "Dm",
     "bpm": 84,
     "tags": [
-      "SongBook Jacob"
+      "SongBook Jacob",
+      "Opus 5.6 Dino"
     ]
   },
   {
@@ -2828,7 +3462,8 @@
     "compositor": "Mário Álvares",
     "genero": "Choro",
     "tags": [
-      "JP2L"
+      "JP2L",
+      "Opus 5.6 Dino"
     ],
     "tom": "F",
     "bpm": 84
@@ -2839,7 +3474,10 @@
     "compositor": "Meira",
     "genero": "Choro",
     "tom": "Dm",
-    "bpm": 88
+    "bpm": 88,
+    "tags": [
+      "Opus 5.6 Dino"
+    ]
   },
   {
     "slug": "minha-gente",
@@ -2847,7 +3485,10 @@
     "compositor": "Pixinguinha",
     "genero": "Choro",
     "tom": "C",
-    "bpm": 84
+    "bpm": 84,
+    "tags": [
+      "Opus 5.6 Dino"
+    ]
   },
   {
     "slug": "minha-saudade",
@@ -2857,7 +3498,8 @@
     "tom": "F",
     "bpm": 120,
     "tags": [
-      "SongBook Jacob"
+      "SongBook Jacob",
+      "Opus 5.6 Dino"
     ]
   },
   {
@@ -2866,7 +3508,10 @@
     "compositor": "Nelson Alves",
     "genero": "Choro",
     "tom": "D",
-    "bpm": 132
+    "bpm": 132,
+    "tags": [
+      "Opus 5.6 Dino"
+    ]
   },
   {
     "slug": "mitsuru-do-cavaco",
@@ -2874,7 +3519,10 @@
     "compositor": "Henrique Cazes",
     "genero": "Choro",
     "tom": "C",
-    "bpm": 88
+    "bpm": 88,
+    "tags": [
+      "Opus 5.6 Dino"
+    ]
   },
   {
     "slug": "modulando",
@@ -2882,7 +3530,10 @@
     "compositor": "Rubens Leal Brito",
     "genero": "Choro",
     "tom": "F",
-    "bpm": 104
+    "bpm": 104,
+    "tags": [
+      "Opus 5.6 Dino"
+    ]
   },
   {
     "slug": "moleque-ronaldinho",
@@ -2890,7 +3541,10 @@
     "compositor": "Reco e Augusto Cezar",
     "genero": "Choro",
     "tom": "E",
-    "bpm": 84
+    "bpm": 84,
+    "tags": [
+      "Opus 5.6 Dino"
+    ]
   },
   {
     "slug": "mulher-vaidosa",
@@ -2900,7 +3554,8 @@
     "tom": "D",
     "bpm": 78,
     "tags": [
-      "SongBook Jacob"
+      "SongBook Jacob",
+      "Opus 5.6 Dino"
     ]
   },
   {
@@ -2920,7 +3575,10 @@
     "compositor": "Sivuca",
     "genero": "Choro",
     "tom": "G",
-    "bpm": 92
+    "bpm": 92,
+    "tags": [
+      "Opus 5.6 Dino"
+    ]
   },
   {
     "slug": "na-gloria",
@@ -2928,7 +3586,10 @@
     "compositor": "Ary Santos e Raul de Barros",
     "genero": "Choro",
     "tom": "F",
-    "bpm": 88
+    "bpm": 88,
+    "tags": [
+      "Opus 5.6 Dino"
+    ]
   },
   {
     "slug": "na-solidao",
@@ -2936,7 +3597,10 @@
     "compositor": "Raphael Almeida",
     "genero": "Choro",
     "tom": "F",
-    "bpm": 78
+    "bpm": 78,
+    "tags": [
+      "Opus 5.6 Dino"
+    ]
   },
   {
     "slug": "nada-sera-como-antes",
@@ -2944,7 +3608,10 @@
     "compositor": "Anchieta Menezes",
     "genero": "Valsa",
     "tom": "Am",
-    "bpm": 82
+    "bpm": 82,
+    "tags": [
+      "Opus 5.6 Dino"
+    ]
   },
   {
     "slug": "nao-chora-januario",
@@ -2954,7 +3621,8 @@
     "tom": "G",
     "bpm": 84,
     "tags": [
-      "Mestres do Bandolim"
+      "Mestres do Bandolim",
+      "Opus 5.6 Dino"
     ]
   },
   {
@@ -2963,7 +3631,8 @@
     "compositor": "Pedro Galdino",
     "genero": "Choro",
     "tags": [
-      "JP2L"
+      "JP2L",
+      "Opus 5.6 Dino"
     ],
     "tom": "F",
     "bpm": 84
@@ -2985,7 +3654,10 @@
     "compositor": "Zequinha de Abreu",
     "genero": "Choro",
     "tom": "Dm",
-    "bpm": 104
+    "bpm": 104,
+    "tags": [
+      "Opus 5.6 Dino"
+    ]
   },
   {
     "slug": "nao-posso-mais",
@@ -2993,7 +3665,10 @@
     "compositor": "Pixinguinha",
     "genero": "Choro",
     "tom": "Dm",
-    "bpm": 92
+    "bpm": 92,
+    "tags": [
+      "Opus 5.6 Dino"
+    ]
   },
   {
     "slug": "nao-quero-mais-saber-dela",
@@ -3001,7 +3676,8 @@
     "compositor": "Sinhô",
     "genero": "Samba",
     "tags": [
-      "JP2L"
+      "JP2L",
+      "Opus 5.6 Dino"
     ],
     "tom": "C",
     "bpm": 92
@@ -3012,7 +3688,8 @@
     "compositor": "Mário Álvares",
     "genero": "Choro",
     "tags": [
-      "JP2L"
+      "JP2L",
+      "Opus 5.6 Dino"
     ],
     "tom": "C",
     "bpm": 84
@@ -3025,7 +3702,8 @@
     "tom": "F",
     "bpm": 80,
     "tags": [
-      "Mestres do Bandolim"
+      "Mestres do Bandolim",
+      "Opus 5.6 Dino"
     ]
   },
   {
@@ -3047,7 +3725,8 @@
     "tom": "A",
     "bpm": 120,
     "tags": [
-      "SongBook Jacob"
+      "SongBook Jacob",
+      "Opus 5.6 Dino"
     ]
   },
   {
@@ -3056,7 +3735,10 @@
     "compositor": "Joubert de Carvalho",
     "genero": "Choro",
     "tom": "Cm",
-    "bpm": 84
+    "bpm": 84,
+    "tags": [
+      "Opus 5.6 Dino"
+    ]
   },
   {
     "slug": "nene",
@@ -3064,7 +3746,8 @@
     "compositor": "Ernesto Nazareth",
     "genero": "Tango brasileiro",
     "tags": [
-      "JP2L"
+      "JP2L",
+      "Opus 5.6 Dino"
     ],
     "tom": "D",
     "bpm": 84
@@ -3075,7 +3758,8 @@
     "compositor": "Anacleto de Medeiros",
     "genero": "Choro",
     "tags": [
-      "JP2L"
+      "JP2L",
+      "Opus 5.6 Dino"
     ],
     "tom": "C",
     "bpm": 84
@@ -3086,7 +3770,8 @@
     "compositor": "Abdon Milanez",
     "genero": "Choro",
     "tags": [
-      "JP2L"
+      "JP2L",
+      "Opus 5.6 Dino"
     ],
     "tom": "G",
     "bpm": 84
@@ -3097,7 +3782,10 @@
     "compositor": "Pedro Amorim",
     "genero": "Maxixe",
     "tom": "C",
-    "bpm": 92
+    "bpm": 92,
+    "tags": [
+      "Opus 5.6 Dino"
+    ]
   },
   {
     "slug": "no-jardim",
@@ -3107,7 +3795,8 @@
     "tom": "G",
     "bpm": 180,
     "tags": [
-      "SongBook Jacob"
+      "SongBook Jacob",
+      "Opus 5.6 Dino"
     ]
   },
   {
@@ -3116,7 +3805,10 @@
     "compositor": "Guinga",
     "genero": "Choro",
     "tom": "Cm",
-    "bpm": 66
+    "bpm": 66,
+    "tags": [
+      "Opus 5.6 Dino"
+    ]
   },
   {
     "slug": "no-retiro-do-joao",
@@ -3126,7 +3818,8 @@
     "tom": "D",
     "bpm": 92,
     "tags": [
-      "SongBook Jacob"
+      "SongBook Jacob",
+      "Opus 5.6 Dino"
     ]
   },
   {
@@ -3137,7 +3830,8 @@
     "tom": "D",
     "bpm": 100,
     "tags": [
-      "SongBook Jacob"
+      "SongBook Jacob",
+      "Opus 5.6 Dino"
     ]
   },
   {
@@ -3146,7 +3840,10 @@
     "compositor": "Toco Preto",
     "genero": "Choro",
     "tom": "F",
-    "bpm": 96
+    "bpm": 96,
+    "tags": [
+      "Opus 5.6 Dino"
+    ]
   },
   {
     "slug": "noites-cariocas",
@@ -3156,7 +3853,8 @@
     "tom": "G",
     "bpm": 96,
     "tags": [
-      "SongBook Jacob"
+      "SongBook Jacob",
+      "Opus 5.6 Dino"
     ]
   },
   {
@@ -3167,7 +3865,8 @@
     "tom": "C",
     "bpm": 62,
     "tags": [
-      "SongBook Jacob"
+      "SongBook Jacob",
+      "Opus 5.6 Dino"
     ]
   },
   {
@@ -3178,7 +3877,8 @@
     "tom": "F",
     "bpm": 72,
     "tags": [
-      "SongBook Jacob"
+      "SongBook Jacob",
+      "Opus 5.6 Dino"
     ]
   },
   {
@@ -3189,7 +3889,8 @@
     "tom": "D",
     "bpm": 40,
     "tags": [
-      "SongBook Jacob"
+      "SongBook Jacob",
+      "Opus 5.6 Dino"
     ]
   },
   {
@@ -3198,7 +3899,10 @@
     "compositor": "Índio do Cavaquinho",
     "genero": "Choro",
     "tom": "G",
-    "bpm": 88
+    "bpm": 88,
+    "tags": [
+      "Opus 5.6 Dino"
+    ]
   },
   {
     "slug": "numa-seresta",
@@ -3206,7 +3910,10 @@
     "compositor": "Luiz Americano",
     "genero": "Choro",
     "tom": "G",
-    "bpm": 76
+    "bpm": 76,
+    "tags": [
+      "Opus 5.6 Dino"
+    ]
   },
   {
     "slug": "o-boemio",
@@ -3214,7 +3921,10 @@
     "compositor": "Anacleto de Medeiros e Catulo da Paixão Cearense",
     "genero": "Tango brasileiro",
     "tom": "D",
-    "bpm": 92
+    "bpm": 92,
+    "tags": [
+      "Opus 5.6 Dino"
+    ]
   },
   {
     "slug": "o-bom-filho-a-casa-torna",
@@ -3222,7 +3932,10 @@
     "compositor": "Bonfiglio de Oliveira",
     "genero": "Maxixe",
     "tom": "Dm",
-    "bpm": 80
+    "bpm": 80,
+    "tags": [
+      "Opus 5.6 Dino"
+    ]
   },
   {
     "slug": "o-despertar-da-montanha",
@@ -3230,7 +3943,10 @@
     "compositor": "Eduardo Souto",
     "genero": "Tango brasileiro",
     "tom": "Dm",
-    "bpm": 72
+    "bpm": 72,
+    "tags": [
+      "Opus 5.6 Dino"
+    ]
   },
   {
     "slug": "o-gato-e-o-canario",
@@ -3241,6 +3957,9 @@
     "bpm": 100,
     "antigos": [
       "o-gato-e-o-canario-2"
+    ],
+    "tags": [
+      "Opus 5.6 Dino"
     ]
   },
   {
@@ -3249,7 +3968,10 @@
     "compositor": "Candinho",
     "genero": "Choro",
     "tom": "C",
-    "bpm": 92
+    "bpm": 92,
+    "tags": [
+      "Opus 5.6 Dino"
+    ]
   },
   {
     "slug": "o-voo-da-mosca",
@@ -3259,7 +3981,8 @@
     "tom": "G",
     "bpm": 240,
     "tags": [
-      "SongBook Jacob"
+      "SongBook Jacob",
+      "Opus 5.6 Dino"
     ]
   },
   {
@@ -3268,7 +3991,10 @@
     "compositor": "Ernesto Nazareth e Hubaldo",
     "genero": "Choro",
     "tom": "Dm",
-    "bpm": 104
+    "bpm": 104,
+    "tags": [
+      "Opus 5.6 Dino"
+    ]
   },
   {
     "slug": "ora-vejam-so",
@@ -3276,7 +4002,8 @@
     "compositor": "Sinhô",
     "genero": "Samba",
     "tags": [
-      "JP2L"
+      "JP2L",
+      "Opus 5.6 Dino"
     ],
     "tom": "C",
     "bpm": 92
@@ -3289,7 +4016,8 @@
     "tom": "C",
     "bpm": 94,
     "tags": [
-      "SongBook Jacob"
+      "SongBook Jacob",
+      "Opus 5.6 Dino"
     ]
   },
   {
@@ -3298,7 +4026,10 @@
     "compositor": "Pixinguinha",
     "genero": "Choro",
     "tom": "Dm",
-    "bpm": 80
+    "bpm": 80,
+    "tags": [
+      "Opus 5.6 Dino"
+    ]
   },
   {
     "slug": "os-oito-batutas",
@@ -3309,6 +4040,9 @@
     "bpm": 96,
     "antigos": [
       "os-oito-batutas-2"
+    ],
+    "tags": [
+      "Opus 5.6 Dino"
     ]
   },
   {
@@ -3317,7 +4051,8 @@
     "compositor": "Galdino Barreto",
     "genero": "Choro",
     "tags": [
-      "JP2L"
+      "JP2L",
+      "Opus 5.6 Dino"
     ],
     "tom": "C",
     "bpm": 84
@@ -3328,7 +4063,10 @@
     "compositor": "Cristóvão Bastos",
     "genero": "Choro",
     "tom": "Gm",
-    "bpm": 96
+    "bpm": 96,
+    "tags": [
+      "Opus 5.6 Dino"
+    ]
   },
   {
     "slug": "paciente",
@@ -3336,7 +4074,10 @@
     "compositor": "Pixinguinha e Daniel Santos",
     "genero": "Polca",
     "tom": "C",
-    "bpm": 80
+    "bpm": 80,
+    "tags": [
+      "Opus 5.6 Dino"
+    ]
   },
   {
     "slug": "pagode-jazz-sardinhas-club",
@@ -3344,7 +4085,10 @@
     "compositor": "Rodrigo Lessa e Eduardo Neves",
     "genero": "Choro",
     "tom": "Cm",
-    "bpm": 92
+    "bpm": 92,
+    "tags": [
+      "Opus 5.6 Dino"
+    ]
   },
   {
     "slug": "para-encher-tempo",
@@ -3354,7 +4098,8 @@
     "tom": "C",
     "bpm": 90,
     "tags": [
-      "SongBook Jacob"
+      "SongBook Jacob",
+      "Opus 5.6 Dino"
     ]
   },
   {
@@ -3365,7 +4110,8 @@
     "tom": "Gm",
     "bpm": 90,
     "tags": [
-      "SongBook Jacob"
+      "SongBook Jacob",
+      "Opus 5.6 Dino"
     ]
   },
   {
@@ -3374,7 +4120,10 @@
     "compositor": "José Leocadio da Silveira",
     "genero": "Samba-choro",
     "tom": "C",
-    "bpm": 120
+    "bpm": 120,
+    "tags": [
+      "Opus 5.6 Dino"
+    ]
   },
   {
     "slug": "parasita",
@@ -3382,7 +4131,8 @@
     "compositor": "Pedro Galdino",
     "genero": "Choro",
     "tags": [
-      "JP2L"
+      "JP2L",
+      "Opus 5.6 Dino"
     ],
     "tom": "C",
     "bpm": 84
@@ -3393,7 +4143,10 @@
     "compositor": "Eduardo Souto",
     "genero": "Choro",
     "tom": "F",
-    "bpm": 96
+    "bpm": 96,
+    "tags": [
+      "Opus 5.6 Dino"
+    ]
   },
   {
     "slug": "pardal-embriagado",
@@ -3401,7 +4154,10 @@
     "compositor": "Patrocínio Gomes",
     "genero": "Choro",
     "tom": "C",
-    "bpm": 92
+    "bpm": 92,
+    "tags": [
+      "Opus 5.6 Dino"
+    ]
   },
   {
     "slug": "pateck-cebola",
@@ -3411,7 +4167,8 @@
     "tom": "G",
     "bpm": 110,
     "tags": [
-      "SongBook Jacob"
+      "SongBook Jacob",
+      "Opus 5.6 Dino"
     ]
   },
   {
@@ -3420,7 +4177,10 @@
     "compositor": "Anchieta Menezes e Raphael Almeida",
     "genero": "Choro",
     "tom": "Dm",
-    "bpm": 66
+    "bpm": 66,
+    "tags": [
+      "Opus 5.6 Dino"
+    ]
   },
   {
     "slug": "paulista",
@@ -3428,7 +4188,10 @@
     "compositor": "João dos Santos",
     "genero": "Choro",
     "tom": "D",
-    "bpm": 92
+    "bpm": 92,
+    "tags": [
+      "Opus 5.6 Dino"
+    ]
   },
   {
     "slug": "pe-de-moleque",
@@ -3438,7 +4201,8 @@
     "tom": "A",
     "bpm": 96,
     "tags": [
-      "SongBook Jacob"
+      "SongBook Jacob",
+      "Opus 5.6 Dino"
     ]
   },
   {
@@ -3447,7 +4211,10 @@
     "compositor": "Waldyr Azevedo",
     "genero": "Choro",
     "tom": "G",
-    "bpm": 66
+    "bpm": 66,
+    "tags": [
+      "Opus 5.6 Dino"
+    ]
   },
   {
     "slug": "peguei-a-reta",
@@ -3455,7 +4222,10 @@
     "compositor": "Porfírio Costa",
     "genero": "Choro",
     "tom": "Eb",
-    "bpm": 92
+    "bpm": 92,
+    "tags": [
+      "Opus 5.6 Dino"
+    ]
   },
   {
     "slug": "pelos-olhos",
@@ -3463,7 +4233,10 @@
     "compositor": "Diego M. Coelho",
     "genero": "Valsa",
     "tom": "Am",
-    "bpm": 168
+    "bpm": 168,
+    "tags": [
+      "Opus 5.6 Dino"
+    ]
   },
   {
     "slug": "pensando-em-voce",
@@ -3473,7 +4246,8 @@
     "tom": "C",
     "bpm": 54,
     "tags": [
-      "SongBook Jacob"
+      "SongBook Jacob",
+      "Opus 5.6 Dino"
     ]
   },
   {
@@ -3482,7 +4256,8 @@
     "compositor": "Mário Álvares",
     "genero": "Choro",
     "tags": [
-      "JP2L"
+      "JP2L",
+      "Opus 5.6 Dino"
     ],
     "tom": "Dm",
     "bpm": 84
@@ -3493,7 +4268,10 @@
     "compositor": "Guinga",
     "genero": "Choro",
     "tom": "Fm",
-    "bpm": 72
+    "bpm": 72,
+    "tags": [
+      "Opus 5.6 Dino"
+    ]
   },
   {
     "slug": "perigoso",
@@ -3501,7 +4279,10 @@
     "compositor": "Orlando Silveira e Esmeraldino Salles",
     "genero": "Choro",
     "tom": "G",
-    "bpm": 72
+    "bpm": 72,
+    "tags": [
+      "Opus 5.6 Dino"
+    ]
   },
   {
     "slug": "perolas",
@@ -3511,7 +4292,8 @@
     "tom": "Am",
     "bpm": 64,
     "tags": [
-      "SongBook Jacob"
+      "SongBook Jacob",
+      "Opus 5.6 Dino"
     ]
   },
   {
@@ -3520,7 +4302,10 @@
     "compositor": "Cristóvão Bastos",
     "genero": "Choro",
     "tom": "C",
-    "bpm": 104
+    "bpm": 104,
+    "tags": [
+      "Opus 5.6 Dino"
+    ]
   },
   {
     "slug": "picadinho-a-baiana",
@@ -3528,7 +4313,10 @@
     "compositor": "Luperce Miranda",
     "genero": "Choro",
     "tom": "C",
-    "bpm": 144
+    "bpm": 144,
+    "tags": [
+      "Opus 5.6 Dino"
+    ]
   },
   {
     "slug": "pimpolho",
@@ -3536,7 +4324,10 @@
     "compositor": "José Paulo",
     "genero": "Choro",
     "tom": "D",
-    "bpm": 88
+    "bpm": 88,
+    "tags": [
+      "Opus 5.6 Dino"
+    ]
   },
   {
     "slug": "pisa-devagar",
@@ -3544,7 +4335,8 @@
     "compositor": "Galdino Barreto",
     "genero": "Choro",
     "tags": [
-      "JP2L"
+      "JP2L",
+      "Opus 5.6 Dino"
     ],
     "tom": "Am",
     "bpm": 84
@@ -3555,7 +4347,10 @@
     "compositor": "Guio de Morais",
     "genero": "Choro",
     "tom": "F",
-    "bpm": 84
+    "bpm": 84,
+    "tags": [
+      "Opus 5.6 Dino"
+    ]
   },
   {
     "slug": "polca-em-do-maior",
@@ -3563,7 +4358,8 @@
     "compositor": "Mário Álvares",
     "genero": "Polca",
     "tags": [
-      "JP2L"
+      "JP2L",
+      "Opus 5.6 Dino"
     ],
     "tom": "C",
     "bpm": 84
@@ -3574,7 +4370,8 @@
     "compositor": "Pedro Galdino",
     "genero": "Polca",
     "tags": [
-      "JP2L"
+      "JP2L",
+      "Opus 5.6 Dino"
     ],
     "tom": "G",
     "bpm": 84
@@ -3585,7 +4382,8 @@
     "compositor": "Viriato Figueira da Silva",
     "genero": "Polca",
     "tags": [
-      "JP2L"
+      "JP2L",
+      "Opus 5.6 Dino"
     ],
     "tom": "C",
     "bpm": 84
@@ -3598,7 +4396,8 @@
     "tom": "F",
     "bpm": 56,
     "tags": [
-      "SongBook Jacob"
+      "SongBook Jacob",
+      "Opus 5.6 Dino"
     ]
   },
   {
@@ -3607,7 +4406,10 @@
     "compositor": "Dininho e Celsinho Silva",
     "genero": "Choro",
     "tom": "Em",
-    "bpm": 116
+    "bpm": 116,
+    "tags": [
+      "Opus 5.6 Dino"
+    ]
   },
   {
     "slug": "pra-voce",
@@ -3617,7 +4419,8 @@
     "tom": "Dm",
     "bpm": 66,
     "tags": [
-      "SongBook Jacob"
+      "SongBook Jacob",
+      "Opus 5.6 Dino"
     ]
   },
   {
@@ -3626,7 +4429,10 @@
     "compositor": "Dino",
     "genero": "Choro",
     "tom": "E",
-    "bpm": 144
+    "bpm": 144,
+    "tags": [
+      "Opus 5.6 Dino"
+    ]
   },
   {
     "slug": "preciosa",
@@ -3636,7 +4442,8 @@
     "tom": "Em",
     "bpm": 100,
     "tags": [
-      "SongBook Jacob"
+      "SongBook Jacob",
+      "Opus 5.6 Dino"
     ]
   },
   {
@@ -3645,7 +4452,8 @@
     "compositor": "Pedro Galdino",
     "genero": "Choro",
     "tags": [
-      "JP2L"
+      "JP2L",
+      "Opus 5.6 Dino"
     ],
     "tom": "F",
     "bpm": 84
@@ -3658,7 +4466,8 @@
     "tom": "F",
     "bpm": 48,
     "tags": [
-      "SongBook Jacob"
+      "SongBook Jacob",
+      "Opus 5.6 Dino"
     ]
   },
   {
@@ -3669,7 +4478,8 @@
     "tom": "Dm",
     "bpm": 92,
     "tags": [
-      "SongBook Jacob"
+      "SongBook Jacob",
+      "Opus 5.6 Dino"
     ]
   },
   {
@@ -3678,7 +4488,10 @@
     "compositor": "Patápio Silva",
     "genero": "Valsa",
     "tom": "D",
-    "bpm": 150
+    "bpm": 150,
+    "tags": [
+      "Opus 5.6 Dino"
+    ]
   },
   {
     "slug": "proezas-de-solon",
@@ -3689,6 +4502,9 @@
     "bpm": 88,
     "antigos": [
       "proezas-de-solon-2"
+    ],
+    "tags": [
+      "Opus 5.6 Dino"
     ]
   },
   {
@@ -3697,7 +4513,8 @@
     "compositor": "Joaquim A. Callado",
     "genero": "Choro",
     "tags": [
-      "JP2L"
+      "JP2L",
+      "Opus 5.6 Dino"
     ],
     "tom": "D",
     "bpm": 84
@@ -3708,7 +4525,8 @@
     "compositor": "Irineu de Almeida",
     "genero": "Choro",
     "tags": [
-      "JP2L"
+      "JP2L",
+      "Opus 5.6 Dino"
     ],
     "tom": "F",
     "bpm": 84
@@ -3719,7 +4537,10 @@
     "compositor": "Luperce Miranda",
     "genero": "Valsa",
     "tom": "Dm",
-    "bpm": 96
+    "bpm": 96,
+    "tags": [
+      "Opus 5.6 Dino"
+    ]
   },
   {
     "slug": "quebrando-galho",
@@ -3729,7 +4550,8 @@
     "tom": "Cm",
     "bpm": 108,
     "tags": [
-      "SongBook Jacob"
+      "SongBook Jacob",
+      "Opus 5.6 Dino"
     ]
   },
   {
@@ -3738,7 +4560,10 @@
     "compositor": "Avena de Castro",
     "genero": "Choro",
     "tom": "C",
-    "bpm": 66
+    "bpm": 66,
+    "tags": [
+      "Opus 5.6 Dino"
+    ]
   },
   {
     "slug": "radames-y-pele",
@@ -3746,7 +4571,10 @@
     "compositor": "Antonio Carlos Jobim",
     "genero": "Choro",
     "tom": "Fm",
-    "bpm": 66
+    "bpm": 66,
+    "tags": [
+      "Opus 5.6 Dino"
+    ]
   },
   {
     "slug": "rapaziada-do-braz",
@@ -3754,7 +4582,10 @@
     "compositor": "Alberto Marino",
     "genero": "Valsa",
     "tom": "Dm",
-    "bpm": 150
+    "bpm": 150,
+    "tags": [
+      "Opus 5.6 Dino"
+    ]
   },
   {
     "slug": "recado",
@@ -3762,7 +4593,10 @@
     "compositor": "Rossini Ferreira",
     "genero": "Choro",
     "tom": "G",
-    "bpm": 104
+    "bpm": 104,
+    "tags": [
+      "Opus 5.6 Dino"
+    ]
   },
   {
     "slug": "receita-de-samba",
@@ -3772,7 +4606,8 @@
     "tom": "G",
     "bpm": 112,
     "tags": [
-      "SongBook Jacob"
+      "SongBook Jacob",
+      "Opus 5.6 Dino"
     ]
   },
   {
@@ -3783,7 +4618,8 @@
     "tom": "G",
     "bpm": 92,
     "tags": [
-      "SongBook Jacob"
+      "SongBook Jacob",
+      "Opus 5.6 Dino"
     ]
   },
   {
@@ -3792,7 +4628,10 @@
     "compositor": "Radamés Gnattali",
     "genero": "Choro",
     "tom": "F",
-    "bpm": 112
+    "bpm": 112,
+    "tags": [
+      "Opus 5.6 Dino"
+    ]
   },
   {
     "slug": "reminiscencias",
@@ -3802,7 +4641,8 @@
     "tom": "Am",
     "bpm": 96,
     "tags": [
-      "SongBook Jacob"
+      "SongBook Jacob",
+      "Opus 5.6 Dino"
     ]
   },
   {
@@ -3811,7 +4651,10 @@
     "compositor": "Freire Júnior",
     "genero": "Valsa",
     "tom": "G",
-    "bpm": 88
+    "bpm": 88,
+    "tags": [
+      "Opus 5.6 Dino"
+    ]
   },
   {
     "slug": "revoada",
@@ -3821,7 +4664,8 @@
     "tom": "Dm",
     "bpm": 150,
     "tags": [
-      "Mestres do Bandolim"
+      "Mestres do Bandolim",
+      "Opus 5.6 Dino"
     ]
   },
   {
@@ -3830,7 +4674,10 @@
     "compositor": "Altamiro Carrilho",
     "genero": "Maxixe",
     "tom": "Dm",
-    "bpm": 104
+    "bpm": 104,
+    "tags": [
+      "Opus 5.6 Dino"
+    ]
   },
   {
     "slug": "risonha",
@@ -3838,7 +4685,8 @@
     "compositor": "Pedro Galdino",
     "genero": "Choro",
     "tags": [
-      "JP2L"
+      "JP2L",
+      "Opus 5.6 Dino"
     ],
     "tom": "G",
     "bpm": 84
@@ -3849,7 +4697,8 @@
     "compositor": "Mário Álvares",
     "genero": "Choro",
     "tags": [
-      "JP2L"
+      "JP2L",
+      "Opus 5.6 Dino"
     ],
     "tom": "Dm",
     "bpm": 84
@@ -3860,7 +4709,10 @@
     "compositor": "Pixinguinha",
     "genero": "Valsa",
     "tom": "F",
-    "bpm": 96
+    "bpm": 96,
+    "tags": [
+      "Opus 5.6 Dino"
+    ]
   },
   {
     "slug": "rosinha",
@@ -3868,7 +4720,8 @@
     "compositor": "Abdon Milanez",
     "genero": "Choro",
     "tags": [
-      "JP2L"
+      "JP2L",
+      "Opus 5.6 Dino"
     ],
     "tom": "G",
     "bpm": 84
@@ -3881,7 +4734,8 @@
     "tom": "Am",
     "bpm": 132,
     "tags": [
-      "SongBook Jacob"
+      "SongBook Jacob",
+      "Opus 5.6 Dino"
     ]
   },
   {
@@ -3890,7 +4744,10 @@
     "compositor": "Antonio Gismonti",
     "genero": "Valsa",
     "tom": "Cm",
-    "bpm": 160
+    "bpm": 160,
+    "tags": [
+      "Opus 5.6 Dino"
+    ]
   },
   {
     "slug": "sai-da-frente",
@@ -3898,7 +4755,10 @@
     "compositor": "Abel Ferreira",
     "genero": "Choro",
     "tom": "Dm",
-    "bpm": 92
+    "bpm": 92,
+    "tags": [
+      "Opus 5.6 Dino"
+    ]
   },
   {
     "slug": "sai-do-caminho",
@@ -3908,7 +4768,8 @@
     "tom": "F",
     "bpm": 144,
     "tags": [
-      "SongBook Jacob"
+      "SongBook Jacob",
+      "Opus 5.6 Dino"
     ]
   },
   {
@@ -3919,7 +4780,8 @@
     "tom": "G",
     "bpm": 116,
     "tags": [
-      "SongBook Jacob"
+      "SongBook Jacob",
+      "Opus 5.6 Dino"
     ]
   },
   {
@@ -3930,7 +4792,8 @@
     "tom": "F",
     "bpm": 88,
     "tags": [
-      "SongBook Jacob"
+      "SongBook Jacob",
+      "Opus 5.6 Dino"
     ]
   },
   {
@@ -3941,7 +4804,8 @@
     "tom": "Dm",
     "bpm": 98,
     "tags": [
-      "SongBook Jacob"
+      "SongBook Jacob",
+      "Opus 5.6 Dino"
     ]
   },
   {
@@ -3950,7 +4814,10 @@
     "compositor": "Cesar Camargo Mariano",
     "genero": "Choro",
     "tom": "C",
-    "bpm": 96
+    "bpm": 96,
+    "tags": [
+      "Opus 5.6 Dino"
+    ]
   },
   {
     "slug": "samba-de-morro",
@@ -3958,7 +4825,10 @@
     "compositor": "Altamiro Carrilho",
     "genero": "Choro",
     "tom": "C",
-    "bpm": 92
+    "bpm": 92,
+    "tags": [
+      "Opus 5.6 Dino"
+    ]
   },
   {
     "slug": "santa-morena",
@@ -3968,7 +4838,8 @@
     "tom": "Dm",
     "bpm": 240,
     "tags": [
-      "SongBook Jacob"
+      "SongBook Jacob",
+      "Opus 5.6 Dino"
     ]
   },
   {
@@ -3977,7 +4848,10 @@
     "compositor": "Anacleto de Medeiros",
     "genero": "Schottisch",
     "tom": "G",
-    "bpm": 132
+    "bpm": 132,
+    "tags": [
+      "Opus 5.6 Dino"
+    ]
   },
   {
     "slug": "sao-joao-debaixo-d-agua",
@@ -3985,7 +4859,8 @@
     "compositor": "Irineu de Almeida",
     "genero": "Choro",
     "tags": [
-      "JP2L"
+      "JP2L",
+      "Opus 5.6 Dino"
     ],
     "tom": "Bb",
     "bpm": 84
@@ -3998,7 +4873,8 @@
     "tom": "Dm",
     "bpm": 144,
     "tags": [
-      "SongBook Jacob"
+      "SongBook Jacob",
+      "Opus 5.6 Dino"
     ]
   },
   {
@@ -4009,7 +4885,8 @@
     "tom": "G",
     "bpm": 116,
     "tags": [
-      "SongBook Jacob"
+      "SongBook Jacob",
+      "Opus 5.6 Dino"
     ]
   },
   {
@@ -4020,7 +4897,8 @@
     "tom": "G",
     "bpm": 122,
     "tags": [
-      "SongBook Jacob"
+      "SongBook Jacob",
+      "Opus 5.6 Dino"
     ]
   },
   {
@@ -4029,7 +4907,10 @@
     "compositor": "Paulinho da Viola",
     "genero": "Choro",
     "tom": "Am",
-    "bpm": 88
+    "bpm": 88,
+    "tags": [
+      "Opus 5.6 Dino"
+    ]
   },
   {
     "slug": "saudade",
@@ -4039,7 +4920,8 @@
     "tom": "Dm",
     "bpm": 68,
     "tags": [
-      "SongBook Jacob"
+      "SongBook Jacob",
+      "Opus 5.6 Dino"
     ]
   },
   {
@@ -4048,7 +4930,8 @@
     "compositor": "Viriato Figueira da Silva",
     "genero": "Choro",
     "tags": [
-      "JP2L"
+      "JP2L",
+      "Opus 5.6 Dino"
     ],
     "tom": "C",
     "bpm": 84
@@ -4059,7 +4942,8 @@
     "compositor": "Anacleto de Medeiros",
     "genero": "Choro",
     "tags": [
-      "JP2L"
+      "JP2L",
+      "Opus 5.6 Dino"
     ],
     "tom": "D",
     "bpm": 84
@@ -4072,7 +4956,8 @@
     "tom": "C",
     "bpm": 76,
     "tags": [
-      "Mestres do Bandolim"
+      "Mestres do Bandolim",
+      "Opus 5.6 Dino"
     ]
   },
   {
@@ -4081,7 +4966,8 @@
     "compositor": "Capitão Rangel",
     "genero": "Choro",
     "tags": [
-      "JP2L"
+      "JP2L",
+      "Opus 5.6 Dino"
     ],
     "tom": "Am",
     "bpm": 84
@@ -4092,7 +4978,8 @@
     "compositor": "Galdino Barreto",
     "genero": "Choro",
     "tags": [
-      "JP2L"
+      "JP2L",
+      "Opus 5.6 Dino"
     ],
     "tom": "G",
     "bpm": 84
@@ -4103,7 +4990,10 @@
     "compositor": "Ratinho",
     "genero": "Choro",
     "tom": "Dm",
-    "bpm": 72
+    "bpm": 72,
+    "tags": [
+      "Opus 5.6 Dino"
+    ]
   },
   {
     "slug": "se-alguem-sofreu",
@@ -4113,7 +5003,8 @@
     "tom": "Eb",
     "bpm": 120,
     "tags": [
-      "SongBook Jacob"
+      "SongBook Jacob",
+      "Opus 5.6 Dino"
     ]
   },
   {
@@ -4122,7 +5013,10 @@
     "compositor": "Dilermando Reis",
     "genero": "Valsa",
     "tom": "Em",
-    "bpm": 88
+    "bpm": 88,
+    "tags": [
+      "Opus 5.6 Dino"
+    ]
   },
   {
     "slug": "se-eu-pudesse",
@@ -4130,7 +5024,10 @@
     "compositor": "Anchieta Menezes",
     "genero": "Choro",
     "tom": "Dm",
-    "bpm": 60
+    "bpm": 60,
+    "tags": [
+      "Opus 5.6 Dino"
+    ]
   },
   {
     "slug": "sedutor",
@@ -4138,7 +5035,10 @@
     "compositor": "Pixinguinha e Benedito Lacerda",
     "genero": "Choro",
     "tom": "Dm",
-    "bpm": 68
+    "bpm": 68,
+    "tags": [
+      "Opus 5.6 Dino"
+    ]
   },
   {
     "slug": "segura-a-palheta",
@@ -4146,7 +5046,8 @@
     "compositor": "Mário Álvares",
     "genero": "Choro",
     "tags": [
-      "JP2L"
+      "JP2L",
+      "Opus 5.6 Dino"
     ],
     "tom": "C",
     "bpm": 84
@@ -4160,6 +5061,9 @@
     "bpm": 96,
     "antigos": [
       "segura-ele-2"
+    ],
+    "tags": [
+      "Opus 5.6 Dino"
     ]
   },
   {
@@ -4168,7 +5072,10 @@
     "compositor": "K-Ximbinho",
     "genero": "Choro",
     "tom": "F",
-    "bpm": 92
+    "bpm": 92,
+    "tags": [
+      "Opus 5.6 Dino"
+    ]
   },
   {
     "slug": "sempre-teu",
@@ -4178,7 +5085,8 @@
     "tom": "Dm",
     "bpm": 64,
     "tags": [
-      "SongBook Jacob"
+      "SongBook Jacob",
+      "Opus 5.6 Dino"
     ]
   },
   {
@@ -4187,7 +5095,10 @@
     "compositor": "Pixinguinha",
     "genero": "Valsa",
     "tom": "Gm",
-    "bpm": 96
+    "bpm": 96,
+    "tags": [
+      "Opus 5.6 Dino"
+    ]
   },
   {
     "slug": "separacao",
@@ -4195,7 +5106,10 @@
     "compositor": "Anchieta Menezes e Raphael Almeida",
     "genero": "Choro",
     "tom": "Am",
-    "bpm": 69
+    "bpm": 69,
+    "tags": [
+      "Opus 5.6 Dino"
+    ]
   },
   {
     "slug": "sera-que-e-isso",
@@ -4203,7 +5117,10 @@
     "compositor": "Copinha",
     "genero": "Choro",
     "tom": "Gm",
-    "bpm": 72
+    "bpm": 72,
+    "tags": [
+      "Opus 5.6 Dino"
+    ]
   },
   {
     "slug": "serenata-no-joa",
@@ -4211,7 +5128,10 @@
     "compositor": "Radamés Gnattali",
     "genero": "Choro",
     "tom": "Dm",
-    "bpm": 66
+    "bpm": 66,
+    "tags": [
+      "Opus 5.6 Dino"
+    ]
   },
   {
     "slug": "sereno",
@@ -4221,7 +5141,8 @@
     "tom": "Am",
     "bpm": 48,
     "tags": [
-      "SongBook Jacob"
+      "SongBook Jacob",
+      "Opus 5.6 Dino"
     ]
   },
   {
@@ -4230,7 +5151,10 @@
     "compositor": "Benedito Lacerda e Oduvaldo Lacerda",
     "genero": "Choro",
     "tom": "Dm",
-    "bpm": 76
+    "bpm": 76,
+    "tags": [
+      "Opus 5.6 Dino"
+    ]
   },
   {
     "slug": "serpentina",
@@ -4238,7 +5162,10 @@
     "compositor": "Nelson Alves",
     "genero": "Choro",
     "tom": "F",
-    "bpm": 120
+    "bpm": 120,
+    "tags": [
+      "Opus 5.6 Dino"
+    ]
   },
   {
     "slug": "sete-de-agosto-de-1910",
@@ -4246,7 +5173,8 @@
     "compositor": "Pedro Galdino",
     "genero": "Choro",
     "tags": [
-      "JP2L"
+      "JP2L",
+      "Opus 5.6 Dino"
     ],
     "tom": "G",
     "bpm": 84
@@ -4257,7 +5185,8 @@
     "compositor": "Irineu de Almeida",
     "genero": "Choro",
     "tags": [
-      "JP2L"
+      "JP2L",
+      "Opus 5.6 Dino"
     ],
     "tom": "Bb",
     "bpm": 84
@@ -4268,7 +5197,10 @@
     "compositor": "Pixinguinha e Benedito Lacerda",
     "genero": "Choro",
     "tom": "C",
-    "bpm": 120
+    "bpm": 120,
+    "tags": [
+      "Opus 5.6 Dino"
+    ]
   },
   {
     "slug": "simplicidade",
@@ -4278,7 +5210,8 @@
     "tom": "D",
     "bpm": 72,
     "tags": [
-      "SongBook Jacob"
+      "SongBook Jacob",
+      "Opus 5.6 Dino"
     ]
   },
   {
@@ -4287,7 +5220,8 @@
     "compositor": "Irineu de Almeida",
     "genero": "Choro",
     "tags": [
-      "JP2L"
+      "JP2L",
+      "Opus 5.6 Dino"
     ],
     "tom": "G",
     "bpm": 84
@@ -4301,6 +5235,9 @@
     "bpm": 88,
     "antigos": [
       "so-para-moer-2"
+    ],
+    "tags": [
+      "Opus 5.6 Dino"
     ]
   },
   {
@@ -4312,6 +5249,9 @@
     "bpm": 88,
     "antigos": [
       "sofres-porque-queres-2"
+    ],
+    "tags": [
+      "Opus 5.6 Dino"
     ]
   },
   {
@@ -4320,7 +5260,10 @@
     "compositor": "Candinho",
     "genero": "Choro",
     "tom": "C",
-    "bpm": 84
+    "bpm": 84,
+    "tags": [
+      "Opus 5.6 Dino"
+    ]
   },
   {
     "slug": "sonhando",
@@ -4328,7 +5271,10 @@
     "compositor": "K-Ximbinho",
     "genero": "Choro",
     "tom": "Gm",
-    "bpm": 72
+    "bpm": 72,
+    "tags": [
+      "Opus 5.6 Dino"
+    ]
   },
   {
     "slug": "sonoroso",
@@ -4336,7 +5282,10 @@
     "compositor": "K-Ximbinho e Del Loro",
     "genero": "Choro",
     "tom": "Dm",
-    "bpm": 88
+    "bpm": 88,
+    "tags": [
+      "Opus 5.6 Dino"
+    ]
   },
   {
     "slug": "sons-de-carrilhoes",
@@ -4344,7 +5293,10 @@
     "compositor": "João Pernambuco",
     "genero": "Choro",
     "tom": "G",
-    "bpm": 88
+    "bpm": 88,
+    "tags": [
+      "Opus 5.6 Dino"
+    ]
   },
   {
     "slug": "sorriso-de-cristal",
@@ -4352,7 +5304,10 @@
     "compositor": "Erika Rego",
     "genero": "Choro",
     "tom": "F",
-    "bpm": 84
+    "bpm": 84,
+    "tags": [
+      "Opus 5.6 Dino"
+    ]
   },
   {
     "slug": "sou-mimosa",
@@ -4360,7 +5315,8 @@
     "compositor": "Anacleto de Medeiros",
     "genero": "Choro",
     "tags": [
-      "JP2L"
+      "JP2L",
+      "Opus 5.6 Dino"
     ],
     "tom": "Dm",
     "bpm": 84
@@ -4371,7 +5327,10 @@
     "compositor": "Aristides Borges",
     "genero": "Valsa",
     "tom": "G",
-    "bpm": 176
+    "bpm": 176,
+    "tags": [
+      "Opus 5.6 Dino"
+    ]
   },
   {
     "slug": "tatibitate",
@@ -4381,7 +5340,8 @@
     "tom": "Am",
     "bpm": 126,
     "tags": [
-      "SongBook Jacob"
+      "SongBook Jacob",
+      "Opus 5.6 Dino"
     ]
   },
   {
@@ -4390,7 +5350,8 @@
     "compositor": "Eduardo Souto",
     "genero": "Choro",
     "tags": [
-      "JP2L"
+      "JP2L",
+      "Opus 5.6 Dino"
     ],
     "tom": "C",
     "bpm": 84
@@ -4401,7 +5362,10 @@
     "compositor": "Dilermando Reis",
     "genero": "Choro",
     "tom": "Am",
-    "bpm": 88
+    "bpm": 88,
+    "tags": [
+      "Opus 5.6 Dino"
+    ]
   },
   {
     "slug": "tenebroso",
@@ -4409,7 +5373,10 @@
     "compositor": "Ernesto Nazareth",
     "genero": "Tango brasileiro",
     "tom": "F",
-    "bpm": 80
+    "bpm": 80,
+    "tags": [
+      "Opus 5.6 Dino"
+    ]
   },
   {
     "slug": "tentacao-carramona",
@@ -4417,7 +5384,8 @@
     "compositor": "Carramona",
     "genero": "Choro",
     "tags": [
-      "JP2L"
+      "JP2L",
+      "Opus 5.6 Dino"
     ],
     "tom": "F",
     "bpm": 84
@@ -4428,7 +5396,10 @@
     "compositor": "Anacleto de Medeiros e Catulo da Paixão Cearense",
     "genero": "Valsa",
     "tom": "D",
-    "bpm": 132
+    "bpm": 132,
+    "tags": [
+      "Opus 5.6 Dino"
+    ]
   },
   {
     "slug": "ternura",
@@ -4436,7 +5407,10 @@
     "compositor": "K-Ximbinho",
     "genero": "Choro",
     "tom": "Cm",
-    "bpm": 60
+    "bpm": 60,
+    "tags": [
+      "Opus 5.6 Dino"
+    ]
   },
   {
     "slug": "ternura-jacob",
@@ -4446,7 +5420,8 @@
     "tom": "Dm",
     "bpm": 60,
     "tags": [
-      "SongBook Jacob"
+      "SongBook Jacob",
+      "Opus 5.6 Dino"
     ]
   },
   {
@@ -4455,7 +5430,10 @@
     "compositor": "Mario Alves",
     "genero": "Choro",
     "tom": "G",
-    "bpm": 72
+    "bpm": 72,
+    "tags": [
+      "Opus 5.6 Dino"
+    ]
   },
   {
     "slug": "tico-tico-no-fuba",
@@ -4463,7 +5441,10 @@
     "compositor": "Zequinha de Abreu",
     "genero": "Choro",
     "tom": "Am",
-    "bpm": 90
+    "bpm": 90,
+    "tags": [
+      "Opus 5.6 Dino"
+    ]
   },
   {
     "slug": "tira-poeira",
@@ -4471,7 +5452,10 @@
     "compositor": "Jacob do Bandolim",
     "genero": "Choro",
     "tom": "Dm",
-    "bpm": 120
+    "bpm": 120,
+    "tags": [
+      "Opus 5.6 Dino"
+    ]
   },
   {
     "slug": "tirando-da-gaveta",
@@ -4481,7 +5465,8 @@
     "tom": "Gm",
     "bpm": 80,
     "tags": [
-      "Mestres do Bandolim"
+      "Mestres do Bandolim",
+      "Opus 5.6 Dino"
     ]
   },
   {
@@ -4492,7 +5477,8 @@
     "tom": "G",
     "bpm": 128,
     "tags": [
-      "SongBook Jacob"
+      "SongBook Jacob",
+      "Opus 5.6 Dino"
     ]
   },
   {
@@ -4503,7 +5489,8 @@
     "tom": "C",
     "bpm": 96,
     "tags": [
-      "SongBook Jacob"
+      "SongBook Jacob",
+      "Opus 5.6 Dino"
     ]
   },
   {
@@ -4512,7 +5499,10 @@
     "compositor": "Anacleto de Medeiros e Guimarães Martins",
     "genero": "Choro",
     "tom": "Dm",
-    "bpm": 76
+    "bpm": 76,
+    "tags": [
+      "Opus 5.6 Dino"
+    ]
   },
   {
     "slug": "tristezas-de-um-violao",
@@ -4520,7 +5510,10 @@
     "compositor": "Garoto",
     "genero": "Choro",
     "tom": "Am",
-    "bpm": 72
+    "bpm": 72,
+    "tags": [
+      "Opus 5.6 Dino"
+    ]
   },
   {
     "slug": "triunfando",
@@ -4528,7 +5521,10 @@
     "compositor": "Marco César e João Lyra",
     "genero": "Choro",
     "tom": "G",
-    "bpm": 80
+    "bpm": 80,
+    "tags": [
+      "Opus 5.6 Dino"
+    ]
   },
   {
     "slug": "tua-imagem",
@@ -4536,7 +5532,10 @@
     "compositor": "Canhoto da Paraíba",
     "genero": "Choro",
     "tom": "Am",
-    "bpm": 152
+    "bpm": 152,
+    "tags": [
+      "Opus 5.6 Dino"
+    ]
   },
   {
     "slug": "tude",
@@ -4544,7 +5543,8 @@
     "compositor": "Irineu de Almeida",
     "genero": "Choro",
     "tags": [
-      "JP2L"
+      "JP2L",
+      "Opus 5.6 Dino"
     ],
     "tom": "G",
     "bpm": 84
@@ -4555,7 +5555,10 @@
     "compositor": "Bonfiglio de Oliveira",
     "genero": "Choro",
     "tom": "D",
-    "bpm": 92
+    "bpm": 92,
+    "tags": [
+      "Opus 5.6 Dino"
+    ]
   },
   {
     "slug": "tupinamba",
@@ -4563,7 +5566,10 @@
     "compositor": "Ernesto Nazareth",
     "genero": "Tango brasileiro",
     "tom": "C",
-    "bpm": 84
+    "bpm": 84,
+    "tags": [
+      "Opus 5.6 Dino"
+    ]
   },
   {
     "slug": "turbilhao-de-beijos",
@@ -4571,7 +5577,10 @@
     "compositor": "Ernesto Nazareth",
     "genero": "Valsa",
     "tom": "F",
-    "bpm": 104
+    "bpm": 104,
+    "tags": [
+      "Opus 5.6 Dino"
+    ]
   },
   {
     "slug": "um-a-zero",
@@ -4579,7 +5588,10 @@
     "compositor": "Pixinguinha e Benedito Lacerda",
     "genero": "Choro",
     "tom": "C",
-    "bpm": 112
+    "bpm": 112,
+    "tags": [
+      "Opus 5.6 Dino"
+    ]
   },
   {
     "slug": "um-bandolim-na-escola",
@@ -4589,7 +5601,8 @@
     "tom": "G",
     "bpm": 126,
     "tags": [
-      "SongBook Jacob"
+      "SongBook Jacob",
+      "Opus 5.6 Dino"
     ]
   },
   {
@@ -4598,7 +5611,10 @@
     "compositor": "El Gaúcho e Yvonne Rebello",
     "genero": "Choro",
     "tom": "C",
-    "bpm": 88
+    "bpm": 88,
+    "tags": [
+      "Opus 5.6 Dino"
+    ]
   },
   {
     "slug": "um-chorinho-em-aldeia",
@@ -4609,6 +5625,9 @@
     "bpm": 88,
     "antigos": [
       "um-chorinho-em-aldeia-2"
+    ],
+    "tags": [
+      "Opus 5.6 Dino"
     ]
   },
   {
@@ -4617,7 +5636,10 @@
     "compositor": "Paulinho da Viola",
     "genero": "Choro",
     "tom": "G",
-    "bpm": 60
+    "bpm": 60,
+    "tags": [
+      "Opus 5.6 Dino"
+    ]
   },
   {
     "slug": "um-sorriso-para-o-sorriso",
@@ -4627,7 +5649,8 @@
     "tom": "C",
     "bpm": 84,
     "tags": [
-      "Mestres do Bandolim"
+      "Mestres do Bandolim",
+      "Opus 5.6 Dino"
     ]
   },
   {
@@ -4639,6 +5662,9 @@
     "bpm": 92,
     "antigos": [
       "urubata"
+    ],
+    "tags": [
+      "Opus 5.6 Dino"
     ]
   },
   {
@@ -4647,7 +5673,10 @@
     "compositor": "Louro e João de Barro",
     "genero": "Samba",
     "tom": "F",
-    "bpm": 132
+    "bpm": 132,
+    "tags": [
+      "Opus 5.6 Dino"
+    ]
   },
   {
     "slug": "vale-tudo",
@@ -4657,7 +5686,8 @@
     "tom": "A",
     "bpm": 112,
     "tags": [
-      "SongBook Jacob"
+      "SongBook Jacob",
+      "Opus 5.6 Dino"
     ]
   },
   {
@@ -4668,7 +5698,8 @@
     "tom": "C",
     "bpm": 100,
     "tags": [
-      "SongBook Jacob"
+      "SongBook Jacob",
+      "Opus 5.6 Dino"
     ]
   },
   {
@@ -4677,7 +5708,10 @@
     "compositor": "Mário Sève",
     "genero": "Valsa",
     "tom": "G",
-    "bpm": 130
+    "bpm": 130,
+    "tags": [
+      "Opus 5.6 Dino"
+    ]
   },
   {
     "slug": "valsa-dos-anjos",
@@ -4685,7 +5719,10 @@
     "compositor": "Antonio Adolfo e Paulinho Tapajós",
     "genero": "Valsa",
     "tom": "G",
-    "bpm": 126
+    "bpm": 126,
+    "tags": [
+      "Opus 5.6 Dino"
+    ]
   },
   {
     "slug": "valsa-sem-nome",
@@ -4693,7 +5730,10 @@
     "compositor": "Baden Powell e Vinicius de Moraes",
     "genero": "Valsa",
     "tom": "Am",
-    "bpm": 72
+    "bpm": 72,
+    "tags": [
+      "Opus 5.6 Dino"
+    ]
   },
   {
     "slug": "vascaino",
@@ -4703,7 +5743,8 @@
     "tom": "A",
     "bpm": 84,
     "tags": [
-      "SongBook Jacob"
+      "SongBook Jacob",
+      "Opus 5.6 Dino"
     ]
   },
   {
@@ -4712,7 +5753,10 @@
     "compositor": "Waldyr Azevedo",
     "genero": "Choro",
     "tom": "G",
-    "bpm": 88
+    "bpm": 88,
+    "tags": [
+      "Opus 5.6 Dino"
+    ]
   },
   {
     "slug": "velhos-amigos",
@@ -4722,7 +5766,8 @@
     "tom": "F",
     "bpm": 54,
     "tags": [
-      "SongBook Jacob"
+      "SongBook Jacob",
+      "Opus 5.6 Dino"
     ]
   },
   {
@@ -4731,7 +5776,10 @@
     "compositor": "Luciana Rabello",
     "genero": "Choro",
     "tom": "F",
-    "bpm": 66
+    "bpm": 66,
+    "tags": [
+      "Opus 5.6 Dino"
+    ]
   },
   {
     "slug": "velhos-gaiteiros",
@@ -4739,7 +5787,8 @@
     "compositor": "Juca Storoni",
     "genero": "Choro",
     "tags": [
-      "JP2L"
+      "JP2L",
+      "Opus 5.6 Dino"
     ],
     "tom": "G",
     "bpm": 84
@@ -4752,7 +5801,8 @@
     "tom": "Am",
     "bpm": 100,
     "tags": [
-      "SongBook Jacob"
+      "SongBook Jacob",
+      "Opus 5.6 Dino"
     ]
   },
   {
@@ -4761,7 +5811,8 @@
     "compositor": "Pedro Galdino",
     "genero": "Choro",
     "tags": [
-      "JP2L"
+      "JP2L",
+      "Opus 5.6 Dino"
     ],
     "tom": "C",
     "bpm": 84
@@ -4786,7 +5837,8 @@
     "tom": "G",
     "bpm": 200,
     "tags": [
-      "SongBook Jacob"
+      "SongBook Jacob",
+      "Opus 5.6 Dino"
     ]
   },
   {
@@ -4797,7 +5849,8 @@
     "tom": "Gm",
     "bpm": 160,
     "tags": [
-      "SongBook Jacob"
+      "SongBook Jacob",
+      "Opus 5.6 Dino"
     ]
   },
   {
@@ -4806,7 +5859,8 @@
     "compositor": "Joaquim A. Callado",
     "genero": "Choro",
     "tags": [
-      "JP2L"
+      "JP2L",
+      "Opus 5.6 Dino"
     ],
     "tom": "C",
     "bpm": 84
@@ -4817,7 +5871,8 @@
     "compositor": "Joaquim A. Callado",
     "genero": "Choro",
     "tags": [
-      "JP2L"
+      "JP2L",
+      "Opus 5.6 Dino"
     ],
     "tom": "C",
     "bpm": 84
@@ -4828,7 +5883,10 @@
     "compositor": "Canhoto da Paraíba",
     "genero": "Choro",
     "tom": "F",
-    "bpm": 92
+    "bpm": 92,
+    "tags": [
+      "Opus 5.6 Dino"
+    ]
   },
   {
     "slug": "voltando-aos-poucos",
@@ -4836,7 +5894,10 @@
     "compositor": "Raphael Almeida",
     "genero": "Choro",
     "tom": "Em",
-    "bpm": 67
+    "bpm": 67,
+    "tags": [
+      "Opus 5.6 Dino"
+    ]
   },
   {
     "slug": "voltei-ao-meu-lugar",
@@ -4844,7 +5905,10 @@
     "compositor": "Carioca",
     "genero": "Choro",
     "tom": "F",
-    "bpm": 80
+    "bpm": 80,
+    "tags": [
+      "Opus 5.6 Dino"
+    ]
   },
   {
     "slug": "vou-vivendo",
@@ -4863,6 +5927,9 @@
     "compositor": "Patápio Silva",
     "genero": "Polca",
     "tom": "D",
-    "bpm": 96
+    "bpm": 96,
+    "tags": [
+      "Opus 5.6 Dino"
+    ]
   }
 ]

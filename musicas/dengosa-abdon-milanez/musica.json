@@ -5,12 +5,27 @@
   "fonte": "Partitura de JP2L (Jean Pascal Leriche-Lafaurie), Doce de Choro: http://docedechoroa.e-monsite.com/medias/files/dengosa.jpg",
   "versao": "JP2L",
   "tags": [
-    "JP2L"
+    "JP2L",
+    "Opus 5.6 Dino"
   ],
   "tom": "C",
   "bpm": 84,
   "notas": [
     "**Andamento:** a partitura não traz; este é uma sugestão.",
     "**Forma:** a parte B abre com sinal de repetição, mas a partitura não o fecha nem escreve a volta ao sinal; aqui ela toca uma vez e volta ao A com a coda."
+  ],
+  "variacoes": [
+    {
+      "id": "opus-5-6-dino",
+      "nome": "Opus 5.6 Dino",
+      "pautas": [
+        "baixo"
+      ],
+      "fonte": "Baixaria criada pelo Claude (Opus 5.6), com o vocabulário de Dino 7 Cordas, na dissertação de Remo Pellegrini, e de “Sete cordas, técnica e estilo”, de Rogério Caetano e Marco Pereira",
+      "notas": [
+        "**Sugestão, não transcrição:** composta por programa, sem revisão de ouvido.",
+        "**Ideia:** espelho: quando a melodia sobe, o baixo tende a descer, e vice-versa. Em segundo plano, pentatônica com nota blues, nos compassos 3, 7, 15, 18 e 19."
+      ]
+    }
   ]
 }

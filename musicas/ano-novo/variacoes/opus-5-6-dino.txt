@@ -1,0 +1,73 @@
+# Variação do 7 cordas: "Opus 5.6 Dino", baixaria criada pelo Claude (Opus 5.6), não é transcrição. Só a pauta do baixo; o formato está explicado em js/gravura.js
+# Composta por um programa que o Claude escreveu: junta frases das baixarias que ele fez à mão (naquele-tempo, espelho e outras nove) e células dos métodos
+# (Dino 7 Cordas, na dissertação de Remo Pellegrini; "Sete cordas, técnica e estilo", de Rogério Caetano e Marco Pereira). Sem revisão de ouvido.
+# Ideia: espelho: quando a melodia sobe, o baixo tende a descer, e vice-versa. Em segundo plano, imitação: o baixo devolve, no original e invertido, um motivo da própria melodia (compasso 8 e 11), nos compassos 1, 3–7, 10, 12 e outros.
+
+1 | | Bb2e. G2s F2s G2s A2s Bb2s |
+2 | | Ab2e. C3s F2e. C3s |
+3 | | Bb2s A2s Bb2e C3s Bb2s A2s G2s |
+4 | | D2s E2s F2s G2s F2s G2s B2e |
+5 | | C3e. A2s G2s A2s Bb2s C3s |
+6 | | A2e C3s Bb2s C3s D3s Eb3s F3s |
+7 | | Bb2s F3s G3e F3s Eb3s D3s C3s |
+8 | | D3e. Eb3s D3e F3e |
+9 | | Eb3e D3e Eb3s D3s C3s Ab2s |
+10 | | Bb2e Db3s F3s E3s D3s C#3s B2s |
+11 | | C3e. B2s C3e. Bb2s |
+12 | | A2s C3s Eb3s G3s A3s G3s F#3s E3s |
+13 | | D3e E3e B2s A2s B2s D3s |
+14 | | E3e. G3s F#3s E3s D3s C3s |
+15 | | D3e. C3s D3e. A2s |
+16 | | B2s C3s B2s Bb2s B2s D3s G3s F3s |
+17 | | Eb3e G2e C3e. G2s |
+18 | | A2s Bb2s A2s Ab2s G2s A2s Bb2s C3s |
+19 | | Bb2e. F2s D2s F2s G2e |
+20 | | rs F2s G2s Ab2s Bb2e D3e |
+21 | | Eb3e. G3s G2s Bb2s D3e |
+22 | | C3e. Eb3s Ab2e. Eb3s |
+23 | | Bb2e A2e rs Bb2s A2s Ab2s |
+24 | | rs G2s A2s Bb2s C3e. A2s |
+25 | | Bb2s C3s D3s Eb3s D3s Bb2s D3e |
+26 | | Eb3s C3s A2s Eb3s F#3s D3s A2e |
+27 | | G2e D3e D#3e F#3e |
+28 | | rs E3s B2s G#2s A2e C3e |
+29 | | B2e. Bb2s Ab2s D3e Bb2s |
+30 | | A2e E3e F3s D3s C3s B2s |
+31 | | A2e E3e F#3e D3s C3s |
+32 | | B2s D3s G3s E3s D3e G3e |
+33 | | F#3e C3e rs B2s D#3s F#3s |
+34 | | F3e. G3s G#3q |
+35 | | A3e G3e F#3e. C3s |
+36 | | B2e. F#3s E3e D3e |
+37 | | C3e. E3s A2e F#3e |
+38 | | G3s D3s B2s D3s E3s D3s B2s G2s |
+39 | | A2e E3e C3e. D3s |
+40 | | G2e G3e G#3s F#3s E3s B2s |
+41 | | C#3e G3e F#3e D3s A2s |
+42 | | B2s A#2s B2s D3s E3e E2e |
+43 | | C#2s E2s G2e F#2e. A2s |
+44 | | G2s D3s G3s D3s C3s E3s G3s C3s |
+45 | | Bb2s D3s G3e Gb3s E3s Gb3e |
+46 | | F3s D3s E3s C3s D3s Bb2s C3s A2s |
+47 | | rs D3s C3s Bb2s D3s C3s D3s E3s |
+48 | | F3e Bb2e Ab2e. G2s |
+49 | | Eb2s G2s Eb2s F2s Eb2e D3e |
+50 | | Eb3s Db3s Bb2s A2s G2s3 A2s3 Db3s3 Eb3s3 Db3s3 A2s3 |
+51 | | rs Ab2s C3s Eb3s F3e. Eb3s |
+52 | | Db3s F3s Db3s D3s Eb3s Db3s B2s Bb2s |
+53 | | C3e G3s C3s B2e. G2s |
+54 | | E2e Gb2e Db2e Gb2e |
+55 | | F2s C3s F2s D3s E3e C3e |
+56 | | B2s D3s B2s C3s B2s Bb2s B2s D3s |
+57 | | C#3e E3s D3s C#3e. D3s |
+58 | | C#3s Eb3s D3s E3s Eb3s C#3s A2s G2s |
+59 | | F#2e A2s G2s A2e F#2e |
+60 | | G2s D3s B2s G2s D3s B2s G2s D3s |
+61 | | C3e. G2s A2e C3e |
+62 | | Bb2e D3e C3e. G3s |
+63 | | F3e C3e B2e E3e |
+64 | | F3s E3s D3s Bb2s A2s G2s F2s E2s |
+65 | | C3s Bb2s Ab2s G2s A2e. B2s |
+66 | | Bb2s D3s F3s D3s C3s D3s Eb3s F3s |
+67 | | Eb3e. D3s rs Eb3s D3s C#3s |
+68 | | Bb2e F2e Bb2q |

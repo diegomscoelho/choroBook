@@ -6,7 +6,22 @@
   "tom": "Dm",
   "bpm": 100,
   "tags": [
-    "SongBook Jacob"
+    "SongBook Jacob",
+    "Opus 5.6 Dino"
   ],
-  "notas": "A 1ª e a 3ª partes são de 19/4/65, na praia, com César e Quaresma; a 2ª é de 7/5/65, em casa. Pronto em 9/5/65."
+  "notas": "A 1ª e a 3ª partes são de 19/4/65, na praia, com César e Quaresma; a 2ª é de 7/5/65, em casa. Pronto em 9/5/65.",
+  "variacoes": [
+    {
+      "id": "opus-5-6-dino",
+      "nome": "Opus 5.6 Dino",
+      "pautas": [
+        "baixo"
+      ],
+      "fonte": "Baixaria criada pelo Claude (Opus 5.6), com o vocabulário de Dino 7 Cordas, na dissertação de Remo Pellegrini, e de “Sete cordas, técnica e estilo”, de Rogério Caetano e Marco Pereira",
+      "notas": [
+        "**Sugestão, não transcrição:** composta por programa, sem revisão de ouvido.",
+        "**Ideia:** linha por graus conjuntos nas cabeças de compasso. Em segundo plano, bordaduras: a nota, a vizinha e a nota de novo, embaixo das notas longas, nos compassos 3 e 4, 7 e 8, 11–13, 15–19 e outros."
+      ]
+    }
+  ]
 }

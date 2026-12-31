@@ -25,6 +25,21 @@
         "**Andamento:** o livro traz também uma versão lenta: ♩ = 95.",
         "**Tom:** no livro está em Dó maior; aqui foi passado para Ré maior, o tom da versão base."
       ]
+    },
+    {
+      "id": "opus-5-6-dino",
+      "nome": "Opus 5.6 Dino",
+      "pautas": [
+        "baixo"
+      ],
+      "fonte": "Baixaria criada pelo Claude (Opus 5.6), com o vocabulário de Dino 7 Cordas, na dissertação de Remo Pellegrini, e de “Sete cordas, técnica e estilo”, de Rogério Caetano e Marco Pereira",
+      "notas": [
+        "**Sugestão, não transcrição:** composta por programa, sem revisão de ouvido.",
+        "**Ideia:** três contra dois: grupos de três notas atravessando os tempos, nos compassos 2–5, 8–11, 36 e 37, 40 e 41 e outros. Em segundo plano, arpejos largos, que abrem o acorde do grave ao médio, nos compassos 12, 14, 16, 25 e 26 e outros."
+      ]
     }
+  ],
+  "tags": [
+    "Opus 5.6 Dino"
   ]
 }

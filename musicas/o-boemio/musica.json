@@ -4,5 +4,22 @@
   "genero": "Tango brasileiro",
   "fonte": "Songbook Choro, vol. 2, p. 152–153",
   "tom": "D",
-  "bpm": 92
+  "bpm": 92,
+  "tags": [
+    "Opus 5.6 Dino"
+  ],
+  "variacoes": [
+    {
+      "id": "opus-5-6-dino",
+      "nome": "Opus 5.6 Dino",
+      "pautas": [
+        "baixo"
+      ],
+      "fonte": "Baixaria criada pelo Claude (Opus 5.6), com o vocabulário de Dino 7 Cordas, na dissertação de Remo Pellegrini, e de “Sete cordas, técnica e estilo”, de Rogério Caetano e Marco Pereira",
+      "notas": [
+        "**Sugestão, não transcrição:** composta por programa, sem revisão de ouvido.",
+        "**Ideia:** arpejos largos, que abrem o acorde do grave ao médio, nos compassos 1–4, 6, 8–10, 13 e 14 e outros. Em segundo plano, imitação: o baixo devolve, no original e invertido, um motivo da própria melodia (compasso 20), nos compassos 1–6, 12, 20, 25 e outros."
+      ]
+    }
+  ]
 }

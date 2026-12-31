@@ -20,6 +20,21 @@
         "cifra"
       ],
       "fonte": "Adaptação de Anna Paes, Instituto Casa do Choro, 2014"
+    },
+    {
+      "id": "opus-5-6-dino",
+      "nome": "Opus 5.6 Dino",
+      "pautas": [
+        "baixo"
+      ],
+      "fonte": "Baixaria criada pelo Claude (Opus 5.6), com o vocabulário de Dino 7 Cordas, na dissertação de Remo Pellegrini, e de “Sete cordas, técnica e estilo”, de Rogério Caetano e Marco Pereira",
+      "notas": [
+        "**Sugestão, não transcrição:** composta por programa, sem revisão de ouvido.",
+        "**Ideia:** escala de tons inteiros sobre as dominantes, nos compassos 6 e 7, 11 e 12, 14 e 15, 26 e outros. Em segundo plano, linha por graus conjuntos nas cabeças de compasso."
+      ]
     }
+  ],
+  "tags": [
+    "Opus 5.6 Dino"
   ]
 }

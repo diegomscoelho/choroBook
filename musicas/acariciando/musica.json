@@ -18,6 +18,21 @@
         "**Coda:** a partitura tem 2 compassos e a base tem 4; o primeiro entra no compasso 49 e o último no 52.",
         "**Anacruse:** entra no compasso 4, o último da introdução."
       ]
+    },
+    {
+      "id": "opus-5-6-dino",
+      "nome": "Opus 5.6 Dino",
+      "pautas": [
+        "baixo"
+      ],
+      "fonte": "Baixaria criada pelo Claude (Opus 5.6), com o vocabulário de Dino 7 Cordas, na dissertação de Remo Pellegrini, e de “Sete cordas, técnica e estilo”, de Rogério Caetano e Marco Pereira",
+      "notas": [
+        "**Sugestão, não transcrição:** composta por programa, sem revisão de ouvido.",
+        "**Ideia:** pentatônica com nota blues, nos compassos 1, 5, 7 e 8, 12 e outros. Em segundo plano, escala de tons inteiros sobre as dominantes, nos compassos 6, 8, 10, 17 e outros."
+      ]
     }
+  ],
+  "tags": [
+    "Opus 5.6 Dino"
   ]
 }

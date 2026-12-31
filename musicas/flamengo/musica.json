@@ -7,5 +7,22 @@
   "bpm": 88,
   "notas": [
     "**Leitura:** no compasso 21 o livro começa com Lá; aqui está Sol, ligado ao compasso 19, como nas outras três vezes em que a frase aparece."
+  ],
+  "tags": [
+    "Opus 5.6 Dino"
+  ],
+  "variacoes": [
+    {
+      "id": "opus-5-6-dino",
+      "nome": "Opus 5.6 Dino",
+      "pautas": [
+        "baixo"
+      ],
+      "fonte": "Baixaria criada pelo Claude (Opus 5.6), com o vocabulário de Dino 7 Cordas, na dissertação de Remo Pellegrini, e de “Sete cordas, técnica e estilo”, de Rogério Caetano e Marco Pereira",
+      "notas": [
+        "**Sugestão, não transcrição:** composta por programa, sem revisão de ouvido.",
+        "**Ideia:** três contra dois: grupos de três notas atravessando os tempos, nos compassos 1–8, 12, 14, 20 e outros. Em segundo plano, síncope de maxixe, semicolcheia-colcheia-semicolcheia, no polegar, nos compassos 4, 8 e 9, 11, 13 e outros."
+      ]
+    }
   ]
 }

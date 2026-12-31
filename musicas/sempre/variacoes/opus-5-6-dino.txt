@@ -1,0 +1,40 @@
+# Variação do 7 cordas: "Opus 5.6 Dino", baixaria criada pelo Claude (Opus 5.6), não é transcrição. Só a pauta do baixo; o formato está explicado em js/gravura.js
+# Composta por um programa que o Claude escreveu: junta frases das baixarias que ele fez à mão (naquele-tempo, espelho e outras nove) e células dos métodos
+# (Dino 7 Cordas, na dissertação de Remo Pellegrini; "Sete cordas, técnica e estilo", de Rogério Caetano e Marco Pereira). Sem revisão de ouvido.
+# Ideia: escala de tons inteiros sobre as dominantes, nos compassos 3, 18, 20, 24. Em segundo plano, arpejos largos, que abrem o acorde do grave ao médio, nos compassos 4, 6, 8, 14 e outros.
+
+1 | | F3e. C3s D3e A2e |
+2 | | rs Bb2s A2s Ab2s G2e D3e |
+3 | | C3s Bb2s Ab2s Gb2s E3s D3s C3s Bb2s |
+4 | | A2e. F2s E2s G2s Bb2s G2s |
+5 | | A2e F2e G2e. F2s |
+6 | | C2s E2s G2s B2s C3e A2e |
+7 | | D3e. C3s D3e F3e |
+8 | | E3e. D#3s E3s C3s G2s E3s |
+9 | | F3s C3s F3e F#3e A2e |
+10 | | G2e. F#2s G2s Bb2s D3e |
+11 | | E3e. D3s C3e Bb2e |
+12 | | C3e. D3s Eb3e Gb3e |
+13 | | F3e. E3s F3e B2e |
+14 | | rs C3s D3s E3s F#3s D3s A2s F#2s |
+15 | | G2e D3e C3e. G2s |
+16 | | A2s Bb2s C3s Db3s C3s G2s E3s G3s |
+17 | | F2s C3s F3e E3s C#3s A2s E3s |
+18 | | D3e. Bb2s A2s B2s C#3s D#3s |
+19 | | rs F3s E3s Eb3s D3e A2e |
+20 | | D3s C3s Bb2s Ab2s F#2s E2s D2s C2s |
+21 | | D2e. C#2s D2s G2s Bb2s D3s |
+22 | | G2e. Ab2s G2e D3s G2s |
+23 | | F2e D3s F2s G2s Bb2s D3s G3s |
+24 | | A3s G3s F3s Eb3s C#3s B2s A2s G2s |
+25 | | D2s A2s C3e C#3s A3s E3s C#3s |
+26 | | D3e. Bb2s A2e E2e |
+27 | | D2e. E2s F#2s A2s C3e |
+28 | | rs D3s A2s F#2s A2e F#2e |
+29 | | G2e. A2s Bb2s D3s G3s F3s |
+30 | | E3s Bb2s G2s D2s E2e. G2s |
+31 | | F2e C3e D3e D2e |
+32 | | rs Eb2s G2s Bb2s A2s E2s C#3s E3s |
+33 | | rs F3s E3s D3s C3s A2s F2s A2s |
+34 | | D3s C3s D3e C3s E3s G3s E3s |
+35 | | F3e C3e F2q |

@@ -5,12 +5,27 @@
   "fonte": "Partitura de JP2L (Jean Pascal Leriche-Lafaurie), Doce de Choro: http://docedechoroa.e-monsite.com/medias/images/linguagem-do-coracao.jpg",
   "versao": "JP2L",
   "tags": [
-    "JP2L"
+    "JP2L",
+    "Opus 5.6 Dino"
   ],
   "tom": "G",
   "bpm": 84,
   "notas": [
     "**Andamento:** a partitura não traz; este é uma sugestão.",
     "**Cifra:** nos compassos 27 a 29 as cifras da partitura parecem adiantadas um compasso; aqui seguem os compassos 1 e 2, de melodia igual."
+  ],
+  "variacoes": [
+    {
+      "id": "opus-5-6-dino",
+      "nome": "Opus 5.6 Dino",
+      "pautas": [
+        "baixo"
+      ],
+      "fonte": "Baixaria criada pelo Claude (Opus 5.6), com o vocabulário de Dino 7 Cordas, na dissertação de Remo Pellegrini, e de “Sete cordas, técnica e estilo”, de Rogério Caetano e Marco Pereira",
+      "notas": [
+        "**Sugestão, não transcrição:** composta por programa, sem revisão de ouvido.",
+        "**Ideia:** imitação: o baixo devolve, no original e invertido, um motivo da própria melodia (compasso 2 e 4), nos compassos 1–6, 9–12. Em segundo plano, terças quebradas, por escala ou de meio em meio tom, nos compassos 12, 15, 17 e 18, 20 e 21 e outros."
+      ]
+    }
   ]
 }

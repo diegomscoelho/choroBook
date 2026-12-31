@@ -6,7 +6,22 @@
   "tom": "Am",
   "bpm": 144,
   "tags": [
-    "SongBook Jacob"
+    "SongBook Jacob",
+    "Opus 5.6 Dino"
   ],
-  "notas": "Dedicada a Elena Bittencourt."
+  "notas": "Dedicada a Elena Bittencourt.",
+  "variacoes": [
+    {
+      "id": "opus-5-6-dino",
+      "nome": "Opus 5.6 Dino",
+      "pautas": [
+        "baixo"
+      ],
+      "fonte": "Baixaria criada pelo Claude (Opus 5.6), com o vocabulário de Dino 7 Cordas, na dissertação de Remo Pellegrini, e de “Sete cordas, técnica e estilo”, de Rogério Caetano e Marco Pereira",
+      "notas": [
+        "**Sugestão, não transcrição:** composta por programa, sem revisão de ouvido.",
+        "**Ideia:** linha por graus conjuntos nas cabeças de compasso. Em segundo plano, três contra dois: grupos de três notas atravessando os tempos, nos compassos 1, 4 e 5, 8, 10 e outros."
+      ]
+    }
+  ]
 }

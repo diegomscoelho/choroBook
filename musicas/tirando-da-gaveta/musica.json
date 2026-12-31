@@ -6,6 +6,21 @@
   "tom": "Gm",
   "bpm": 80,
   "tags": [
-    "Mestres do Bandolim"
+    "Mestres do Bandolim",
+    "Opus 5.6 Dino"
+  ],
+  "variacoes": [
+    {
+      "id": "opus-5-6-dino",
+      "nome": "Opus 5.6 Dino",
+      "pautas": [
+        "baixo"
+      ],
+      "fonte": "Baixaria criada pelo Claude (Opus 5.6), com o vocabulário de Dino 7 Cordas, na dissertação de Remo Pellegrini, e de “Sete cordas, técnica e estilo”, de Rogério Caetano e Marco Pereira",
+      "notas": [
+        "**Sugestão, não transcrição:** composta por programa, sem revisão de ouvido.",
+        "**Ideia:** imitação: o baixo devolve, no original e invertido, um motivo da própria melodia (compasso 2 e 7), nos compassos 1–6, 18, 24, 47. Em segundo plano, síncope de maxixe, semicolcheia-colcheia-semicolcheia, no polegar, nos compassos 1, 5–13, 15 e 16, 18 e outros."
+      ]
+    }
   ]
 }

@@ -1,0 +1,43 @@
+# Variação do 7 cordas: "Opus 5.6 Dino", baixaria criada pelo Claude (Opus 5.6), não é transcrição. Só a pauta do baixo; o formato está explicado em js/gravura.js
+# Composta por um programa que o Claude escreveu: junta frases das baixarias que ele fez à mão (naquele-tempo, espelho e outras nove) e células dos métodos
+# (Dino 7 Cordas, na dissertação de Remo Pellegrini; "Sete cordas, técnica e estilo", de Rogério Caetano e Marco Pereira). Sem revisão de ouvido.
+# Ideia: bordaduras: a nota, a vizinha e a nota de novo, embaixo das notas longas, nos compassos 2 e 3, 6 e 7, 9–13, 15–18 e outros. Em segundo plano, escala de tons inteiros sobre as dominantes, nos compassos 7 e 8, 29.
+
+1 | | G2e D3e E3e B2e |
+2 | | A2e. E2s F#2s F2s F#2s A2s |
+3 | | G2e. F#2s G2s A2s G2s E2s |
+5 | | G3e. D3s E3e B2e |
+6 | | C3s B2s C3s A2s D3e. A2s |
+7 | | B2s A#2s B2s D3s Eb3s Db3s B2s A2s |
+8 | | A2s E3s G3e Ab3t Gb3t E3t D3t C3t Bb2t Ab2t Gb2t |
+9 | | F2s E2s F2s D2s Db2s Ab2s B2e |
+10 | | C3s D3s C3s B2s C3s G2s C3e |
+11 | | B2s D3s B2s A2s G#2s G2s G#2s B2s |
+12 | | A2e C3e D3s C#3s D3s F#3s |
+13 | | G3s F#3s G3s D3s E3e G3e |
+14 | | A3e. E3s D3e A2e |
+15 | | G2s A2s G2s D2s D#2e. B2s |
+16 | | C3s D3s C3s B2s C3s E3s C3s Db3s |
+17 | | C3e. G3s F3s G3s F3s C3s |
+18 | | B2s D3s B2s C3s B2e G#2e |
+19 | | A2e. G#2s A2s D3s A2e |
+20 | | B2e. C3s D3e. F#3s |
+21 | | G2e. A2s B2s C3s B2s Bb2s |
+22 | | A2e. C3s rs B2s F#2s D#2s |
+23 | | E2e. F#2s G2s F#2s G2s B2s |
+24 | | rs A2s B2s C3s D3s E3s D3s B2s |
+25 | | C3e G3s C3s B2e E2e |
+26 | | A2s C3s E3s F#3s G3e C3e |
+27 | | D3s C#3s D3s G2s B2e. G2s |
+28 | | A2s G2s A2s F#2s G2s A2s C#3e |
+29 | | D3s C3s Bb2s Ab2s F#2s E2s D2s C2s |
+30 | | E2e. G2s F#2s B2s F#2e |
+31 | | E2e D3e E3e. B2s |
+32 | | C3s B2s C3s D#3s F3s E3s F3s D3s |
+33 | | rs E3s D3s C3s B2s G#2s B2e |
+34 | | A2s G#2s A2s F#2s G2s A2s C3e |
+35 | | B2e. A#2s B2s A#2s B2s G2s |
+36 | | A2e. G#2s A2s Bb2s A2s C3s |
+37 | | B2e. A2s rs B2s A2s G2s |
+38 | | G3e G2e A2e. F#3s |
+39 | | G3e D3e G2q |

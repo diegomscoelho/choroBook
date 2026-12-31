@@ -19,9 +19,22 @@
       ],
       "fonte": "Caderno de Composições de Jacob do Bandolim, vol. 1, p. 50–51",
       "bpm": 106
+    },
+    {
+      "id": "opus-5-6-dino",
+      "nome": "Opus 5.6 Dino",
+      "pautas": [
+        "baixo"
+      ],
+      "fonte": "Baixaria criada pelo Claude (Opus 5.6), com o vocabulário de Dino 7 Cordas, na dissertação de Remo Pellegrini, e de “Sete cordas, técnica e estilo”, de Rogério Caetano e Marco Pereira",
+      "notas": [
+        "**Sugestão, não transcrição:** composta por programa, sem revisão de ouvido.",
+        "**Ideia:** síncope de maxixe, semicolcheia-colcheia-semicolcheia, no polegar, nos compassos 1–3, 5–11, 14–18, 20 e 21 e outros. Em segundo plano, cromatismo: aproximações de meio em meio tom até a nota do acorde seguinte, nos compassos 1–5, 9 e 10, 12–14, 28 e outros."
+      ]
     }
   ],
   "tags": [
-    "SongBook Jacob"
+    "SongBook Jacob",
+    "Opus 5.6 Dino"
   ]
 }

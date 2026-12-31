@@ -23,6 +23,21 @@
         "**Leitura:** no compasso 25 a ligadura escrita no baixo faz o compasso passar de dois tempos; a última nota foi encurtada, como no compasso 43.",
         "**Leitura:** no compasso 10 falta uma semicolcheia no baixo do livro; foi completada com o ré, como no compasso 19."
       ]
+    },
+    {
+      "id": "opus-5-6-dino",
+      "nome": "Opus 5.6 Dino",
+      "pautas": [
+        "baixo"
+      ],
+      "fonte": "Baixaria criada pelo Claude (Opus 5.6), com o vocabulário de Dino 7 Cordas, na dissertação de Remo Pellegrini, e de “Sete cordas, técnica e estilo”, de Rogério Caetano e Marco Pereira",
+      "notas": [
+        "**Sugestão, não transcrição:** composta por programa, sem revisão de ouvido.",
+        "**Ideia:** espelho: quando a melodia sobe, o baixo tende a descer, e vice-versa. Em segundo plano, pentatônica com nota blues, nos compassos 6, 25, 48, 56 e outros."
+      ]
     }
+  ],
+  "tags": [
+    "Opus 5.6 Dino"
   ]
 }

@@ -1,0 +1,66 @@
+# Variação do 7 cordas: "Opus 5.6 Dino", baixaria criada pelo Claude (Opus 5.6), não é transcrição. Só a pauta do baixo; o formato está explicado em js/gravura.js
+# Composta por um programa que o Claude escreveu: junta frases das baixarias que ele fez à mão (naquele-tempo, espelho e outras nove) e células dos métodos
+# (Dino 7 Cordas, na dissertação de Remo Pellegrini; "Sete cordas, técnica e estilo", de Rogério Caetano e Marco Pereira). Sem revisão de ouvido.
+# Ideia: três contra dois: grupos de três notas atravessando os tempos, nos compassos 2–5, 8–11, 36 e 37, 40 e 41 e outros. Em segundo plano, arpejos largos, que abrem o acorde do grave ao médio, nos compassos 12, 14, 16, 25 e 26 e outros.
+
+2 | | A2e C#3e E3e A2e |
+3 | | F#2e A2e D3q |
+4 | | B2e G2e A2e E3e |
+5 | | F#3e D3e A2q |
+6 | | E2q. G2e |
+7 | | F#2q A2q |
+8 | | B2e G#2e E2e B2e |
+9 | | C#3e A2e E2q |
+10 | | D2e F#2e A2e D2e |
+11 | | G2e B2e A3q |
+12 | | F#3e D3e A2e F#2e |
+13 | | G2q. A2e |
+14 | | F#2e A#2e C#3e A#2e |
+15 | | B2q F#3q |
+16 | | E3e B2e G#2e E2e |
+17 | | A2e C#3e E3q |
+18 | | D3q F#2q |
+19 | | E2q. G2e |
+20 | | F#2q D2q |
+21 | | G2q E3q |
+22 | | D3q. C#3e |
+23 | | B2q G2q |
+24 | | F#2q B2q |
+25 | | F#2e A2e G2e E2e |
+26 | | F#2e A2e F#3e A#2e |
+27 | | B2q. G2e |
+28 | | F#2e B2e A#2e C#3e |
+29 | | B2q F#2q |
+30 | | G2e B2e E3e C#3e |
+31 | | B2e E3e D3q |
+32 | | C#3e A#2e F#2e C#3e |
+33 | | F#3q C#3q |
+34 | | B2q. C#3e |
+35 | | D3e B2e C#2e F#2e |
+36 | | B2e D3e C#3e F#2e |
+37 | | D#2e F#2e B2q |
+38 | | E2e G2e B2e D3e |
+39 | | E3q. A2e |
+40 | | B2e F#3e D3e B2e |
+41 | | D3e B2e F#2e C#3e |
+42 | | D3q. C#3e |
+43 | | D3e B2e E2e C#2e |
+44 | | D3e A2e F#2e A2e |
+45 | | G2e D3q G2e |
+46 | | A2q. E2e |
+47 | | D2q D3q |
+48 | | G3e D3e B2e G3e |
+49 | | D3e B2e E2e B2e |
+50 | | F#2q. D2e |
+51 | | C#2q. A#2e |
+52 | | re B2e D#3e F#3e |
+53 | | G3q G2q |
+54 | | A2e E2e C2e A2e |
+55 | | re B2e D#3e F#3e |
+56 | | E3e B2e G2e D2e |
+57 | | C#2q C#3q |
+58 | | B2q. G#2e |
+59 | | A2q. C3e |
+60 | | D3e B2e A2q |
+61 | | D2q. D#2e |
+62 | | D3e A2e D2q |

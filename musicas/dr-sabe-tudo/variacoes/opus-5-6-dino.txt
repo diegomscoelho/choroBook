@@ -1,0 +1,39 @@
+# Variação do 7 cordas: "Opus 5.6 Dino", baixaria criada pelo Claude (Opus 5.6), não é transcrição. Só a pauta do baixo; o formato está explicado em js/gravura.js
+# Composta por um programa que o Claude escreveu: junta frases das baixarias que ele fez à mão (naquele-tempo, espelho e outras nove) e células dos métodos
+# (Dino 7 Cordas, na dissertação de Remo Pellegrini; "Sete cordas, técnica e estilo", de Rogério Caetano e Marco Pereira). Sem revisão de ouvido.
+# Ideia: quiálteras: sextinas (tercinas, nas valsas) nas respostas à melodia, nos compassos 1–4, 6, 11–13, 19 e outros. Em segundo plano, espelho: quando a melodia sobe, o baixo tende a descer, e vice-versa.
+
+1 | | F#2e3 G#2e3 A#2e3 B2s3 A2s3 G#2s3 F#2s3 E2s3 D#2s3 |
+2 | | E2s3 F#2s3 G#2s3 B2s3 G#2s3 F#2s3 G#2e. E3s |
+3 | | D3s3 C#3s3 B2s3 D3s3 C#3s3 B2s3 C#3s3 B2s3 A2s3 G#2s3 F#2s3 F2s3 |
+4 | | F#2e3 G#2e3 A2e3 C#3s3 B2s3 A2s3 B2s3 A2s3 G#2s3 |
+5 | | A2e. G#2s A2e F#2e |
+6 | | E2s3 F#2s3 G#2s3 B2s3 G#2s3 F#2s3 E2e3 F#2e3 G#2e3 |
+7 | | F#2e. F2s F#2s A#2s C#3e |
+8 | | B2e. C#3s B2e A2e |
+9 | | A#2e. G#2s A2s F#2s D#2e |
+10 | | E2e. F#2s E2e. D#2s |
+11 | | D2s F#2s B2s D3s C#3s3 C3s3 B2s3 A#2s3 A2s3 G#2s3 |
+12 | | F#2s3 A2s3 C#3s3 F#3s3 C#3s3 A2s3 F#2e. F2s |
+13 | | E2e. D#2s E2s3 A2s3 C#3s3 E3s3 C#3s3 A2s3 |
+14 | | G#2e. F#2s F2e G#2e |
+15 | | F#2e. A2s B2e. A2s |
+16 | | B2s C3s C#3e G#2e E2e |
+17 | | E3e. F#3s E3e B2e |
+18 | | rs G#2s F#2s F2s E2e G#2e |
+19 | | A2s3 B2s3 C#3s3 E3s3 C#3s3 B2s3 C#3s3 B2s3 A2s3 C#3s3 B2s3 A2s3 |
+20 | | G#2e. F2s G#2e C#3e |
+21 | | F#3e. E3s C#3s3 B2s3 A2s3 G#2s3 F#2s3 E2s3 |
+22 | | D2e. E2s F2s A2s D3s C3s |
+23 | | C#3e. B2s C#3s3 B2s3 A2s3 C#3s3 B2s3 A2s3 |
+24 | | B2e. C#3s D#3s3 C#3s3 B2s3 D#3s3 C#3s3 B2s3 |
+25 | | G#2e. G2s G#2e D3e |
+26 | | E3e D3e E3s B2e G#2s |
+27 | | A2s3 C#3s3 E3s3 A3s3 E3s3 C#3s3 E3s3 C#3s3 A2s3 E3s3 C#3s3 A2s3 |
+28 | | G#2e. F#2s F2e B2e |
+29 | | A2e. F#3s E3e C#3e |
+30 | | D3e. A2s B2e A2s F3s |
+31 | | E3s3 Eb3s3 D3s3 C#3s3 C3s3 B2s3 rs C#3s B2s A2s |
+32 | | B2e A3e G#3e D3e |
+33 | | C#3e. B2s C#3e A2e |
+35 | | E3e B2e E2q |

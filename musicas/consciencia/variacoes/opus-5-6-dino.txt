@@ -1,0 +1,45 @@
+# Variação do 7 cordas: "Opus 5.6 Dino", baixaria criada pelo Claude (Opus 5.6), não é transcrição. Só a pauta do baixo; o formato está explicado em js/gravura.js
+# Composta por um programa que o Claude escreveu: junta frases das baixarias que ele fez à mão (naquele-tempo, espelho e outras nove) e células dos métodos
+# (Dino 7 Cordas, na dissertação de Remo Pellegrini; "Sete cordas, técnica e estilo", de Rogério Caetano e Marco Pereira). Sem revisão de ouvido.
+# Ideia: terças quebradas, por escala ou de meio em meio tom, nos compassos 1–10, 12 e 13, 18, 21 e outros. Em segundo plano, três contra dois: grupos de três notas atravessando os tempos, nos compassos 15–17, 27–29, 36.
+
+1 | | A2e. Bb2s A2s F2s G2s E2s |
+2 | | B2s G2s A2s F2s A2e F2e |
+3 | | A2e. E3s A3s F3s G3s E3s |
+4 | | F3s C#3s D3s B2s D3s B2s G#2e |
+5 | | F2s A2s G2s Bb2s A2s C3s Bb2s D3s |
+6 | | D#3e B2s A2s B2s G#2s A2s F#2s |
+7 | | G#2e. F#2s E2s G#2s F#2s A2s |
+8 | | G#2s B2s A2s C#3s B2s3 A2s3 G#2s3 A2s3 G#2s3 F#2s3 |
+9 | | E2e G2e Bb2s D3s A2s C3s |
+10 | | C#3s E3s B2s D3s C#3e. Bb2s |
+11 | | A2s C3e B2s A2e E2e |
+12 | | F2s G2s A2s Bb2s A2s C3s G2s B2s |
+13 | | B2s D3s A2s C3s D3s B2e C3s |
+14 | | B2e. A#2s B2s D3e B2s |
+15 | | C3s G2s E2s C3s G2s E2s C2s G2s |
+16 | | G#2s B2s D3e B2s G#2s E2s B2s |
+17 | | C3s A2s E2e A2e. B2s |
+18 | | A2s B2e C3s D3s F3s Db3s E3s |
+19 | | E3s G3e F3s E3e C3e |
+20 | | Bb2s C3s D3s C3s D3e Bb2e |
+21 | | A2s C3s B2s D3s C3s E3s D3s F3s |
+22 | | F#3s3 E3s3 D#3s3 C#3s3 B2s3 A2s3 G#2e. B2s |
+23 | | A2e G2e A2s C3s B2s D3s |
+24 | | A2e E2e A2q |
+25 | | B2e. D3s E3e. B2s |
+26 | | G#2s B2s E3s G#3s E3e G#2e |
+27 | | A2s C3s E3s A2s G#2s B2s E3e |
+28 | | C3s B2s A2s G2s A2s C3s E3s A2s |
+29 | | C#3s E3s A3e E3s C#3e A2s |
+30 | | Bb2s A2s Bb2s D3s C#3e. Bb2s |
+31 | | A2e F2e E2s G2s D2s F2s |
+32 | | F2s A2s E2s G2s F2s3 A2s3 C3s3 D3s3 C3s3 A2s3 |
+33 | | G2e F3e G3s E3s F3s D3s |
+34 | | E3s C3s D3s B2s G2e D3e |
+35 | | E3s3 D3s3 C3s3 E3s3 D3s3 C3s3 G2s A2e B2s |
+36 | | C3s G3s E3s C3s G2s E2s C2s G2s |
+37 | | A2e. E2s F2s Ab2s E2s G2s |
+38 | | Eb2s Gb2s D2s F2s A2s C3s D3e |
+39 | | E3s D3s C#3s C3s B2s G#2e A2s |
+40 | | G#2s A2s B2s D2s E2s F2s G2s G#2s |

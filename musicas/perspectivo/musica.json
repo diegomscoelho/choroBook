@@ -8,5 +8,22 @@
   "notas": [
     "**Forma:** o livro só escreve D.C. no compasso 41; aqui a volta toca a parte A uma vez e segue para o final (compassos 42 a 50).",
     "**Leitura:** o compasso 20 passa da mão direita para a esquerda; as três últimas notas estão na linha do baixo."
+  ],
+  "tags": [
+    "Opus 5.6 Dino"
+  ],
+  "variacoes": [
+    {
+      "id": "opus-5-6-dino",
+      "nome": "Opus 5.6 Dino",
+      "pautas": [
+        "baixo"
+      ],
+      "fonte": "Baixaria criada pelo Claude (Opus 5.6), com o vocabulário de Dino 7 Cordas, na dissertação de Remo Pellegrini, e de “Sete cordas, técnica e estilo”, de Rogério Caetano e Marco Pereira",
+      "notas": [
+        "**Sugestão, não transcrição:** composta por programa, sem revisão de ouvido.",
+        "**Ideia:** espelho: quando a melodia sobe, o baixo tende a descer, e vice-versa. Em segundo plano, a célula 1-2-3-5 de Dino, transposta de acorde em acorde, nos compassos 22–27."
+      ]
+    }
   ]
 }

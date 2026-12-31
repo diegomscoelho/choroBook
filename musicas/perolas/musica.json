@@ -6,7 +6,22 @@
   "tom": "Am",
   "bpm": 64,
   "tags": [
-    "SongBook Jacob"
+    "SongBook Jacob",
+    "Opus 5.6 Dino"
   ],
-  "notas": "Dedicada a Antônio de Freitas Oliveira (Sr. Ioiô). A quintina da coda foi aproximada."
+  "notas": "Dedicada a Antônio de Freitas Oliveira (Sr. Ioiô). A quintina da coda foi aproximada.",
+  "variacoes": [
+    {
+      "id": "opus-5-6-dino",
+      "nome": "Opus 5.6 Dino",
+      "pautas": [
+        "baixo"
+      ],
+      "fonte": "Baixaria criada pelo Claude (Opus 5.6), com o vocabulário de Dino 7 Cordas, na dissertação de Remo Pellegrini, e de “Sete cordas, técnica e estilo”, de Rogério Caetano e Marco Pereira",
+      "notas": [
+        "**Sugestão, não transcrição:** composta por programa, sem revisão de ouvido.",
+        "**Ideia:** três contra dois: grupos de três notas atravessando os tempos, nos compassos 2 e 3, 5, 8, 12 e outros. Em segundo plano, espelho: quando a melodia sobe, o baixo tende a descer, e vice-versa."
+      ]
+    }
+  ]
 }

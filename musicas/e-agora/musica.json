@@ -5,12 +5,27 @@
   "fonte": "Partitura de JP2L (Jean Pascal Leriche-Lafaurie), Doce de Choro: http://doce-de-choro.e-monsite.com/medias/files/e-agora-.jpg",
   "versao": "JP2L",
   "tags": [
-    "JP2L"
+    "JP2L",
+    "Opus 5.6 Dino"
   ],
   "tom": "C",
   "bpm": 84,
   "notas": [
     "**Andamento:** a partitura não traz; este é uma sugestão.",
     "**Cifra:** no compasso 17 a partitura traz Bb; como o compasso 21, igual, traz C/Bb, aqui está C/Bb nos dois."
+  ],
+  "variacoes": [
+    {
+      "id": "opus-5-6-dino",
+      "nome": "Opus 5.6 Dino",
+      "pautas": [
+        "baixo"
+      ],
+      "fonte": "Baixaria criada pelo Claude (Opus 5.6), com o vocabulário de Dino 7 Cordas, na dissertação de Remo Pellegrini, e de “Sete cordas, técnica e estilo”, de Rogério Caetano e Marco Pereira",
+      "notas": [
+        "**Sugestão, não transcrição:** composta por programa, sem revisão de ouvido.",
+        "**Ideia:** espelho: quando a melodia sobe, o baixo tende a descer, e vice-versa. Em segundo plano, arpejos largos, que abrem o acorde do grave ao médio, nos compassos 6, 8, 12, 14 e outros."
+      ]
+    }
   ]
 }

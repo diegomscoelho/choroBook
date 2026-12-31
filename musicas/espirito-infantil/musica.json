@@ -7,5 +7,22 @@
   "bpm": 84,
   "notas": [
     "**Forma:** o livro pede para voltar ao 𝄋 com repetição antes de ir ao ✻; o ✻ fica no fim do compasso 22."
+  ],
+  "tags": [
+    "Opus 5.6 Dino"
+  ],
+  "variacoes": [
+    {
+      "id": "opus-5-6-dino",
+      "nome": "Opus 5.6 Dino",
+      "pautas": [
+        "baixo"
+      ],
+      "fonte": "Baixaria criada pelo Claude (Opus 5.6), com o vocabulário de Dino 7 Cordas, na dissertação de Remo Pellegrini, e de “Sete cordas, técnica e estilo”, de Rogério Caetano e Marco Pereira",
+      "notas": [
+        "**Sugestão, não transcrição:** composta por programa, sem revisão de ouvido.",
+        "**Ideia:** a célula 1-2-3-5 de Dino, transposta de acorde em acorde, nos compassos 1–6, 24. Em segundo plano, escala octatônica sobre os diminutos e algumas dominantes, nos compassos 14–16, 20, 44, 48."
+      ]
+    }
   ]
 }

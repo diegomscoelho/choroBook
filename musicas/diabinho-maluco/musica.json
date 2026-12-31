@@ -16,9 +16,22 @@
       ],
       "fonte": "Caderno de Composições de Jacob do Bandolim, vol. 1, p. 38–39",
       "bpm": 124
+    },
+    {
+      "id": "opus-5-6-dino",
+      "nome": "Opus 5.6 Dino",
+      "pautas": [
+        "baixo"
+      ],
+      "fonte": "Baixaria criada pelo Claude (Opus 5.6), com o vocabulário de Dino 7 Cordas, na dissertação de Remo Pellegrini, e de “Sete cordas, técnica e estilo”, de Rogério Caetano e Marco Pereira",
+      "notas": [
+        "**Sugestão, não transcrição:** composta por programa, sem revisão de ouvido.",
+        "**Ideia:** três contra dois: grupos de três notas atravessando os tempos, nos compassos 2 e 3, 5–14, 31 e 32. Em segundo plano, terças quebradas, por escala ou de meio em meio tom, nos compassos 1, 48 e 49."
+      ]
     }
   ],
   "tags": [
-    "SongBook Jacob"
+    "SongBook Jacob",
+    "Opus 5.6 Dino"
   ]
 }

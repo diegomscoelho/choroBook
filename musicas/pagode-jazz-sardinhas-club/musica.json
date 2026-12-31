@@ -8,5 +8,22 @@
   "notas": [
     "**Forma:** o livro escreve só \"D.C.\" no fim da parte B, sem dizer onde a volta termina. Aqui a volta toca introdução, A e B uma vez cada e segue para o final escrito.",
     "**Cifra:** no compasso 21 o livro escreve \"A# frígio\"; a base toca A#7(4,b9), com as notas da pauta de baixo."
+  ],
+  "tags": [
+    "Opus 5.6 Dino"
+  ],
+  "variacoes": [
+    {
+      "id": "opus-5-6-dino",
+      "nome": "Opus 5.6 Dino",
+      "pautas": [
+        "baixo"
+      ],
+      "fonte": "Baixaria criada pelo Claude (Opus 5.6), com o vocabulário de Dino 7 Cordas, na dissertação de Remo Pellegrini, e de “Sete cordas, técnica e estilo”, de Rogério Caetano e Marco Pereira",
+      "notas": [
+        "**Sugestão, não transcrição:** composta por programa, sem revisão de ouvido.",
+        "**Ideia:** arpejos largos, que abrem o acorde do grave ao médio, nos compassos 1, 3 e 4, 6, 10 e outros. Em segundo plano, escala de tons inteiros sobre as dominantes, nos compassos 8, 35–37."
+      ]
+    }
   ]
 }

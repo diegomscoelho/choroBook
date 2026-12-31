@@ -23,6 +23,21 @@
         "**Violão de 7 cordas:** rascunho feito por análise do áudio, ainda sem conferência de ouvido. Cada compasso junta todas as vezes em que é tocado.",
         "**Conferir:** compassos 19, 20, 26, 31, 33, 48 e 51 a 53; e o Fá natural no baixo dos compassos 2 e 10, contra o Fá sustenido da melodia."
       ]
+    },
+    {
+      "id": "opus-5-6-dino",
+      "nome": "Opus 5.6 Dino",
+      "pautas": [
+        "baixo"
+      ],
+      "fonte": "Baixaria criada pelo Claude (Opus 5.6), com o vocabulário de Dino 7 Cordas, na dissertação de Remo Pellegrini, e de “Sete cordas, técnica e estilo”, de Rogério Caetano e Marco Pereira",
+      "notas": [
+        "**Sugestão, não transcrição:** composta por programa, sem revisão de ouvido.",
+        "**Ideia:** síncope de maxixe, semicolcheia-colcheia-semicolcheia, no polegar, nos compassos 1, 3, 5–15, 19 e outros. Em segundo plano, escalas em sentido único, à maneira de Dino, apontadas para a nota-alvo, nos compassos 3 e 4, 6, 10–12, 15 e outros."
+      ]
     }
+  ],
+  "tags": [
+    "Opus 5.6 Dino"
   ]
 }

@@ -7,5 +7,22 @@
   "bpm": 80,
   "notas": [
     "**Leitura:** No compasso 27 o livro não repete o bequadro do segundo Dó, que aparece no trecho igual do compasso 19; aqui os dois estão com Dó natural."
+  ],
+  "tags": [
+    "Opus 5.6 Dino"
+  ],
+  "variacoes": [
+    {
+      "id": "opus-5-6-dino",
+      "nome": "Opus 5.6 Dino",
+      "pautas": [
+        "baixo"
+      ],
+      "fonte": "Baixaria criada pelo Claude (Opus 5.6), com o vocabulário de Dino 7 Cordas, na dissertação de Remo Pellegrini, e de “Sete cordas, técnica e estilo”, de Rogério Caetano e Marco Pereira",
+      "notas": [
+        "**Sugestão, não transcrição:** composta por programa, sem revisão de ouvido.",
+        "**Ideia:** escala de tons inteiros sobre as dominantes, nos compassos 3, 5, 9, 11–13 e outros. Em segundo plano, bordaduras: a nota, a vizinha e a nota de novo, embaixo das notas longas, nos compassos 18, 20, 22, 24 e outros."
+      ]
+    }
   ]
 }

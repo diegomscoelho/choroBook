@@ -15,6 +15,18 @@
         "baixo",
         "cifra"
       ]
+    },
+    {
+      "id": "opus-5-6-dino",
+      "nome": "Opus 5.6 Dino",
+      "pautas": [
+        "baixo"
+      ],
+      "fonte": "Baixaria criada pelo Claude (Opus 5.6), com o vocabulário de Dino 7 Cordas, na dissertação de Remo Pellegrini, e de “Sete cordas, técnica e estilo”, de Rogério Caetano e Marco Pereira",
+      "notas": [
+        "**Sugestão, não transcrição:** composta por programa, sem revisão de ouvido.",
+        "**Ideia:** pentatônica com nota blues, nos compassos 1–7, 9–12, 34, 43 e outros. Em segundo plano, a célula 1-2-3-5 de Dino, transposta de acorde em acorde, nos compassos 8, 12–14, 16, 18 e outros."
+      ]
     }
   ],
   "notas": [
@@ -22,5 +34,8 @@
     "**Gravação (2021):** melodia, 7 cordas e cifra tiradas do áudio por análise de computador, ainda sem conferência de ouvido, por extenso, na ordem em que foi tocada. Vídeo: https://youtu.be/Qm6MrWwT5xk",
     "**Músicos:** formação do grupo: Anchieta Menezes (7 cordas), Raphael Almeida (cavaquinho), Fernando Régis (bandolim), Jonathas Marques (clarinete) e David Silva (pandeiro). Não há ficha técnica por faixa. Solo, estimado pelo timbre: clarinete no primeiro A e corda (bandolim ou cavaquinho) no resto, com partes incertas.",
     "**Autoria:** conforme as etiquetas do arquivo de áudio; conferir no caderno de partituras do grupo."
+  ],
+  "tags": [
+    "Opus 5.6 Dino"
   ]
 }
