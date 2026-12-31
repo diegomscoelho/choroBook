@@ -3,46 +3,46 @@
 # (Dino 7 Cordas, na dissertação de Remo Pellegrini; "Sete cordas, técnica e estilo", de Rogério Caetano e Marco Pereira). Sem revisão de ouvido.
 # Ideia: espelho: quando a melodia sobe, o baixo tende a descer, e vice-versa. Em segundo plano, linha por graus conjuntos nas cabeças de compasso.
 
-2 | | G2e B2e G2e. B2s |
-3 | | C3e G3e C3e re |
-4 | | B2e. C3s B2e D3e |
-5 | | C3e. B2s C3e E3e |
-6 | | B2e. C3s B2e D3e |
-7 | | C3e. B2s C3e E3e |
-8 | | rs D3s A2s F#2s A2e. F#2s |
-9 | | E2s C3e B2s C3e G3e |
-10 | | F3e. G3s D3e. D#3s |
-11 | | E3e G3e C3e G3e |
-12 | | D3e. Eb3s D3e F3e |
-13 | | E3e. C3s G2s G#2s A2e |
-14 | | D3e. G3s D3e F3e |
-15 | | E3e. C3s G3e E3e |
-16 | | D3e. G3s D3q |
-17 | | E3e. Db3s C3e G3s C3s |
-18 | | rs G3s E3s C3s Bb2e G3e |
-19 | | A3s G3s F3s D3s C3e. F3s |
-20 | | G3e C3e A2e G2s E3s |
-21 | | F3e. G3s D3e. D#3s |
-22 | | rs E3s D3s C3s Bb2e. E3s |
-23 | | rs F3s C3s A2s Ab2e C3e |
-24 | | G3s E3e C3s E3e. C3s |
-25 | | B2e. Ab2s G2s F2s E2s D2s |
-26 | | C2s C3e G2s C3e G3e |
-27 | | E2q G2e C3e |
-28 | | C3s D3s E3s F3s E3s C3e G2s |
-29 | | G#2e D3e E3e. G#2s |
-30 | | A2s C3s A2s G2s A2e. E2s |
-31 | | F#2s A2s C3e D3e A3e |
-32 | | G3s D3s B2s A2s rs G2s A2s B2s |
-33 | | G2e G3e D3e. B2s |
-34 | | C3e G3e C3e re |
-35 | | B2e. C3s D3e B2e |
-36 | | C#3s A2s G2s E2s C#2e E2e |
-37 | | A2s F3e D3s C3s C#3s D3e |
-38 | | G2e C3e G2e. C3s |
-39 | | B2s D3s F3e G3e. D3s |
-40 | | C#3e. A2s G2s A2s C#3e |
-41 | | rs D3s E3s F3s C3s C#3s D3e |
-42 | | C3e G3s C3s C#3e E3e |
-43 | | D3e. C3s B2e. C3s |
+2 | | G2s A2s B2s C3s B2e re |
+3 | | C3q G2e. Ab2s |
+4 | | G2q F2s G2s B2e |
+5 | | C3e. B2s C3q |
+6 | | B2e. C3s B2q |
+7 | | C3e B2s A2s G2q |
+8 | | A2e. F#2s A2s D3e F#2s |
+9 | | G2e. C3s G2q |
+10 | | F2e. B2s G2s A2s B2s Db3s |
+11 | | C3e. E3s C3q |
+12 | | B2e D3e B2q |
+13 | | C3s E3e G3s C3e re |
+14 | | B2e. C3s B2q |
+15 | | C3s B2s A#2s B2s C3e G2e |
+16 | | B2s C3s D3s E3s D3q |
+17 | | C3s B2s A2s Ab2s G2q |
+18 | | E2q G2q |
+19 | | A2q Ab2e C3e |
+20 | | G2e C2e G2q |
+21 | | F2e. G2s B2e D3s G3s |
+22 | | C3e B2s A2s A#2e. C3s |
+23 | | A2q Ab2e C3s F3s |
+24 | | G3s E3e C3s E3q |
+25 | | G3e re F3e D3e |
+26 | | E3q C3e G2e |
+27 | | C3e re C3q |
+28 | | rs E3s D3s C3s G2q |
+29 | | G#2s B2s D3e B2s C3s D3s E3s |
+30 | | A2s E2e C2s E2q |
+31 | | F#2s A2s D3s C#3s D3e F#3e |
+32 | | G3s D3e B2s G2e re |
+33 | | F2q D2e F2e |
+34 | | E2s G2e E2s C2e G2e |
+35 | | F2e D3e G2e. D2s |
+36 | | C#2e E2e C#2s A2e G2s |
+37 | | A2s G#2s A2s C3s F2e C3s Ab2s |
+38 | | G2s C3e E3s C3e re |
+39 | | B2q D3e B2e |
+40 | | rs A2s Ab2s G2s A2e. C#3s |
+41 | | D3e A3e F3q |
+42 | | C3q C#3s C3s C#3s E3s |
+43 | | D3e A3e G3q |
 46 | | C3e G2e C2q |

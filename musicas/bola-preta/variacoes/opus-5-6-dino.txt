@@ -1,105 +1,105 @@
 # Variação do 7 cordas: "Opus 5.6 Dino", baixaria criada pelo Claude (Opus 5.6), não é transcrição. Só a pauta do baixo; o formato está explicado em js/gravura.js
 # Composta por um programa que o Claude escreveu: junta frases das baixarias que ele fez à mão (naquele-tempo, espelho e outras nove) e células dos métodos
 # (Dino 7 Cordas, na dissertação de Remo Pellegrini; "Sete cordas, técnica e estilo", de Rogério Caetano e Marco Pereira). Sem revisão de ouvido.
-# Ideia: espelho: quando a melodia sobe, o baixo tende a descer, e vice-versa. Em segundo plano, pedal: o grave insiste numa nota enquanto a outra voz caminha, nos compassos 2, 7, 10, 23 e outros.
+# Ideia: espelho: quando a melodia sobe, o baixo tende a descer, e vice-versa. Em segundo plano, pedal: o grave insiste numa nota enquanto a outra voz caminha, nos compassos 1 e 2, 13, 21, 23 e outros.
 
-1 | | D2e. E2s F2e C2e |
-2 | | D2s D3s D2s C3s D3e. C3s |
-3 | | rs C#3s B2s Bb2s A2e. C#3s |
-4 | | A2s C#3s E3s D3s C#3e. D3s |
-5 | | Db3e Bb2e Db3e. Bb2s |
-6 | | A2s C#3s E3e C#3e A2e |
-7 | | D2s A2s D2s Bb2s A2e C3e |
-8 | | D3s C3s A2s F2s D2e. Eb2s |
-9 | | D2e A2e D3e C3e |
-10 | | B2s F3s B2s G3s F3s D3s B2e |
+1 | | D2s A2s D2s Bb2s A2s D3e F2s |
+2 | | D2s D3s D2s C3s D3e. F3s |
+3 | | E3e A2e G2q |
+4 | | A2q C#3q |
+5 | | Bb2s Db3s Bb2s C3s Db3e. Bb2s |
+6 | | A2e. Bb2s A2q |
+7 | | D3q A2e C3e |
+8 | | D3s C3s A2s F2s D2e A2e |
+9 | | D2s F2e A2s D3e. C3s |
+10 | | B2s Bb2s B2s A2s B2e. D3s |
 11 | | C3e. A2s E2e G2e |
-12 | | A2s C3s E3s A2s C3s E3s A3e |
-13 | | G#3s G3s F#3s F3s E3e B2e |
-14 | | E3s B2s G#2s B2s G#2e D2e |
-15 | | C#2e. A2s G2e A2e |
-16 | | G2e E3e A2e. C#3s |
-17 | | D3e. Eb3s D3e A2e |
-18 | | D2s F2s A2s Bb2s A2e D2e |
-19 | | E2e. D2s C#2e G2e |
-20 | | A2s C#3s A2s Bb2s A2s C#3e E3s |
-21 | | rs E2s F#2s G2s A2e. G2s |
-22 | | A2s B2s A2s G2s A2e. E2s |
-23 | | D2s D3s D2s C3s D3e. Bb2s |
-24 | | rs A2s B2s C3s D3e. Bb3s |
-25 | | Bb2s D3s G3s F3s G3e G2e |
-26 | | E2e. C3s Bb2e E3e |
-27 | | F3s D3e Bb2s A2e. Bb2s |
-28 | | A2e D3e A2s D3s A2e |
+12 | | A2q rs E2s F2s G2s |
+13 | | rs G#2s F#2s F2s E2s E3s E2s D3s |
+14 | | E3q D3q |
+15 | | C#3e. D3s C#3e re |
+16 | | A2e E3e A2e. Bb2s |
+17 | | A2q C3q |
+18 | | D3s C3s B2s Bb2s A2s D3s A2e |
+19 | | E3e. D3s C#3q |
+20 | | A2s C#3s D3s Eb3s C#3q |
+21 | | A2s E3s A2s F#3s E3q |
+22 | | C#3s C3s C#3s A2s G2q |
+23 | | D2s A2s D2s Bb2s A2q |
+24 | | D3s F#3e A3s F#3e re |
+25 | | G3e. D3s rs Bb2s A2s Ab2s |
+26 | | G2q rs C3s E3s G3s |
+27 | | F3e re C3q |
+28 | | D3e A2e D2s F2s A2s Bb2s |
 29 | | B2e E2e F2e Bb2e |
-30 | | A2s Bb2s B2s C#3s E3e G2e |
-31 | | F2s A2s D3s F2s D2s A2s D2s Bb2s |
-32 | | A2s G3s A2s A3s A2s F2s E2s C#2s |
+30 | | A2e. B2s A2q |
+31 | | D2s D3s D2s C3s D3s Bb3s D3s A3s |
+32 | | G3q G2q |
 33 | | D2s D3s D2s C3s D3s Bb3s D3s A3s |
-34 | | D3s C3s D3e C3e A2e |
-35 | | G2s A2s Bb2s D3s E3e Bb2e |
-36 | | C3e. E3s G3e Bb3e |
-37 | | F3s D3e Bb2s A2s Gb2s F2s E2s |
-38 | | F2s C3e A2s G2e. Ab2s |
-39 | | A2s Bb2s A2s C3s D3e A2e |
-40 | | rs F#2s E2s Eb2s rs D2s F#2s A2s |
-41 | | G2s D3s G2s E3s D3s Bb2s G2s D3s |
-42 | | Bb2s G2s D2e G2s G3s G2s F3s |
-43 | | Bb2s G3s Bb2s F3s Bb2e. C3s |
-44 | | Db3s Bb2s G2s Bb2s F2e. Db2s |
-45 | | C2s F2s G2s A2s F2s A2e C3s |
-46 | | B2s D3s B2s C#3s D3e. B2s |
-47 | | Bb2s D3s G3s F3s Bb2s G2s F2s D2s |
-48 | | C2e C3e Bb2e G2e |
-49 | | F2e. E2s F2s C3s F2s D3s |
-50 | | A2s G3s A2s A3s Ab3e Ab2e |
-51 | | C2s G2s Bb2e C3e Bb2e |
-52 | | A2s Bb2s C3s E2s F2e. D2s |
-53 | | C#2s E2s G2s F#2s E2e. C#2s |
-54 | | D3s A2s F2s D3s A2s F2s D2s A2s |
-55 | | F2s A2s D3e C#3e. A2s |
-56 | | D3s C#3s D3s B2s A2e F#2e |
-57 | | D2e. B2s A2e F#2s D2s |
-58 | | E2s B2s G2s E2s B2s G2s E2s B2s |
-59 | | G2s B2s E3e B2e G2e |
-60 | | A2s E3s A2s F#3s E3e C#3s A2s |
-61 | | G2e A2e G2e. C#3s |
-62 | | B2s C#3s D3e B2s D3s B2s Ab2s |
-63 | | F#2s A2s D3e C#3s E3e A2s |
-64 | | D3s C#3s B2s A2s B2e F#2e |
-65 | | D2s A2s D3e A2s A#2s B2e |
-66 | | C#3s B2s C#3s E3s F#3e C#3e |
-67 | | F#3s E3s D#3s D3s C#3e. A2s |
-68 | | B2s C3s C#3s D3s F#3e A2e |
-69 | | G#2s A2s B2s C3s B2s E3e G#2s |
-70 | | A2s G#2s A2s G2s A2s B2s C3s C#3s |
-71 | | rs B2s A2s C#3s A2e. E2s |
-72 | | D2s D3s D2s C#3s D3e D2e |
-73 | | F#2s E2s F#2s G#2s A2e F#2e |
-74 | | G2s F#2s E2s D2s E2s E3e B2s |
-75 | | E2s G2s A2s A#2s B2e G2e |
-76 | | A2s C#3s E3s G3s A3e A2e |
-77 | | G2s B2e G2s F2e G2e |
-78 | | F#2s C#3s A#2s F#2s C#3s A#2s F#2s C#3s |
-79 | | F#2s F#3e C#3s rs F#2s A#2s C#3s |
-80 | | B2s A#2s B2s G#2s F#2e. E2s |
-81 | | D#2s E2s F#2s B2s A2e. D#3s |
-82 | | E3s D3s C#3s C3s B2e. A2s |
-83 | | G#2s B2s C#3s B2s rs E2s G#2s B2s |
-84 | | A2s C#3s A2s Bb2s A2s C#3s E3e |
-85 | | A2s C3s B2s Bb2s A2e E3e |
-86 | | D3s A2s Ab2s G2s F#2s A2s D3s B2s |
-87 | | A2s D3e A2s C#3s D3s E3s C#3s |
-88 | | F#2e. G#2s A#2s C3s C#3s F3s |
-89 | | F#3s D#3e B2s F#3e B2e |
-90 | | rs D#3s C#3s C3s B2e F#2e |
-91 | | E2s G#2s B2s C#3s B2e D3e |
-92 | | E3s D3s B2s G#2s E2e. G#2s |
-93 | | A2s C#3s E3s D3s C#3e. D3s |
-94 | | C#3s B2s A2s F#2s G2e E3e |
-95 | | D3s E3s D3s A2s B2e A2s F#3s |
-96 | | E3s C#3s Bb2s A2s E2e. C#2s |
-97 | | D2s D3s D2s C3s D3s B3s D3s A3s |
-98 | | E3e G2e A2s C#3e E3s |
-99 | | D3s C3s B2s G2s A2s B2s C3s D3s |
+34 | | D3q A2q |
+35 | | G2s Bb2s D3s C3s Bb2e G2e |
+36 | | E2q rs C2s E2s G2s |
+37 | | F2s A2s C3s D3s C3e F2e |
+38 | | C2e F2e G2e. Ab2s |
+39 | | A2s Bb2s A2s C3s D3q |
+40 | | C3q A2e re |
+41 | | G2s D3s G2s E3s G2s F3s G2s G3s |
+42 | | rs D3s G3s D3s Bb2q |
+43 | | D3s C3s D3s E3s rs D3s C3s B2s |
+44 | | Db3s B2s Bb2s G#2s Bb2q |
+45 | | C3s A2s F2s E2s F2s F3s F2s E3s |
+46 | | D3q B2e. Ab2s |
+47 | | Bb2s D3s G3e F3e D3e |
+48 | | C3e G3e E3q |
+49 | | F3s D3s E3s C3s D3s Bb2s C3s A2s |
+50 | | C3e E3s A3s rs B2s Bb2s A2s |
+51 | | C3e re E3e. C3s |
+52 | | F3e. E3s rs F3s E3s D3s |
+53 | | C#3s B2s A2s F#2s E2e re |
+54 | | D3e. Bb2s rs A2s G2s F2s |
+55 | | D2e D3e C#3q |
+56 | | D3s C#3s B2s G2s A2q |
+57 | | D2e. B2s A2e F#2e |
+58 | | G2q E2s G2s B2e |
+59 | | E2e. C#3s B2q |
+60 | | A2q C#3e B2s A2s |
+61 | | G2q A2e. F#3s |
+62 | | F3s D3e A#2s B2s D3s B2s Ab2s |
+63 | | F#2q rs E2s D2s C#2s |
+64 | | D2q A2q |
+65 | | D3e. Eb3s D3q |
+66 | | C#3q A2e Ab2s F#2s |
+67 | | A2q C#3e B2s A2s |
+68 | | B2s D3s B2s C3s B2s D3e B2s |
+69 | | G#2e. E3s B2e A2s G#2s |
+70 | | A2s C3s B2s Bb2s A2s C#3e A2s |
+71 | | G2q A2s B2s A2s G2s |
+72 | | F#2s A2s D3s C#3s D3e. A2s |
+73 | | D2s D3e A2s D3e re |
+74 | | E3e re D3s B2s G2s B2s |
+75 | | E2s B2s D3e E3s B2s G2s B2s |
+76 | | A2s C#3s B2s A2s C#3s C3s C#3s A2s |
+77 | | G2q D2s G2s B2s G2s |
+78 | | F#2s C#3s F#3e F#2e G#2s A#2s |
+79 | | C#3q A#2q |
+80 | | B2s A2s G#2s G2s F#2e. D#2s |
+81 | | F#2q rs D#2s E2s F2s |
+82 | | E2s E3e B2s E2q |
+83 | | D2q E2s B2e G#2s |
+84 | | A2q G2e C#3e |
+85 | | rs B2s A2s C#3s A2e B2s C#3s |
+86 | | D3s A2s Ab2s G2s F#2q |
+87 | | A2e. G2s A2q |
+88 | | F#2e C#3e A#2q |
+89 | | B2s Bb2s A2s G#2s A2q |
+90 | | rs B2s A2s G#2s F#2e. E2s |
+91 | | rs F#2s G#2s B2s D3q |
+92 | | E3e. B2s rs G#2s A2s Bb2s |
+93 | | A2s G2s A2e G2e A2e |
+94 | | G2e. C#3s E3e re |
+95 | | D3s B2e G2s F#2q |
+96 | | G2q C#2q |
+97 | | A2s Bb2s B2e rs A2s B2s C3s |
+98 | | C#3e A2e G2e A2e |
+99 | | D3s C#3s D3s B2s A2s D3e F3s |
 100 | | A2e E2e A2q |

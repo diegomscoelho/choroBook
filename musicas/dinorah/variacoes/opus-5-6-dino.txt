@@ -1,58 +1,58 @@
 # Variação do 7 cordas: "Opus 5.6 Dino", baixaria criada pelo Claude (Opus 5.6), não é transcrição. Só a pauta do baixo; o formato está explicado em js/gravura.js
 # Composta por um programa que o Claude escreveu: junta frases das baixarias que ele fez à mão (naquele-tempo, espelho e outras nove) e células dos métodos
 # (Dino 7 Cordas, na dissertação de Remo Pellegrini; "Sete cordas, técnica e estilo", de Rogério Caetano e Marco Pereira). Sem revisão de ouvido.
-# Ideia: pentatônica com nota blues, nos compassos 1–4, 6, 20, 53. Em segundo plano, terças quebradas, por escala ou de meio em meio tom, nos compassos 10–12, 16, 18 e 19, 31 e outros.
+# Ideia: pentatônica com nota blues, nos compassos 1, 4, 6, 8 e outros. Em segundo plano, terças quebradas, por escala ou de meio em meio tom, nos compassos 21–23, 47.
 
 1 | | D2s F2s G2s G#2s A2e C3e |
-2 | | C#3e. B2s A2s B2s C3s C#3s |
-3 | | F3s G3s F3e D3e. Bb2s |
-4 | | A2s B2s C3s C#3s E3s F#3s E3e |
-5 | | D3e D2e F#2e. D2s |
+2 | | C#3q A2q |
+3 | | Bb2e Ab2e Bb2q |
+4 | | A2s C3s D3s D#3s E3e G3e |
+5 | | D3q C3e. A2s |
 6 | | G2s Bb2s C3s C#3s D3e F3e |
-7 | | C3e. D3s E3e C3e |
-8 | | F3s C3s A2s F2s G2e E3e |
-9 | | D3s F3s A3e F3e D3e |
-10 | | C#3e A2s G2s A2s C#3s B2s D3s |
-11 | | D3s F3s Eb3s G3s F3e. D3s |
-12 | | A2s C#3s B2s D3s C#3s E3s D3s F#3s |
-13 | | G3e. F#3s G3e E3e |
-14 | | F3s D3e A2s G2e. D3s |
-15 | | A2s Bb2s A2s D3s C#3e A2e |
-16 | | D3s Bb2s C3s A2s D3e F3e |
-17 | | D2s F2s A2s D2s F2s A2s D3e |
-18 | | C3e. B2s C3s A2s Bb2s G2s |
-19 | | D3s Bb2s C3s A2s F2e. G2s |
-20 | | A2s C3s D3s D#3s E3e G3e |
-21 | | F3e. E3s F3e C3e |
-22 | | B2e. C#3s D3e F3s E3s |
-23 | | F3s C3s A2s F3s C3s A2s F2s C3s |
-24 | | B2e. A2s B2e. Bb2s |
-25 | | C3s Bb2s C3s A2s G2e. Ab2s |
-26 | | G2e C3e E3e. G3s |
-27 | | F3s E3s D3s Db3s C3e F2e |
-28 | | rs E2s F#2s G2s A2e. E3s |
-29 | | D3s C3e A2s F2e A2e |
-30 | | B2e. C#3s D3e F3e |
-31 | | F3s D3s E3s C3s D3s Bb2s C3s A2s |
-32 | | G2e F2e E2e G2e |
-33 | | A2s C3s G2s Bb2s C3s C#3s D3e |
-34 | | F2s G2s A2s Bb2s A2s E2e C#2s |
-35 | | D3s A2s C3s D3s C#3t D3t E3t C#3t A2t G2t E2t C#2t |
-36 | | D2e. A2s B2e F#2e |
-37 | | G2e. F#2s E2s G2s B2e |
-38 | | C#3e A2e G2e. E2s |
-39 | | D2s A2s B2e A2s F#2s D2s A2s |
-40 | | A#2s F#2s C#2e C#3e A#2e |
-41 | | B2e. A2s B2s A2e F#2s |
-42 | | E2e D3e E3e. D3s |
-43 | | A2e C#3s E3s rs A2s B2s C#3s |
-44 | | D3e D2e F#2e. F2s |
-45 | | E2e. C#3s D3e G2e |
-46 | | A2q G2e. C#3s |
-47 | | D3s E3s F#3s G3s F#3s D3s B2s G2s |
-48 | | rs A2s B2s C3s D3e D2e |
-49 | | B2e D3e E3e D3s Bb3s |
-50 | | A3s F#3s D3e C#3e E3e |
-51 | | D3s A2s F#2s F2s E2s F#2s E2s C#2s |
-52 | | A3s F#3s D3e rs A2s E2s C#2s |
+7 | | C3s Bb2e G2s E2q |
+8 | | F2s G2s G#2s A2s E3s F#3s E3e |
+9 | | F3e D3e C3q |
+10 | | rs C#3s D3s D#3s E3e C#3e |
+11 | | Bb2e re Ab2s F3e D3s |
+12 | | C#3q A2q |
+13 | | G2s Bb2e D3s E3s C3s Bb2s G2s |
+14 | | F2e. A2s G2q |
+15 | | A2e. Bb2s A2s Bb2s A2s G2s |
+16 | | D3s C3s A2s G#2s A2e re |
+17 | | F2e A2s D3s F3e E3s D3s |
+18 | | C3q Bb2e. C3s |
+19 | | F3e F2e A2e C3e |
+20 | | C#3e. B2s A2s B2s C3s C#3s |
+21 | | D3e C3e D3s Bb2s C3s A2s |
+22 | | Ab2s E2s F2s D2s D3q |
+23 | | F3s D3s E3s C3s D3s Bb2s C3s A2s |
+24 | | G2q F2e. B2s |
+25 | | C3s D3s D#3s E3s G3s A3s G3e |
+26 | | E3e. C3s Bb2q |
+27 | | F2s C3s D3e C3q |
+28 | | C#3e. B2s A2e. E3s |
+29 | | D3q F3e C3e |
+30 | | B2e. C#3s D3q |
+31 | | C3e. Db3s C3e re |
+32 | | B2e re C3e. Bb2s |
+33 | | C3s Bb2s A2s G2s rs F2s G2s A2s |
+34 | | F2s G#2s A2s C3s C#3e. A2s |
+35 | | D3q C#3e A2s G2s |
+36 | | D2e D3s A2s F#2q |
+37 | | E2q D2s G2s B2s D3s |
+38 | | C#3e. A2s C#3s E3s A2s C#3s |
+39 | | D3q rs F#3s D3s A2s |
+40 | | A#2s C#3e A#2s C#3q |
+41 | | B2e. C#3s D3q |
+42 | | E3s D3e B2s G#2e E2e |
+43 | | G2q A2e E2e |
+44 | | D2q F#2e re |
+45 | | E2e. C#3s B2q |
+46 | | A2q G2q |
+47 | | D2s F#2s E2s G2s F#2s A2s G2s B2s |
+48 | | D3e re C3e A3e |
+49 | | B2e. D3s E3e Bb2e |
+50 | | A2s B2s A2s D3s C#3e. E3s |
+51 | | D3q E3s C#3s A2e |
+52 | | F#3e. F3s E3e C#3s A2s |
 53 | | D3e A2e D2q |

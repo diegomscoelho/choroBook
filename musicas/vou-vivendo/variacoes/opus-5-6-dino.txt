@@ -10,55 +10,55 @@ textos: 34=D.S._al_Coda 52=D.S._ao_✻
 
 0 | | rs C3s B2s Bb2s A2s G2s F#2s E2s |
 1 | | F2s G2s A2s C3s F#2e. A2s |
-2 | | G2e. E2s A2e E3e |
-3 | | D3s E3s F3s A3s D3e A2e |
-4 | | C#3e E3e G2e A2e |
-5 | | Bb2s C3s D3s F3s B2e D3e |
-6 | | C3e. A2s F3s C3s A2s F#2s |
-7 | | G2e B2e D3e F3e |
-8 | | E3e. Db3s C3s Bb2s G2s E2s |
+2 | | G2q A2e E3e |
+3 | | D3s E3s F3s A3s D3q |
+4 | | C#3q G2e A2e |
+5 | | Bb2s C3s D3s F3s B2q |
+6 | | C3q F3s C3s A2s F#2s |
+7 | | G2q D3e F3e |
+8 | | E3q C3q |
 9 | | F2s G2s Ab2s C3s F3e. C3s |
-10 | | E3e. C3s Bb2s G2s F2s E2s |
+10 | | E3e. C3s Bb2e F2s E2s |
 11 | | Eb2s F2s G2s Bb2s Db3e. Bb2s |
-12 | | C3e Eb3e Ab2e. A2s |
+12 | | C3q Ab2e. A2s |
 13 | | Bb2s C3s Db3s F3s Bb2e. B2s |
-14 | | C3e. A2s D3e. C3s |
-15 | | Bb2e G2e C3e. Bb2s |
-16 | | A2e. C3s F3s C3s A2s E2s |
-17 | | A2e C3e F3s F3s E3s Eb3s |
-18 | | D3e. E3s F3s D3s A2s D3s |
-19 | | C#3e. A2s E3e C#3e |
-20 | | C3s B2s A2s C3s A2s G#2s F#2s A2s |
+14 | | C3q D3e. C3s |
+15 | | Bb2q C3e. Bb2s |
+16 | | A2e. C3s rs C3s A2s E2s |
+17 | | A2q F3s F3s E3s Eb3s |
+18 | | D3e. E3s F3q |
+19 | | C#3e. A2s E3q |
+20 | | C3q A2q |
 21 | | Bb2e. D3s G3e D3e |
-22 | | G3e. D3s E2s G2s Bb2s D3s |
-23 | | F3e. E3s D3s A2s F2s D2s |
+22 | | G3e. D3s rs G2s Bb2s D3s |
+23 | | F3e. E3s rs A2s F2s D2s |
 24 | | E2e. G#2s B2e D3e |
-25 | | C#3e. Bb2s A2s G2s F2s E2s |
-26 | | D2s E2s F2s A2s D3e A2e |
-27 | | C#3e. E3s G3s E3s C#3s Bb2s |
+25 | | C#3e. Bb2s A2e. E2s |
+26 | | D2e F2s A2s D3q |
+27 | | C#3e. E3s G3e C#3s Bb2s |
 28 | | A2s B2s C3s A2s C3s D3s Eb3s C3s |
 29 | | D3e. Bb2s G2e Bb2e |
-30 | | G2s Bb2s D3s G3s Bb2e. G2s |
-31 | | A2e D3e F3e. D3s |
-32 | | E3e Bb2e A2s G2s E2s C#2s |
+30 | | G2q Bb2e. G2s |
+31 | | A2q F3e. D3s |
+32 | | E3q A2q |
 33 | | D2e A2e D3s F3s E3s C#3s |
-34 | | D2s F2s A2s D3s C3s Bb2s G2s E2s |
+34 | | D2e A2s D3s rs Bb2s G2s E2s |
 35 | | A2e C3e F3s Eb3s C3s A2s |
 36 | | Bb2s C3s D3s F3s Bb3e Bb2e |
 37 | | A2s Bb2s C3s D3s F#3e A2e |
-38 | | Ab2s C3s D3s F3s G3e F3e |
-39 | | Eb3e. D3s C3s G2s Eb2s D2s |
+38 | | Ab2s C3s D3s F3s G3q |
+39 | | Eb3q rs G2s Eb2s D2s |
 40 | | C2e G2e Bb2e G2e |
 41 | | A2e. C3s Eb3s C3s A2s F2s |
-42 | | Eb2e. A2s C3s A2s F2s Eb2s |
-43 | | D2e F2e Bb2s D3s C3s A2s |
+42 | | Eb2e. A2s C3e F2s Eb2s |
+43 | | D2q Bb2s D3s C3s A2s |
 44 | | Bb2s D3s F3s Bb3s F3e Bb2e |
 45 | | A2s D3s F#3s A3s F#3e C3e |
 46 | | Ab2s D3s F3s Ab3s G3e. F3s |
-47 | | Eb3e. C3s G3s F#3s F3s Eb3s |
-48 | | E3e. C3s Bb2s G2s E2e |
-49 | | F2e Bb2e B2e G2e |
-50 | | C3e. Bb2s A2e F2e |
-51 | | Bb2e D3e F3s Eb3s C3s A2s |
-52 | | Bb2s D3s F3s Bb3s G3s E3s C3s G2s |
+47 | | Eb3q G3q |
+48 | | E3q Bb2s G2s E2e |
+49 | | F2q B2q |
+50 | | C3q A2q |
+51 | | Bb2q rs Eb3s C3s A2s |
+52 | | Bb2q G3s E3s C3s G2s |
 53 | | F2s A2e C3s F3e re |

@@ -4,72 +4,72 @@
 # recurso do método de Rogério Caetano; na parte B, uma célula de Dino desce por alvos cromáticos (Ré, Ré♭, Dó, Si).
 
 0 | | rs A2s G2s E2s |
-1 | | D2s A2s F3s D3s E2e. G2s |
+1 | | D2s A2s F3s D3s E2q |
 2 | | F2e. A2s F#2e. A2s |
 3 | | G2s D3s G3s D3s A2e. C3s |
 4 | | Bb2e. A2s Bb2s3 D3s3 F3s3 G3s3 F3s3 D3s3 |
-5 | | C#3e A2e E3s C#3s A2s E2s |
-6 | | G2e. A2s Bb2e G2e |
-7 | | F2s A2s D3s F3s E3e C#3e |
+5 | | C#3q E3q |
+6 | | G2e. A2s Bb2q |
+7 | | F2s A2s D3s F3s E3q |
 8 | | D3e. A2s D2e D3e |
-9 | | Eb3e. C3s A2e C3e |
-10 | | F#2e. A2s C3e Bb2e |
-11 | | A2s C3s Eb3s F#3s A3e F#3e |
-12 | | G3s D3s Bb2s G2s D3s3 C3s3 Bb2s3 C3s3 Bb2s3 A2s3 |
-13 | | G#2e. B2s D3e B2e |
-14 | | E3e. D3s B2e G#2e |
+9 | | Eb3e. C3s A2q |
+10 | | F#2q C3q |
+11 | | A2s C3s Eb3s F#3s A3q |
+12 | | G3q D3s3 C3s3 Bb2s3 C3s3 Bb2s3 A2s3 |
+13 | | G#2e. B2s D3q |
+14 | | E3q B2q |
 15 | | Bb2s D3s E3s G3s E3e Bb2e |
 16 | | A2e. C#3s G3t F3t Eb3t C#3t B2t A2t G2t F2t |
-17 | | Eb2s G2s C3s Eb3s C3e A2e |
+17 | | Eb2s G2s C3s Eb3s C3q |
 18 | | F#2e A2e C3s Eb3s D3s C3s |
 19 | | G2s B2s D3s F3s A3e F3e |
 20 | | G2e. D3s F3t Eb3t Db3t B2t A2t G2t F2t Eb2t |
-21 | | Db2s F2s Bb2s Db3s F3e Db3e |
+21 | | Db2s F2s Bb2s Db3s F3q |
 22 | | C3e. G2s Bb2t C3t D3t E3t F#3t G#3t F#3t E3t |
-23 | | F3e. C3s A2e C3e |
-24 | | F2s A2s C3s F3s D3s C3s A2s F#2s |
+23 | | F3e. C3s A2q |
+24 | | F2q D3e A2s F#2s |
 25 | | G2e. Bb2s D3s G3s F3s D3s |
-26 | | E3e. D3s Bb2e G2e |
+26 | | E3e. D3s Bb2q |
 27 | | F2e. D2s F2s A2s D3s E3s |
 28 | | F3e. D3s A2e C3e |
 29 | | Bb2e. D3s G3e D3e |
-30 | | C#3s E3s G3s Bb3s A3e G3e |
-31 | | F3e D3e Db3e Ab2e |
-32 | | C3s G2s Bb2s C3s E3t F3t G3t E3t C3t Bb2t G2t E2t |
+30 | | C#3s E3s G3s Bb3s A3q |
+31 | | F3q Db3q |
+32 | | C3q E3t F3t G3t E3t C3t Bb2t G2t E2t |
 33 | | F2e. C3s F3s E3s D3s C3s |
-34 | | F3e. C3s A2e B2e |
-35 | | C#3e. E3s G3e C#3e |
+34 | | F3e. C3s A2q |
+35 | | C#3e. E3s G3q |
 36 | | E3e. C#3s A3s3 G3s3 F3s3 E3s3 D3s3 C#3s3 |
 37 | | D3e. A2s F2s A2s D3s F3s |
 38 | | A3s F3s D3s A2s D3e. Db3s |
-39 | | C3s Eb3s G3e Eb3e C3e |
-40 | | A2s C3s Eb3s F3s A3s F3s Eb3s C3s |
+39 | | C3s Eb3s G3e Eb3q |
+40 | | A2e Eb3s F3s A3s F3s Eb3s C3s |
 41 | | D3e. F3s Bb2e D3e |
 42 | | Db3e. F3s G2e Bb2e |
 43 | | C3e. F3s A2e C3e |
 44 | | D3e. F3s A2e C3e |
-45 | | B2e. D3s F3e D3e |
+45 | | B2e. D3s F3q |
 46 | | G3e D3e B2s A2s G2s F2s |
-47 | | E2e. G2s Bb2s C3s D3s E3s |
+47 | | E2e. G2s Bb2q |
 48 | | Db3s F3s G3s Bb3s G3e F3s E3s |
 49 | | F3e. C3s A2e F2e |
-50 | | A2e. C3s F3e C3e |
-51 | | C#3e. A2s E3e C#3e |
-52 | | G2s A2s Bb2s C#3s E3s3 G3s3 F3s3 E3s3 Eb3s3 C#3s3 |
-53 | | D3e. A2s F2e A2e |
-54 | | D2e. A2s D3e Db3e |
+50 | | A2e. C3s F3q |
+51 | | C#3q E3e C#3e |
+52 | | G2e. C#3s E3s3 G3s3 F3s3 E3s3 Eb3s3 C#3s3 |
+53 | | D3e. A2s F2q |
+54 | | D2e. A2s D3q |
 55 | | C3e. G2s Eb3e C3e |
 56 | | F2e. C3s A3t G3t F3t Eb3t Db3t B2t A2t G2t |
-57 | | F2s Bb2s D3s F3s D3e Bb2e |
-58 | | Db3s F3s G3s Bb3s G3e Db3e |
+57 | | F2s Bb2s D3s F3s D3q |
+58 | | Db3s F3s G3s Bb3s G3q |
 59 | | C3e. A2s F2e A2e |
 60 | | C#3e. A2s C3e. A2s |
-61 | | B2e. G2s D3e B2e |
-62 | | Db3e. Bb2s C3e. Bb2s |
+61 | | B2e. G2s D3q |
+62 | | Db3q C3e. Bb2s |
 63 | | A2s C3s F3s A3s F3e. C3s |
-64 | | F3s C3s A2s F2s C3s3 B2s3 Bb2s3 A2s3 G2s3 E2s3 |
-65 | | F2e. A2s C3e E2e |
-66 | | Bb2s D3s F3s Ab3s F3e D3e |
+64 | | F3q C3s3 B2s3 Bb2s3 A2s3 G2s3 E2s3 |
+65 | | F2q C3q |
+66 | | Bb2s D3s F3s Ab3s F3q |
 67 | | Bb2s D3s E3s G3s E3e E2e |
 68 | | D2h~ |
 69 | | D2h |

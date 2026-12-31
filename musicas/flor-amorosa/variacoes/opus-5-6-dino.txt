@@ -4,48 +4,48 @@
 # transposta, nas notas longas (2, 3 e 10). No fim da parte C o baixo desce Fá, Mi♭, Ré, Ré♭ e chega ao Dó da 7ª corda.
 
 0 | | rs D2s E2s F#2s |
-1 | | G2e. A2s B2e G2e |
+1 | | G2e. A2s B2q |
 2 | | C3e. G2s E3s F3s E3s Eb3s |
 3 | | D3e. G2s F3s G3s F#3s F3s |
-4 | | E3e. C3s Bb2e G2e |
-5 | | A2e C3e Ab2e C3e |
-6 | | G2e C3e C#3e E3e |
-7 | | D3e. C3s B2e G2e |
-8 | | C3e. G2s E3e F#3e |
-9 | | G3e. F3s D3e B2e |
+4 | | E3q Bb2q |
+5 | | A2e C3e Ab2q |
+6 | | G2q C#3e E3e |
+7 | | D3e. C3s B2q |
+8 | | C3e. G2s E3q |
+9 | | G3e. F3s D3q |
 10 | | C3e. G2s E2s F2s E2s Eb2s |
 11 | | D2e. G2s B2s D3s G3s F3s |
-12 | | E3e G2e Bb2e C3e |
-13 | | A2e. F3s Ab2e. F3s |
-14 | | G2e. E3s C3e E2e |
-15 | | F#2e. A2s G2e B2e |
+12 | | E3q Bb2q |
+13 | | A2e. F3s Ab2q |
+14 | | G2q C3e E2e |
+15 | | F#2q G2e B2e |
 16 | | C3s G2s A2s B2s C3e F#2e |
 17 | | C3s G2s E2s C2s B2e G#2e |
-18 | | A2e E3e G2e E3e |
+18 | | A2q G2q |
 19 | | F2e. A2s D3s C3s B2s A2s |
 20 | | G#2e. B2s D3e B2e |
-21 | | C3e. A2s B2e G#2e |
+21 | | C3e. A2s B2q |
 22 | | A2s C3s E3e G2s C3s E3e |
-23 | | F3s E3s D3s A2s F2s G2s A2s B2s |
-24 | | C3e A2e F#2e G#2e |
-25 | | A2s B2s C3s A2s G#2e E2e |
-26 | | A2e E3e C3e F#2e |
-27 | | C3s G2s E2s G2s C3s Bb2s G2s E2s |
-28 | | F2e C3e A2e C3e |
+23 | | F3s E3s D3s A2s F2q |
+24 | | C3q F#2e G#2e |
+25 | | A2s B2s C3s A2s G#2q |
+26 | | A2q C3e F#2e |
+27 | | C3e. G2s C3s Bb2s G2s E2s |
+28 | | F2q A2q |
 29 | | G2e. Bb2s E3s Eb3s D3s Db3s |
-30 | | C3e G2e Bb2e G2e |
+30 | | C3q Bb2e G2e |
 31 | | A2e. C3s F3s C3s A2s G2s |
-32 | | F2e A2e B2e D3e |
+32 | | F2q B2e D3e |
 33 | | C3e. E3s A3s E3s C3s A2s |
-34 | | G#2e. B2s E3e B2e |
-35 | | A2e C3e Bb2e E2e |
+34 | | G#2e. B2s E3q |
+35 | | A2q Bb2e E2e |
 36 | | F2e. A2s C3e A2e |
-37 | | G2s Bb2s C3s E3s G3s E3s D3s B2s |
-38 | | C3e. E3s Bb2e. C3s |
-39 | | A2s C3s F3s E3s F3s C3s A2s E2s |
-40 | | F2e A2e Eb2e A2e |
+37 | | G2e C3s E3s G3s E3s D3s B2s |
+38 | | C3e. E3s Bb2q |
+39 | | A2e. E3s F3s C3s A2s E2s |
+40 | | F2e A2e Eb2q |
 41 | | D2e. F2s Db2e. F2s |
-42 | | C2e F#2e G2e E2e |
-43 | | F2s A2s C3s F3s E3s C3s Bb2s G2s |
-44 | | F2e A2e F2e F#2e |
+42 | | C2q G2e E2e |
+43 | | F2e C3s F3s E3e Bb2s G2s |
+44 | | F2e A2e F2q |
 45 | | C3s G2s E2s G2s C2e re |
