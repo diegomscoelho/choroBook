@@ -19,6 +19,21 @@
         "**Fonte:** transcrita da gravação, por análise do áudio, ainda sem conferência de ouvido. A gravação está em Ré maior; aqui foi passada para Dó maior, o tom da versão base.",
         "**Leitura:** o solo tem 113 compassos, na mesma forma da partitura. Floreios livres foram arredondados para fusas e tercinas; os trêmulos aparecem como notas longas."
       ]
+    },
+    {
+      "id": "opus-5-6-dino",
+      "nome": "Opus 5.6 Dino",
+      "pautas": [
+        "baixo"
+      ],
+      "fonte": "Baixaria criada pelo Claude (Opus 5.6), com o vocabulário de Dino 7 Cordas, na dissertação de Remo Pellegrini, e de “Sete cordas, técnica e estilo”, de Rogério Caetano e Marco Pereira",
+      "notas": [
+        "**Sugestão, não transcrição:** ninguém gravou esta baixaria.",
+        "**Ideia:** polca antiga, com o baixo de oficleide: saltos largos, notas curtas e a célula cromática do tema (Si, Lá, Lá♭, Sol) imitada embaixo, transposta, nas notas longas (2, 3 e 10). No fim da parte C o baixo desce Fá, Mi♭, Ré, Ré♭ e chega ao Dó da 7ª corda."
+      ]
     }
+  ],
+  "tags": [
+    "Opus 5.6 Dino"
   ]
 }

@@ -8,5 +8,23 @@
   "notas": [
     "**Pauta de baixo:** o contraponto do duo, na altura do livro, para violão de 7 cordas.",
     "**Parte C:** nos compassos 36–43, o livro manda tocar só o contraponto na 1ª vez e só a melodia na 2ª. Aqui as duas partes tocam juntas."
+  ],
+  "versao": "Duetos, vol. 1",
+  "tags": [
+    "Opus 5.6 Dino"
+  ],
+  "variacoes": [
+    {
+      "id": "opus-5-6-dino",
+      "nome": "Opus 5.6 Dino",
+      "pautas": [
+        "baixo"
+      ],
+      "fonte": "Baixaria criada pelo Claude (Opus 5.6), com o vocabulário de Dino 7 Cordas, na dissertação de Remo Pellegrini, e de “Sete cordas, técnica e estilo”, de Rogério Caetano e Marco Pereira",
+      "notas": [
+        "**Sugestão, não transcrição:** ninguém gravou esta baixaria.",
+        "**Ideia:** o choro lento pede um contracanto de lamento. O baixo caminha por graus nas cabeças de compasso e responde quando o A4 da melodia segura; na parte C o 7 cordas deixa o uníssono do livro e faz um contraponto."
+      ]
+    }
   ]
 }

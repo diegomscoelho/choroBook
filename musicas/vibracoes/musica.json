@@ -10,7 +10,8 @@
   ],
   "versao": "Songbook Choro, vol. 1",
   "tags": [
-    "SongBook Jacob"
+    "SongBook Jacob",
+    "Opus 5.6 Dino"
   ],
   "variacoes": [
     {
@@ -24,6 +25,18 @@
       "bpm": 60,
       "notas": [
         "Esta versão tem forma própria: escolha melodia e cifra juntas."
+      ]
+    },
+    {
+      "id": "opus-5-6-dino",
+      "nome": "Opus 5.6 Dino",
+      "pautas": [
+        "baixo"
+      ],
+      "fonte": "Baixaria criada pelo Claude (Opus 5.6), com o vocabulário de Dino 7 Cordas, na dissertação de Remo Pellegrini, e de “Sete cordas, técnica e estilo”, de Rogério Caetano e Marco Pereira",
+      "notas": [
+        "**Sugestão, não transcrição:** ninguém gravou esta baixaria.",
+        "**Ideia:** no andamento lento cabe o violoncelo. A marca da música é a corrida em fusas na escala de tons inteiros sobre as dominantes (16, 20, 22 e 56), recurso do método de Rogério Caetano; na parte B, uma célula de Dino desce por alvos cromáticos (Ré, Ré♭, Dó, Si)."
       ]
     }
   ]

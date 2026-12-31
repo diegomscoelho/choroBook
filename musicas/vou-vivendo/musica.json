@@ -15,9 +15,24 @@
         "cifra"
       ],
       "fonte": "Arranjo de Alessandro Penezzi para violão de 7 cordas"
+    },
+    {
+      "id": "opus-5-6-dino",
+      "nome": "Opus 5.6 Dino",
+      "pautas": [
+        "baixo"
+      ],
+      "fonte": "Baixaria criada pelo Claude (Opus 5.6), com o vocabulário de Dino 7 Cordas, na dissertação de Remo Pellegrini, e de “Sete cordas, técnica e estilo”, de Rogério Caetano e Marco Pereira",
+      "notas": [
+        "**Sugestão, não transcrição:** ninguém gravou esta baixaria.",
+        "**Ideia:** a melodia segura o primeiro tempo de compasso em compasso, e é ali que o baixo canta, com a célula 1-2-3-5 de Dino; na volta da parte C a célula abre em arpejo. A forma e a anacruse são compatíveis com a cifra de Penezzi."
+      ]
     }
   ],
   "notas": [
     "**Pauta de baixo:** o contraponto do duo, na altura do livro, para violão de 7 cordas."
+  ],
+  "tags": [
+    "Opus 5.6 Dino"
   ]
 }

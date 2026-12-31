@@ -493,7 +493,8 @@
     "tom": "Dm",
     "bpm": 104,
     "tags": [
-      "SongBook Jacob"
+      "SongBook Jacob",
+      "Opus 5.6 Dino"
     ]
   },
   {
@@ -1148,6 +1149,9 @@
     "bpm": 104,
     "antigos": [
       "cochichando-2"
+    ],
+    "tags": [
+      "Opus 5.6 Dino"
     ]
   },
   {
@@ -1551,7 +1555,8 @@
     "tom": "G",
     "bpm": 96,
     "tags": [
-      "SongBook Jacob"
+      "SongBook Jacob",
+      "Opus 5.6 Dino"
     ]
   },
   {
@@ -1983,7 +1988,10 @@
     "compositor": "Catulo da Paixão Cearense e Joaquim A. Callado",
     "genero": "Choro",
     "tom": "C",
-    "bpm": 88
+    "bpm": 88,
+    "tags": [
+      "Opus 5.6 Dino"
+    ]
   },
   {
     "slug": "flor-do-abacate",
@@ -2102,7 +2110,10 @@
     "compositor": "Chiquinha Gonzaga",
     "genero": "Maxixe",
     "tom": "Dm",
-    "bpm": 84
+    "bpm": 84,
+    "tags": [
+      "Opus 5.6 Dino"
+    ]
   },
   {
     "slug": "gingando-no-choro",
@@ -2895,7 +2906,10 @@
     "compositor": "Fon-Fon e Mário Rossi",
     "genero": "Choro",
     "tom": "Dm",
-    "bpm": 104
+    "bpm": 104,
+    "tags": [
+      "Opus 5.6 Dino"
+    ]
   },
   {
     "slug": "musicos-e-poetas",
@@ -2957,7 +2971,10 @@
     "compositor": "Moleque Diabo",
     "genero": "Choro",
     "tom": "Dm",
-    "bpm": 76
+    "bpm": 76,
+    "tags": [
+      "Opus 5.6 Dino"
+    ]
   },
   {
     "slug": "nao-me-toques",
@@ -3014,7 +3031,10 @@
     "compositor": "Pixinguinha e Benedito Lacerda",
     "genero": "Choro",
     "tom": "Dm",
-    "bpm": 68
+    "bpm": 68,
+    "tags": [
+      "Opus 5.6 Dino"
+    ]
   },
   {
     "slug": "nego-frajola",
@@ -4751,7 +4771,8 @@
     "tom": "Dm",
     "bpm": 60,
     "tags": [
-      "SongBook Jacob"
+      "SongBook Jacob",
+      "Opus 5.6 Dino"
     ]
   },
   {
@@ -4828,7 +4849,10 @@
     "compositor": "Pixinguinha e Benedito Lacerda",
     "genero": "Choro",
     "tom": "F",
-    "bpm": 88
+    "bpm": 88,
+    "tags": [
+      "Opus 5.6 Dino"
+    ]
   },
   {
     "slug": "zinha",

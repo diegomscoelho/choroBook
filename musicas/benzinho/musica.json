@@ -6,7 +6,8 @@
   "tom": "Dm",
   "bpm": 104,
   "tags": [
-    "SongBook Jacob"
+    "SongBook Jacob",
+    "Opus 5.6 Dino"
   ],
   "versao": "Songbook Choro, vol. 1",
   "variacoes": [
@@ -19,6 +20,18 @@
       ],
       "fonte": "Caderno de Composições de Jacob do Bandolim, vol. 1, p. 12–13",
       "bpm": 102
+    },
+    {
+      "id": "opus-5-6-dino",
+      "nome": "Opus 5.6 Dino",
+      "pautas": [
+        "baixo"
+      ],
+      "fonte": "Baixaria criada pelo Claude (Opus 5.6), com o vocabulário de Dino 7 Cordas, na dissertação de Remo Pellegrini, e de “Sete cordas, técnica e estilo”, de Rogério Caetano e Marco Pereira",
+      "notas": [
+        "**Sugestão, não transcrição:** ninguém gravou esta baixaria.",
+        "**Ideia:** a harmonia para em cada acorde por dois compassos, e o baixo brinca com grupos de três semicolcheias contra o dois por quatro (8, 15, 24) e com a pentatônica menor com nota blues, do método de Rogério Caetano (1, 12 e o final). Na parte B, os grupos de três sobem Fá, Fá♯, Sol, Sol♯, Lá."
+      ]
     }
   ]
 }
