@@ -18,6 +18,21 @@
       "pautas": [
         "baixo"
       ]
+    },
+    {
+      "id": "opus-5-6-dino",
+      "nome": "Opus 5.6 Dino",
+      "pautas": [
+        "baixo"
+      ],
+      "fonte": "Baixaria criada pelo Claude (Opus 5.6), com o vocabulário de Dino 7 Cordas, na dissertação de Remo Pellegrini, e de “Sete cordas, técnica e estilo”, de Rogério Caetano e Marco Pereira",
+      "notas": [
+        "**Sugestão, não transcrição:** ninguém gravou esta baixaria.",
+        "**Ideia:** o título levado ao pé da letra. O baixo é a melodia refletida: quando ela sobe por graus, ele desce pelos mesmos graus, e onde ela toca Ré, Fá, Lá ele toca Lá, Fá, Ré (compassos 1, 5, 23 e a coda são espelho exato; nos outros o reflexo se ajusta à harmonia). Na parte B, a figura de cada compasso volta de cabeça para baixo e o topo do baixo desce Sol, Fá, Mi. Onde a melodia segura, o baixo responde."
+      ]
     }
+  ],
+  "tags": [
+    "Opus 5.6 Dino"
   ]
 }

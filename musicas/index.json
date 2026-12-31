@@ -1763,7 +1763,10 @@
     "compositor": "Diego M. Coelho e Raphael Almeida",
     "genero": "Choro",
     "tom": "Dm",
-    "bpm": 60
+    "bpm": 60,
+    "tags": [
+      "Opus 5.6 Dino"
+    ]
   },
   {
     "slug": "espinha-de-bacalhau",

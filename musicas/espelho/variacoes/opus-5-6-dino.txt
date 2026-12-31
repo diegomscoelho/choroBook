@@ -1,0 +1,41 @@
+# Variação do 7 cordas: "Opus 5.6 Dino", baixaria criada pelo Claude (Opus 5.6), não é transcrição. Só a pauta do baixo; o formato está explicado em js/gravura.js
+# Vocabulário: Dino 7 Cordas (dissertação de Remo Pellegrini) e "Sete cordas, técnica e estilo" (Rogério Caetano e Marco Pereira).
+# Ideia: o título levado ao pé da letra. O baixo é a melodia refletida: quando ela sobe por graus, ele desce pelos mesmos graus, e onde ela toca
+# Ré, Fá, Lá ele toca Lá, Fá, Ré (compassos 1, 5, 23 e a coda são espelho exato; nos outros o reflexo se ajusta à harmonia).
+# Na parte B, a figura de cada compasso volta de cabeça para baixo e o topo do baixo desce Sol, Fá, Mi. Onde a melodia segura, o baixo responde.
+
+1 | | A3s G3s F3s E3s D3s A2s G2s F2s |
+2 | | G2s Bb2s C#3s E3s G3e. A2s |
+3 | | Bb2s C3e F3s Bb2e. Ab2s |
+4 | | G2s A2s A2s Bb2s C#3s D3s D3s A2s |
+5 | | F2s A2s D3s F3s A3s F3s D3s B2s |
+6 | | C3e E3s D3s C3s B2s A2s E2s |
+7 | | D#2e F#2s E2s D#2s F#2s A2s B2s |
+8 | | Bb2e3 C3e3 D3e3 E3s C#3e A2s |
+9 | | D3e A2e F2e D2e |
+10 | | E2s G2s A2s C#3s E3e C#3e |
+11 | | D3s F3e D3s Ab2e F2e |
+12 | | E2s G2s G2s Bb2s A2s C3s C3s F#3s |
+13 | | G3s A3s G3s D3s Bb2e. G2s |
+14 | | A2s Bb2s A2s F2s D3e. C3s |
+15 | | Eb3s D3s C3s Bb2s A2s G2s E2s G2s |
+16 | | F2s A2s D3s A2s C#3s E3s G3s Bb3s |
+17 | | F2s A2s D3s F3s E3s C3s Bb2s G2s |
+18 | | C3s Bb2s A2s C3s D3s E3s F3s F#3s |
+19 | | G3e E3s C3s G2s C3s D3s E3s |
+20 | | F3e D3s Bb2s F2s Bb2s C3s D3s |
+21 | | E3e C#3s A2s F#2s A2s Eb3s C3s |
+22 | | Bb2s C3s D3s Bb2s A2s B2s C#3s E3s |
+23 | | D3s E3s F3s G3s A3s G3s F3s D3s |
+24 | | C#3s A3s E3s C#3s E2s B2s G#2s E2s |
+25 | | A2s C#3s B2s A2s G2s Bb2s C3s E3s |
+26 | | A2s G2s F2s A2s C3s D3s E3s F3s |
+27 | | E3e C3s G2s E2s G2s B2s C#3s |
+28 | | D3e Bb2s F2s D2s F2s A2s B2s |
+29 | | C3s A2s F2s A2s Eb3s C3e A2s |
+30 | | Bb2s C3s D3s Bb2s Db3e. Bb2s |
+31 | | C3s E3s A2s C3s D3e. C3s |
+32 | | Bb2s A2s G2s Bb2s C3s E3s C3s Bb2s |
+33 | | A2e. F2s Bb2e G2e |
+34 | | C3s D3s C3s Bb2s A2s C#3s E3s G3s |
+35 | | A2s F2s D2s F2s D2q |
