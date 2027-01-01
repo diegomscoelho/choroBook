@@ -30,7 +30,8 @@ Leitura:   o leitor pode mudar só o desenho, sem mexer no som (ver VISTA): melo
 /* letra: tamanho de cifras, letras de ensaio, números e textos (1 = normal); porLinha: compassos por linha (0 = automático);
    sib: melodia escrita um tom acima, para instrumento em si bemol; cifraSib: com ela, também as cifras; fa: baixo em clave de fá, na altura que soa;
    ver: partes que aparecem, m = melodia, c = cifra, b = baixaria; só a cifra vira uma pauta com uma barra por tempo */
-const VISTA={letra:1,porLinha:0,sib:false,cifraSib:false,fa:false,ver:'mcb'};
+/* limpo: o estilo do PDF, com traços mais finos e a cifra maior, em letra manuscrita, sempre por cima da melodia */
+const VISTA={limpo:false,letra:1,porLinha:0,sib:false,cifraSib:false,fa:false,ver:'mcb'};
 const SP0=4.23; // espaço da pauta em que os glifos foram desenhados
 const DUR={t:.125,s:.25,e:.5,q:1,h:2,w:4},VIGAS={t:3,s:2,e:1},IDX={C:0,D:1,E:2,F:3,G:4,A:5,B:6},SEMI={C:0,D:2,E:4,F:5,G:7,A:9,B:11};
 const ALT={'':0,'#':1,b:-1,'##':2,bb:-2},QUINTAS='FCGDAEB';
@@ -236,10 +237,10 @@ class Desenho{
     for(const[s,i,nome]of[...cai.map(([a,i])=>[a>0?1:-1,i,'n']),...seq(0,Math.abs(k)).map(i=>[k>0?1:-1,i,k>0?'#':'b'])]){this.g(nome,x,y0+A[s][i]);x+=1.05}
     return x}
   letrasCifra(a){
-    const out=[];let ext=false;
+    const out=[];let ext=false;const limpo=this.vista.limpo;
     for(const ch of a){
-      ext=ext||ch==='(';const e=(ext?.72:1)*this.L,nome='c'+ch,w=(nome in GL?LARG[nome][1]-LARG[nome][0]:{M:1.95,a:1.28,d:1.28,',':.65}[ch]||1.12)*e+.22*e;
-      out.push([ch,nome,e,({'°':-.75,'#':-.75,b:-.45}[ch]||0)*e-(ext?.75*this.L:0),w]);if(ch===')')ext=false}
+      ext=ext||ch==='(';const sinal=ch==='#'||ch==='b',e=(ext?.72:1)*this.L*(limpo?sinal?1.3:ch==='°'?1.5:1:1),nome=(limpo&&!sinal&&'k'+ch in GL?'k':'c')+ch,w=(nome in GL?LARG[nome][1]-LARG[nome][0]:{M:1.95,a:1.28,d:1.28,',':.65}[ch]||1.12)*e+.22*e;
+      out.push([ch,nome,e,({'°':limpo?.75:-.75,'#':-.75,b:-.45}[ch]||0)*e-(ext?.75*this.L:0),w]);if(ch===')')ext=false}
     return out}
   /* posições rítmicas do compasso: [tempo, espaço fixo antes, largura elástica] */
   colunas(n){
@@ -315,23 +316,26 @@ class Desenho{
     this.ext={m:[0,4],b:[0,4]};corre(0,0,0,0,0);
     const[mt,mb]=this.ext.m,[bt,bb]=this.ext.b;this.o.length=qtd;this.pos=pos;
     const marcas=ns.some(n=>['casa1','casa2','segno','paracoda','paraestrela','estrela','coda'].some(q=>this.tem(q,n))||this.mapa('letras').has(n));
-    const mais=Math.max(0,this.L-1),um=this.so,emCima=um&&this.comCifra;let sobe,T,yc,B,yt,cima,baixo; // emCima: numa pauta só, a cifra vai por cima dela
+    const mais=Math.max(0,this.L-1),um=this.so,limpo=this.vista.limpo,emCima=this.comCifra&&(um||limpo),hc=limpo?2.8:2.3,fio=limpo?.08:.11;let sobe,T,yc,B,yt,cima,baixo; // emCima: numa pauta só, a cifra vai por cima dela
     const temTexto=ns.some(n=>this.mapa('textos').has(n));
     if(um){
-      const topo=Math.min(mt,bt),fundo=Math.max(mb,bb),dc=Math.max(1.3,-topo+.8),alto=emCima?dc+2.3*this.L:-topo; // dc: da pauta à cifra
+      const topo=Math.min(mt,bt),fundo=Math.max(mb,bb),dc=Math.max(1.3,-topo+(limpo?1.15:.8)),alto=emCima?dc+hc*this.L:-topo; // dc: da pauta à cifra
       sobe=emCima?alto+.5:Math.max(3.1,-topo+.9);
       T=B=this.y+(marcas?sobe+3.2+2.5*mais:Math.max(3.6+1.7*mais,alto+1));yc=T-dc;yt=B+Math.max(7.4,fundo+2.4)+1.4*mais;
       cima=Math.max(marcas?sobe+2.6+2.5*mais:0,a0>1?3.5+1.7*mais:0,alto);baixo=Math.max(fundo-4,um==='b'&&!this.barras&&!this.vista.fa?3.4:0,temTexto?yt-B-3.4:0)}
     else{
-    sobe=Math.max(3.1,-mt+.9);T=this.y+(marcas?sobe+3.2+2.5*mais:Math.max(3.6+1.7*mais,-mt+1)); // linha de cima da melodia
-    yc=T+Math.max(9.3,mb+2.4)+1.8*mais;B=this.comCifra?yc+Math.max(1.9,-bt+.7)+.4*mais:T+Math.max(9,mb-bt+1.2);yt=B+Math.max(7.4,bb+2.4)+1.4*mais; // cifras, linha de cima do baixo, textos
-    cima=Math.max(marcas?sobe+2.6+2.5*mais:0,a0>1?3.5+1.7*mais:0,-mt);baixo=Math.max(bb-4,temTexto?yt-B-3.4:0,0)}
+    const dc=Math.max(1.3,-mt+1.15),alto=emCima?dc+hc*this.L:-mt;
+    sobe=emCima?alto+.5:Math.max(3.1,-mt+.9);T=this.y+(marcas?sobe+3.2+2.5*mais:Math.max(3.6+1.7*mais,alto+1)); // linha de cima da melodia
+    if(emCima){yc=T-dc;B=T+Math.max(8.6,mb-bt+1.4)}
+    else{yc=T+Math.max(9.3,mb+2.4)+1.8*mais;B=this.comCifra?yc+Math.max(1.9,-bt+.7)+.4*mais:T+Math.max(9,mb-bt+1.2)}yt=B+Math.max(7.4,bb+2.4)+1.4*mais; // cifras, linha de cima do baixo, textos
+    cima=Math.max(marcas?sobe+2.6+2.5*mais:0,a0>1?3.5+1.7*mais:0,alto);baixo=Math.max(bb-4,temTexto?yt-B-3.4:0,0)}
     // para o PDF: linha de cima da melodia, linha de baixo do baixo e o que passa delas para cima e para baixo
     this.inicios.at(-1).push(...[T,B+4,cima,baixo].map(v=>v*this.sp));
     const pautas=um?[T]:[T,B];
-    for(const y0 of pautas)for(let i=0;i<5;i++)this.ret(L,y0+i-.055,R-L,.11);
+    for(const y0 of pautas)for(let i=0;i<5;i++)this.ret(L,y0+i-fio/2,R-L,fio);
     if(!um){this.ret(L-.7,T-.3,.45,B+4.6-T);this.g('ponta_cima',L-.7,T-.3);this.g('ponta_baixo',L-.7,B+4.3)}this.ret(L-.08,T,.16,B+4-T);
-    if(a0>1){let x=L-.2;for(const d of String(a0)){if('n'+d in GL)this.g('n'+d,x,T-1.9,this.L);else this.texto(d,x,T-1.9,'start');x+=1.15*this.L}}
+    if(a0>1&&limpo)this.letra(String(a0),L,T-1.5,1.75*this.L,'text-anchor="start" font-family="serif" font-weight="700"');
+    else if(a0>1){let x=L-.2;for(const d of String(a0)){if('n'+d in GL)this.g('n'+d,x,T-1.9,this.L);else this.texto(d,x,T-1.9,'start');x+=1.15*this.L}}
     else if(this.vista.sib&&(this.vozes.includes('m')||this.barras&&um==='m'))this.letra('Si♭',L-.2,T-1.9,2.1,'text-anchor="start" font-family="serif" font-style="italic"');
     let x=L+.8;if(um!=='b'||this.barras)this.g('clave',x,T+3);
     if(um==='m'||this.barras);else if(this.vista.fa)this.g('clavefa',x,B+1);else{this.g('clave',x,B+3);this.g('oito',x+1,B+7.2)}
@@ -342,7 +346,7 @@ class Desenho{
   ligas(ns,v,R){
     const s=ns.flatMap(n=>{const z=this.comp.get(n)[v];return lista(z)?z.filter(x=>!x.graca).map(x=>[n,x]):[]});
     s.forEach(([n,x],i)=>{
-      const sg=x.cima===false?-1:1,arco=(a,b,y)=>{if(x.x&&!x.ps.length)y-=.2;const h=Math.min(1.5,.55+(b-a)*.07);if(this.so&&sg<0){const e=this.ext[v[0]];e[0]=Math.min(e[0],y-.75-h*.75)}this.curva(`M${a} ${y+sg*.75}C${a+(b-a)*.25} ${y+sg*(.75+h)} ${a+(b-a)*.75} ${y+sg*(.75+h)} ${b} ${y+sg*.75}`,.16)};
+      const sg=x.cima===false?-1:1,arco=(a,b,y)=>{if(x.x&&!x.ps.length)y-=.2;const h=Math.min(1.5,.55+(b-a)*.07);if((this.so||this.vista.limpo)&&sg<0){const e=this.ext[v[0]];e[0]=Math.min(e[0],y-.75-h*.75)}this.curva(`M${a} ${y+sg*.75}C${a+(b-a)*.25} ${y+sg*(.75+h)} ${a+(b-a)*.75} ${y+sg*(.75+h)} ${b} ${y+sg*.75}`,.16)};
       if(x.liga&&soa(x)){const p=s[i+1]?.[1];if(p&&soa(p)&&iguais(p.ps,x.ps))arco(x.X+CAB*.7,p.X+CAB*.3,x.Y);else arco(x.X+CAB*.7,Math.min(x.X+3,R),x.Y)}
       const av=this.comp.get(n-1)?.[v];
       if(i===0&&n===ns[0]&&lista(av)){const a=av.at(-1);if(a.liga&&soa(x)&&iguais(a.ps,x.ps))arco(x.X-1.7,x.X+CAB*.3,x.Y)}})}
@@ -353,7 +357,7 @@ class Desenho{
     if(!primeiro&&this.mudaTempo(n)){this.poeTempo(x0+.6,pautas,c.tc);x0+=2.6}
     if(this.tem('abre',n)){const a=x0+(primeiro?.1:0);this.ret(a,T,.5,alto);this.ret(a+.8,T,.16,alto);pontos(a+1.25)}
     if(this.tem('fecha',n)||n===this.ultimo){this.ret(x1-.5,T,.5,alto);this.ret(x1-.96,T,.16,alto);if(this.tem('fecha',n))pontos(x1-1.65)}
-    else{this.ret(x1-.16,T,.16,alto);if(this.tem('dupla',n))this.ret(x1-.6,T,.16,alto)}
+    else{const f=this.vista.limpo?.12:.16;this.ret(x1-f,T,f,alto);if(this.tem('dupla',n))this.ret(x1-.6,T,f,alto)}
     for(const[k,d]of[['casa1','v1'],['casa2','v2']])if(this.tem(k,n)){
       this.ret(x0+.15,ym-2,x1-x0-(this.tem(k,n+1)?.15:.5),.12);
       if(!this.tem(k,n-1)){this.ret(x0+.15,ym-2,.12,1.7);this.g(d,x0+.7,ym-.2);this.g('v.',x0+1.9,ym-.2)}}
@@ -364,7 +368,7 @@ class Desenho{
       this.curva(`M${a+.9} ${b-1.2}L${a-.9} ${b+1.2}`,.14);this.g('ponto',a-1.15,b+.1);this.g('ponto',a+.75,b-.1);mx+=2.9}
     if(this.tem('coda',n)){this.g('coda',mx+1.4,ym-.9);if(this.mapa('letras').has(n))mx+=3.6}
     if(this.mapa('letras').has(n)){
-      const q=this.mapa('letras').get(n),l='s'+q,z=this.L,w=(l in GL?LARG[l][1]:2)*z;
+      const q=this.mapa('letras').get(n),l='s'+q,z=this.L,w=(l in GL?LARG[l][1]:Math.max(2,[...q].reduce((s,c)=>s+(/[ilt.1 ]/.test(c)?.9:/[mwMW]/.test(c)?2.4:1.5),0)))*z;
       if(l in GL)this.g(l,mx+.4,ym,z);else this.letra(q,mx+.4,ym,2.7*z,'font-family="serif" font-weight="700"');
       const a=mx,b=ym-2*z-.4,e=w+.8,h=2*z+.8;this.curva(`M${a} ${b}L${a+e} ${b}L${a+e} ${b+h}L${a} ${b+h}L${a} ${b}`)}
     if(this.tem('estrela',n))this.g('estrela',mx,ym);
@@ -414,7 +418,7 @@ class Desenho{
         x.lado=segundas(x.ps);const direita=x.ps.map(p=>x.lado&&x.ps.some(q=>passo(p)-passo(q)===1)&&!x.ps.some(q=>passo(p)-passo(q)===2&&x.ps.some(z=>passo(p)-passo(z)===1)));
         x.ps.forEach((p,q)=>{const y=ys[q],m=y-Y,Xn=X+(direita[q]?CAB-.13:0);
           if(temF(x)&&x.f!=='q')this.meia(Xn,y);else this.g('cabeca',Xn,y);
-          if(x.mostra[q])this.sinal(p[1],X-1.2-1.05*x.recuo[q]-(outra.length&&X!==xs.get(x.t)?CAB:0),y);
+          if(x.mostra[q])this.sinal(p[1],X-1.2-1.05*x.recuo[q]-(outra.length&&X!==xs.get(x.t)?CAB:0),y);if(x.mostra[q]&&this.vista.limpo)ve(y-1.4);
           for(let k=0;k<x.p;k++)this.g('ponto',X+(x.lado?CAB:0)+CAB+.4+k*.6,y-(Math.abs(m-Math.round(m))>.01?0:.5));
           for(let l=Y+5;l<=y+.01;l++)this.ret(X-.35,l-.06,CAB+.7,.12);
           for(let l=Y-1;l>=y-.01;l--)this.ret(X-.35,l-.06,CAB+.7,.12)});
@@ -494,11 +498,13 @@ function quebrarEm(M,largura,n,vista,tamanhos,folga){
 /* diagramações possíveis para o PDF, com a largura útil da folha: compassos todos do mesmo tamanho, n por linha; pdf.js escolhe a que melhor enche as folhas.
    Cada uma: {n, sp: tamanho da nota, custo: quanto se afasta do espaçamento ideal, desenha()} */
 function paraFolhas(M,vista,largura){
+  const IDEAL=4.7;vista={...vista,limpo:true};
+  if(vista.ver.includes('m')&&[...M.comp.values()].every(c=>!lista(c.b)&&!lista(c.b2)))vista.ver=vista.ver.replace('b',''); // sem baixaria escrita, a pauta do baixo só teria barras: fica de fora
   const out=[],pedido=vista.porLinha,max=Math.max(1,M.comp.size-(M.comp.has(0)?1:0));let reserva=null;
   const tamanhos=pedido?[6.4,5.8,5.2,4.8,4.5,4.3,4.1,3.9,3.7,3.5,3.2,2.9,2.6]:[4.9,4.7,4.5,4.3,4.1,3.9,3.7,3.5];
   for(let n=Math.min(pedido||8,max);n>=1&&!(pedido&&out.length);n--)for(const sp of tamanhos){
     const g=new Desenho(M,largura,sp,null,vista).medeGrade(n),fs=[...g.fs].sort((a,b)=>a-b),min=fs[0],meio=fs[fs.length>>1];
-    const o={n,sp,custo:6*Math.log(sp/4.1)**2+.5*Math.log(Math.max(meio,.05)/1.25)**2+2*Math.max(0,.75-min)+(g.casas.size&&.6+3*g.casas.size/fs.length),
+    const o={n,sp,custo:6*Math.log(sp/IDEAL)**2+.5*Math.log(Math.max(meio,.05)/1.55)**2+2*Math.max(0,.75-min)+(g.casas.size&&.6+3*g.casas.size/fs.length),
       desenha:()=>new Desenho(M,largura,sp,g.ini,vista,g).paraPdf()};
     if(min>=.5)out.push(o);else if(!reserva||min>reserva[0])reserva=[min,o]}
   return out.length?out:[reserva[1]]}
