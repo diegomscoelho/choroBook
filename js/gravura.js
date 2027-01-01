@@ -277,8 +277,9 @@ class Desenho{
     const fim=ns.map(n=>this.tem('fecha',n)?1.7:.5),cols=ns.map(n=>this.colunas(n));
     const fixo=soma(ini)+soma(fim)+soma(cols.flat().map(c=>c[1])),elast=soma(cols.flat().map(c=>c[2]));
     return{arm,x,cols,ini,fim,f:(this.W-.6-x-fixo)/elast}}
-  /* grade do PDF, com n compassos por linha: {s: largura de todo compasso, x: onde começa o primeiro da linha, cab: espaço da clave e da armadura,
-     anac: largura da anacruse, dentro: a anacruse ocupa o lugar de um compasso, ini: primeiro compasso de cada linha,
+  /* grade do PDF, com n compassos por linha, todas começando na mesma margem: {s: largura do compasso, cab: espaço da clave e da armadura,
+     s1 e x1: o mesmo na primeira linha, que ainda leva a fórmula de compasso e a anacruse (x1 já conta com elas), anac: largura da anacruse,
+     dentro: a anacruse ocupa o lugar de um compasso, ini: primeiro compasso de cada linha,
      casas: compassos cheios demais, que ocupam mais de um lugar, fs: aperto de cada compasso} */
   medeGrade(n){
     const ns=this.ns,a=ns[0]===0?1:0,resto=ns.slice(a),pre=k=>this.medidas([k]).x,partes=(k,inicio)=>{const m=this.medidas(inicio||k===ns[0]?[k]:[k-1,k]),i=m.ini.length-1;return[m.ini[i]+m.fim[i]+soma(m.cols[i].map(z=>z[1])),soma(m.cols[i].map(z=>z[2]))]};
@@ -287,9 +288,9 @@ class Desenho{
       for(let volta=0;volta<3;volta++){
         const ini=[ns[0]];let usado=dentro?1:0;
         resto.forEach((k,i)=>{const c=casas.get(k)||1;if(usado+c>n&&(i||a)&&k!==ini.at(-1)){ini.push(k);usado=0}usado+=c});
-        const cab=Math.max(...ini.slice(1).map(pre),0),x=Math.max(cab,pre(ns[0])+(dentro?0:anac)),s=(this.W-.6-x)/n,comeca=new Set(ini);
-        const mede=k=>{const[fixo,elast]=partes(k,comeca.has(k));let c=casas.get(k)||1;const f=q=>(q*s-fixo)/elast;return[c,f]};
-        g={n,ini,cab:cab||x-anac,x,s,anac,dentro,casas,fs:resto.map(k=>{const[c,f]=mede(k);return f(c)})};
+        const cab=Math.max(...ini.slice(1).map(pre),0),x1=pre(ns[0])+anac,s1=(this.W-.6-x1)/(n-(dentro?1:0)),s=ini[1]?(this.W-.6-cab)/n:s1,comeca=new Set(ini);
+        const mede=k=>{const[fixo,elast]=partes(k,comeca.has(k)),larg=ini[1]&&k>=ini[1]?s:s1;let c=casas.get(k)||1;const f=q=>(q*larg-fixo)/elast;return[c,f]};
+        g={n,ini,cab,x1,s,s1,anac,dentro,casas,fs:resto.map(k=>{const[c,f]=mede(k);return f(c)})};
         const novas=new Map(casas);for(const k of resto){let[c,f]=mede(k);while(c<n&&f(c)<.6)c++;if(c>1)novas.set(k,c)}
         if([...novas].every(([k,c])=>casas.get(k)===c))break;casas=novas}
       return g};
@@ -297,11 +298,10 @@ class Desenho{
     return g}
   sistema(ns){
     (this.inicios??=[]).push([this.o.length,this.y*this.sp]); // onde começa cada linha, para o PDF
-    const M=this.medidas(ns),a0=ns[0],G=this.grade;let L=1.8,R=this.W-.6,larg=null;this.folga=Math.min(this.folga,M.f);
+    const M=this.medidas(ns),a0=ns[0],G=this.grade,L=1.8;let R=this.W-.6,larg=null;this.folga=Math.min(this.folga,M.f);
     if(G){ // compassos de largura fixa: a linha acaba onde acaba o último, sem esticar
-      const an=a0===0?1:0,x=G.x+(an&&G.dentro?G.s:0);
-      larg=ns.map((n,i)=>an&&!i?G.anac:G.s*(G.casas.get(n)||1));R=x+soma(larg.slice(an));
-      L=1.8+x-(an?G.anac:0)-(a0===this.primeiro?M.x:G.cab);M.x=x-(an?G.anac:0)}
+      const um=a0===this.primeiro,an=a0===0?1:0;
+      larg=ns.map((n,i)=>an&&!i?G.anac:(um?G.s1:G.s)*(G.casas.get(n)||1));M.x=um?G.x1-G.anac:G.cab;R=M.x+soma(larg)}
     const corre=(T,B,ym,yc,yt)=>{
       let x=M.x;
       ns.forEach((n,i)=>{
@@ -499,7 +499,7 @@ function paraFolhas(M,vista,largura){
   for(let n=Math.min(pedido||8,max);n>=1&&!(pedido&&out.length);n--)for(const sp of tamanhos){
     const g=new Desenho(M,largura,sp,null,vista).medeGrade(n),fs=[...g.fs].sort((a,b)=>a-b),min=fs[0],meio=fs[fs.length>>1];
     const o={n,sp,custo:6*Math.log(sp/4.1)**2+.5*Math.log(Math.max(meio,.05)/1.25)**2+2*Math.max(0,.75-min)+(g.casas.size&&.6+3*g.casas.size/fs.length),
-      desenha:()=>({...new Desenho(M,largura,sp,g.ini,vista,g).paraPdf(),recuo:g.ini.length>1?(g.x-g.cab)*sp:0})}; // recuo: quanto a anacruse empurra as outras linhas
+      desenha:()=>new Desenho(M,largura,sp,g.ini,vista,g).paraPdf()};
     if(min>=.5)out.push(o);else if(!reserva||min>reserva[0])reserva=[min,o]}
   return out.length?out:[reserva[1]]}
 

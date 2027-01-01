@@ -70,7 +70,7 @@ async function comprime(bytes){
   if(typeof CompressionStream==='undefined')return null;
   try{return new Uint8Array(await new Response(new Blob([bytes]).stream().pipeThrough(new CompressionStream('deflate'))).arrayBuffer())}catch{return null}}
 
-/* folhas: largura útil -> diagramações possíveis (paraFolhas, em gravura.js); o desenho de cada uma: {itens, sistemas:[[primeiro item, y, T, B, cima, baixo]], glifos:Map(nome->[id, caminho]), extra:nome->caminho, recuo}
+/* folhas: largura útil -> diagramações possíveis (paraFolhas, em gravura.js); o desenho de cada uma: {itens, sistemas:[[primeiro item, y, T, B, cima, baixo]], glifos:Map(nome->[id, caminho]), extra:nome->caminho}
    info: {titulo, autor, sub, linha} */
 export async function pdf(folhas,info){
   const topo=info.linha?62:50,{desenho,ps,ys}=diagrama(folhas(A4[0]-2*MARGEM),topo);
@@ -85,7 +85,7 @@ export async function pdf(folhas,info){
       if(info.linha){const l=limpa(info.linha),tl=Math.min(8.5,8.5*(A4[0]-2*MARGEM)/largura(l,'I',8.5));o.push('0.35 g',escreve(l,MARGEM,MARGEM+50,'I',tl),'0 g')}}
     for(const i of is){
       const[a,,T]=sistemas[i],b=sistemas[i+1]?.[0]??itens.length;
-      o.push(`q 1 0 0 1 ${n2(MARGEM-(p?desenho.recuo/2:0))} ${n2(MARGEM+ys[i]-T)} cm`,...itens.slice(a,b).map(s=>item(s,usa)),'Q')}
+      o.push(`q 1 0 0 1 ${n2(MARGEM)} ${n2(MARGEM+ys[i]-T)} cm`,...itens.slice(a,b).map(s=>item(s,usa)),'Q')}
     if(ps.length>1){const r=limpa(info.titulo)+' - '+(p+1)+'/'+ps.length;o.push('0.35 g',escreve(r,(A4[0]-largura(r,'R',8.5))/2,A4[1]-20,'R',8.5))}
     return o.join('\n')});
   // objetos do arquivo
