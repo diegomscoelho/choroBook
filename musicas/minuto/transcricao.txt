@@ -1,56 +1,43 @@
-# Minuto (Luperce Miranda). Ainda sem partitura original: só os compassos vazios; a música está em variacoes/gravacao-choro-das-3.txt
-armadura: 0=-1
-letras: 1=A 17=B 33=A
+# Minuto (Luperce Miranda). Melodia e cifra: partitura que aparece no vídeo do Choro das 3. Baixo: 7 cordas da gravação, tirado do áudio por análise de computador.
+# O baixo do A junta as duas voltas da gravação: o do compasso 1 só soa na volta ao começo, e a descida do compasso 6 é da segunda vez.
+armadura: 1=-1
 dupla: 16 32
-ordem: A 0-16 | B 17-32 | A 33-49
+letras: 1=A 17=B
+paracoda: 16
+coda: 33
+textos: 32=D.C._al_Coda
+ordem: A 1-16 | B 17-32 | A 1-16 | Coda 33
 
-0 | re | - | -
-1 | R | R | -
-2 | R | R | -
-3 | R | R | -
-4 | R | R | -
-5 | R | R | -
-6 | R | R | -
-7 | R | R | -
-8 | R | R | -
-9 | R | R | -
-10 | R | R | -
-11 | R | R | -
-12 | R | R | -
-13 | R | R | -
-14 | R | R | -
-15 | R | R | -
-16 | R | R | -
-17 | R | R | -
-18 | R | R | -
-19 | R | R | -
-20 | R | R | -
-21 | R | R | -
-22 | R | R | -
-23 | R | R | -
-24 | R | R | -
-25 | R | R | -
-26 | R | R | -
-27 | R | R | -
-28 | R | R | -
-29 | R | R | -
-30 | R | R | -
-31 | R | R | -
-32 | R | R | -
-33 | R | R | -
-34 | R | R | -
-35 | R | R | -
-36 | R | R | -
-37 | R | R | -
-38 | R | R | -
-39 | R | R | -
-40 | R | R | -
-41 | R | R | -
-42 | R | R | -
-43 | R | R | -
-44 | R | R | -
-45 | R | R | -
-46 | R | R | -
-47 | R | R | -
-48 | R | R | -
-49 | R | R | -
+1 | re A5e Bb5s A5s F5s D5s | D3e re rq | -
+2 | A4s D5s F5s A5s D6e C6e | D3e C3e Bb2e A2e | Dm
+3 | Bb5e. A5s G5s F5s E5s D5s | G2e Bb3e G2e G#2e | Gm
+4 | C#5s G4s A4s C#5s E5s A5s G5s F#5s | A2e G3e C#2e E2e | A7
+5 | F5s G5s G#5s A5s Bb5s A5s F5s D5s | D2e re F2e A2e | Dm
+6 | A4s D5s F5s A5s D6e E5e | D2e rs G3s F2s E2s D2s C#2s | Dm
+7 | E6s C6s A5s E5s E6s C6s A5s E5s | C2e A3e A2e Bb2e | Am
+8 | D6s E5s E5s E5s C6s E5s E5s E5s | B2q G#2e B2e | E7
+9 | A5e A5e Bb5s A5s F5s D5s | A2e re rq | A7
+10 | A4s D5s F5s A5s D6e C6e | D3e C3e Bb2e A2e | Dm
+11 | Bb5e. A5s G5s F5s E5s D5s | G2e Bb3e G2e G#2e | Gm
+12 | C#5s G4s A4s C#5s E5s A5e G5s | A2e G3e E3e A2e | A7
+13 | F#5s D5s C5s A4s F#4s D4s C4s A3s | D3e C3e Bb2e A2e | D7
+14 | G3s Bb3s D4s G4s Bb4s D5s G5s Bb5s | G2q E2e G2e | Gm
+15 | rs A5s G#5s A5s Bb5s A5s G5s F5s | F2e E2e D2q | Dm
+16 | E5s D5s C#5s Bb4s A4s G4s F4s E4s | E2q A2q | Em7(b5) A7
+17 | D4e G#4s A4s Bb4s A4s G4s F4s | D3e Bb3s A3s G3s F3s E3s D3s | Dm
+18 | E4s E5e D5s C#5s Bb4s A4s G4s | C#3e. Bb2s A2s G2s F2s E2s | A7
+19 | F4s F5e E5s D5s C5s Bb4s A4s | D2e Bb2s A2s G2s F2s E2s D2s | Dm
+20 | G4s G5e F5s E5s D5s C5s Bb4s | C#2q E2e A2e | A7
+21 | A4e A5e G5e F#5s A5s~ | D2q F#2e A2e | D7
+22 | A5s G5s D5s Bb4s G4s D4s C4s Bb3s | G2e Bb3e E2e G2e | Gm
+23 | A3e D4s F4s A4s D5s F5s A5s | F2q D2q | Dm
+24 | G#5s A5s G5s E5s C#5s A4s G4s E4s | E2q A2q | Em7(b5) A7
+25 | D4e G#4s A4s Bb4s A4s G4s F4s | D3e re F3q | Dm
+26 | E4s E5e D5s C#5s Bb4s A4s G4s | E3q C#3e E3e | A7
+27 | F4s F5e E5s D5s C5s Bb4s A4s | D3q F3q | Dm
+28 | G4s G5e F5s E5s D5s C5s Bb4s | A2+E3q C#3e E3e | A7
+29 | A4e A5e G5e F#5s A5s~ | D3e C3e Bb2e A2e | D7
+30 | A5s G5s D5s Bb4s G4s D4s C4s Bb3s | G2e Bb3e E2e G2e | Gm
+31 | A3e D4s F4s A4s D5s F5s A5s | F2q D2q | Dm
+32 | G#5s A5s G5s E5s C#5s A4s G4s E4s | E2q A2q | Em7(b5) A7
+33 | D4q rq | D3q rq | Dm
