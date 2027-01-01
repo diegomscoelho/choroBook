@@ -3503,6 +3503,14 @@
     ]
   },
   {
+    "slug": "minuto",
+    "titulo": "Minuto",
+    "compositor": "Luperce Miranda",
+    "genero": "Choro",
+    "tom": "Dm",
+    "bpm": 160
+  },
+  {
     "slug": "mistura-e-manda",
     "titulo": "Mistura e manda",
     "compositor": "Nelson Alves",

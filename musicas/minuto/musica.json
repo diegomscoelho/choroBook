@@ -1,0 +1,25 @@
+{
+  "titulo": "Minuto",
+  "compositor": "Luperce Miranda",
+  "genero": "Choro",
+  "fonte": "Gravação do Choro das 3",
+  "tom": "Dm",
+  "bpm": 160,
+  "semBase": true,
+  "variacoes": [
+    {
+      "id": "gravacao-choro-das-3",
+      "nome": "Gravação (Choro das 3)",
+      "pautas": [
+        "melodia",
+        "baixo",
+        "cifra"
+      ]
+    }
+  ],
+  "notas": [
+    "**Sem partitura original ainda:** a base (transcricao.txt) só tem os compassos vazios. Quando ela chegar, substitua a base, tire semBase do musica.json e acerte a numeração da variação.",
+    "**Gravação:** bandolim e 7 cordas tirados do áudio por análise de computador, ainda sem conferência de ouvido. Vídeo: https://www.youtube.com/watch?v=viPrsnkIEa4",
+    "**Cifra sugerida:** na gravação o violão faz só a linha de baixo; os acordes foram deduzidos do baixo e da melodia."
+  ]
+}

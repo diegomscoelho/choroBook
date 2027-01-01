@@ -1,0 +1,56 @@
+# Minuto (Luperce Miranda). Ainda sem partitura original: só os compassos vazios; a música está em variacoes/gravacao-choro-das-3.txt
+armadura: 0=-1
+letras: 1=A 17=B 33=A
+dupla: 16 32
+ordem: A 0-16 | B 17-32 | A 33-49
+
+0 | re | - | -
+1 | R | R | -
+2 | R | R | -
+3 | R | R | -
+4 | R | R | -
+5 | R | R | -
+6 | R | R | -
+7 | R | R | -
+8 | R | R | -
+9 | R | R | -
+10 | R | R | -
+11 | R | R | -
+12 | R | R | -
+13 | R | R | -
+14 | R | R | -
+15 | R | R | -
+16 | R | R | -
+17 | R | R | -
+18 | R | R | -
+19 | R | R | -
+20 | R | R | -
+21 | R | R | -
+22 | R | R | -
+23 | R | R | -
+24 | R | R | -
+25 | R | R | -
+26 | R | R | -
+27 | R | R | -
+28 | R | R | -
+29 | R | R | -
+30 | R | R | -
+31 | R | R | -
+32 | R | R | -
+33 | R | R | -
+34 | R | R | -
+35 | R | R | -
+36 | R | R | -
+37 | R | R | -
+38 | R | R | -
+39 | R | R | -
+40 | R | R | -
+41 | R | R | -
+42 | R | R | -
+43 | R | R | -
+44 | R | R | -
+45 | R | R | -
+46 | R | R | -
+47 | R | R | -
+48 | R | R | -
+49 | R | R | -
