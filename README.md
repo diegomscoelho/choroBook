@@ -57,4 +57,4 @@ Crie `musicas/<slug>/variacoes/<id>.txt` só com os compassos que mudam, na nume
 
 Para importar várias de uma vez, de um `.zip` com pastas `NN_<slug>/` (`musica.txt` e `musica.json`): `python3 tools/importar.py sources/arquivo.zip` e depois `python3 tools/indice.py`. As que já existem ficam como estão, e as novas saem do catálogo.
 
-Aceita 2/4, 3/4 e 2/2, também com mudança no meio da música. Para corrigir uma nota, edite a transcrição e recarregue a página: não há nada para gerar.
+Aceita 2/4, 3/4, 2/2 e 4/4 (`compasso: 4` com `formula: 4/4`), também com mudança no meio da música. Para corrigir uma nota, edite a transcrição e recarregue a página: não há nada para gerar.

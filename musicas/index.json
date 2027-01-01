@@ -2256,6 +2256,14 @@
     ]
   },
   {
+    "slug": "estudo-n-2-kreutzer",
+    "titulo": "Estudo nº 2",
+    "compositor": "Rodolphe Kreutzer",
+    "genero": "Estudo",
+    "tom": "C",
+    "bpm": 92
+  },
+  {
     "slug": "eu-e-voce",
     "titulo": "Eu e você",
     "compositor": "Jacob do Bandolim",

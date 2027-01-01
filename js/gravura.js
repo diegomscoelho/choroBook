@@ -11,7 +11,7 @@ Pauta:     R = compasso de pausa, S = pausa também da cifra, =5 = igual ao comp
            no baixo, "/" = só cifra (toca um baixo simples), "-" = só cifra, sem baixo na partitura.
 Cifra:     o 1º acorde vale do início; os outros levam o tempo: "Fm Bbm7@1 Eb7@2".
            Sem @, em 2/4, o 2º acorde entra no 2º tempo. "-" = sem acompanhamento.
-Cabeçalho: compasso (2, 3 ou 4 tempos; 4 = 2/2; 1.5 = 3/8; sem ele, 2; "2 37=3 38=2" muda no meio), armadura (compasso=sustenidos, ou bemóis com sinal de menos),
+Cabeçalho: compasso (2, 3 ou 4 tempos; 4 = 2/2; 1.5 = 3/8; sem ele, 2; "2 37=3 38=2" muda no meio), formula (opcional: 4/4, para escrever 4/4 em vez de 2/2 nos compassos de 4 tempos), armadura (compasso=sustenidos, ou bemóis com sinal de menos),
            ordem (partes e compassos na ordem em que tocam), linhas (opcional: primeiro compasso de cada linha),
            abre/fecha (ritornelos), dupla, casa1, casa2, letras, segno, paracoda, paraestrela (sem ela, junto do paracoda), estrela, coda, textos,
            fim (tempo em que o último compasso para).
@@ -216,7 +216,7 @@ class Desenho{
   temArm(n){return this.arm.some(([k])=>k===n)}
   armadura(n,p){return this.arms[p].filter(([k])=>k<=n).at(-1)[1]}
   mudaTempo(n){return n!==this.primeiro&&this.comp.get(n).tc!==this.comp.get(n-1).tc}
-  poeTempo(x,ys,tc){const corta=tc===4;
+  poeTempo(x,ys,tc){const corta=tc===4&&this.cab.formula!=='4/4';
     for(const y0 of ys)for(const[q,dy]of[[corta?'2':String(tc%1?tc*2:tc),2],[corta?'2':tc%1?'8':'4',4]])
       if('t'+q in GL)this.g('t'+q,x,y0+dy);else this.letra(q,x,y0+dy-.08,2.75,'font-family="serif" font-weight="900"')}
   /* sinais da mudança de armadura no compasso n, na pauta p: bequadros do que caiu e armadura nova */
